@@ -25,4 +25,4 @@ playlists:
 # videos + streams tabs (only used with `ingest.py --all`).
 title_match: '(?i)\bq ?(&|and) ?a\b|questions? (and|&) answers?'
 # Videos on EPIC / MIC must name him in the title.
-speaker_match: '(?i)qadhi|\byq\b'
+speaker_match: '(?i)qadhi|yasir qahi|\byq\b'  # "Qahi": title typo on L1AoU8hcMfU
