@@ -26,3 +26,7 @@ playlists:
 title_match: '(?i)\bq ?(&|and) ?a\b|questions? (and|&) answers?'
 # Videos on EPIC / MIC must name him in the title.
 speaker_match: '(?i)qadhi|yasir qahi|\byq\b'  # "Qahi": title typo on L1AoU8hcMfU
+
+# Never ingest these (ingest.py drops them, even from playlists).
+skip:
+  IzndWMtKUdY: conversation with Dr. Aasim Padela; no diarization, his words could be credited to YQ

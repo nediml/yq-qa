@@ -73,6 +73,10 @@ def main() -> None:
         path = VIDEOS / f"{vid}.json"
         if path.exists() and not args.refresh:
             continue
+        if vid in (src.get("skip") or {}):
+            print(f"skip {vid}: {src['skip'][vid]}", file=sys.stderr)
+            skipped += 1
+            continue
         try:
             info = full(vid)
         except yt_dlp.utils.DownloadError as e:  # private or removed: playlists keep the row
