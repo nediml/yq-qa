@@ -6,7 +6,7 @@ import re
 import sys
 from collections import Counter
 
-from common import QUESTIONS, ROOT, load_yaml, read_json, stage, videos
+from common import QUESTIONS, ROOT, duplicates, has_questions, load_yaml, read_json, stage, videos
 
 REQUIRED = {"id", "videoId", "index", "slug", "question", "answer", "start", "end",
             "category", "subcategory", "tags"}
@@ -69,7 +69,27 @@ def main() -> int:
         if n > 1:
             errors.append(f"duplicate slug {slug!r} ({n}×)")
 
-    st = Counter(stage(v) for v in vids)
+    # data/duplicates.json (dedupe.py): every reference must resolve.
+    dups = duplicates()
+    for clip, d in dups.items():
+        err = lambda msg: errors.append(f"duplicates.json {clip}: {msg}")  # noqa: E731
+        src = vids.get(d.get("of"))
+        if clip not in vids:
+            err("clip has no data/videos file")
+        if not src:
+            err(f"unknown session {d.get('of')}")
+            continue
+        if has_questions(clip):
+            err("clip still has its own question files")
+        if not (0 <= d["from"] < d["to"] <= (src["duration"] or 0) + 1):
+            err(f"bad range {d['from']}–{d['to']} (duration {src['duration']})")
+        for q in d["questions"]:
+            if not (QUESTIONS / f"{q['id']}.json").exists() or not q["id"].startswith(f"{d['of']}-"):
+                err(f"question {q['id']} missing or not in {d['of']}")
+            if clip in vids and not 0 <= q["clipStart"] <= (vids[clip]["duration"] or 0):
+                err(f"clipStart {q['clipStart']} outside the clip")
+
+    st = Counter(stage(v, dups) for v in vids)
     print(f"videos: {len(vids)}  " + "  ".join(f"{k}={n}" for k, n in sorted(st.items())))
     print(f"questions: {len(files)}")
     for w in warns:

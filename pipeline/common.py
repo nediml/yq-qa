@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 VIDEOS = DATA / "videos"
 QUESTIONS = DATA / "questions"
+DUPLICATES = DATA / "duplicates.json"  # clip id -> the session it repeats (see dedupe.py)
 WORK = ROOT / "work"
 AUDIO = WORK / "audio"
 TRANSCRIPTS = WORK / "transcripts"
@@ -35,10 +36,16 @@ def has_questions(video_id: str) -> bool:
     return any(QUESTIONS.glob(f"{video_id}-*.json"))
 
 
-def stage(video_id: str) -> str:
+def duplicates() -> dict:
+    return read_json(DUPLICATES) if DUPLICATES.exists() else {}
+
+
+def stage(video_id: str, dups: dict | None = None) -> str:
     """Pipeline stage derived from which files exist (no stored status)."""
     if has_questions(video_id):
         return "done"
+    if video_id in (duplicates() if dups is None else dups):
+        return "duplicate"
     if (JOBS / f"{video_id}.md").exists():
         return "prepared"
     if (TRANSCRIPTS / f"{video_id}.json").exists():

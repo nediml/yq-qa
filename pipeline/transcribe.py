@@ -37,6 +37,9 @@ def download(video_id: str):
         "retries": 10,
         "fragment_retries": 10,
         "socket_timeout": 30,
+        # Pace big batches politely. YouTube asked for a bot check after ~90 quick downloads.
+        "sleep_interval": 3,
+        "max_sleep_interval": 8,
         "format": "bestaudio[ext=m4a]/bestaudio",
         "outtmpl": str(AUDIO / "%(id)s.%(ext)s"),
     }

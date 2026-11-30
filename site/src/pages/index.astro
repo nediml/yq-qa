@@ -3,10 +3,10 @@ import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
 import QuestionList from '../components/QuestionList.astro';
 import Pager from '../components/Pager.astro';
-import { categories, questions, videos, inCategory, pages, SCHOLAR, url } from '../lib/data';
+import { categories, questions, published, inCategory, pages, SCHOLAR, url } from '../lib/data';
 
 const all = pages(questions);
-const hours = Math.round([...videos.values()].reduce((s, v) => s + (v.duration || 0), 0) / 360) / 10;
+const hours = Math.round(published.reduce((s, v) => s + (v.duration || 0), 0) / 360) / 10;
 ---
 <Base>
   <section class="hero">
@@ -17,7 +17,7 @@ const hours = Math.round([...videos.values()].reduce((s, v) => s + (v.duration |
     </p>
     <div class="stats">
       <span><b>{questions.length}</b> questions</span>
-      <span><b>{videos.size}</b> videos</span>
+      <span><b>{published.length}</b> videos</span>
       <span><b>{hours}</b> hours of Q&amp;A</span>
     </div>
     <Search />

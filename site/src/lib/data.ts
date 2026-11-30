@@ -73,6 +73,22 @@ export const questions: Question[] = readJsonDir<Omit<Question, 'video' | 'html'
     (b.video.uploadDate ?? '').localeCompare(a.video.uploadDate ?? '') ||
     a.videoId.localeCompare(b.videoId) || a.index - b.index);
 
+// Videos with at least one question. data/videos also holds clips that only repeat
+// a session (see duplicates below); those get no page and don't count.
+export const published = [...videos.values()].filter((v) => questions.some((q) => q.videoId === v.id));
+
+// Clips that repeat part of a published session (written by pipeline/dedupe.py).
+// Each one is linked from the question pages it covers, at the matching time.
+interface Duplicate { of: string; from: number; to: number; score: number; questions: { id: string; clipStart: number }[] }
+const dupFile = path.join(ROOT, 'data/duplicates.json');
+const duplicates: Record<string, Duplicate> = fs.existsSync(dupFile) ? JSON.parse(fs.readFileSync(dupFile, 'utf8')) : {};
+
+export const alsoOn = (questionId: string) =>
+  Object.entries(duplicates).flatMap(([id, d]) =>
+    videos.has(id)
+      ? d.questions.filter((x) => x.id === questionId).map((x) => ({ video: videos.get(id)!, start: x.clipStart }))
+      : []);
+
 // ---------- lookups ----------
 export const category = (slug: string) => categories.find((c) => c.slug === slug)!;
 export const sub = (cat: string, slug: string) => category(cat).subs.find((s) => s.slug === slug)!;
@@ -96,7 +112,7 @@ export const tags = (() => {
 
 export const series = (() => {
   const m = new Map<string, { playlist: Playlist; videos: Video[]; count: number }>();
-  for (const v of videos.values()) {
+  for (const v of published) {
     if (!v.playlist) continue;
     if (!m.has(v.playlist.id)) m.set(v.playlist.id, { playlist: v.playlist, videos: [], count: 0 });
     const s = m.get(v.playlist.id)!;

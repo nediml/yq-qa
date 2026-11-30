@@ -8,6 +8,7 @@ An unofficial, searchable archive of questions answered by Shaykh Dr. Yasir Qadh
 python3 -m venv .venv && .venv/bin/pip install yt-dlp mlx-whisper pyyaml
 .venv/bin/python pipeline/ingest.py --ids <videoId> …   # or --all (sources.yaml)
 .venv/bin/python pipeline/transcribe.py                 # mlx-whisper, Apple Silicon
+.venv/bin/python pipeline/dedupe.py                     # clips/re-uploads of done sessions -> data/duplicates.json
 .venv/bin/python pipeline/prepare_jobs.py               # work/jobs/<id>.md
 # editing step: Claude Code processes pending jobs following EDITING.md
 .venv/bin/python pipeline/validate.py
@@ -20,9 +21,12 @@ python3 -m venv .venv && .venv/bin/pip install yt-dlp mlx-whisper pyyaml
 | `EDITING.md` | Rules for splitting and editing answers |
 | `data/videos/` | One JSON file per video (metadata, chapters) |
 | `data/questions/` | One JSON file per question: the site's content |
+| `data/duplicates.json` | Clips and re-uploads that repeat a done session, mapped to its questions |
 | `work/` | Audio, transcripts, jobs (gitignored, rebuildable) |
 
-A video's stage comes from which files exist: no transcript, transcribed, job prepared, or done.
+A video's stage comes from which files exist: no transcript, transcribed, duplicate (listed in `data/duplicates.json`), job prepared, or done.
+
+Many Ask Shaykh YQ videos are clips cut from Q&A sessions or full re-uploads of them. `dedupe.py` compares 6-word shingles of each new transcript with every done session. At ≥ 50% overlap it records the video as a duplicate: it is not edited, and its question pages get an "Also on YouTube" link instead. Scores between 15% and 50% are printed for a human to decide. `dedupe.py --audit` checks done videos against each other.
 
 ## Site
 

@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
-import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, SCHOLAR, type Question, url } from '../../lib/data';
+import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, SCHOLAR, type Question, url, alsoOn, ytUrl } from '../../lib/data';
 
 export function getStaticPaths() {
   return questions.map((q) => ({ params: { slug: q.slug }, props: { q } }));
@@ -50,6 +50,11 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
 
     <div data-pagefind-ignore>
       <YouTube id={q.videoId} start={q.start} title={q.question} />
+      {alsoOn(q.id).map(({ video, start }) => (
+        <p class="also-on">
+          Also on YouTube: <a href={ytUrl(video.id, start)} target="_blank" rel="noopener">{video.title}</a> ↗
+        </p>
+      ))}
     </div>
 
     <h2 class="section-label" data-pagefind-ignore>Transcript</h2>
