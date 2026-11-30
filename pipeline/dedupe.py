@@ -1,6 +1,6 @@
 """Find videos that repeat an already-published session, before they are edited.
 
-  dedupe.py            # every transcribed video that isn't done yet
+  dedupe.py            # every transcribed Q&A-playlist video that isn't done yet
   dedupe.py ID [ID..]  # only these (done videos too: they are compared with the others)
   dedupe.py --audit    # compare done videos with each other; writes nothing
 
@@ -17,7 +17,7 @@ import statistics
 import sys
 from collections import defaultdict
 
-from common import (DUPLICATES, QUESTIONS, TRANSCRIPTS, duplicates, read_json, stage,
+from common import (DUPLICATES, QUESTIONS, TRANSCRIPTS, duplicates, qa_ids, read_json, stage,
                     videos, write_json)
 
 N = 6            # words per shingle
@@ -104,7 +104,8 @@ def main() -> int:
     elif args.ids:
         cands = [i for i in args.ids if have(i)]
     else:
-        cands = [i for i in vids if stage(i, dups) in ("transcribed", "prepared")]
+        qa = qa_ids(list(vids.values()))
+        cands = [i for i in vids if i in qa and stage(i, dups) in ("transcribed", "prepared")]
     if not cands:
         print("nothing to check")
         return 0

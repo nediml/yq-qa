@@ -6,7 +6,7 @@ segmentation mode, chapters, and the timestamped transcript.
 import re
 import sys
 
-from common import JOBS, TRANSCRIPTS, mmss, read_json, stage, videos
+from common import JOBS, TRANSCRIPTS, mmss, read_json, stage, videos, qa_ids
 
 SINGLE_MAX_SECONDS = 600
 SKIP_CHAPTER = re.compile(r"(?i)^(intro(duction)?|outro|conclusion|closing|du'?a|announcements?)\b")
@@ -57,8 +57,10 @@ def build(v: dict) -> str:
 def main() -> None:
     JOBS.mkdir(parents=True, exist_ok=True)
     ids = set(sys.argv[1:])
-    for v in videos():
-        if ids and v["id"] not in ids:
+    vids = videos()
+    qa = qa_ids(vids)  # lectures are transcript-only; only Q&A playlists get edited
+    for v in vids:
+        if (ids and v["id"] not in ids) or v["id"] not in qa:
             continue
         if stage(v["id"]) not in ("transcribed", "prepared"):
             continue

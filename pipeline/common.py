@@ -9,6 +9,8 @@ DATA = ROOT / "data"
 VIDEOS = DATA / "videos"
 QUESTIONS = DATA / "questions"
 DUPLICATES = DATA / "duplicates.json"  # clip id -> the session it repeats (see dedupe.py)
+CHANNEL = DATA / "channel.json"        # the channel's playlists in its order (see channel.py)
+SITE_TRANSCRIPTS = DATA / "transcripts"  # compact transcripts the site renders (see export.py)
 WORK = ROOT / "work"
 AUDIO = WORK / "audio"
 TRANSCRIPTS = WORK / "transcripts"
@@ -34,6 +36,14 @@ def videos() -> list[dict]:
 
 def has_questions(video_id: str) -> bool:
     return any(QUESTIONS.glob(f"{video_id}-*.json"))
+
+
+def qa_ids(vids: list[dict] | None = None) -> set[str]:
+    """Videos that go through curated Q&A editing: in a qa_playlist and not no_qa."""
+    src = load_yaml("sources.yaml")
+    qa, no = set(src.get("qa_playlists") or []), set(src.get("no_qa") or {})
+    return {v["id"] for v in (vids if vids is not None else videos())
+            if qa & set(v.get("playlists") or []) and v["id"] not in no}
 
 
 def duplicates() -> dict:

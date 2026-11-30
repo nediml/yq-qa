@@ -6,7 +6,8 @@ import re
 import sys
 from collections import Counter
 
-from common import QUESTIONS, ROOT, duplicates, has_questions, load_yaml, read_json, stage, videos
+from common import (CHANNEL, QUESTIONS, ROOT, SITE_TRANSCRIPTS, duplicates, has_questions, load_yaml,
+                    qa_ids, read_json, stage, videos)
 
 REQUIRED = {"id", "videoId", "index", "slug", "question", "answer", "start", "end",
             "category", "subcategory", "tags"}
@@ -89,8 +90,28 @@ def main() -> int:
             if clip in vids and not 0 <= q["clipStart"] <= (vids[clip]["duration"] or 0):
                 err(f"clipStart {q['clipStart']} outside the clip")
 
-    st = Counter(stage(v, dups) for v in vids)
-    print(f"videos: {len(vids)}  " + "  ".join(f"{k}={n}" for k, n in sorted(st.items())))
+    # data/channel.json (channel.py): every listed video has a file, every file's
+    # playlists are known.
+    if CHANNEL.exists():
+        ch = read_json(CHANNEL)
+        known = {p["id"] for p in ch["playlists"] + ch["extra"]}
+        listed = {i for p in ch["playlists"] + ch["extra"] for i in p["videos"]} | set(ch["other"])
+        for i in sorted(listed - set(vids)):
+            errors.append(f"channel.json: {i} has no data/videos file")
+        for v in vids.values():
+            if "playlist" in v:
+                errors.append(f"data/videos/{v['id']}.json: old `playlist` field (run channel.py)")
+            for p in v.get("playlists") or []:
+                if p not in known:
+                    errors.append(f"data/videos/{v['id']}.json: unknown playlist {p}")
+        have = {p.stem for p in SITE_TRANSCRIPTS.glob("*.json")}
+        h = lambda ids: sum(vids[i]["duration"] or 0 for i in ids if i in vids) / 3600  # noqa: E731
+        print(f"index: {len(listed & have)}/{len(listed)} videos transcribed "
+              f"({h(listed & have):.0f} of {h(listed):.0f} h), {len(ch['playlists'])} playlists")
+
+    qa = qa_ids(list(vids.values()))
+    st = Counter(stage(v, dups) for v in vids if v in qa or has_questions(v))
+    print(f"q&a videos: {len(qa)}  " + "  ".join(f"{k}={n}" for k, n in sorted(st.items())))
     print(f"questions: {len(files)}")
     for w in warns:
         print(f"WARN  {w}")

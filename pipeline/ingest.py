@@ -1,4 +1,7 @@
-"""List Q&A videos from sources.yaml and write data/videos/<id>.json.
+"""Ingest extra Q&A videos (sources.yaml `playlists`) into data/videos/<id>.json.
+
+The channel index itself comes from channel.py; this is for sources outside it
+(EPIC Q&A Night) and one-off ids.
 
   ingest.py --ids utLodVTY8YA O6Te1jA8Ztw   # only these videos
   ingest.py --ids-file ids.txt              # one id per line (ids may start with "-")
@@ -73,10 +76,6 @@ def main() -> None:
         path = VIDEOS / f"{vid}.json"
         if path.exists() and not args.refresh:
             continue
-        if vid in (src.get("skip") or {}):
-            print(f"skip {vid}: {src['skip'][vid]}", file=sys.stderr)
-            skipped += 1
-            continue
         try:
             info = full(vid)
         except yt_dlp.utils.DownloadError as e:  # private or removed: playlists keep the row
@@ -95,7 +94,7 @@ def main() -> None:
             "title": (info.get("title") or "").strip(),
             "channel": src["channels"].get(handle, info.get("channel")),
             "channelHandle": handle,
-            "playlist": found.get(vid),
+            "playlists": [found[vid]["id"]] if found.get(vid) else [],
             "uploadDate": f"{d[:4]}-{d[4:6]}-{d[6:]}" if d else None,
             "duration": info.get("duration"),
             "chapters": [

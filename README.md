@@ -1,13 +1,18 @@
-# yq-qa
+# yq-qa — Yasir Qadhi Index
 
-An unofficial, searchable archive of questions answered by Shaykh Dr. Yasir Qadhi in his Q&A sessions. Each question gets its own page with an edited transcript of the answer and a YouTube embed that starts where the question begins. The site is modelled on pitanjaiodgovori.ba.
+An unofficial index of Shaykh Dr. Yasir Qadhi's YouTube channel. Every playlist, in the channel's order, with a full timestamped transcript of each video and search across all of it. Questions from his Q&A sessions are also edited into one page per answer (modelled on pitanjaiodgovori.ba).
 
 ## Pipeline
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install yt-dlp mlx-whisper pyyaml
-.venv/bin/python pipeline/ingest.py --ids <videoId> …   # or --all (sources.yaml)
-.venv/bin/python pipeline/transcribe.py                 # mlx-whisper, Apple Silicon
+.venv/bin/python pipeline/channel.py                    # channel playlists -> data/channel.json + video stubs
+caffeinate -is .venv/bin/python -u pipeline/run.py      # transcribe everything, resumable; commits + pushes every 25
+.venv/bin/python pipeline/run.py --status
+
+# curated Q&A (Q&A playlists only, sources.yaml qa_playlists)
+.venv/bin/python pipeline/ingest.py --ids <videoId> …   # extra Q&A sources outside the channel (EPIC)
+.venv/bin/python pipeline/transcribe.py <videoId> …     # one-off transcription
 .venv/bin/python pipeline/dedupe.py                     # clips/re-uploads of done sessions -> data/duplicates.json
 .venv/bin/python pipeline/prepare_jobs.py               # work/jobs/<id>.md
 # editing step: Claude Code processes pending jobs following EDITING.md
@@ -16,7 +21,10 @@ python3 -m venv .venv && .venv/bin/pip install yt-dlp mlx-whisper pyyaml
 
 | Path | What |
 |---|---|
-| `sources.yaml` | Playlists and channels to ingest |
+| `sources.yaml` | The channel, excluded playlists, Q&A playlists, extra sources |
+| `glossary.yaml` | Spelling variants rewritten to one form in transcripts and search queries |
+| `data/channel.json` | The channel's playlists in its order, "other" uploads, extra playlists |
+| `data/transcripts/` | Compact transcripts the site renders (`export.py`) |
 | `taxonomy.yaml` | Fixed topic → sub-topic tree |
 | `EDITING.md` | Rules for splitting and editing answers |
 | `data/videos/` | One JSON file per video (metadata, chapters) |
@@ -24,13 +32,15 @@ python3 -m venv .venv && .venv/bin/pip install yt-dlp mlx-whisper pyyaml
 | `data/duplicates.json` | Clips and re-uploads that repeat a done session, mapped to its questions |
 | `work/` | Audio, transcripts, jobs (gitignored, rebuildable) |
 
-A video's stage comes from which files exist: no transcript, transcribed, duplicate (listed in `data/duplicates.json`), job prepared, or done.
+`run.py` downloads the next video while Whisper transcribes the current one, deletes the audio afterwards, and waits out YouTube's bot check with growing pauses (never bypasses it). Translations, recitations and Shorts are excluded by `exclude_playlists`.
+
+A Q&A video's stage comes from which files exist: no transcript, transcribed, duplicate (listed in `data/duplicates.json`), job prepared, or done.
 
 Many Ask Shaykh YQ videos are clips cut from Q&A sessions or full re-uploads of them. `dedupe.py` compares 6-word shingles of each new transcript with every done session. At ≥ 50% overlap it records the video as a duplicate: it is not edited, and its question pages get an "Also on YouTube" link instead. Scores between 15% and 50% are printed for a human to decide. `dedupe.py --audit` checks done videos against each other.
 
 ## Site
 
-Astro static site plus Pagefind search, in `site/`.
+Astro static site plus Pagefind search, in `site/`. Video pages show the transcript in ~30–60 s paragraphs with `#t-<seconds>` anchors; Pagefind returns those as sub-results, so search links to the moment a phrase is said.
 
 ```bash
 cd site && npm install

@@ -1,0 +1,20 @@
+# One spelling per term, for transcripts and search.
+#
+# export.py rewrites each variant (whole words, any case; the first letter's case
+# is kept) to its canonical form in data/transcripts. The site's search maps the
+# same variants in a query, so "madhab" finds "madhhab" and the other way round.
+# Only add a variant that can't be another word ("Bukhara" is a city: not here).
+
+Ibn Taymiyyah: [Ibn Taymiyya, Ibn Taymiyah, Ibn Taymiya, Ibn Taybiyam, Ibn Tayyum, Ibn Tayyam, Ibn Taymiyab, Ibn Taymi]
+Ibn Qayyim: [Ibn Qayyum, Ibn Qayybn, Ibn Qayyab, Ibn al-Qayyim]
+Bukhari: [Bukhadi, Bukhra, Bukhaari]
+Abu Hurayrah: [Abu Hurairah, Abu Huraira, Abu Hurayra]
+madhhab: [madhab, mathhab, mazhab]
+madhhabs: [madhabs, mathhabs, mazhabs]
+tafsir: [tafseer, tafsiir]
+hadith: [hadeeth, hadees]
+seerah: [sirah, seera]
+Rasulullah: [Rasoolullah, Rasul Allah]
+sallallahu: [salallahu, sallalahu]
+Quran: [Qur'an, Qur’an, Koran]
+Quranic: [Qur'anic, Qur’anic]
