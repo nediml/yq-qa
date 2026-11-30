@@ -3,10 +3,6 @@
   "title": "Can I Work in A Restaurant That Serves Haram? | Ask Shaykh YQ #21",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-10-07",
   "duration": 990,
   "chapters": [
@@ -35,5 +31,8 @@
       "end": 990,
       "title": "Taqwa in financial dealings"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

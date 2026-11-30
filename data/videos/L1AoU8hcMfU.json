@@ -3,10 +3,6 @@
   "title": "Are Christmas Greetings Allowed? | Q&A | Shaykh Dr. Yasir Qahi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2021-12-22",
   "duration": 2368,
   "chapters": [
@@ -30,5 +26,8 @@
       "end": 2368,
       "title": "Can Muslims look forward to the holiday season?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

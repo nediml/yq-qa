@@ -3,10 +3,6 @@
   "title": "What if Someone Rejects Hadith? | Ask Shaykh YQ #20",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-10-07",
   "duration": 1279,
   "chapters": [
@@ -50,5 +46,8 @@
       "end": 1279,
       "title": "Advice on focus and caution"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

@@ -3,10 +3,6 @@
   "title": "Carrying Mushafs, Science, Intoxicants, Sharia Courts | Shaykh Yasir Qadhi | Q&A Night Session 3",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2019-08-22",
   "duration": 2014,
   "chapters": [
@@ -30,5 +26,8 @@
       "end": 2014,
       "title": "Can we have minute quantities of alcohol in our food?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

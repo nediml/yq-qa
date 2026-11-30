@@ -3,10 +3,6 @@
   "title": "Is it Halal to Eat Ahl Kitab Meat | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2020-07-01",
   "duration": 4736,
   "chapters": [
@@ -140,5 +136,8 @@
       "end": 4736,
       "title": "Quran Recitation | Shaykh Hafiz Sajjad"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

@@ -3,10 +3,6 @@
   "title": "Understanding The Hadiths of 'Prophetic Medicine' | Ask Shaykh YQ #36",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-12-04",
   "duration": 2600,
   "chapters": [
@@ -60,5 +56,8 @@
       "end": 2600,
       "title": "Reconciling faith and logic"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

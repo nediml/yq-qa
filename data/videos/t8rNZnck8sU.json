@@ -3,10 +3,6 @@
   "title": "Is it Allowed to STAND UP or TOUCH the FEET of Elders out of RESPECT? | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2021-10-13",
   "duration": 2607,
   "chapters": [
@@ -25,5 +21,8 @@
       "end": 2607,
       "title": "Can we ask Allah to show us a miracle?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

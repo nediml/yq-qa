@@ -3,10 +3,6 @@
   "title": "Is It permissible to take part in Auctions done by a Bank? | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2021-12-09",
   "duration": 3092,
   "chapters": [
@@ -20,5 +16,8 @@
       "end": 3092,
       "title": "Can I become the Wali of my sister in the case of my father not being fair to her?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

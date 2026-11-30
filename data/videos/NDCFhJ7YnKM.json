@@ -3,10 +3,6 @@
   "title": "Is Insurance Halal or Ḥaram? A Detailed Analysis | Ask Shaykh YQ #35",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-11-22",
   "duration": 2870,
   "chapters": [
@@ -115,5 +111,8 @@
       "end": 2870,
       "title": "Insurance Fatwa"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

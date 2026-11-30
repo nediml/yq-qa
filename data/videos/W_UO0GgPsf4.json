@@ -3,10 +3,6 @@
   "title": "The Distance of 'Travel' (and A Case Study in The Development of Fiqh) | Ask Shaykh YQ #49",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2020-02-13",
   "duration": 2807,
   "chapters": [
@@ -40,5 +36,8 @@
       "end": 2807,
       "title": "Conclusion on travel"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

@@ -3,10 +3,6 @@
   "title": "On Student Loans - A Detailed Discussion| Ask Shaykh YQ - EP 270 | Shaykh Yasir Qadhi",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2022-11-09",
   "duration": 2726,
   "chapters": [
@@ -50,5 +46,8 @@
       "end": 2726,
       "title": "Final advice and conclusion"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

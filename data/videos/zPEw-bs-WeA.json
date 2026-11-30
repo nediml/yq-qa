@@ -3,10 +3,6 @@
   "title": "Can a woman show her hair to a man who has proposed to her? | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2020-10-21",
   "duration": 3391,
   "chapters": [
@@ -50,5 +46,8 @@
       "end": 3391,
       "title": "Can I euthanize my sick cat?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

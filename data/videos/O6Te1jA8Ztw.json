@@ -3,10 +3,6 @@
   "title": "Sects vs Unity, Madhahib, Backbiting & Organ Donations | Shaykh Yasir Qadhi | Q&A Night Session 1",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2019-07-24",
   "duration": 1929,
   "chapters": [
@@ -35,5 +31,8 @@
       "end": 1929,
       "title": "Is Organ Donation halal in Islam?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

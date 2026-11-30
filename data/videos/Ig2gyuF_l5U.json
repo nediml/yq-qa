@@ -3,10 +3,6 @@
   "title": "Can We have Minute Quantities of Alcohol in Our Food? (Ie. Vanilla) | Ask Shaykh YQ #11",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-09-05",
   "duration": 725,
   "chapters": [
@@ -30,5 +26,8 @@
       "end": 725,
       "title": "D&A WITH SHAYKH YOI EPISODE 11"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

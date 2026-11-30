@@ -3,10 +3,6 @@
   "title": "What is The Islamic Ruling Regarding The Fate of 'Good 'Non Muslims | Ask  Shaykh YQ #13",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-09-09",
   "duration": 2102,
   "chapters": [
@@ -55,5 +51,8 @@
       "end": 2102,
       "title": "Refusal to provide specific fatwas"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

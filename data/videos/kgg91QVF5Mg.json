@@ -3,10 +3,6 @@
   "title": "My Child is Begging Me To Get A Pet Dog…what do I do?! | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2022-03-09",
   "duration": 2543,
   "chapters": [
@@ -85,5 +81,8 @@
       "end": 2543,
       "title": "Other hadith on dogs"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

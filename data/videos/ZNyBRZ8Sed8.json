@@ -3,10 +3,6 @@
   "title": "Shaykh Dr. Yasir Qadhi | Q&A | How to perform Sajda Sahu? Can men dye their hair?",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2021-02-03",
   "duration": 3599,
   "chapters": [
@@ -50,5 +46,8 @@
       "end": 3599,
       "title": "Is it allowed for men to dye their hair?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

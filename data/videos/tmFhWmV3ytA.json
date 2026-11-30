@@ -3,10 +3,6 @@
   "title": "Misyar Marriage and other Types of Marriages | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2022-02-09",
   "duration": 2901,
   "chapters": [
@@ -100,5 +96,8 @@
       "end": 2901,
       "title": "Conclusion on marriage forms"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

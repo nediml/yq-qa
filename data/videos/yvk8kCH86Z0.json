@@ -3,10 +3,6 @@
   "title": "Is it Haram To Participate in Protests? | Ask Shaykh YQ #23",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-10-14",
   "duration": 1066,
   "chapters": [
@@ -40,5 +36,8 @@
       "end": 1066,
       "title": "Closing remarks"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

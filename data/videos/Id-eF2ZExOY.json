@@ -3,10 +3,6 @@
   "title": "What is Islamic Ruling of Not Allowing a Parent to Visit their Child? | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2021-09-08",
   "duration": 2702,
   "chapters": [
@@ -20,5 +16,8 @@
       "end": 2702,
       "title": "I found out I pray differently than others what should I do?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

@@ -3,10 +3,6 @@
   "title": "Whats is the Difference Between Major & Minor Sins | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2022-01-26",
   "duration": 2359,
   "chapters": [
@@ -25,5 +21,8 @@
       "end": 2359,
       "title": "Questions regarding the workplace?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

@@ -3,10 +3,6 @@
   "title": "Fate of Good Non Muslims | Shaykh Yasir Qadhi | Q&A Night Session 4",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2019-09-04",
   "duration": 2070,
   "chapters": [
@@ -35,5 +31,8 @@
       "end": 2070,
       "title": "The Tribes of Brazil"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

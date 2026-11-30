@@ -3,10 +3,6 @@
   "title": "Leasing A Car With Installment Payments at a Higher Price | Ask Shaykh YQ #28",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-10-25",
   "duration": 1174,
   "chapters": [
@@ -40,5 +36,8 @@
       "end": 1174,
       "title": "Negotiating a halal contract"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

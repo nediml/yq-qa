@@ -3,10 +3,6 @@
   "title": "A Muslimah Marrying A Non-Muslim | | Ask Shaykh YQ #45",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2020-01-16",
   "duration": 1947,
   "chapters": [
@@ -90,5 +86,8 @@
       "end": 1947,
       "title": "Conclusion"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

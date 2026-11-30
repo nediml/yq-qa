@@ -3,10 +3,6 @@
   "title": "Q&A on Tarawih Prayers. Can we Follow a Live Online Prayer? | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2020-04-15",
   "duration": 3928,
   "chapters": [
@@ -30,5 +26,8 @@
       "end": 3928,
       "title": "Reading from the mushaf"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

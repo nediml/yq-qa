@@ -3,10 +3,6 @@
   "title": "Are Credit Cards Haram? | Ask Shaykh YQ #19",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-09-28",
   "duration": 1175,
   "chapters": [
@@ -45,5 +41,8 @@
       "end": 1175,
       "title": "Final verdict on cards"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

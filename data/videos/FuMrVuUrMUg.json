@@ -3,10 +3,6 @@
   "title": "Can A Woman On Her Monthly Cycle Read The Quran - Shaykh Dr Yasir Qadhi",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T",
-    "title": "Faith IQ"
-  },
   "uploadDate": "2017-07-05",
   "duration": 99,
   "chapters": [
@@ -35,5 +31,8 @@
       "end": 99,
       "title": "Conclusion"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T"
   ]
 }

@@ -3,10 +3,6 @@
   "title": "Is Nutmeg Halal? | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2021-07-14",
   "duration": 3422,
   "chapters": [
@@ -35,5 +31,8 @@
       "end": 3422,
       "title": "Where is the justice of the 99 people killed by the one who repented and was forgiven by Allah in the hadith?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

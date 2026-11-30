@@ -3,10 +3,6 @@
   "title": "Can We Participate in A Competition With A Fee And A Prize? | Ask Shaykh YQ #26",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-10-18",
   "duration": 970,
   "chapters": [
@@ -35,5 +31,8 @@
       "end": 970,
       "title": "Conclusion on contest legality"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

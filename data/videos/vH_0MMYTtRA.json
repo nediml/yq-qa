@@ -3,10 +3,6 @@
   "title": "To Wipe or Not to Wipe: Masah Over Socks? | Ask Shaykh YQ #34",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-11-15",
   "duration": 1392,
   "chapters": [
@@ -70,5 +66,8 @@
       "end": 1392,
       "title": "Masah on the top or bottom"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

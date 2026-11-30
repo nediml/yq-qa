@@ -3,10 +3,6 @@
   "title": "Are Muslims allowed to rebuild temples and other places of worship? | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2022-01-12",
   "duration": 2403,
   "chapters": [
@@ -25,5 +21,8 @@
       "end": 2403,
       "title": "Are muslims allowed to come together to rebuild temples and other places of worship?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

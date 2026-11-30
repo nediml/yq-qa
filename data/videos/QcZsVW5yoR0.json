@@ -3,10 +3,6 @@
   "title": "I Can’t Announce My Conversion, Is My Islam Valid? | Ask Shaykh YQ #30",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-11-05",
   "duration": 824,
   "chapters": [
@@ -45,5 +41,8 @@
       "end": 824,
       "title": "Concluding reflections"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

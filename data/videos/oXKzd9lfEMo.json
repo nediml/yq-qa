@@ -3,10 +3,6 @@
   "title": "On Women Attending Funerals | Ask Shaykh YQ #47",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2020-01-30",
   "duration": 1395,
   "chapters": [
@@ -45,5 +41,8 @@
       "end": 1395,
       "title": "Concluding prayers"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }

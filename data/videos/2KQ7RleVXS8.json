@@ -3,10 +3,6 @@
   "title": "Does the Quran or Sunnah Explain Déjà vu?  | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2021-09-15",
   "duration": 3189,
   "chapters": [
@@ -30,5 +26,8 @@
       "end": 3189,
       "title": "Can I perform Hajj without a Mahram?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

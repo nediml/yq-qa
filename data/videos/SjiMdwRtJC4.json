@@ -3,10 +3,6 @@
   "title": "Is a Zoom Wedding Allowed in Islam? | Rapid Fire | Q&A | Shaykh Dr. Yasir Qadhi",
   "channel": "EPIC Masjid",
   "channelHandle": "EPICMasjid",
-  "playlist": {
-    "id": "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs",
-    "title": "EPIC Q&A Night"
-  },
   "uploadDate": "2020-09-30",
   "duration": 3509,
   "chapters": [
@@ -60,5 +56,8 @@
       "end": 3509,
       "title": "Is meeting a spouse after nikah, but before the valima allowed?"
     }
+  ],
+  "playlists": [
+    "PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs"
   ]
 }

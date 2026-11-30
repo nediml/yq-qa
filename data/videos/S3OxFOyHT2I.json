@@ -3,10 +3,6 @@
   "title": "What Are The Conditions To Make an Animal Halal? | Ask Shaykh YQ #17",
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
-  "playlist": {
-    "id": "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3",
-    "title": "Ask Shaykh YQ"
-  },
   "uploadDate": "2019-09-19",
   "duration": 1116,
   "chapters": [
@@ -45,5 +41,8 @@
       "end": 1116,
       "title": "Final conclusion"
     }
+  ],
+  "playlists": [
+    "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ]
 }
