@@ -48,3 +48,5 @@ speaker_match: '(?i)qadhi|yasir qahi|\byq\b'  # "Qahi": title typo on L1AoU8hcMf
 no_qa:
   IzndWMtKUdY: conversation with Dr. Aasim Padela; no diarization, his words could be credited to YQ
   TjFCF2QsMQ8: interview with Shaykh Akram Nadwi; mostly his answers, no diarization
+  l3prA2vbveE: mortgages session with Dr. Hatem Al-Haj; both answer, no diarization
+  bd6pLHPtBSg: abortion session with Dr. Hatem Al-Haj; both answer, no diarization
