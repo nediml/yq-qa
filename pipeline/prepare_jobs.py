@@ -21,7 +21,8 @@ def mode(v: dict) -> str:
     return "free"
 
 
-MIN_COVERAGE = 0.9  # transcript must reach 90% of the video's duration
+MIN_COVERAGE = 0.9  # transcript must reach 90% of the video's duration…
+MAX_TAIL = 30       # …or end within 30 s of it (shorts have a silent outro)
 
 
 def coverage(v: dict) -> float:
@@ -61,7 +62,8 @@ def main() -> None:
             continue
         if stage(v["id"]) not in ("transcribed", "prepared"):
             continue
-        if (c := coverage(v)) < MIN_COVERAGE:
+        c = coverage(v)
+        if c < MIN_COVERAGE and (1 - c) * v["duration"] > MAX_TAIL:
             # Truncated transcript (e.g. from a partial download). Delete it and re-run transcribe.py.
             print(f"{v['id']}: SKIP, transcript covers only {c:.0%} of the video", file=sys.stderr)
             continue
