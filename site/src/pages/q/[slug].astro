@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
-import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, SCHOLAR, type Question, url, alsoOn, ytUrl } from '../../lib/data';
+import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms } from '../../lib/data';
 
 export function getStaticPaths() {
   return questions.map((q) => ({ params: { slug: q.slug }, props: { q } }));
@@ -27,12 +27,12 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
     <div class="q-head" data-pagefind-ignore>
       <a class="chip" href={url(`/category/${c.slug}/${s.slug}/`)}>{s.name}</a>
       <a class="chip plain" href={url(`/video/${q.videoId}/`)} title={q.video.title}>
-        {q.video.playlist?.title ?? q.video.channel} · {formatDate(q.video.uploadDate)}
+        {playlistsOf(q.video)[0]?.title ?? q.video.channel} · {formatDate(q.video.uploadDate)}
       </a>
     </div>
 
     <h1 class="q-title" data-pagefind-meta="title">{q.question}</h1>
-    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span></span>
+    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span><span data-pagefind-filter="type">Q&amp;A answer</span>{playlistsOf(q.video).map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}{q.video.uploadDate && <span data-pagefind-meta="date">{formatDate(q.video.uploadDate)}</span>}</span>
 
     <div class="byline" data-pagefind-ignore>
       <span>Answered by <a href={url("/about/")}>{SCHOLAR}</a></span>
@@ -62,6 +62,7 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
     {q.asked && <p class="asked"><b data-pagefind-ignore>The question as asked:</b> {q.asked}</p>}
 
     <div class="answer" set:html={q.html} />
+    {glossaryTerms(q.question + ' ' + q.answer).length > 0 && <span class="sr-only">{glossaryTerms(q.question + ' ' + q.answer).join(' ')}</span>}
 
     <p class="note" data-pagefind-ignore>
       This is an edited transcript of the video, lightly cleaned up for reading. The video is the source; if the text and

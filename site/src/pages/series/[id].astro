@@ -1,25 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import { series, inVideo, formatDate, mmss, url } from '../../lib/data';
-
+// Old curated-Q&A series pages: the playlist page replaces them.
+import { allPlaylists, url } from '../../lib/data';
 export function getStaticPaths() {
-  return series.map((s) => ({ params: { id: s.playlist.id }, props: { s } }));
+  return allPlaylists.filter((p) => p.kind !== 'other' && p.videos.length).map((p) => ({ params: { id: p.id } }));
 }
-const { s } = Astro.props as { s: (typeof series)[number] };
+return Astro.redirect(url(`/playlist/${Astro.params.id}/`));
 ---
-<Base title={s.playlist.title} section="series">
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href={url("/")}>Home</a><span aria-hidden="true">›</span><a href={url("/series/")}>Series</a>
-  </nav>
-  <h1>{s.playlist.title}</h1>
-  <p class="lede">{s.videos.length} {s.videos.length === 1 ? 'video' : 'videos'} · {s.count} questions ·
-    <a href={`https://www.youtube.com/playlist?list=${s.playlist.id}`} target="_blank" rel="noopener">YouTube playlist</a></p>
-  <ul class="series-list">
-    {s.videos.map((v) => (
-      <li class="card">
-        <a href={url(`/video/${v.id}/`)}>{v.title}</a>
-        <span class="muted">{formatDate(v.uploadDate)} · {mmss(v.duration)} · {inVideo(v.id).length} questions</span>
-      </li>
-    ))}
-  </ul>
-</Base>

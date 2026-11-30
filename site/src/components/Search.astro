@@ -1,33 +1,133 @@
 ---
-import { url } from '../lib/data';
+// Full-text search over every transcript and Q&A answer, built on Pagefind's JS API.
+// Results are grouped by video, each with its best-matching timestamped passages.
+import { url, allPlaylists, aliases } from '../lib/data';
 interface Props { autofocus?: boolean }
 const { autofocus = false } = Astro.props;
+const playlistNames = [...new Set(allPlaylists.filter((p) => p.videos.length).map((p) => p.title))];
 ---
-<link rel="stylesheet" href={url("/pagefind/pagefind-ui.css")} />
-<div id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined}>
-  <noscript><p class="search-fallback">Search needs JavaScript. Browse by <a href={url("/category/")}>topic</a> instead.</p></noscript>
+<div class="search" id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined}>
+  <form class="search-bar" role="search" action={url('/search/')}>
+    <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="search" name="q" placeholder="Search every lecture, khutbah and Q&A…" autocomplete="off" aria-label="Search transcripts" />
+    <div class="search-filters">
+      <select name="playlist" aria-label="Playlist">
+        <option value="">All playlists</option>
+        {playlistNames.map((t) => <option value={t}>{t}</option>)}
+      </select>
+      <select name="type" aria-label="Kind of result">
+        <option value="">Transcripts and answers</option>
+        <option value="Transcript">Transcripts only</option>
+        <option value="Q&A answer">Q&amp;A answers only</option>
+      </select>
+    </div>
+  </form>
+  <p class="search-hint muted">Searches every word spoken. Put a phrase in quotes for an exact match, e.g. <code>"ibn taymiyyah"</code>.</p>
+  <p class="search-status muted" aria-live="polite"></p>
+  <ol class="results"></ol>
+  <button class="btn more" type="button" hidden>Show more results</button>
+  <noscript><p class="search-fallback">Search needs JavaScript. Browse the <a href={url('/#playlists')}>playlists</a> instead.</p></noscript>
 </div>
-<script is:inline src={url("/pagefind/pagefind-ui.js")}></script>
-<script is:inline>
-  (() => {
-    const el = document.getElementById('search');
-    if (typeof PagefindUI === 'undefined') {
-      el.insertAdjacentHTML('beforeend', '<p class="search-fallback">Search index not built (run <code>npm run build</code>).</p>');
+
+<script is:inline define:vars={{ aliases }}>
+  (async () => {
+    const root = document.getElementById('search');
+    const base = root.dataset.base;
+    const form = root.querySelector('form');
+    const input = form.elements.q, selP = form.elements.playlist, selT = form.elements.type;
+    const status = root.querySelector('.search-status');
+    const list = root.querySelector('.results');
+    const more = root.querySelector('.more');
+    const PAGE = 10;
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const rules = aliases.map(([v, c]) => [new RegExp(`(^|[^\\w'’])${reEsc(v)}(?![\\w'’])`, 'gi'), c]);
+    // Same spelling rules as the transcripts (glossary.yaml): "madhab" finds "madhhab".
+    const normalise = (q) => rules.reduce((s, [re, c]) => s.replace(re, (_, pre) => pre + c), q);
+
+    // Restore state from the URL (?q=…&playlist=…&type=…) so searches can be shared.
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') ?? '';
+    selP.value = params.get('playlist') ?? '';
+    selT.value = params.get('type') ?? '';
+
+    let pf;
+    try {
+      pf = await import(/* @vite-ignore */ base + 'pagefind/pagefind.js');
+      await pf.options({ baseUrl: base, excerptLength: 28 });
+      pf.init();
+    } catch {
+      status.textContent = 'The search index is not built yet (npm run build).';
       return;
     }
-    new PagefindUI({
-      element: '#search',
-      baseUrl: el.dataset.base,
-      bundlePath: el.dataset.base + 'pagefind/',
-      showImages: false,
-      showSubResults: false,
-      resetStyles: false,
-      excerptLength: 26,
-      translations: { placeholder: 'Search questions, e.g. organ donation, madhhab, crypto…' },
-    });
-    const q = new URLSearchParams(location.search).get('q');
-    const input = el.querySelector('input');
-    if (input && q) { input.value = q; input.dispatchEvent(new Event('input')); }
-    if (input && el.dataset.autofocus) input.focus();
+
+    let results = [], shown = 0, seq = 0;
+
+    const tOf = (u) => Number((u.match(/#t-(\d+)/) || [])[1] ?? -1);
+    const clock = (t) => {
+      const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60, p = (x) => String(x).padStart(2, '0');
+      return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`;
+    };
+
+    function render(d) {
+      const li = document.createElement('li');
+      li.className = 'result card';
+      const isAnswer = (d.filters?.type ?? []).includes('Q&A answer');
+      const meta = [isAnswer ? 'Q&A answer' : d.meta.playlist, d.meta.date].filter(Boolean).map(esc).join(' · ');
+      // The passages with the most matches, shown in video order.
+      const hits = (d.sub_results ?? [])
+        .filter((s) => tOf(s.url) >= 0)
+        .sort((a, b) => b.locations.length - a.locations.length)
+        .slice(0, 3)
+        .sort((a, b) => tOf(a.url) - tOf(b.url));
+      li.innerHTML =
+        `<a class="r-title" href="${esc(d.url)}">${esc(d.meta.title)}</a>` +
+        (meta ? `<div class="r-meta muted">${meta}</div>` : '') +
+        (hits.length
+          ? `<ul class="r-hits">${hits.map((s) =>
+              `<li><a href="${esc(s.url)}"><span class="r-ts">▶ ${clock(tOf(s.url))}</span><span class="r-ex">${s.excerpt}</span></a></li>`).join('')}</ul>`
+          : `<p class="r-ex">${d.excerpt}</p>`);
+      return li;
+    }
+
+    async function showMore(my) {
+      const chunk = await Promise.all(results.slice(shown, shown + PAGE).map((r) => r.data()));
+      if (my !== seq) return;
+      shown += chunk.length;
+      list.append(...chunk.map(render));
+      more.hidden = shown >= results.length;
+    }
+
+    async function run() {
+      const q = input.value.trim();
+      const u = new URL(location.href);
+      for (const [k, el] of [['q', input], ['playlist', selP], ['type', selT]]) {
+        const v = el.value.trim();
+        v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
+      }
+      history.replaceState(null, '', u);
+      const my = ++seq;
+      if (!q) { list.replaceChildren(); status.textContent = ''; more.hidden = true; return; }
+      const filters = {};
+      if (selP.value) filters.playlist = selP.value;
+      if (selT.value) filters.type = selT.value;
+      status.textContent = 'Searching…';
+      const s = await pf.debouncedSearch(normalise(q), { filters }, 250);
+      if (s === null || my !== seq) return;
+      results = s.results;
+      shown = 0;
+      list.replaceChildren();
+      const n = results.length;
+      status.textContent = n ? `${n.toLocaleString()} ${n === 1 ? 'result' : 'results'}` : 'No matches. Try other words, or fewer of them.';
+      await showMore(my);
+    }
+
+    input.addEventListener('input', run);
+    selP.addEventListener('change', run);
+    selT.addEventListener('change', run);
+    form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    more.addEventListener('click', () => showMore(seq));
+    if (input.value) run();
+    if (root.dataset.autofocus) input.focus();
   })();
 </script>

@@ -11,10 +11,14 @@ export const SCHOLAR = 'Shaykh Dr. Yasir Qadhi';
 export interface Sub { slug: string; name: string }
 export interface Category { slug: string; name: string; description: string; subs: Sub[] }
 export interface Chapter { start: number; end: number; title: string }
-export interface Playlist { id: string; title: string }
 export interface Video {
   id: string; title: string; channel: string; channelHandle: string;
-  playlist: Playlist | null; uploadDate: string | null; duration: number; chapters: Chapter[];
+  playlists: string[]; uploadDate: string | null; duration: number; chapters: Chapter[];
+}
+export interface Playlist {
+  id: string; title: string; channel: string;
+  kind: 'channel' | 'other' | 'extra';  // his channel's playlists, his uploads in none, other channels' Q&A
+  videos: Video[];
 }
 export interface Question {
   id: string; videoId: string; index: number; slug: string; question: string; asked?: string;
@@ -89,6 +93,75 @@ export const alsoOn = (questionId: string) =>
       ? d.questions.filter((x) => x.id === questionId).map((x) => ({ video: videos.get(id)!, start: x.clipStart }))
       : []);
 
+// ---------- the index: playlists in the channel's order (pipeline/channel.py) ----------
+const channelFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/channel.json'), 'utf8')) as {
+  playlists: { id: string; title: string; videos: string[] }[];
+  other: string[];
+  extra: { id: string; title: string; channel: string; videos: string[] }[];
+};
+const resolve = (ids: string[]) => ids.filter((id) => videos.has(id)).map((id) => videos.get(id)!);
+export const channelPlaylists: Playlist[] = channelFile.playlists.map((p) => ({
+  id: p.id, title: p.title, channel: 'Yasir Qadhi', kind: 'channel', videos: resolve(p.videos),
+}));
+export const otherUploads: Playlist = {
+  id: 'other', title: 'Other uploads', channel: 'Yasir Qadhi', kind: 'other', videos: resolve(channelFile.other),
+};
+export const extraPlaylists: Playlist[] = channelFile.extra.map((p) => ({
+  id: p.id, title: p.title, channel: p.channel, kind: 'extra', videos: resolve(p.videos),
+}));
+export const allPlaylists = [...channelPlaylists, otherUploads, ...extraPlaylists];
+
+const memberOf = new Map<string, Playlist[]>();
+for (const p of allPlaylists) for (const v of p.videos) memberOf.set(v.id, [...(memberOf.get(v.id) ?? []), p]);
+export const playlistsOf = (v: Video) => memberOf.get(v.id) ?? [];
+
+// Every video gets a page, transcribed or not.
+export const allVideos = [...videos.values()];
+
+// ---------- transcripts (data/transcripts, written by pipeline/export.py) ----------
+const TDIR = path.join(ROOT, 'data/transcripts');
+const transcribed = new Set(
+  fs.existsSync(TDIR) ? fs.readdirSync(TDIR).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : [],
+);
+export const hasTranscript = (id: string) => transcribed.has(id);
+export const hours = (vs: Video[]) => vs.reduce((s, v) => s + (v.duration || 0), 0) / 3600;
+
+export interface Para { start: number; text: string }
+// Whisper segments are a few seconds each; join them into ~30–60 s paragraphs,
+// breaking at a sentence end or a pause. Each paragraph gets a timestamp anchor.
+export function transcript(id: string): Para[] | null {
+  if (!transcribed.has(id)) return null;
+  const segs = JSON.parse(fs.readFileSync(path.join(TDIR, id + '.json'), 'utf8')).segments as [number, number, string][];
+  const out: (Para & { end: number })[] = [];
+  for (const [start, end, text] of segs) {
+    const cur = out[out.length - 1];
+    const len = cur ? start - cur.start : 0;
+    if (!cur || len >= 60 || (len >= 30 && /[.?!]["”’']?$/.test(cur.text)) || (len >= 15 && start - cur.end >= 2.5))
+      out.push({ start, end, text });
+    else { cur.text += ' ' + text; cur.end = end; }
+  }
+  return out.map(({ start, text }) => ({ start, text }));
+}
+
+// The clip a video repeats, if pipeline/dedupe.py found one.
+export const duplicateOf = (id: string) => {
+  const d = duplicates[id];
+  return d && videos.has(d.of) ? { session: videos.get(d.of)!, from: d.from, to: d.to } : null;
+};
+
+// glossary.yaml: spelling variants -> one form. Transcripts are exported with the
+// canonical form; search rewrites a query's variants the same way.
+export const aliases: [string, string][] = Object.entries(
+  YAML.parse(fs.readFileSync(path.join(ROOT, 'glossary.yaml'), 'utf8')) as Record<string, string[]>,
+).flatMap(([canon, vs]) => vs.map((v) => [v.toLowerCase(), canon.toLowerCase()] as [string, string]))
+  .sort((a, b) => b[0].length - a[0].length);
+
+// Canonical forms of the glossary variants used in a text (e.g. a title saying
+// "Madhab" -> ["madhhab"]). Pages index these invisibly, so a normalised query
+// still finds titles and edited answers that use another spelling.
+const variantRes = aliases.map(([v, c]) => [new RegExp(`(^|[^\\w'’])${v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w'’])`, 'i'), c] as const);
+export const glossaryTerms = (text: string) => [...new Set(variantRes.filter(([re]) => re.test(text)).map(([, c]) => c))];
+
 // ---------- lookups ----------
 export const category = (slug: string) => categories.find((c) => c.slug === slug)!;
 export const sub = (cat: string, slug: string) => category(cat).subs.find((s) => s.slug === slug)!;
@@ -108,19 +181,6 @@ export const tags = (() => {
       m.get(slug)!.items.push(q);
     }
   return m;
-})();
-
-export const series = (() => {
-  const m = new Map<string, { playlist: Playlist; videos: Video[]; count: number }>();
-  for (const v of published) {
-    if (!v.playlist) continue;
-    if (!m.has(v.playlist.id)) m.set(v.playlist.id, { playlist: v.playlist, videos: [], count: 0 });
-    const s = m.get(v.playlist.id)!;
-    s.videos.push(v);
-    s.count += inVideo(v.id).length;
-  }
-  for (const s of m.values()) s.videos.sort((a, b) => (b.uploadDate ?? '').localeCompare(a.uploadDate ?? ''));
-  return [...m.values()].filter((s) => s.count > 0);
 })();
 
 export function related(q: Question, n = 8): Question[] {

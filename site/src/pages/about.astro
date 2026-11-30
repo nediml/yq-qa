@@ -1,18 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
-import { series, SCHOLAR } from '../lib/data';
+import { extraPlaylists, SCHOLAR, url } from '../lib/data';
 ---
 <Base title="About" section="about">
   <div class="prose">
-    <h1>About this archive</h1>
+    <h1>About this index</h1>
     <p>
-      {SCHOLAR} has answered thousands of questions in Q&amp;A sessions recorded over many years.
-      They are spread across hours of video, so a specific answer is hard to find. This site turns
-      each answer into its own page. You can search and browse them by topic, and each page opens
-      the video at the moment the question is asked.
+      {SCHOLAR} has taught for decades: lecture series, khutbahs, Ramadan talks and thousands of
+      answered questions, mostly on YouTube. They add up to well over a thousand hours of video, so a
+      specific passage is hard to find. This site lists every playlist on his channel in the channel's
+      own order, with a full transcript of each video, and searches all of it at once. Each search
+      result opens the video at the moment the words are spoken.
+    </p>
+    <p>
+      Questions from his Q&amp;A sessions are also written up one by one as edited answers, filed by
+      topic: see <a href={url('/category/')}>Q&amp;A topics</a>.
     </p>
 
-    <h2>This is an unofficial archive</h2>
+    <h2>This is an unofficial index</h2>
     <p>
       It is a fan project. It is not affiliated with or endorsed by {SCHOLAR}, EPIC Masjid or
       Memphis Islamic Center. It is not a fatwa service. For a ruling on your own situation, ask a
@@ -21,23 +26,25 @@ import { series, SCHOLAR } from '../lib/data';
 
     <h2>How the pages are made</h2>
     <ul>
-      <li>The audio of each Q&amp;A video is transcribed automatically.</li>
-      <li>The transcript is split into individual questions, each with the time the question begins.</li>
       <li>
-        Each answer is lightly edited for reading: filler words, false starts and repetition are
-        removed, and Arabic terms are spelled consistently. Nothing is added and nothing substantive
-        is removed.
+        The audio of each video is transcribed automatically (Whisper). Transcripts are not edited:
+        names and Arabic terms are often misheard, and a few common spellings are made consistent so
+        search finds them.
+      </li>
+      <li>Translations, Qur'an recitations and Shorts are left out.</li>
+      <li>
+        Q&amp;A answers are split out by question and lightly edited for reading: filler words, false
+        starts and repetition are removed. Nothing is added and nothing substantive is removed.
       </li>
     </ul>
     <p>
-      Mistakes can still slip in. The video is always the source: if the text and the video
-      differ, trust the video.
+      Mistakes slip in. The video is always the source: if the text and the video differ, trust the video.
     </p>
 
     <h2>Sources</h2>
     <ul>
-      {series.map((s) => (
-        <li><a href={`https://www.youtube.com/playlist?list=${s.playlist.id}`} target="_blank" rel="noopener">{s.playlist.title}</a></li>
+      {extraPlaylists.map((p) => (
+        <li><a href={`https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener">{p.title}</a> ({p.channel})</li>
       ))}
       <li><a href="https://www.youtube.com/@YasirQadhi" target="_blank" rel="noopener">Yasir Qadhi on YouTube</a></li>
       <li><a href="https://www.youtube.com/@EPICMasjid" target="_blank" rel="noopener">EPIC Masjid on YouTube</a></li>

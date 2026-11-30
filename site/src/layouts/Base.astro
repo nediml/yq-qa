@@ -4,12 +4,12 @@ import { url } from '../lib/data';
 
 interface Props { title?: string; description?: string; section?: string }
 const { title, description, section } = Astro.props;
-const siteName = 'YQ Q&A';
-const fullTitle = title ? `${title} · ${siteName}` : `${siteName} — Questions answered by Shaykh Dr. Yasir Qadhi`;
-const desc = description ?? 'An unofficial, searchable archive of questions answered by Shaykh Dr. Yasir Qadhi in his Q&A sessions, each linked to the exact moment in the video.';
+const siteName = 'Yasir Qadhi Index';
+const fullTitle = title ? `${title} · ${siteName}` : `${siteName} — Search every lecture, khutbah and Q&A by Shaykh Dr. Yasir Qadhi`;
+const desc = description ?? "An unofficial index of Shaykh Dr. Yasir Qadhi's YouTube channel: every playlist, with full searchable transcripts linked to the exact moment in the video.";
 const nav = [
-  { href: '/category/', label: 'Topics', key: 'topics' },
-  { href: '/series/', label: 'Series', key: 'series' },
+  { href: '/#playlists', label: 'Playlists', key: 'playlists' },
+  { href: '/category/', label: 'Q&A', key: 'topics' },
   { href: '/saved/', label: 'Saved', key: 'saved' },
   { href: '/about/', label: 'About', key: 'about', hideSm: true },
 ];
@@ -39,8 +39,8 @@ const nav = [
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href={url("/")}>
-          <span class="brand-mark">YQ <span>Q&amp;A</span></span>
-          <span class="brand-sub">Unofficial archive of Shaykh Dr. Yasir Qadhi's answers</span>
+          <span class="brand-mark">Yasir Qadhi <span>Index</span></span>
+          <span class="brand-sub">Unofficial · every talk, searchable</span>
         </a>
         <nav class="nav" aria-label="Main">
           {nav.map((n) => (
@@ -64,14 +64,15 @@ const nav = [
       <div class="wrap">
         <nav aria-label="Footer">
           <a href={url("/")}>Home</a>
-          <a href={url("/category/")}>Topics</a>
-          <a href={url("/series/")}>Series</a>
+          <a href={url("/#playlists")}>Playlists</a>
+          <a href={url("/category/")}>Q&amp;A topics</a>
           <a href={url("/saved/")}>Saved</a>
           <a href={url("/about/")}>About</a>
         </nav>
         <p style="margin:0">
-          Unofficial fan archive. Not affiliated with Shaykh Dr. Yasir Qadhi, EPIC Masjid or Memphis Islamic Center.
-          Answers are edited transcripts. The linked video is always the source.
+          Unofficial fan index. Not affiliated with Shaykh Dr. Yasir Qadhi, EPIC Masjid or Memphis Islamic Center.
+          Transcripts are made automatically and contain errors; Q&amp;A answers are edited transcripts.
+          The linked video is always the source.
         </p>
       </div>
     </footer>

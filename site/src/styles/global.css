@@ -211,3 +211,55 @@ h2 { font-size: 1.25rem; margin: 40px 0 14px; }
 
 .prose { max-width: 68ch; }
 .prose p, .prose li { color: var(--text); }
+
+/* ---------- playlists ---------- */
+.pl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.pl-card { display: grid; gap: 6px; padding: 14px 16px; color: var(--text); align-content: start; }
+.pl-card:hover { text-decoration: none; border-color: var(--accent); }
+.pl-card strong { line-height: 1.3; }
+.small { font-size: 0.8rem; }
+.progress { display: block; height: 4px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.progress span { display: block; height: 100%; background: var(--accent); }
+.v-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
+.v-list li { display: flex; gap: 12px; padding: 12px 14px; align-items: baseline; }
+.v-n { min-width: 2.2em; text-align: right; font-variant-numeric: tabular-nums; font-size: 0.85rem; }
+.v-body { display: grid; gap: 2px; min-width: 0; }
+.v-title { color: var(--text); font-weight: 600; }
+.v-meta { font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+.badge-ok, .badge-wait, .badge-q { font-size: 0.72rem; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--border); }
+.badge-ok { color: var(--accent); border-color: var(--accent); }
+.badge-q { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+
+/* ---------- video page ---------- */
+.v-player { margin: 16px 0; max-width: 760px; }
+.transcript { font-family: var(--serif); font-size: 1.05rem; line-height: 1.7; max-width: 760px; }
+.transcript .tstamp { font: 600 0.8rem/1 var(--sans); margin: 18px 0 4px; scroll-margin-top: 76px; }
+.transcript .tstamp a { color: var(--muted); font-variant-numeric: tabular-nums; }
+.transcript .tstamp a:hover { color: var(--accent); }
+.transcript p { margin: 0; }
+.transcript .tstamp:target + p { background: var(--accent-soft); border-radius: 6px; box-shadow: 0 0 0 6px var(--accent-soft); }
+
+/* ---------- search ---------- */
+.search-bar { display: grid; grid-template-columns: auto 1fr; gap: 8px 10px; align-items: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; box-shadow: var(--shadow); }
+.search-bar:focus-within { border-color: var(--accent); }
+.search-icon { color: var(--muted); }
+.search-bar input { border: 0; outline: 0; background: none; font: inherit; font-size: 1.05rem; color: var(--text); min-width: 0; padding: 4px 0; }
+.search-filters { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }
+.search-filters select { font: inherit; font-size: 0.85rem; color: var(--text); background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 8px; padding: 4px 8px; max-width: 100%; }
+.search-hint { font-size: 0.82rem; margin: 8px 2px 0; }
+.search-status { font-size: 0.9rem; margin: 14px 2px 8px; min-height: 1.2em; }
+.results { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.result { padding: 14px 16px; display: grid; gap: 4px; text-align: left; }
+.r-title { font-weight: 650; color: var(--text); }
+.r-meta { font-size: 0.82rem; }
+.r-hits { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 6px; }
+.r-hits a { display: flex; gap: 10px; color: var(--text); padding: 6px 8px; border-radius: 8px; align-items: baseline; }
+.r-hits a:hover { background: var(--surface-2); text-decoration: none; }
+.r-ts { color: var(--accent); font-size: 0.8rem; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.r-ex { font-size: 0.93rem; margin: 0; color: var(--text); }
+.r-ex mark, .result mark { background: var(--accent-soft); color: inherit; font-weight: 600; padding: 0 1px; border-radius: 3px; }
+.search .more { margin-top: 12px; }
+.search .more[hidden] { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

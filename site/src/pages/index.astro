@@ -3,27 +3,56 @@ import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
 import QuestionList from '../components/QuestionList.astro';
 import Pager from '../components/Pager.astro';
-import { categories, questions, published, inCategory, pages, SCHOLAR, url } from '../lib/data';
+import {
+  categories, questions, inCategory, pages, url, channelPlaylists, otherUploads, extraPlaylists,
+  hasTranscript, hours, SCHOLAR, type Playlist,
+} from '../lib/data';
 
 const all = pages(questions);
-const hours = Math.round(published.reduce((s, v) => s + (v.duration || 0), 0) / 360) / 10;
+const indexVideos = [...new Map([...channelPlaylists, otherUploads].flatMap((p) => p.videos).map((v) => [v.id, v])).values()];
+const done = indexVideos.filter((v) => hasTranscript(v.id));
+const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
+const card = (p: Playlist) => {
+  const t = p.videos.filter((v) => hasTranscript(v.id)).length;
+  return { p, t, pct: Math.round((100 * t) / p.videos.length), h: Math.round(hours(p.videos) * 10) / 10 };
+};
+const grid = channelPlaylists.filter((p) => p.videos.length).map(card);
+const other = card(otherUploads);
 ---
 <Base>
   <section class="hero">
-    <h1>Questions answered by {SCHOLAR}</h1>
+    <h1>Everything {SCHOLAR} has taught on YouTube, searchable</h1>
     <p class="lede">
-      Every answer from his Q&amp;A sessions as a readable page, with the video starting at the
-      moment the question is asked.
+      Every playlist on his channel, with a full transcript of each video. Search for any word or phrase and jump
+      straight to the moment it is said.
     </p>
     <div class="stats">
-      <span><b>{questions.length}</b> questions</span>
-      <span><b>{published.length}</b> videos</span>
-      <span><b>{hours}</b> hours of Q&amp;A</span>
+      <span><b>{fmt(indexVideos.length)}</b> videos</span>
+      <span><b>{fmt(hours(indexVideos))}</b> hours</span>
+      <span><b>{fmt(done.length)}</b> transcribed so far</span>
+      <span><b>{questions.length}</b> edited Q&amp;A answers</span>
     </div>
     <Search />
   </section>
 
-  <h2 id="topics">Topics</h2>
+  <h2 id="playlists">Playlists</h2>
+  <p class="muted">In the order they appear on his channel. Transcripts are being added playlist by playlist.</p>
+  <div class="pl-grid">
+    {[...grid, other].map(({ p, t, pct, h }) => (
+      <a class="pl-card card" href={url(`/playlist/${p.id}/`)}>
+        <strong>{p.title}</strong>
+        <span class="muted">{p.videos.length} {p.videos.length === 1 ? 'video' : 'videos'} · {h} h</span>
+        <span class="progress" title={`${t} of ${p.videos.length} transcribed`}><span style={`width:${pct}%`}></span></span>
+        <span class="muted small">{t === p.videos.length ? 'All transcribed' : t ? `${t} of ${p.videos.length} transcribed` : 'Transcripts coming'}</span>
+      </a>
+    ))}
+  </div>
+
+  <h2 id="qa">Q&amp;A answers</h2>
+  <p class="muted">
+    Questions from his Q&amp;A sessions, each edited into a readable answer and filed by topic.
+    {extraPlaylists.map((p) => <> Includes <a href={url(`/playlist/${p.id}/`)}>{p.title}</a> ({p.channel}).</>)}
+  </p>
   <div class="cat-grid">
     {categories.map((c) => {
       const n = inCategory(c.slug).length;

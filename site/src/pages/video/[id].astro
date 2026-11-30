@@ -1,39 +1,147 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { published, inVideo, sub, mmss, formatDate, ytUrl, type Video, url } from '../../lib/data';
+import YouTube from '../../components/YouTube.astro';
+import {
+  allVideos, inVideo, sub, mmss, formatDate, ytUrl, url, playlistsOf, transcript, duplicateOf, glossaryTerms, type Video,
+} from '../../lib/data';
 
 export function getStaticPaths() {
-  return published.map((v) => ({ params: { id: v.id }, props: { v } }));
+  return allVideos.map((v) => ({ params: { id: v.id }, props: { v } }));
 }
 const { v } = Astro.props as { v: Video };
 const qs = inVideo(v.id);
+const pls = playlistsOf(v);
+const home = pls[0];
+const pos = home ? home.videos.findIndex((x) => x.id === v.id) : -1;
+const prev = home?.videos[pos - 1];
+const next = home?.videos[pos + 1];
+const paras = transcript(v.id);
+const dup = duplicateOf(v.id);
+const extraTerms = glossaryTerms(v.title);
 ---
-<Base title={v.title} section="series">
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href={url("/")}>Home</a><span aria-hidden="true">›</span>
-    <a href={url("/series/")}>Series</a>
-    {v.playlist && <><span aria-hidden="true">›</span><a href={url(`/series/${v.playlist.id}/`)}>{v.playlist.title}</a></>}
-  </nav>
-  <div class="v-head">
-    <h1>{v.title}</h1>
-    <p class="muted" style="margin:0">
-      {v.channel} · {formatDate(v.uploadDate)} · {mmss(v.duration)} ·{' '}
-      <a href={ytUrl(v.id)} target="_blank" rel="noopener">Watch on YouTube</a>
-    </p>
-  </div>
+<Base title={v.title} section="playlists">
+  <article data-pagefind-body>
+    <nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore>
+      <a href={url('/')}>Home</a>
+      {home && <><span aria-hidden="true">›</span><a href={url(`/playlist/${home.id}/`)}>{home.title}</a></>}
+    </nav>
 
-  <h2>{qs.length} {qs.length === 1 ? 'question' : 'questions'} in this session</h2>
-  {qs.length === 0 ? <p class="empty-note">This video hasn't been processed yet.</p> : (
-    <ol class="ts-list">
-      {qs.map((q) => (
-        <li class="card">
-          <a class="ts" href={ytUrl(v.id, q.start)} target="_blank" rel="noopener" title="Open on YouTube at this moment">▶ {mmss(q.start)}</a>
-          <div>
-            <a class="q" href={url(`/q/${q.slug}/`)}>{q.question}</a>
-            <div class="muted" style="font-size:0.85rem">{sub(q.category, q.subcategory).name}</div>
-          </div>
-        </li>
-      ))}
-    </ol>
-  )}
+    <div class="v-head">
+      <h1 data-pagefind-meta="title">{v.title}</h1>
+      <p class="muted" style="margin:0" data-pagefind-ignore>
+        {[v.channel, formatDate(v.uploadDate), v.duration ? mmss(v.duration) : ''].filter(Boolean).join(' · ')} ·{' '}
+        <a href={ytUrl(v.id)} target="_blank" rel="noopener">Watch on YouTube</a>
+      </p>
+      {pls.length > 1 && (
+        <p class="muted" style="margin:4px 0 0" data-pagefind-ignore>
+          Also in: {pls.slice(1).map((p, i) => <>{i > 0 && ', '}<a href={url(`/playlist/${p.id}/`)}>{p.title}</a></>)}
+        </p>
+      )}
+    </div>
+    <span hidden data-pagefind-ignore>
+      {pls.map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}
+      <span data-pagefind-filter="type">Transcript</span>
+      {home && <span data-pagefind-meta="playlist">{home.title}</span>}
+      {v.uploadDate && <span data-pagefind-meta="date">{formatDate(v.uploadDate)}</span>}
+    </span>
+
+    <div class="v-player" data-pagefind-ignore>
+      <YouTube id={v.id} start={0} title={v.title} caption={false} />
+    </div>
+
+    {dup && (
+      <p class="also-on" data-pagefind-ignore>
+        This video repeats part of <a href={url(`/video/${dup.session.id}/`)}>{dup.session.title}</a>
+        ({mmss(dup.from)}–{mmss(dup.to)}), where the answers are written up.
+      </p>
+    )}
+
+    {qs.length > 0 && (
+      <section data-pagefind-ignore>
+        <h2>{qs.length} {qs.length === 1 ? 'question' : 'questions'} answered in this video</h2>
+        <ol class="ts-list">
+          {qs.map((q) => (
+            <li class="card">
+              <a class="ts" href={`#t-${Math.floor(q.start)}`} title="Play from here">▶ {mmss(q.start)}</a>
+              <div>
+                <a class="q" href={url(`/q/${q.slug}/`)}>{q.question}</a>
+                <div class="muted" style="font-size:0.85rem">{sub(q.category, q.subcategory).name}</div>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    <h2 class="section-label" data-pagefind-ignore>Transcript</h2>
+    {paras ? (
+      <>
+        <p class="note" data-pagefind-ignore>
+          Made automatically from the audio, unedited. Names and Arabic terms are often misheard.
+          Click a timestamp to play from there.
+        </p>
+        <div class="transcript">
+          {paras.map((p) => (
+            <>
+              <h3 class="tstamp" id={`t-${Math.floor(p.start)}`}><a href={`#t-${Math.floor(p.start)}`}>{mmss(p.start)}</a></h3>
+              <p dir="auto">{p.text}</p>
+            </>
+          ))}
+        </div>
+      </>
+    ) : (
+      <p class="empty-note" data-pagefind-ignore>
+        The transcript for this video is on its way: every video on the channel is being transcribed, playlist by playlist.
+      </p>
+    )}
+
+    {(prev || next) && (
+      <nav class="prevnext" aria-label={`More from ${home!.title}`} data-pagefind-ignore>
+        {prev && <a class="card" href={url(`/video/${prev.id}/`)} rel="prev"><small>‹ Previous in {home!.title}</small>{prev.title}</a>}
+        {next && <a class="card next" href={url(`/video/${next.id}/`)} rel="next"><small>Next in {home!.title} ›</small>{next.title}</a>}
+      </nav>
+    )}
+    {extraTerms.length > 0 && <span class="sr-only">{extraTerms.join(' ')}</span>}
+  </article>
+
+  <script is:inline>
+    // Timestamp links (#t-754) seek the embedded player; a shared link opens it there.
+    (() => {
+      const yt = document.querySelector('.yt[data-yt]');
+      if (!yt) return;
+      const clock = (t) => {
+        const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60, p = (x) => String(x).padStart(2, '0');
+        return h ? `${h}:${p(m)}:${p(s)}` : `${p(m)}:${p(s)}`;
+      };
+      const play = (t) => {
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${yt.dataset.yt}?start=${t}&autoplay=1&rel=0`;
+        f.title = 'YouTube video player';
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        f.allowFullscreen = true;
+        yt.replaceChildren(f);
+        yt.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      };
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[href^="#t-"]');
+        if (a) play(Number(a.hash.slice(3)));
+      });
+      // A shared #t-754 opens the player there. If no paragraph starts exactly at that
+      // second (e.g. a link with a rounded time), jump to the one containing it.
+      const m = location.hash.match(/^#t-(\d+)$/);
+      if (m) {
+        const t = Number(m[1]);
+        yt.dataset.start = String(t);
+        const btn = yt.querySelector('button');
+        let b = yt.querySelector('.badge');
+        if (btn && !b) { b = document.createElement('span'); b.className = 'badge'; btn.append(b); }
+        if (b) b.textContent = 'Starts at ' + clock(t);
+        if (!document.getElementById('t-' + t)) {
+          const heads = [...document.querySelectorAll('.tstamp[id^="t-"]')];
+          const at = heads.filter((h) => Number(h.id.slice(2)) <= t).pop();
+          if (at) at.scrollIntoView();
+        }
+      }
+    })();
+  </script>
 </Base>
