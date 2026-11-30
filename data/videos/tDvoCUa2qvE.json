@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-02-21",
   "duration": 1246,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Context and confrontation"
+    },
+    {
+      "start": 69,
+      "end": 154,
+      "title": "Path to conflict"
+    },
+    {
+      "start": 154,
+      "end": 255,
+      "title": "Preparing for war"
+    },
+    {
+      "start": 255,
+      "end": 390,
+      "title": "Diplomacy and defiance"
+    },
+    {
+      "start": 390,
+      "end": 510,
+      "title": "Final negotiations"
+    },
+    {
+      "start": 510,
+      "end": 661,
+      "title": "The battle begins"
+    },
+    {
+      "start": 661,
+      "end": 791,
+      "title": "Decisive battle days"
+    },
+    {
+      "start": 791,
+      "end": 920,
+      "title": "Victory in Iraq"
+    },
+    {
+      "start": 920,
+      "end": 1045,
+      "title": "Fall of the empire"
+    },
+    {
+      "start": 1045,
+      "end": 1246,
+      "title": "Lessons and legacy"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-02-24",
   "duration": 1283,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 67,
+      "title": "Significance of Jerusalem"
+    },
+    {
+      "start": 67,
+      "end": 133,
+      "title": "Byzantine rule and threat"
+    },
+    {
+      "start": 133,
+      "end": 374,
+      "title": "Early Islamic conquests"
+    },
+    {
+      "start": 374,
+      "end": 651,
+      "title": "The battle of Yarmouk"
+    },
+    {
+      "start": 651,
+      "end": 783,
+      "title": "March on Jerusalem"
+    },
+    {
+      "start": 783,
+      "end": 886,
+      "title": "Treaty of Jerusalem"
+    },
+    {
+      "start": 886,
+      "end": 1057,
+      "title": "Omar enters Jerusalem"
+    },
+    {
+      "start": 1057,
+      "end": 1283,
+      "title": "Lessons and legacy"
+    }
+  ]
 }

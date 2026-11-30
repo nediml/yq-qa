@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUZWaUUrPVz3Z9XG5JZhVOY"
   ],
-  "uploadDate": null,
-  "duration": 1852,
-  "chapters": []
+  "uploadDate": "2026-05-20",
+  "duration": 1851,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "The reality of forgiveness"
+    },
+    {
+      "start": 83,
+      "end": 236,
+      "title": "Customs regarding Hajj"
+    },
+    {
+      "start": 236,
+      "end": 677,
+      "title": "Islamic perspectives on harm"
+    },
+    {
+      "start": 677,
+      "end": 1619,
+      "title": "The six levels of response"
+    },
+    {
+      "start": 1619,
+      "end": 1851,
+      "title": "The virtue of forgiving"
+    }
+  ]
 }

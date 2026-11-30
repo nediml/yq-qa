@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 889,
-  "chapters": []
+  "uploadDate": "2025-03-28",
+  "duration": 888,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 37,
+      "title": "Introduction to dua"
+    },
+    {
+      "start": 37,
+      "end": 131,
+      "title": "Holy locations for dua"
+    },
+    {
+      "start": 131,
+      "end": 198,
+      "title": "Special timings for dua"
+    },
+    {
+      "start": 198,
+      "end": 295,
+      "title": "Daily rituals and dua"
+    },
+    {
+      "start": 295,
+      "end": 334,
+      "title": "Weekly and annual times"
+    },
+    {
+      "start": 334,
+      "end": 429,
+      "title": "The power of Hajj dua"
+    },
+    {
+      "start": 429,
+      "end": 551,
+      "title": "The last third of the night"
+    },
+    {
+      "start": 551,
+      "end": 888,
+      "title": "Conclusion and lasting impact"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctXGAX4KPJAqStWI0I9agag_"
   ],
-  "uploadDate": null,
-  "duration": 7429,
-  "chapters": []
+  "uploadDate": "2026-08-04",
+  "duration": 7428,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 195,
+      "title": "Introduction"
+    },
+    {
+      "start": 195,
+      "end": 522,
+      "title": "Why This Topic Matters"
+    },
+    {
+      "start": 522,
+      "end": 937,
+      "title": "Historical Background"
+    },
+    {
+      "start": 937,
+      "end": 1450,
+      "title": "Common Misconceptions"
+    },
+    {
+      "start": 1450,
+      "end": 4725,
+      "title": "The Quranic Perspective"
+    },
+    {
+      "start": 4725,
+      "end": 5210,
+      "title": "Q&A"
+    },
+    {
+      "start": 5210,
+      "end": 7428,
+      "title": "Concluding Remarks"
+    }
+  ]
 }

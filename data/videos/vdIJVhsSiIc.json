@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
-  "duration": 897,
-  "chapters": []
+  "uploadDate": "2026-03-04",
+  "duration": 896,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 49,
+      "title": "Introduction to Muhammad"
+    },
+    {
+      "start": 49,
+      "end": 150,
+      "title": "Early Islamic India efforts"
+    },
+    {
+      "start": 150,
+      "end": 212,
+      "title": "The Umayyad context"
+    },
+    {
+      "start": 212,
+      "end": 315,
+      "title": "Conquering Sind"
+    },
+    {
+      "start": 315,
+      "end": 401,
+      "title": "The siege of Debal"
+    },
+    {
+      "start": 401,
+      "end": 509,
+      "title": "Pragmatic rule and religion"
+    },
+    {
+      "start": 509,
+      "end": 637,
+      "title": "Political turmoil and end"
+    },
+    {
+      "start": 637,
+      "end": 896,
+      "title": "Legacy and lessons"
+    }
+  ]
 }

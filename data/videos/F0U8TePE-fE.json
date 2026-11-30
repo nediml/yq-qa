@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-03-12",
   "duration": 1036,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 45,
+      "title": "The battle of Dandanqan"
+    },
+    {
+      "start": 45,
+      "end": 134,
+      "title": "Splintering of Abbasid power"
+    },
+    {
+      "start": 134,
+      "end": 196,
+      "title": "The Samanid dynasty"
+    },
+    {
+      "start": 196,
+      "end": 380,
+      "title": "Rise of the Ghaznavids"
+    },
+    {
+      "start": 380,
+      "end": 459,
+      "title": "Emergence of the Seljuks"
+    },
+    {
+      "start": 459,
+      "end": 590,
+      "title": "Ghaznavid defeat"
+    },
+    {
+      "start": 590,
+      "end": 715,
+      "title": "Seljuk expansion"
+    },
+    {
+      "start": 715,
+      "end": 1036,
+      "title": "Historical lessons"
+    }
+  ]
 }

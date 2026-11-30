@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-02-26",
   "duration": 901,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 42,
+      "title": "The expansion to Egypt"
+    },
+    {
+      "start": 42,
+      "end": 185,
+      "title": "Conquest of Alexandria"
+    },
+    {
+      "start": 185,
+      "end": 312,
+      "title": "Founding of Fustat"
+    },
+    {
+      "start": 312,
+      "end": 496,
+      "title": "Uqba's expansion"
+    },
+    {
+      "start": 496,
+      "end": 590,
+      "title": "March to the Atlantic"
+    },
+    {
+      "start": 590,
+      "end": 901,
+      "title": "Legacy and lessons"
+    }
+  ]
 }

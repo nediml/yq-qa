@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctUZWaUUrPVz3Z9XG5JZhVOY"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-05-16",
   "duration": 2576,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Boundaries of Hajj"
+    },
+    {
+      "start": 120,
+      "end": 388,
+      "title": "Logistical challenges"
+    },
+    {
+      "start": 388,
+      "end": 521,
+      "title": "Ramy and delegation"
+    },
+    {
+      "start": 521,
+      "end": 747,
+      "title": "Monthly cycle rulings"
+    },
+    {
+      "start": 747,
+      "end": 1157,
+      "title": "Q&A: Spirituality and death"
+    },
+    {
+      "start": 1157,
+      "end": 1424,
+      "title": "Practical realities of Hajj"
+    },
+    {
+      "start": 1424,
+      "end": 1512,
+      "title": "Performing Hajj for others"
+    },
+    {
+      "start": 1512,
+      "end": 1825,
+      "title": "Ritual and lodging inquiries"
+    },
+    {
+      "start": 1825,
+      "end": 2576,
+      "title": "Miscellaneous Hajj guidance"
+    }
+  ]
 }

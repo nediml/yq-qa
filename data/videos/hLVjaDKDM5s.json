@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
-  "duration": 714,
-  "chapters": []
+  "uploadDate": "2026-03-10",
+  "duration": 713,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 58,
+      "title": "The grand translation movement"
+    },
+    {
+      "start": 58,
+      "end": 197,
+      "title": "Context and early efforts"
+    },
+    {
+      "start": 197,
+      "end": 283,
+      "title": "The house of wisdom"
+    },
+    {
+      "start": 283,
+      "end": 372,
+      "title": "Scholars and social impact"
+    },
+    {
+      "start": 372,
+      "end": 430,
+      "title": "Decline and legacy"
+    },
+    {
+      "start": 430,
+      "end": 524,
+      "title": "Scientific and medical advances"
+    },
+    {
+      "start": 524,
+      "end": 651,
+      "title": "Critique and synthesis"
+    },
+    {
+      "start": 651,
+      "end": 713,
+      "title": "Conclusion"
+    }
+  ]
 }

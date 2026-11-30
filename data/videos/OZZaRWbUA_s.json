@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctXGAX4KPJAqStWI0I9agag_"
   ],
-  "uploadDate": null,
-  "duration": 5047,
-  "chapters": []
+  "uploadDate": "2026-04-02",
+  "duration": 5046,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 251,
+      "title": "Personal intellectual journey"
+    },
+    {
+      "start": 251,
+      "end": 661,
+      "title": "Transcending sectarianism"
+    },
+    {
+      "start": 661,
+      "end": 1119,
+      "title": "Defining orthodox boundaries"
+    },
+    {
+      "start": 1119,
+      "end": 1802,
+      "title": "Utility and harm of labels"
+    },
+    {
+      "start": 1802,
+      "end": 2268,
+      "title": "Engaging with other traditions"
+    },
+    {
+      "start": 2268,
+      "end": 2849,
+      "title": "Patriotism and global mission"
+    },
+    {
+      "start": 2849,
+      "end": 3443,
+      "title": "The mystery of divine disclosure"
+    },
+    {
+      "start": 3443,
+      "end": 5046,
+      "title": "Future vision for the community"
+    }
+  ]
 }

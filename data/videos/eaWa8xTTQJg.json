@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUZWaUUrPVz3Z9XG5JZhVOY"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-05-13",
   "duration": 3933,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 285,
+      "title": "The foundation of Hajj"
+    },
+    {
+      "start": 285,
+      "end": 646,
+      "title": "Spiritual focus of pilgrimage"
+    },
+    {
+      "start": 646,
+      "end": 995,
+      "title": "Dua and transformative intent"
+    },
+    {
+      "start": 995,
+      "end": 1320,
+      "title": "Purity and renewal"
+    },
+    {
+      "start": 1320,
+      "end": 1807,
+      "title": "Preparation and mindset"
+    },
+    {
+      "start": 1807,
+      "end": 2236,
+      "title": "The four pillars of Hajj"
+    },
+    {
+      "start": 2236,
+      "end": 3160,
+      "title": "Understanding Ihram rulings"
+    },
+    {
+      "start": 3160,
+      "end": 3933,
+      "title": "Practical questions and rulings"
+    }
+  ]
 }

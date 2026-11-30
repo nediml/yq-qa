@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
-  "duration": 246,
-  "chapters": []
+  "uploadDate": "2026-02-19",
+  "duration": 245,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 58,
+      "title": "Learning from history"
+    },
+    {
+      "start": 58,
+      "end": 111,
+      "title": "Faith and human actions"
+    },
+    {
+      "start": 111,
+      "end": 155,
+      "title": "History shapes identity"
+    },
+    {
+      "start": 155,
+      "end": 245,
+      "title": "Series overview"
+    }
+  ]
 }

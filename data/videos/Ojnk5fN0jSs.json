@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
-  "duration": 616,
-  "chapters": []
+  "uploadDate": "2026-03-13",
+  "duration": 615,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "Context and objectives"
+    },
+    {
+      "start": 35,
+      "end": 109,
+      "title": "The Seljuk Empire's rise"
+    },
+    {
+      "start": 109,
+      "end": 192,
+      "title": "Byzantine troop deployment"
+    },
+    {
+      "start": 192,
+      "end": 245,
+      "title": "Battle of Manzikert"
+    },
+    {
+      "start": 245,
+      "end": 325,
+      "title": "Aftermath and release"
+    },
+    {
+      "start": 325,
+      "end": 431,
+      "title": "Long-term consequences"
+    },
+    {
+      "start": 431,
+      "end": 464,
+      "title": "The Crusades begin"
+    },
+    {
+      "start": 464,
+      "end": 615,
+      "title": "Historical lessons"
+    }
+  ]
 }

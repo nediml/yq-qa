@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-03-01",
   "duration": 2327,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "The road to conquest"
+    },
+    {
+      "start": 96,
+      "end": 280,
+      "title": "Musa and Tarik"
+    },
+    {
+      "start": 280,
+      "end": 389,
+      "title": "Visigothic Spain"
+    },
+    {
+      "start": 389,
+      "end": 570,
+      "title": "Fractures in the kingdom"
+    },
+    {
+      "start": 570,
+      "end": 683,
+      "title": "The invitation to invade"
+    },
+    {
+      "start": 683,
+      "end": 833,
+      "title": "Initial expedition"
+    },
+    {
+      "start": 833,
+      "end": 1051,
+      "title": "Battle of Guadalete"
+    },
+    {
+      "start": 1051,
+      "end": 1181,
+      "title": "Musa's arrival"
+    },
+    {
+      "start": 1181,
+      "end": 1373,
+      "title": "Treaty of Theodomir"
+    },
+    {
+      "start": 1373,
+      "end": 1558,
+      "title": "Political tensions"
+    },
+    {
+      "start": 1558,
+      "end": 1780,
+      "title": "Summoned to Damascus"
+    },
+    {
+      "start": 1780,
+      "end": 2024,
+      "title": "Aftermath and legacy"
+    },
+    {
+      "start": 2024,
+      "end": 2327,
+      "title": "Lessons from history"
+    }
+  ]
 }

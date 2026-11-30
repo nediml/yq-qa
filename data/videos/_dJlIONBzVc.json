@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG"
   ],
-  "uploadDate": null,
-  "duration": 1320,
-  "chapters": []
+  "uploadDate": "2026-03-15",
+  "duration": 1319,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "The origins of university"
+    },
+    {
+      "start": 35,
+      "end": 150,
+      "title": "The Fatimid challenge"
+    },
+    {
+      "start": 150,
+      "end": 289,
+      "title": "Nizam al-Mulk's vision"
+    },
+    {
+      "start": 289,
+      "end": 467,
+      "title": "The Nizamiyya system"
+    },
+    {
+      "start": 467,
+      "end": 630,
+      "title": "Scholarly orthodoxy"
+    },
+    {
+      "start": 630,
+      "end": 735,
+      "title": "Spread of the model"
+    },
+    {
+      "start": 735,
+      "end": 814,
+      "title": "Influence on the West"
+    },
+    {
+      "start": 814,
+      "end": 892,
+      "title": "Sunni revival and triumph"
+    },
+    {
+      "start": 892,
+      "end": 1030,
+      "title": "Stagnation and decline"
+    },
+    {
+      "start": 1030,
+      "end": 1319,
+      "title": "Lessons for the future"
+    }
+  ]
 }

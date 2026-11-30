@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctXGAX4KPJAqStWI0I9agag_"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-05-31",
   "duration": 6159,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Teaser"
+    },
+    {
+      "start": 74,
+      "end": 787,
+      "title": "Speaker Introduction"
+    },
+    {
+      "start": 787,
+      "end": 1040,
+      "title": "Definition of Sunni & Shia"
+    },
+    {
+      "start": 1040,
+      "end": 1452,
+      "title": "Imamah in Shia Paradigm"
+    },
+    {
+      "start": 1452,
+      "end": 1843,
+      "title": "Sunni Perspective on Imamah"
+    },
+    {
+      "start": 1843,
+      "end": 2649,
+      "title": "Clarification on Viewpoint of Sahabas"
+    },
+    {
+      "start": 2649,
+      "end": 3358,
+      "title": "Sunni Response on Sahaba"
+    },
+    {
+      "start": 3358,
+      "end": 3944,
+      "title": "Behavior of a Believer"
+    },
+    {
+      "start": 3944,
+      "end": 4840,
+      "title": "Legacy of Imam Al-Hussein"
+    },
+    {
+      "start": 4840,
+      "end": 4964,
+      "title": "Sectarian Tension"
+    },
+    {
+      "start": 4964,
+      "end": 6068,
+      "title": "Takeaways from Today"
+    },
+    {
+      "start": 6068,
+      "end": 6159,
+      "title": "Closing Remarks"
+    }
+  ]
 }

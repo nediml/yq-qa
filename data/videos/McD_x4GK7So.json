@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctUZWaUUrPVz3Z9XG5JZhVOY"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-05-18",
   "duration": 1958,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 119,
+      "title": "Introduction to Hajj"
+    },
+    {
+      "start": 119,
+      "end": 351,
+      "title": "The faith of Hajar"
+    },
+    {
+      "start": 351,
+      "end": 501,
+      "title": "Effort and divine help"
+    },
+    {
+      "start": 501,
+      "end": 651,
+      "title": "Blessings from hardship"
+    },
+    {
+      "start": 651,
+      "end": 740,
+      "title": "Nurturing faith in family"
+    },
+    {
+      "start": 740,
+      "end": 881,
+      "title": "The power of intention"
+    },
+    {
+      "start": 881,
+      "end": 1066,
+      "title": "Visionary thinking"
+    },
+    {
+      "start": 1066,
+      "end": 1254,
+      "title": "Sacrifice and obedience"
+    },
+    {
+      "start": 1254,
+      "end": 1513,
+      "title": "Recording good deeds"
+    },
+    {
+      "start": 1513,
+      "end": 1765,
+      "title": "Resolution of challenges"
+    },
+    {
+      "start": 1765,
+      "end": 1958,
+      "title": "Concluding spiritual advice"
+    }
+  ]
 }
