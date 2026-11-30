@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 801,
-  "chapters": []
+  "uploadDate": "2025-03-22",
+  "duration": 800,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "Introduction to dua series"
+    },
+    {
+      "start": 65,
+      "end": 249,
+      "title": "Making dua for the Ummah"
+    },
+    {
+      "start": 249,
+      "end": 384,
+      "title": "Comprehensive duas"
+    },
+    {
+      "start": 384,
+      "end": 617,
+      "title": "The etiquette of saying Amin"
+    },
+    {
+      "start": 617,
+      "end": 800,
+      "title": "Wiping face and concluding"
+    }
+  ]
 }

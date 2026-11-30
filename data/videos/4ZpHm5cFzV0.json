@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 810,
-  "chapters": []
+  "uploadDate": "2025-03-25",
+  "duration": 809,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 139,
+      "title": "The virtues of making Dua"
+    },
+    {
+      "start": 139,
+      "end": 319,
+      "title": "Asking others for Dua"
+    },
+    {
+      "start": 319,
+      "end": 574,
+      "title": "Instances from the Sunnah"
+    },
+    {
+      "start": 574,
+      "end": 809,
+      "title": "Etiquette and conditions"
+    }
+  ]
 }

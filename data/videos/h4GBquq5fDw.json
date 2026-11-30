@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-10-22",
   "duration": 4369,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 43,
+      "title": "Highlights"
+    },
+    {
+      "start": 43,
+      "end": 193,
+      "title": "Introduction"
+    },
+    {
+      "start": 193,
+      "end": 330,
+      "title": "Why Palestine Matters"
+    },
+    {
+      "start": 330,
+      "end": 635,
+      "title": "Ottoman Palestine & Jewish-Muslim Relations"
+    },
+    {
+      "start": 635,
+      "end": 1286,
+      "title": "World War I & Sykes-Picot"
+    },
+    {
+      "start": 1286,
+      "end": 1866,
+      "title": "The Three Contradictory Promises"
+    },
+    {
+      "start": 1866,
+      "end": 2668,
+      "title": "The British Mandate"
+    },
+    {
+      "start": 2668,
+      "end": 2918,
+      "title": "Deir Yassin Massacre"
+    },
+    {
+      "start": 2918,
+      "end": 3240,
+      "title": "The First Nakba"
+    },
+    {
+      "start": 3240,
+      "end": 3430,
+      "title": "Old vs. New Historians"
+    },
+    {
+      "start": 3430,
+      "end": 3723,
+      "title": "Jewish Migration & Demographic Change"
+    },
+    {
+      "start": 3723,
+      "end": 4140,
+      "title": "World War II & Palestine"
+    },
+    {
+      "start": 4140,
+      "end": 4369,
+      "title": "Recommended Books & Resources"
+    }
+  ]
 }

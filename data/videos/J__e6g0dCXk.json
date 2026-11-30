@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 677,
-  "chapters": []
+  "uploadDate": "2025-03-11",
+  "duration": 676,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 139,
+      "title": "The importance of humility"
+    },
+    {
+      "start": 139,
+      "end": 271,
+      "title": "Heart over grammar"
+    },
+    {
+      "start": 271,
+      "end": 403,
+      "title": "Desperation and sincerity"
+    },
+    {
+      "start": 403,
+      "end": 525,
+      "title": "Language in Dua"
+    },
+    {
+      "start": 525,
+      "end": 676,
+      "title": "Connecting with Allah"
+    }
+  ]
 }

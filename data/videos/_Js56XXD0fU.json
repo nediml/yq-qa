@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 755,
-  "chapters": []
+  "uploadDate": "2025-03-25",
+  "duration": 754,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to Dua"
+    },
+    {
+      "start": 90,
+      "end": 292,
+      "title": "The Dua of the oppressed"
+    },
+    {
+      "start": 292,
+      "end": 430,
+      "title": "The Dua of the desperate"
+    },
+    {
+      "start": 430,
+      "end": 607,
+      "title": "Dua during calamity"
+    },
+    {
+      "start": 607,
+      "end": 754,
+      "title": "Other blessed times for Dua"
+    }
+  ]
 }

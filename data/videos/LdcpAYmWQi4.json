@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 670,
-  "chapters": []
+  "uploadDate": "2025-03-17",
+  "duration": 669,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 68,
+      "title": "The importance of soft dua"
+    },
+    {
+      "start": 68,
+      "end": 154,
+      "title": "Quranic guidance on volume"
+    },
+    {
+      "start": 154,
+      "end": 288,
+      "title": "Internal vs audible dua"
+    },
+    {
+      "start": 288,
+      "end": 323,
+      "title": "Exceptions for loud dua"
+    },
+    {
+      "start": 323,
+      "end": 503,
+      "title": "Benefits of a gentle voice"
+    },
+    {
+      "start": 503,
+      "end": 669,
+      "title": "Conclusion on dua etiquette"
+    }
+  ]
 }

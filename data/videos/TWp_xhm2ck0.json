@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 4565,
-  "chapters": []
+  "uploadDate": "2026-10-29",
+  "duration": 4564,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "Highlights"
+    },
+    {
+      "start": 38,
+      "end": 507,
+      "title": "Recap & Key Terms"
+    },
+    {
+      "start": 507,
+      "end": 947,
+      "title": "UN Partition Plan & The First Nakba"
+    },
+    {
+      "start": 947,
+      "end": 1281,
+      "title": "Palestinian Refugees and the PLO"
+    },
+    {
+      "start": 1281,
+      "end": 1616,
+      "title": "The Six-Day War"
+    },
+    {
+      "start": 1616,
+      "end": 2017,
+      "title": "Black September and Lebanon Invasion"
+    },
+    {
+      "start": 2017,
+      "end": 3072,
+      "title": "Palestinian Resistance and Terrorism"
+    },
+    {
+      "start": 3072,
+      "end": 3320,
+      "title": "The First Intifada"
+    },
+    {
+      "start": 3320,
+      "end": 3880,
+      "title": "Oslo Accords & Failed Peace"
+    },
+    {
+      "start": 3880,
+      "end": 4340,
+      "title": "The Second Intifada and Hamas"
+    },
+    {
+      "start": 4340,
+      "end": 4564,
+      "title": "Current Reality"
+    }
+  ]
 }

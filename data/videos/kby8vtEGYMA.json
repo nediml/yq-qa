@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-11-19",
   "duration": 4656,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 28,
+      "title": "Highlights"
+    },
+    {
+      "start": 28,
+      "end": 252,
+      "title": "The Colonization Charge"
+    },
+    {
+      "start": 252,
+      "end": 768,
+      "title": "Early Conquests of the Rashidun"
+    },
+    {
+      "start": 768,
+      "end": 1332,
+      "title": "The Umayyad Caliphate"
+    },
+    {
+      "start": 1332,
+      "end": 1671,
+      "title": "The Abbasid Era"
+    },
+    {
+      "start": 1671,
+      "end": 1890,
+      "title": "Conversion Took 300 Years"
+    },
+    {
+      "start": 1890,
+      "end": 2298,
+      "title": "Turkic and Berber Dynasties"
+    },
+    {
+      "start": 2298,
+      "end": 2900,
+      "title": "Mongols, Gunpowder Empires and Setbacks"
+    },
+    {
+      "start": 2900,
+      "end": 3346,
+      "title": "Beyond Simplistic Slogans"
+    },
+    {
+      "start": 3346,
+      "end": 4013,
+      "title": "Six Ways to Respond: Conquest as Colonialism Charge"
+    },
+    {
+      "start": 4013,
+      "end": 4656,
+      "title": "Q&A"
+    }
+  ]
 }

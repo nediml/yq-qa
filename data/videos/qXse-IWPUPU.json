@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 710,
-  "chapters": []
+  "uploadDate": "2025-03-08",
+  "duration": 709,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 54,
+      "title": "Introduction to Dua"
+    },
+    {
+      "start": 54,
+      "end": 420,
+      "title": "Dua as a believer's weapon"
+    },
+    {
+      "start": 420,
+      "end": 649,
+      "title": "Strengthening bond with Allah"
+    },
+    {
+      "start": 649,
+      "end": 709,
+      "title": "Conclusion and next steps"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 670,
-  "chapters": []
+  "uploadDate": "2025-03-02",
+  "duration": 669,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "The importance of sincere dua"
+    },
+    {
+      "start": 64,
+      "end": 150,
+      "title": "Dua as a constant practice"
+    },
+    {
+      "start": 150,
+      "end": 265,
+      "title": "Dua is equivalent to worship"
+    },
+    {
+      "start": 265,
+      "end": 372,
+      "title": "Characteristics of the righteous"
+    },
+    {
+      "start": 372,
+      "end": 518,
+      "title": "Dua morning and evening"
+    },
+    {
+      "start": 518,
+      "end": 669,
+      "title": "Consistency vs crisis dua"
+    }
+  ]
 }

@@ -6,7 +6,78 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 3730,
-  "chapters": []
+  "uploadDate": "2026-10-15",
+  "duration": 3729,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 44,
+      "title": "Highlights"
+    },
+    {
+      "start": 44,
+      "end": 203,
+      "title": "Introduction"
+    },
+    {
+      "start": 203,
+      "end": 617,
+      "title": "The Islamic Reality of Money"
+    },
+    {
+      "start": 617,
+      "end": 1044,
+      "title": "The Biggest Economic Sin"
+    },
+    {
+      "start": 1044,
+      "end": 1348,
+      "title": "5 Forbidden Concepts"
+    },
+    {
+      "start": 1348,
+      "end": 1406,
+      "title": "Wealth is Civilizational Strength"
+    },
+    {
+      "start": 1406,
+      "end": 2076,
+      "title": "5 Ways To Earn Money"
+    },
+    {
+      "start": 2076,
+      "end": 2262,
+      "title": "Spend Wisely"
+    },
+    {
+      "start": 2262,
+      "end": 2400,
+      "title": "Importance of Zakat"
+    },
+    {
+      "start": 2400,
+      "end": 2557,
+      "title": "3 Primary Investments"
+    },
+    {
+      "start": 2557,
+      "end": 2899,
+      "title": "The Advantage of Starting Young"
+    },
+    {
+      "start": 2899,
+      "end": 3151,
+      "title": "Roth IRA and Retirement Investing"
+    },
+    {
+      "start": 3151,
+      "end": 3361,
+      "title": "What Makes a Stock Halal"
+    },
+    {
+      "start": 3361,
+      "end": 3729,
+      "title": "Conclusion"
+    }
+  ]
 }

@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-03-23",
   "duration": 823,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 176,
+      "title": "Internal etiquettes of Dua"
+    },
+    {
+      "start": 176,
+      "end": 442,
+      "title": "Haram income and injustice"
+    },
+    {
+      "start": 442,
+      "end": 532,
+      "title": "Neglecting community rights"
+    },
+    {
+      "start": 532,
+      "end": 823,
+      "title": "Sins and the role of piety"
+    }
+  ]
 }

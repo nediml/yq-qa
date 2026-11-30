@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 4387,
-  "chapters": []
+  "uploadDate": "2026-11-26",
+  "duration": 4386,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 32,
+      "title": "Highlights"
+    },
+    {
+      "start": 32,
+      "end": 425,
+      "title": "Heritage Versus Modern Values"
+    },
+    {
+      "start": 425,
+      "end": 1090,
+      "title": "Unapologetic Supremacists"
+    },
+    {
+      "start": 1090,
+      "end": 1533,
+      "title": "Pious Traditionalist Apologists"
+    },
+    {
+      "start": 1533,
+      "end": 2060,
+      "title": "Revivalist Ideologues"
+    },
+    {
+      "start": 2060,
+      "end": 2763,
+      "title": "Academic Contextualisers"
+    },
+    {
+      "start": 2763,
+      "end": 2905,
+      "title": "Selective Distancers"
+    },
+    {
+      "start": 2905,
+      "end": 3202,
+      "title": "Reformist Self-Critics"
+    },
+    {
+      "start": 3202,
+      "end": 3516,
+      "title": "Rethinking the Tradition"
+    },
+    {
+      "start": 3516,
+      "end": 4386,
+      "title": "Elections and Politics"
+    }
+  ]
 }

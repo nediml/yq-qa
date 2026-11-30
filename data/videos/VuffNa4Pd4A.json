@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 659,
-  "chapters": []
+  "uploadDate": "2025-03-10",
+  "duration": 658,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Introduction to Dua"
+    },
+    {
+      "start": 120,
+      "end": 170,
+      "title": "Faith and certainty in Dua"
+    },
+    {
+      "start": 170,
+      "end": 230,
+      "title": "Dua of non-believers"
+    },
+    {
+      "start": 230,
+      "end": 357,
+      "title": "Quranic examples of desperate Dua"
+    },
+    {
+      "start": 357,
+      "end": 493,
+      "title": "Story of Ikrimah ibn Abi Jahl"
+    },
+    {
+      "start": 493,
+      "end": 568,
+      "title": "Dua of Shaytan and sinners"
+    },
+    {
+      "start": 568,
+      "end": 658,
+      "title": "Concluding thoughts on trust"
+    }
+  ]
 }

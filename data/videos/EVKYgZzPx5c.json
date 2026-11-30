@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 640,
-  "chapters": []
+  "uploadDate": "2025-03-07",
+  "duration": 639,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 63,
+      "end": 243,
+      "title": "Avoiding haste in Dua"
+    },
+    {
+      "start": 243,
+      "end": 435,
+      "title": "Dua as a source of victory"
+    },
+    {
+      "start": 435,
+      "end": 639,
+      "title": "Uniting the ummah through Dua"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 694,
-  "chapters": []
+  "uploadDate": "2025-03-04",
+  "duration": 693,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "The reality of shirk"
+    },
+    {
+      "start": 120,
+      "end": 261,
+      "title": "The necessity of dua"
+    },
+    {
+      "start": 261,
+      "end": 331,
+      "title": "Humble asking as worship"
+    },
+    {
+      "start": 331,
+      "end": 439,
+      "title": "Sanctity through dua"
+    },
+    {
+      "start": 439,
+      "end": 585,
+      "title": "Arrogance and unbelief"
+    },
+    {
+      "start": 585,
+      "end": 693,
+      "title": "Allah loves those who ask"
+    }
+  ]
 }

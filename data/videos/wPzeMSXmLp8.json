@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0"
   ],
-  "uploadDate": null,
-  "duration": 672,
-  "chapters": []
+  "uploadDate": "2025-03-09",
+  "duration": 671,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 170,
+      "title": "Dua and predestination"
+    },
+    {
+      "start": 170,
+      "end": 325,
+      "title": "Reconciling Dua and Qadr"
+    },
+    {
+      "start": 325,
+      "end": 507,
+      "title": "Five levels of Qadr"
+    },
+    {
+      "start": 507,
+      "end": 671,
+      "title": "The power of Dua"
+    }
+  ]
 }
