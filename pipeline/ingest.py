@@ -73,8 +73,13 @@ def main() -> None:
         path = VIDEOS / f"{vid}.json"
         if path.exists() and not args.refresh:
             continue
-        info = full(vid)
-        raw = (info.get("uploader_id") or "").lstrip("@")
+        try:
+            info = full(vid)
+        except yt_dlp.utils.DownloadError as e:  # private or removed: playlists keep the row
+            print(f"skip {vid}: {str(e).split(':', 2)[-1].split('.')[0].strip()}", file=sys.stderr)
+            skipped += 1
+            continue
+        raw =(info.get("uploader_id") or "").lstrip("@")
         handle = handles.get(raw.lower(), raw)
         if handle != "YasirQadhi" and not speaker_re.search(info.get("title") or ""):
             print(f"skip {vid}: speaker not in title ({info.get('title')})", file=sys.stderr)
