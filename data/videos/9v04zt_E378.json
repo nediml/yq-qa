@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWeXvciIWtItbjhod9PjcCN"
   ],
-  "uploadDate": null,
-  "duration": 775,
-  "chapters": []
+  "uploadDate": "2023-03-24",
+  "duration": 774,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 156,
+      "title": "The goal of spirituality"
+    },
+    {
+      "start": 156,
+      "end": 288,
+      "title": "Defining the objective"
+    },
+    {
+      "start": 288,
+      "end": 504,
+      "title": "Methodology and framework"
+    },
+    {
+      "start": 504,
+      "end": 774,
+      "title": "Path to spiritual excellence"
+    }
+  ]
 }

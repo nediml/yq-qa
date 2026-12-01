@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-11-26",
   "duration": 4401,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 43,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 43,
+      "end": 565,
+      "title": "The Islamic Ruling on Celebrating Thanksgiving"
+    },
+    {
+      "start": 565,
+      "end": 3436,
+      "title": "What Does Eid Mean"
+    },
+    {
+      "start": 3436,
+      "end": 3905,
+      "title": "Do Do Jews Celebrate Christmas"
+    },
+    {
+      "start": 3905,
+      "end": 4311,
+      "title": "Communal Festivals"
+    },
+    {
+      "start": 4311,
+      "end": 4401,
+      "title": "Is Haram To Celebrate Religious Festivals"
+    }
+  ]
 }

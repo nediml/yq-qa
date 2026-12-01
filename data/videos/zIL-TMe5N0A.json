@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1917,
-  "chapters": []
+  "uploadDate": "2020-12-09",
+  "duration": 1916,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 159,
+      "title": "Introduction to Sunni Islam"
+    },
+    {
+      "start": 159,
+      "end": 356,
+      "title": "Defining Salafi and Ash'ari"
+    },
+    {
+      "start": 356,
+      "end": 525,
+      "title": "Differences in defining Iman"
+    },
+    {
+      "start": 525,
+      "end": 723,
+      "title": "Methodologies for proving God"
+    },
+    {
+      "start": 723,
+      "end": 1164,
+      "title": "Interpretations of attributes"
+    },
+    {
+      "start": 1164,
+      "end": 1313,
+      "title": "Historical context and tensions"
+    },
+    {
+      "start": 1313,
+      "end": 1535,
+      "title": "Theological splits and context"
+    },
+    {
+      "start": 1535,
+      "end": 1916,
+      "title": "Similarities and advice"
+    }
+  ]
 }
