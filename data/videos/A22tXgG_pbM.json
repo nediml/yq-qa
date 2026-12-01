@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 940,
-  "chapters": []
+  "uploadDate": "2021-09-05",
+  "duration": 939,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "The humanity of the Sahaba"
+    },
+    {
+      "start": 97,
+      "end": 284,
+      "title": "A dispute over stipends"
+    },
+    {
+      "start": 284,
+      "end": 446,
+      "title": "Lessons on social conduct"
+    },
+    {
+      "start": 446,
+      "end": 640,
+      "title": "The plan for reconciliation"
+    },
+    {
+      "start": 640,
+      "end": 801,
+      "title": "Tearful reunion and resolution"
+    },
+    {
+      "start": 801,
+      "end": 939,
+      "title": "Reflecting on conflict"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 836,
-  "chapters": []
+  "uploadDate": "2021-08-30",
+  "duration": 835,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 57,
+      "title": "Introduction to Surah Naba"
+    },
+    {
+      "start": 57,
+      "end": 146,
+      "title": "Theme of Resurrection"
+    },
+    {
+      "start": 146,
+      "end": 293,
+      "title": "Techniques of affirmation"
+    },
+    {
+      "start": 293,
+      "end": 441,
+      "title": "Miracles of creation"
+    },
+    {
+      "start": 441,
+      "end": 593,
+      "title": "The moral argument"
+    },
+    {
+      "start": 593,
+      "end": 737,
+      "title": "Judgment day reality"
+    },
+    {
+      "start": 737,
+      "end": 835,
+      "title": "Final warning and hope"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1272,
-  "chapters": []
+  "uploadDate": "2021-09-08",
+  "duration": 1271,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 80,
+      "title": "The first Umrah quiz"
+    },
+    {
+      "start": 80,
+      "end": 198,
+      "title": "Who was Thumama ibn Uthal"
+    },
+    {
+      "start": 198,
+      "end": 273,
+      "title": "Tension and war declared"
+    },
+    {
+      "start": 273,
+      "end": 372,
+      "title": "Capture and imprisonment"
+    },
+    {
+      "start": 372,
+      "end": 515,
+      "title": "Dignified treatment"
+    },
+    {
+      "start": 515,
+      "end": 637,
+      "title": "Three days of observation"
+    },
+    {
+      "start": 637,
+      "end": 791,
+      "title": "Conversion to Islam"
+    },
+    {
+      "start": 791,
+      "end": 966,
+      "title": "Umrah and Quraish conflict"
+    },
+    {
+      "start": 966,
+      "end": 1271,
+      "title": "Economic blockade and legacy"
+    }
+  ]
 }

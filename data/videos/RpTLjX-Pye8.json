@@ -6,7 +6,143 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-09-14",
   "duration": 5117,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "Introduction and topics"
+    },
+    {
+      "start": 175,
+      "end": 331,
+      "title": "Early student days in Medina"
+    },
+    {
+      "start": 331,
+      "end": 476,
+      "title": "Cultural and academic shifts"
+    },
+    {
+      "start": 476,
+      "end": 647,
+      "title": "University life and bureaucracy"
+    },
+    {
+      "start": 647,
+      "end": 797,
+      "title": "Quality of education vs access"
+    },
+    {
+      "start": 797,
+      "end": 1049,
+      "title": "Maximizing time in Medina"
+    },
+    {
+      "start": 1049,
+      "end": 1225,
+      "title": "The impact of teachers"
+    },
+    {
+      "start": 1225,
+      "end": 1459,
+      "title": "Learning from teacher demeanour"
+    },
+    {
+      "start": 1459,
+      "end": 1748,
+      "title": "Contextualizing knowledge"
+    },
+    {
+      "start": 1748,
+      "end": 1955,
+      "title": "Memorable mentorship stories"
+    },
+    {
+      "start": 1955,
+      "end": 2165,
+      "title": "Politics within religious circles"
+    },
+    {
+      "start": 2165,
+      "end": 2348,
+      "title": "Avoiding fault-finding culture"
+    },
+    {
+      "start": 2348,
+      "end": 2527,
+      "title": "Humility in seeking knowledge"
+    },
+    {
+      "start": 2527,
+      "end": 2735,
+      "title": "Theory vs practice"
+    },
+    {
+      "start": 2735,
+      "end": 2920,
+      "title": "Thinking critically and Fatawa"
+    },
+    {
+      "start": 2920,
+      "end": 3233,
+      "title": "Context matters in Fatawa"
+    },
+    {
+      "start": 3233,
+      "end": 3418,
+      "title": "Modern celebrity teacher culture"
+    },
+    {
+      "start": 3418,
+      "end": 3532,
+      "title": "Maintaining humility as a teacher"
+    },
+    {
+      "start": 3532,
+      "end": 3677,
+      "title": "Linking faith to personalities"
+    },
+    {
+      "start": 3677,
+      "end": 3864,
+      "title": "The human side of scholars"
+    },
+    {
+      "start": 3864,
+      "end": 4035,
+      "title": "Q&A: Understanding the Prophet"
+    },
+    {
+      "start": 4035,
+      "end": 4187,
+      "title": "Q&A: Transitioning from student"
+    },
+    {
+      "start": 4187,
+      "end": 4403,
+      "title": "Q&A: Studying overseas vs local"
+    },
+    {
+      "start": 4403,
+      "end": 4577,
+      "title": "Q&A: Political stances and fatawa"
+    },
+    {
+      "start": 4577,
+      "end": 4737,
+      "title": "Q&A: Diverse scholars in Medina"
+    },
+    {
+      "start": 4737,
+      "end": 4907,
+      "title": "Q&A: Nationalization of education"
+    },
+    {
+      "start": 4907,
+      "end": 5117,
+      "title": "Concluding reflections"
+    }
+  ]
 }

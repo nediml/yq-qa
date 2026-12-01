@@ -6,7 +6,23 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 993,
-  "chapters": []
+  "uploadDate": "2021-10-18",
+  "duration": 992,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 266,
+      "title": "The first pillar: iman"
+    },
+    {
+      "start": 266,
+      "end": 867,
+      "title": "The second pillar: unity"
+    },
+    {
+      "start": 867,
+      "end": 992,
+      "title": "The third pillar: preparation"
+    }
+  ]
 }
