@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWkkdGNf2u_3r-dEY2ZKga9"
   ],
-  "uploadDate": null,
-  "duration": 767,
-  "chapters": []
+  "uploadDate": "2022-08-18",
+  "duration": 766,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Honoring Auntie Nasim"
+    },
+    {
+      "start": 91,
+      "end": 204,
+      "title": "Divine decree and comfort"
+    },
+    {
+      "start": 204,
+      "end": 395,
+      "title": "A legacy of selfless service"
+    },
+    {
+      "start": 395,
+      "end": 448,
+      "title": "Embodiment of virtue"
+    },
+    {
+      "start": 448,
+      "end": 502,
+      "title": "Personal memories"
+    },
+    {
+      "start": 502,
+      "end": 766,
+      "title": "Commemorating her life"
+    }
+  ]
 }

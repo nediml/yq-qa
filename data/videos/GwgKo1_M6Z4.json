@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWeXvciIWtItbjhod9PjcCN"
   ],
-  "uploadDate": null,
-  "duration": 799,
-  "chapters": []
+  "uploadDate": "2023-04-17",
+  "duration": 798,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 72,
+      "title": "Introduction to humility"
+    },
+    {
+      "start": 72,
+      "end": 187,
+      "title": "Eliminating ego"
+    },
+    {
+      "start": 187,
+      "end": 296,
+      "title": "Lessons from Iblis and prophets"
+    },
+    {
+      "start": 296,
+      "end": 435,
+      "title": "Prophet Muhammad's humility"
+    },
+    {
+      "start": 435,
+      "end": 526,
+      "title": "Practical humility in worship"
+    },
+    {
+      "start": 526,
+      "end": 700,
+      "title": "Dangers of arrogance and praise"
+    },
+    {
+      "start": 700,
+      "end": 798,
+      "title": "Conclusion and final message"
+    }
+  ]
 }

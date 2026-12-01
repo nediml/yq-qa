@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-01-13",
   "duration": 2611,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Introduction to the inquiry"
+    },
+    {
+      "start": 91,
+      "end": 160,
+      "title": "Short summary of the stance"
+    },
+    {
+      "start": 160,
+      "end": 322,
+      "title": "The complexity of the issue"
+    },
+    {
+      "start": 322,
+      "end": 465,
+      "title": "Personal scholarly journey"
+    },
+    {
+      "start": 465,
+      "end": 863,
+      "title": "First scholarly perspective"
+    },
+    {
+      "start": 863,
+      "end": 1006,
+      "title": "Second scholarly perspective"
+    },
+    {
+      "start": 1006,
+      "end": 1140,
+      "title": "Third scholarly perspective"
+    },
+    {
+      "start": 1140,
+      "end": 1487,
+      "title": "Research and methodology"
+    },
+    {
+      "start": 1487,
+      "end": 2135,
+      "title": "Theological nuances"
+    },
+    {
+      "start": 2135,
+      "end": 2611,
+      "title": "Conclusion and advice"
+    }
+  ]
 }
