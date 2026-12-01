@@ -6,7 +6,118 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
-  "duration": 3927,
-  "chapters": []
+  "uploadDate": "2019-04-09",
+  "duration": 3925,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 31,
+      "title": "Introduction to series"
+    },
+    {
+      "start": 31,
+      "end": 115,
+      "title": "Aisha's background"
+    },
+    {
+      "start": 115,
+      "end": 181,
+      "title": "Love and affection"
+    },
+    {
+      "start": 181,
+      "end": 282,
+      "title": "Intimate anecdotes"
+    },
+    {
+      "start": 282,
+      "end": 366,
+      "title": "Cultural misconceptions"
+    },
+    {
+      "start": 366,
+      "end": 512,
+      "title": "Prophetic prayers"
+    },
+    {
+      "start": 512,
+      "end": 618,
+      "title": "Playful companionship"
+    },
+    {
+      "start": 618,
+      "end": 826,
+      "title": "Social interactions"
+    },
+    {
+      "start": 826,
+      "end": 1000,
+      "title": "The story of Abu Zara"
+    },
+    {
+      "start": 1000,
+      "end": 1216,
+      "title": "Final days"
+    },
+    {
+      "start": 1216,
+      "end": 1386,
+      "title": "Co-wife rivalry"
+    },
+    {
+      "start": 1386,
+      "end": 1575,
+      "title": "The caravan swap"
+    },
+    {
+      "start": 1575,
+      "end": 1875,
+      "title": "Divine choice"
+    },
+    {
+      "start": 1875,
+      "end": 2101,
+      "title": "Smashed dish incident"
+    },
+    {
+      "start": 2101,
+      "end": 2345,
+      "title": "Other wives"
+    },
+    {
+      "start": 2345,
+      "end": 2616,
+      "title": "The midnight walk"
+    },
+    {
+      "start": 2616,
+      "end": 2878,
+      "title": "The honey verse"
+    },
+    {
+      "start": 2878,
+      "end": 3055,
+      "title": "Beautification"
+    },
+    {
+      "start": 3055,
+      "end": 3194,
+      "title": "Intercession"
+    },
+    {
+      "start": 3194,
+      "end": 3370,
+      "title": "Seeing Jibreel"
+    },
+    {
+      "start": 3370,
+      "end": 3613,
+      "title": "Tayammum concession"
+    },
+    {
+      "start": 3613,
+      "end": 3925,
+      "title": "Piety and modesty"
+    }
+  ]
 }

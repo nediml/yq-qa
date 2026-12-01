@@ -6,7 +6,93 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
-  "duration": 4877,
-  "chapters": []
+  "uploadDate": "2019-04-28",
+  "duration": 4876,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 36,
+      "title": "Introduction to Hafsa"
+    },
+    {
+      "start": 36,
+      "end": 88,
+      "title": "Background and Family"
+    },
+    {
+      "start": 88,
+      "end": 220,
+      "title": "Early Life and Siblings"
+    },
+    {
+      "start": 220,
+      "end": 339,
+      "title": "First Marriage and Widowhood"
+    },
+    {
+      "start": 339,
+      "end": 576,
+      "title": "Marriage to the Prophet"
+    },
+    {
+      "start": 576,
+      "end": 800,
+      "title": "Lessons from the Marriage"
+    },
+    {
+      "start": 800,
+      "end": 1078,
+      "title": "Life in the Prophet's House"
+    },
+    {
+      "start": 1078,
+      "end": 1417,
+      "title": "Relationships with Other Wives"
+    },
+    {
+      "start": 1417,
+      "end": 1617,
+      "title": "Revelation of Surah At-Tahrim"
+    },
+    {
+      "start": 1617,
+      "end": 2246,
+      "title": "The Incident with Maria"
+    },
+    {
+      "start": 2246,
+      "end": 2817,
+      "title": "Divorce and Reconciliation"
+    },
+    {
+      "start": 2817,
+      "end": 3004,
+      "title": "Gabrils Role in Reconciliation"
+    },
+    {
+      "start": 3004,
+      "end": 3332,
+      "title": "Hafsa's Personality and Humor"
+    },
+    {
+      "start": 3332,
+      "end": 3465,
+      "title": "Guardian of the Quran"
+    },
+    {
+      "start": 3465,
+      "end": 3537,
+      "title": "Death and Legacy"
+    },
+    {
+      "start": 3537,
+      "end": 4413,
+      "title": "Hadith Narrated by Hafsa"
+    },
+    {
+      "start": 4413,
+      "end": 4876,
+      "title": "Q&A and Final Remarks"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
-  "duration": 4476,
-  "chapters": []
+  "uploadDate": "2019-02-19",
+  "duration": 4475,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 765,
+      "title": "Introduction and household"
+    },
+    {
+      "start": 765,
+      "end": 1213,
+      "title": "Khadija's children and kunya"
+    },
+    {
+      "start": 1213,
+      "end": 1784,
+      "title": "Life of the daughters"
+    },
+    {
+      "start": 1784,
+      "end": 2268,
+      "title": "Interim years before revelation"
+    },
+    {
+      "start": 2268,
+      "end": 2755,
+      "title": "Khadija's support and wisdom"
+    },
+    {
+      "start": 2755,
+      "end": 4475,
+      "title": "Revelation and her legacy"
+    }
+  ]
 }

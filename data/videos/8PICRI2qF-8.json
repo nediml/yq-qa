@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctVEy6RzAa0fDt3Qve_MZnT1"
   ],
-  "uploadDate": null,
-  "duration": 1666,
-  "chapters": []
+  "uploadDate": "2019-04-27",
+  "duration": 1665,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 114,
+      "title": "Introduction to final episode"
+    },
+    {
+      "start": 114,
+      "end": 332,
+      "title": "Recitation of final verses"
+    },
+    {
+      "start": 332,
+      "end": 508,
+      "title": "Signs and human nature"
+    },
+    {
+      "start": 508,
+      "end": 641,
+      "title": "Fear of punishment"
+    },
+    {
+      "start": 641,
+      "end": 743,
+      "title": "The methodology of the path"
+    },
+    {
+      "start": 743,
+      "end": 846,
+      "title": "Prophets as men from cities"
+    },
+    {
+      "start": 846,
+      "end": 1047,
+      "title": "Reflecting on civilizations"
+    },
+    {
+      "start": 1047,
+      "end": 1120,
+      "title": "The better abode"
+    },
+    {
+      "start": 1120,
+      "end": 1343,
+      "title": "Hope and divine help"
+    },
+    {
+      "start": 1343,
+      "end": 1508,
+      "title": "Lessons in the Quran"
+    },
+    {
+      "start": 1508,
+      "end": 1665,
+      "title": "Reflecting on Surah Yusuf"
+    }
+  ]
 }

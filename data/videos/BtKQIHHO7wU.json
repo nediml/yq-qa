@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-09-25",
   "duration": 4699,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 157,
+      "title": "Background and lineage"
+    },
+    {
+      "start": 157,
+      "end": 486,
+      "title": "Early life and marriage"
+    },
+    {
+      "start": 486,
+      "end": 777,
+      "title": "Battle of Khaybar and marriage"
+    },
+    {
+      "start": 777,
+      "end": 1026,
+      "title": "Conversion and sincerity"
+    },
+    {
+      "start": 1026,
+      "end": 1412,
+      "title": "Wedding night and return"
+    },
+    {
+      "start": 1412,
+      "end": 1935,
+      "title": "Human episodes and anecdotes"
+    },
+    {
+      "start": 1935,
+      "end": 2294,
+      "title": "Life as a Mother of Believers"
+    },
+    {
+      "start": 2294,
+      "end": 2725,
+      "title": "Culinary skills and interactions"
+    },
+    {
+      "start": 2725,
+      "end": 3039,
+      "title": "Hajj and religious rulings"
+    },
+    {
+      "start": 3039,
+      "end": 3500,
+      "title": "Defense and final years"
+    },
+    {
+      "start": 3500,
+      "end": 3934,
+      "title": "Later life and legacy"
+    },
+    {
+      "start": 3934,
+      "end": 4699,
+      "title": "Hadith narrations and conclusion"
+    }
+  ]
 }

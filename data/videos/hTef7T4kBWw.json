@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctVEy6RzAa0fDt3Qve_MZnT1"
   ],
-  "uploadDate": null,
-  "duration": 1655,
-  "chapters": []
+  "uploadDate": "2019-04-06",
+  "duration": 1654,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 94,
+      "title": "Introduction to episode"
+    },
+    {
+      "start": 94,
+      "end": 390,
+      "title": "Entering Egypt"
+    },
+    {
+      "start": 390,
+      "end": 492,
+      "title": "Following father's advice"
+    },
+    {
+      "start": 492,
+      "end": 605,
+      "title": "Yusuf reveals himself"
+    },
+    {
+      "start": 605,
+      "end": 861,
+      "title": "The plot to keep Benjamin"
+    },
+    {
+      "start": 861,
+      "end": 1211,
+      "title": "Accusation of theft"
+    },
+    {
+      "start": 1211,
+      "end": 1469,
+      "title": "The penalty for theft"
+    },
+    {
+      "start": 1469,
+      "end": 1654,
+      "title": "Conclusion and divine plan"
+    }
+  ]
 }

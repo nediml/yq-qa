@@ -6,7 +6,103 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-02-14",
   "duration": 4505,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 38,
+      "end": 177,
+      "title": "Virtues of Khadija"
+    },
+    {
+      "start": 177,
+      "end": 353,
+      "title": "Historical limitations"
+    },
+    {
+      "start": 353,
+      "end": 635,
+      "title": "Lineage and family"
+    },
+    {
+      "start": 635,
+      "end": 718,
+      "title": "Brother's role in history"
+    },
+    {
+      "start": 718,
+      "end": 1432,
+      "title": "Hakim ibn Hizam"
+    },
+    {
+      "start": 1432,
+      "end": 1559,
+      "title": "Nawfal ibn Khuwaylid"
+    },
+    {
+      "start": 1559,
+      "end": 1808,
+      "title": "Hala bint Khuwaylid"
+    },
+    {
+      "start": 1808,
+      "end": 1903,
+      "title": "Aisha's jealousy"
+    },
+    {
+      "start": 1903,
+      "end": 2017,
+      "title": "Cousin Waraqa ibn Nawfal"
+    },
+    {
+      "start": 2017,
+      "end": 2158,
+      "title": "Prophet's maternal link"
+    },
+    {
+      "start": 2158,
+      "end": 2338,
+      "title": "Previous marriages"
+    },
+    {
+      "start": 2338,
+      "end": 2630,
+      "title": "Acquiring wealth"
+    },
+    {
+      "start": 2630,
+      "end": 2784,
+      "title": "Mystery of her children"
+    },
+    {
+      "start": 2784,
+      "end": 2908,
+      "title": "Description of the Prophet"
+    },
+    {
+      "start": 2908,
+      "end": 3153,
+      "title": "Business dealings"
+    },
+    {
+      "start": 3153,
+      "end": 3233,
+      "title": "Hiring the Prophet"
+    },
+    {
+      "start": 3233,
+      "end": 3554,
+      "title": "The marriage proposal"
+    },
+    {
+      "start": 3554,
+      "end": 4505,
+      "title": "Age at marriage"
+    }
+  ]
 }

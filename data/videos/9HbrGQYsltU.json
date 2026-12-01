@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-03-30",
   "duration": 4120,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 31,
+      "title": "Introduction"
+    },
+    {
+      "start": 31,
+      "end": 228,
+      "title": "Birth and early life"
+    },
+    {
+      "start": 228,
+      "end": 566,
+      "title": "The controversy of her age"
+    },
+    {
+      "start": 566,
+      "end": 828,
+      "title": "Physical description"
+    },
+    {
+      "start": 828,
+      "end": 1339,
+      "title": "Engagement and marriage"
+    },
+    {
+      "start": 1339,
+      "end": 1621,
+      "title": "Migration to Medina"
+    },
+    {
+      "start": 1621,
+      "end": 1900,
+      "title": "Consummation of marriage"
+    },
+    {
+      "start": 1900,
+      "end": 2439,
+      "title": "Life in Medina"
+    },
+    {
+      "start": 2439,
+      "end": 2931,
+      "title": "Marital disputes and love"
+    },
+    {
+      "start": 2931,
+      "end": 3394,
+      "title": "Negotiating tensions"
+    },
+    {
+      "start": 3394,
+      "end": 3644,
+      "title": "Historical importance"
+    },
+    {
+      "start": 3644,
+      "end": 4120,
+      "title": "Blessings and final moments"
+    }
+  ]
 }

@@ -6,7 +6,93 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
-  "duration": 3708,
-  "chapters": []
+  "uploadDate": "2019-04-25",
+  "duration": 3707,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "Introduction to Aisha"
+    },
+    {
+      "start": 35,
+      "end": 178,
+      "title": "Virtues and slander incident"
+    },
+    {
+      "start": 178,
+      "end": 286,
+      "title": "Nicknames and early life"
+    },
+    {
+      "start": 286,
+      "end": 374,
+      "title": "Hadith on future events"
+    },
+    {
+      "start": 374,
+      "end": 615,
+      "title": "Knowledge and intelligence"
+    },
+    {
+      "start": 615,
+      "end": 855,
+      "title": "Role in jurisprudence"
+    },
+    {
+      "start": 855,
+      "end": 1041,
+      "title": "Religious authority"
+    },
+    {
+      "start": 1041,
+      "end": 1202,
+      "title": "Skills and healing"
+    },
+    {
+      "start": 1202,
+      "end": 1292,
+      "title": "Later years in Medina"
+    },
+    {
+      "start": 1292,
+      "end": 1341,
+      "title": "Political involvement"
+    },
+    {
+      "start": 1341,
+      "end": 1548,
+      "title": "Battle of the Camel"
+    },
+    {
+      "start": 1548,
+      "end": 1666,
+      "title": "Relationship with Ali"
+    },
+    {
+      "start": 1666,
+      "end": 1882,
+      "title": "Tension with Muawiyah"
+    },
+    {
+      "start": 1882,
+      "end": 2189,
+      "title": "Veiled advice"
+    },
+    {
+      "start": 2189,
+      "end": 2575,
+      "title": "Conflict with Marwan"
+    },
+    {
+      "start": 2575,
+      "end": 2624,
+      "title": "Passing and burial"
+    },
+    {
+      "start": 2624,
+      "end": 3707,
+      "title": "Debating her age"
+    }
+  ]
 }

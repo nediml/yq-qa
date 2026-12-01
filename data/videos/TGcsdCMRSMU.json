@@ -6,7 +6,93 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-09-02",
   "duration": 5539,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 45,
+      "title": "Introduction"
+    },
+    {
+      "start": 45,
+      "end": 286,
+      "title": "Juwayriyah bint al-Harith"
+    },
+    {
+      "start": 286,
+      "end": 440,
+      "title": "The marriage of Juwayriyah"
+    },
+    {
+      "start": 440,
+      "end": 602,
+      "title": "Concept of slavery and freedom"
+    },
+    {
+      "start": 602,
+      "end": 910,
+      "title": "Aisha's narration on Juwayriyah"
+    },
+    {
+      "start": 910,
+      "end": 1090,
+      "title": "Name and character"
+    },
+    {
+      "start": 1090,
+      "end": 1330,
+      "title": "The marriage negotiations"
+    },
+    {
+      "start": 1330,
+      "end": 1573,
+      "title": "Hadith narrations"
+    },
+    {
+      "start": 1573,
+      "end": 1858,
+      "title": "Worship and final years"
+    },
+    {
+      "start": 1858,
+      "end": 2251,
+      "title": "Ramlah bint Abu Sufyan"
+    },
+    {
+      "start": 2251,
+      "end": 2664,
+      "title": "Her first marriage and conversion"
+    },
+    {
+      "start": 2664,
+      "end": 3020,
+      "title": "Marriage to the Prophet"
+    },
+    {
+      "start": 3020,
+      "end": 3431,
+      "title": "Family relations and anecdotes"
+    },
+    {
+      "start": 3431,
+      "end": 3814,
+      "title": "Abu Sufyan in Medina"
+    },
+    {
+      "start": 3814,
+      "end": 4121,
+      "title": "Final years of Umm Habiba"
+    },
+    {
+      "start": 4121,
+      "end": 4818,
+      "title": "Controversial narrations"
+    },
+    {
+      "start": 4818,
+      "end": 5539,
+      "title": "Q&A and concluding remarks"
+    }
+  ]
 }

@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
-  "duration": 5376,
-  "chapters": []
+  "uploadDate": "2019-01-31",
+  "duration": 5375,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "Introduction to Ahlul Bayt"
+    },
+    {
+      "start": 88,
+      "end": 305,
+      "title": "Defining the Prophet's family"
+    },
+    {
+      "start": 305,
+      "end": 621,
+      "title": "Role of the wives"
+    },
+    {
+      "start": 621,
+      "end": 964,
+      "title": "Prohibition of charity"
+    },
+    {
+      "start": 964,
+      "end": 1245,
+      "title": "Hadith of the cloak"
+    },
+    {
+      "start": 1245,
+      "end": 1539,
+      "title": "Blessings of the wives"
+    },
+    {
+      "start": 1539,
+      "end": 1844,
+      "title": "Lineage vs actions"
+    },
+    {
+      "start": 1844,
+      "end": 2177,
+      "title": "Love and respect"
+    },
+    {
+      "start": 2177,
+      "end": 2731,
+      "title": "Status and prayers"
+    },
+    {
+      "start": 2731,
+      "end": 3323,
+      "title": "Sahaba and Ahlul Bayt"
+    },
+    {
+      "start": 3323,
+      "end": 3663,
+      "title": "Hasan and Husayn"
+    },
+    {
+      "start": 3663,
+      "end": 3861,
+      "title": "Hasan's reconciliation"
+    },
+    {
+      "start": 3861,
+      "end": 4026,
+      "title": "Differences in perspective"
+    },
+    {
+      "start": 4026,
+      "end": 4411,
+      "title": "Verifying lineage"
+    },
+    {
+      "start": 4411,
+      "end": 5375,
+      "title": "Question and answer session"
+    }
+  ]
 }

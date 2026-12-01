@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctVEy6RzAa0fDt3Qve_MZnT1"
   ],
-  "uploadDate": null,
-  "duration": 1644,
-  "chapters": []
+  "uploadDate": "2019-04-03",
+  "duration": 1643,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 179,
+      "title": "Introduction and recap"
+    },
+    {
+      "start": 179,
+      "end": 394,
+      "title": "Recitation of verses"
+    },
+    {
+      "start": 394,
+      "end": 637,
+      "title": "Yosef's plan and generosity"
+    },
+    {
+      "start": 637,
+      "end": 758,
+      "title": "Jacob's reluctance"
+    },
+    {
+      "start": 758,
+      "end": 942,
+      "title": "Convincing Jacob"
+    },
+    {
+      "start": 942,
+      "end": 1116,
+      "title": "Taking precautions and trust"
+    },
+    {
+      "start": 1116,
+      "end": 1493,
+      "title": "Advice on entering the city"
+    },
+    {
+      "start": 1493,
+      "end": 1643,
+      "title": "Conclusion and legal lessons"
+    }
+  ]
 }

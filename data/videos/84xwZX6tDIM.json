@@ -6,7 +6,78 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
-  "duration": 5017,
-  "chapters": []
+  "uploadDate": "2019-03-10",
+  "duration": 5016,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "Introduction to series"
+    },
+    {
+      "start": 35,
+      "end": 178,
+      "title": "Early life of Sawda"
+    },
+    {
+      "start": 178,
+      "end": 454,
+      "title": "Marriage to the Prophet"
+    },
+    {
+      "start": 454,
+      "end": 775,
+      "title": "Wedding and Dowry"
+    },
+    {
+      "start": 775,
+      "end": 963,
+      "title": "Life in Makkah and Migration"
+    },
+    {
+      "start": 963,
+      "end": 1047,
+      "title": "Life in Medina"
+    },
+    {
+      "start": 1047,
+      "end": 1386,
+      "title": "Incident with Suhail"
+    },
+    {
+      "start": 1386,
+      "end": 1947,
+      "title": "Legislation of Hijab"
+    },
+    {
+      "start": 1947,
+      "end": 2196,
+      "title": "Hajj and Muzdalifah"
+    },
+    {
+      "start": 2196,
+      "end": 2613,
+      "title": "Relationship with Aishah"
+    },
+    {
+      "start": 2613,
+      "end": 3029,
+      "title": "Negotiation and Compromise"
+    },
+    {
+      "start": 3029,
+      "end": 3370,
+      "title": "Family Dispute in Buhari"
+    },
+    {
+      "start": 3370,
+      "end": 3614,
+      "title": "Final years and Legacy"
+    },
+    {
+      "start": 3614,
+      "end": 5016,
+      "title": "Narrated Hadiths"
+    }
+  ]
 }

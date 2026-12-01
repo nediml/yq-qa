@@ -6,7 +6,133 @@
   "playlists": [
     "PLYZxc42QNctUITKI6GwP70OsirXlsBHOs"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-05-18",
   "duration": 4792,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 31,
+      "title": "Introduction to series"
+    },
+    {
+      "start": 31,
+      "end": 33,
+      "title": "Opening Dua"
+    },
+    {
+      "start": 33,
+      "end": 58,
+      "title": "Zaynab bint Khuzayma"
+    },
+    {
+      "start": 58,
+      "end": 222,
+      "title": "Zaynab's family background"
+    },
+    {
+      "start": 222,
+      "end": 342,
+      "title": "First husband and martyrdom"
+    },
+    {
+      "start": 342,
+      "end": 555,
+      "title": "Marriage to the Prophet"
+    },
+    {
+      "start": 555,
+      "end": 623,
+      "title": "Introduction to Umm Salama"
+    },
+    {
+      "start": 623,
+      "end": 705,
+      "title": "Early life and migration"
+    },
+    {
+      "start": 705,
+      "end": 932,
+      "title": "Migration to Medina"
+    },
+    {
+      "start": 932,
+      "end": 1154,
+      "title": "Generosity of Uthman ibn Talha"
+    },
+    {
+      "start": 1154,
+      "end": 1339,
+      "title": "Uthman's faith journey"
+    },
+    {
+      "start": 1339,
+      "end": 1559,
+      "title": "Marriage to Abu Salama"
+    },
+    {
+      "start": 1559,
+      "end": 1745,
+      "title": "Marriage proposal from Prophet"
+    },
+    {
+      "start": 1745,
+      "end": 1951,
+      "title": "The Dua of calamities"
+    },
+    {
+      "start": 1951,
+      "end": 2118,
+      "title": "Life in the Prophet's house"
+    },
+    {
+      "start": 2118,
+      "end": 2355,
+      "title": "Revelations in her house"
+    },
+    {
+      "start": 2355,
+      "end": 2432,
+      "title": "Wisdom at Hudaibiyah"
+    },
+    {
+      "start": 2432,
+      "end": 2778,
+      "title": "Rights of women in Islam"
+    },
+    {
+      "start": 2778,
+      "end": 3103,
+      "title": "Spiritual vs worldly equality"
+    },
+    {
+      "start": 3103,
+      "end": 3556,
+      "title": "Inheritance and roles"
+    },
+    {
+      "start": 3556,
+      "end": 3707,
+      "title": "Narrations and visions"
+    },
+    {
+      "start": 3707,
+      "end": 3963,
+      "title": "Freedom of slaves"
+    },
+    {
+      "start": 3963,
+      "end": 4153,
+      "title": "Political involvement"
+    },
+    {
+      "start": 4153,
+      "end": 4483,
+      "title": "Later life and death"
+    },
+    {
+      "start": 4483,
+      "end": 4792,
+      "title": "Closing Q&A"
+    }
+  ]
 }
