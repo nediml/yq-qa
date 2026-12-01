@@ -8,7 +8,8 @@ import { url, allPlaylists, aliases, qaPlaylistIds } from '../lib/data';
 interface Props { autofocus?: boolean; scope?: string }
 const { autofocus = false, scope } = Astro.props;
 const QA = 'Q&A';
-const playlistNames = [QA, ...new Set(allPlaylists.filter((p) => p.videos.length && !qaPlaylistIds.has(p.id)).map((p) => p.title))];
+const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.length && !qaPlaylistIds.has(p.id)).map((p) => p.title))]
+  .sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base', ignorePunctuation: true }))];
 ---
 <div class="search" id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined} data-scope={scope}>
   <form class="search-bar" role="search" action={url('/search/')}>
