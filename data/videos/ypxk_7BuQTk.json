@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUyhcUiZ7r4UWOFUj2DQN_x"
   ],
-  "uploadDate": null,
-  "duration": 3590,
-  "chapters": []
+  "uploadDate": "2021-01-28",
+  "duration": 3589,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 121,
+      "end": 1075,
+      "title": "The Houses and the Palaces of Jannah"
+    },
+    {
+      "start": 1075,
+      "end": 1327,
+      "title": "Houses in Jannah"
+    },
+    {
+      "start": 1327,
+      "end": 1366,
+      "title": "House of Praise"
+    },
+    {
+      "start": 1366,
+      "end": 3589,
+      "title": "Jannah Is Active Construction"
+    }
+  ]
 }

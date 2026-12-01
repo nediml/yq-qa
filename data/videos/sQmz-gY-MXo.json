@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctUyhcUiZ7r4UWOFUj2DQN_x"
   ],
-  "uploadDate": null,
-  "duration": 3471,
-  "chapters": []
+  "uploadDate": "2020-12-24",
+  "duration": 3470,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 204,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 204,
+      "end": 1871,
+      "title": "Has Anybody Entered Jannah before the Day of Judgment or Will the Prophet Saw and Then His Ummah Be the Very First Human Beings To Enter Jannah"
+    },
+    {
+      "start": 1871,
+      "end": 2536,
+      "title": "Categories of Jannah"
+    },
+    {
+      "start": 2536,
+      "end": 2600,
+      "title": "Sand of Jannah"
+    },
+    {
+      "start": 2600,
+      "end": 2626,
+      "title": "What Is the Soil of Jannah"
+    },
+    {
+      "start": 2626,
+      "end": 2713,
+      "title": "The Soil of Jannah Is Made out of Musk"
+    },
+    {
+      "start": 2713,
+      "end": 2716,
+      "title": "Descriptions of the Ambiance of Jannah"
+    },
+    {
+      "start": 2716,
+      "end": 2731,
+      "title": "Trees and Birds"
+    },
+    {
+      "start": 2731,
+      "end": 2870,
+      "title": "Trees of Jannah"
+    },
+    {
+      "start": 2870,
+      "end": 2886,
+      "title": "Temperature"
+    },
+    {
+      "start": 2886,
+      "end": 2956,
+      "title": "There Is no Sun or Moon in Jannah There Is no Night or Day in Jannah"
+    },
+    {
+      "start": 2956,
+      "end": 3470,
+      "title": "The Light of Jannah"
+    }
+  ]
 }

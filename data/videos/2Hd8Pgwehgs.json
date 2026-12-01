@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctUyhcUiZ7r4UWOFUj2DQN_x"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-02-11",
   "duration": 3904,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 613,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 613,
+      "end": 1186,
+      "title": "Saint Augustine"
+    },
+    {
+      "start": 1186,
+      "end": 1628,
+      "title": "Blessings of Spouses"
+    },
+    {
+      "start": 1628,
+      "end": 2310,
+      "title": "What if a Lady Had Multiple Husbands"
+    },
+    {
+      "start": 2310,
+      "end": 2689,
+      "title": "Women of Jannah"
+    },
+    {
+      "start": 2689,
+      "end": 3649,
+      "title": "Why Did Allah Use the Eyes To Describe the Beauty"
+    },
+    {
+      "start": 3649,
+      "end": 3904,
+      "title": "The Blessings of Jannah"
+    }
+  ]
 }
