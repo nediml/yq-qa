@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3596,
-  "chapters": []
+  "uploadDate": "2014-04-13",
+  "duration": 3595,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 125,
+      "title": "Introduction and premise"
+    },
+    {
+      "start": 125,
+      "end": 420,
+      "title": "Classical Islamic views"
+    },
+    {
+      "start": 420,
+      "end": 539,
+      "title": "Legal views on apostasy"
+    },
+    {
+      "start": 539,
+      "end": 1268,
+      "title": "Quranic evidences"
+    },
+    {
+      "start": 1268,
+      "end": 1426,
+      "title": "Historical dissenting voices"
+    },
+    {
+      "start": 1426,
+      "end": 1804,
+      "title": "Modern reformist arguments"
+    },
+    {
+      "start": 1804,
+      "end": 2357,
+      "title": "Concluding remarks and hope"
+    },
+    {
+      "start": 2357,
+      "end": 3595,
+      "title": "Question and answer session"
+    }
+  ]
 }
