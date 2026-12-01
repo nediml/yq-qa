@@ -39,11 +39,12 @@ def has_questions(video_id: str) -> bool:
 
 
 def qa_ids(vids: list[dict] | None = None) -> set[str]:
-    """Videos that go through curated Q&A editing: in a qa_playlist and not no_qa."""
+    """Videos that go through curated Q&A editing: in a qa_playlist or qa_videos, and not no_qa."""
     src = load_yaml("sources.yaml")
     qa, no = set(src.get("qa_playlists") or []), set(src.get("no_qa") or {})
+    single = set(src.get("qa_videos") or {})
     return {v["id"] for v in (vids if vids is not None else videos())
-            if qa & set(v.get("playlists") or []) and v["id"] not in no}
+            if (qa & set(v.get("playlists") or []) or v["id"] in single) and v["id"] not in no}
 
 
 def duplicates() -> dict:

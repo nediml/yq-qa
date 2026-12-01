@@ -12,6 +12,21 @@ qa_playlists:
   - PL6525094FC0C68B78                  # Q&A with Shaykh Dr Yasir Qadhi (2011)
   - PLYO6Oz7uwCSgHtn9Ype-_fgpiNnDIhLDs  # EPIC Q&A Night
   - PLYO6Oz7uwCSjQ_4QuBJHV87l_hKtR7TnC  # Udhiya Wisdom and Q&A
+# Single Q&A videos outside those playlists (lecture playlists, no playlist at all).
+qa_videos:
+  W0RadPAM5PU: Ask Shaykh YQ #22, in no playlist
+  syHCq4FNDRE: Ask Shaykh YQ #74, in no playlist
+  6qFIPgGVyZU: Sisters Ramadan Q&A
+  OwE4Qd3I2vs: War and Hope, Secret Marriages - Q&A session
+  czfjklFK8to: Q&A session
+  fABBy2fBcIg: Zakat, Gold, Shawaal - Q&A session
+  hnQSa9ogV4Y: United Against Poverty - Q&A session (2012)
+  k-NKJknxuVM: Palestine, Historical Significance - Q&A session
+  mrY7Yqw7eSE: Second Wives, Missed Salahs, Politics - questions
+  r7l6NE81Y4k: Rapid Fire - contemporary questions from the MSAs of Texas
+  uDisrQ0RYUI: Top Ten Most Common Yet Controversial Questions
+  tmnKet_KvnQ: Your biggest Hajj questions answered
+  QMrcQ6fewKg: Animal cruelty, dunya vs akhirah and other trending questions
 
 # Extra Q&A sources outside his channel (ingest.py). Their playlists show on the
 # site next to the channel's own.
