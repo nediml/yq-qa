@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctUnn09Of4rBuakQhu-Q2qpc"
   ],
-  "uploadDate": null,
-  "duration": 3966,
-  "chapters": []
+  "uploadDate": "2020-05-10",
+  "duration": 3965,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 645,
+      "title": "Introduction"
+    },
+    {
+      "start": 645,
+      "end": 902,
+      "title": "Characteristics of believers"
+    },
+    {
+      "start": 902,
+      "end": 1038,
+      "title": "Prophets and worldly trials"
+    },
+    {
+      "start": 1038,
+      "end": 1274,
+      "title": "True faith and humility"
+    },
+    {
+      "start": 1274,
+      "end": 1475,
+      "title": "Consequences of disbelief"
+    },
+    {
+      "start": 1475,
+      "end": 1774,
+      "title": "Divine unity and creation"
+    },
+    {
+      "start": 1774,
+      "end": 2282,
+      "title": "Judgment and finality"
+    },
+    {
+      "start": 2282,
+      "end": 2615,
+      "title": "Preserving family and honor"
+    },
+    {
+      "start": 2615,
+      "end": 3117,
+      "title": "The dangers of slander"
+    },
+    {
+      "start": 3117,
+      "end": 3376,
+      "title": "Etiquette and marriage"
+    },
+    {
+      "start": 3376,
+      "end": 3965,
+      "title": "Modesty and divine light"
+    }
+  ]
 }

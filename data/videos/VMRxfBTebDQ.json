@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctXlLy7ahBIdnB6xRoyNrCiF"
   ],
-  "uploadDate": null,
-  "duration": 3804,
-  "chapters": []
+  "uploadDate": "2020-08-31",
+  "duration": 3803,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 206,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 206,
+      "end": 453,
+      "title": "The Importance of the Quran"
+    },
+    {
+      "start": 453,
+      "end": 1250,
+      "title": "Ibrahim Alaihissalam"
+    },
+    {
+      "start": 1250,
+      "end": 1892,
+      "title": "An Evil Dream"
+    },
+    {
+      "start": 1892,
+      "end": 2091,
+      "title": "Interpreting Dreams of Dreams"
+    },
+    {
+      "start": 2091,
+      "end": 2418,
+      "title": "Danger for Incorrectly Interpreting Dreams"
+    },
+    {
+      "start": 2418,
+      "end": 2807,
+      "title": "Story of Yusuf"
+    },
+    {
+      "start": 2807,
+      "end": 3803,
+      "title": "Jealousy"
+    }
+  ]
 }

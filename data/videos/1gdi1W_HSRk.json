@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctUnn09Of4rBuakQhu-Q2qpc"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-04-24",
   "duration": 3669,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 317,
+      "title": "Introduction and methodology"
+    },
+    {
+      "start": 317,
+      "end": 514,
+      "title": "Structure of the Quran"
+    },
+    {
+      "start": 514,
+      "end": 1121,
+      "title": "Recitation of Quranic verses"
+    },
+    {
+      "start": 1121,
+      "end": 1386,
+      "title": "Reflections on Surah Al-Fatiha"
+    },
+    {
+      "start": 1386,
+      "end": 2000,
+      "title": "Overview of Surah Al-Baqarah"
+    },
+    {
+      "start": 2000,
+      "end": 2355,
+      "title": "The holistic Islamic system"
+    },
+    {
+      "start": 2355,
+      "end": 2920,
+      "title": "Lessons from the prophets"
+    },
+    {
+      "start": 2920,
+      "end": 3344,
+      "title": "The history of the Israelites"
+    },
+    {
+      "start": 3344,
+      "end": 3669,
+      "title": "The Quranic challenge"
+    }
+  ]
 }

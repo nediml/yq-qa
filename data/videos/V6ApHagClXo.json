@@ -6,7 +6,153 @@
   "playlists": [
     "PLYZxc42QNctUnn09Of4rBuakQhu-Q2qpc"
   ],
-  "uploadDate": null,
-  "duration": 3779,
-  "chapters": []
+  "uploadDate": "2020-04-28",
+  "duration": 3778,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 444,
+      "title": "Intro"
+    },
+    {
+      "start": 444,
+      "end": 473,
+      "title": "Surah alMidah"
+    },
+    {
+      "start": 473,
+      "end": 686,
+      "title": "Surat alMidah"
+    },
+    {
+      "start": 686,
+      "end": 820,
+      "title": "Surah alMaidah"
+    },
+    {
+      "start": 820,
+      "end": 1667,
+      "title": "Hedge"
+    },
+    {
+      "start": 1667,
+      "end": 1840,
+      "title": "Be firm in your own faith"
+    },
+    {
+      "start": 1840,
+      "end": 1967,
+      "title": "The Quran confirms the truth"
+    },
+    {
+      "start": 1967,
+      "end": 2059,
+      "title": "Judging by the laws"
+    },
+    {
+      "start": 2059,
+      "end": 2117,
+      "title": "Radical Reformation movement"
+    },
+    {
+      "start": 2117,
+      "end": 2248,
+      "title": "Criticism of Christian theology"
+    },
+    {
+      "start": 2248,
+      "end": 2309,
+      "title": "Jesus is immortal"
+    },
+    {
+      "start": 2309,
+      "end": 2381,
+      "title": "How can Jesus be God"
+    },
+    {
+      "start": 2381,
+      "end": 2448,
+      "title": "The Trinity"
+    },
+    {
+      "start": 2448,
+      "end": 2606,
+      "title": "Surah alKitabi"
+    },
+    {
+      "start": 2606,
+      "end": 2656,
+      "title": "Bart Airman"
+    },
+    {
+      "start": 2656,
+      "end": 2797,
+      "title": "Allah is forgiving"
+    },
+    {
+      "start": 2797,
+      "end": 2941,
+      "title": "Entering the gate"
+    },
+    {
+      "start": 2941,
+      "end": 2999,
+      "title": "How evil is jealousy"
+    },
+    {
+      "start": 2999,
+      "end": 3028,
+      "title": "Whoever kills one person"
+    },
+    {
+      "start": 3028,
+      "end": 3056,
+      "title": "How many descendants"
+    },
+    {
+      "start": 3056,
+      "end": 3123,
+      "title": "High crimes"
+    },
+    {
+      "start": 3123,
+      "end": 3176,
+      "title": "Breaking and entering"
+    },
+    {
+      "start": 3176,
+      "end": 3210,
+      "title": "Alcohol"
+    },
+    {
+      "start": 3210,
+      "end": 3240,
+      "title": "Seafood"
+    },
+    {
+      "start": 3240,
+      "end": 3320,
+      "title": "Verse 87"
+    },
+    {
+      "start": 3320,
+      "end": 3416,
+      "title": "Verse 100"
+    },
+    {
+      "start": 3416,
+      "end": 3461,
+      "title": "Verse 105"
+    },
+    {
+      "start": 3461,
+      "end": 3515,
+      "title": "Conclusion"
+    },
+    {
+      "start": 3515,
+      "end": 3778,
+      "title": "The Last Supper"
+    }
+  ]
 }
