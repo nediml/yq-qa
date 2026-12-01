@@ -99,7 +99,9 @@ const channelFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/channel.jso
   other: string[];
   extra: { id: string; title: string; channel: string; videos: string[] }[];
   uploads?: [string, string | null][];  // newest first, approximate dates
+  avatar?: string | null;
 };
+export const channelAvatar = channelFile.avatar ?? null;
 const resolve = (ids: string[]) => ids.filter((id) => videos.has(id)).map((id) => videos.get(id)!);
 export const channelPlaylists: Playlist[] = channelFile.playlists.map((p) => ({
   id: p.id, title: p.title, channel: 'Yasir Qadhi', kind: 'channel', videos: resolve(p.videos),

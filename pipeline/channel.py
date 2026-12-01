@@ -40,7 +40,11 @@ def main() -> int:
     base = f"https://www.youtube.com/@{handle}"
 
     with yt_dlp.YoutubeDL(FLAT) as ydl:
-        listed = ydl.extract_info(f"{base}/playlists", download=False)["entries"]
+        tab = ydl.extract_info(f"{base}/playlists", download=False)
+    listed = tab["entries"]
+    # The channel picture, shown on the home page (hotlinked; "=s160" sizes it).
+    avatar = next((t["url"].split("=")[0] + "=s160" for t in tab.get("thumbnails") or []
+                   if t.get("id") == "avatar_uncropped"), None)
     shorts = {e["id"] for e in flat(f"{base}/shorts")}
     uploads = flat(f"{base}/videos")
     print(f"{len(listed)} playlists, {len(uploads)} uploads, {len(shorts)} shorts", file=sys.stderr)
@@ -105,6 +109,7 @@ def main() -> int:
 
     write_json(CHANNEL, {
         "channel": handle,
+        "avatar": avatar,
         "updated": datetime.date.today().isoformat(),
         "playlists": playlists,
         "other": other,
