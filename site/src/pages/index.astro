@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
 import {
-  url, channelPlaylists, otherUploads, extraPlaylists, hasTranscript, hours, latest, byLatest, SCHOLAR, channelAvatar,
+  url, channelPlaylists, otherUploads, extraPlaylists, hasTranscript, hours, latest, byLatest, SCHOLAR,
   type Playlist,
 } from '../lib/data';
 
@@ -29,7 +29,7 @@ const card = (p: Playlist) => {
 ---
 <Base>
   <section class="hero hero-compact">
-    {channelAvatar && <img class="hero-avatar" src={channelAvatar} alt={SCHOLAR} width="72" height="72" />}
+    <img class="hero-avatar" src={url('/yq.jpg')} alt={SCHOLAR} width="72" height="72" />
     <div>
       <h1>Every talk by {SCHOLAR}, searchable</h1>
       <div class="stats">
