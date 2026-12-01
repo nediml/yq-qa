@@ -7,7 +7,213 @@
     "PL17AAF4654F29FB36",
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-02-07",
   "duration": 5776,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to Hajj"
+    },
+    {
+      "start": 90,
+      "end": 187,
+      "title": "Practical Hajj advice"
+    },
+    {
+      "start": 187,
+      "end": 321,
+      "title": "Obligations and capability"
+    },
+    {
+      "start": 321,
+      "end": 444,
+      "title": "Types of Hajj"
+    },
+    {
+      "start": 444,
+      "end": 568,
+      "title": "Hajj al-Tamattu"
+    },
+    {
+      "start": 568,
+      "end": 737,
+      "title": "Entering Ihram"
+    },
+    {
+      "start": 737,
+      "end": 861,
+      "title": "Ihram garment and intentions"
+    },
+    {
+      "start": 861,
+      "end": 1043,
+      "title": "Flexibility in Hajj intentions"
+    },
+    {
+      "start": 1043,
+      "end": 1181,
+      "title": "Prohibitions of Ihram"
+    },
+    {
+      "start": 1181,
+      "end": 1344,
+      "title": "Hair and nail prohibitions"
+    },
+    {
+      "start": 1344,
+      "end": 1475,
+      "title": "Covering the head"
+    },
+    {
+      "start": 1475,
+      "end": 1628,
+      "title": "Sewn garments"
+    },
+    {
+      "start": 1628,
+      "end": 1770,
+      "title": "Perfume and toiletries"
+    },
+    {
+      "start": 1770,
+      "end": 1823,
+      "title": "Hunting and marriage"
+    },
+    {
+      "start": 1823,
+      "end": 1959,
+      "title": "Marital conduct in Ihram"
+    },
+    {
+      "start": 1959,
+      "end": 2046,
+      "title": "Women's Ihram and footwear"
+    },
+    {
+      "start": 2046,
+      "end": 2205,
+      "title": "Choosing footwear"
+    },
+    {
+      "start": 2205,
+      "end": 2348,
+      "title": "Medical necessity and penalties"
+    },
+    {
+      "start": 2348,
+      "end": 2484,
+      "title": "Vidya and kuffara"
+    },
+    {
+      "start": 2484,
+      "end": 2686,
+      "title": "Performing Umrah"
+    },
+    {
+      "start": 2686,
+      "end": 2826,
+      "title": "Heading to Mina"
+    },
+    {
+      "start": 2826,
+      "end": 2936,
+      "title": "The Day of Arafah"
+    },
+    {
+      "start": 2936,
+      "end": 3109,
+      "title": "Spiritual focus on Arafah"
+    },
+    {
+      "start": 3109,
+      "end": 3193,
+      "title": "Moving to Muzdalifah"
+    },
+    {
+      "start": 3193,
+      "end": 3336,
+      "title": "Muzdalifah and stone collecting"
+    },
+    {
+      "start": 3336,
+      "end": 3490,
+      "title": "Stoning the Jamarat"
+    },
+    {
+      "start": 3490,
+      "end": 3667,
+      "title": "The 10th of Dhu al-Hijjah"
+    },
+    {
+      "start": 3667,
+      "end": 3816,
+      "title": "Shaving and removing Ihram"
+    },
+    {
+      "start": 3816,
+      "end": 4068,
+      "title": "Tawaf al-Ifadah"
+    },
+    {
+      "start": 4068,
+      "end": 4192,
+      "title": "Staying in Mina"
+    },
+    {
+      "start": 4192,
+      "end": 4273,
+      "title": "Tawaf al-Wada"
+    },
+    {
+      "start": 4273,
+      "end": 4378,
+      "title": "Pillars of Hajj"
+    },
+    {
+      "start": 4378,
+      "end": 4536,
+      "title": "Q&A Session"
+    },
+    {
+      "start": 4536,
+      "end": 4650,
+      "title": "Sacrifice and Mina stay"
+    },
+    {
+      "start": 4650,
+      "end": 4825,
+      "title": "Multiple Umrahs"
+    },
+    {
+      "start": 4825,
+      "end": 4904,
+      "title": "Safa and Marwah rituals"
+    },
+    {
+      "start": 4904,
+      "end": 5067,
+      "title": "Forgot Ihram"
+    },
+    {
+      "start": 5067,
+      "end": 5213,
+      "title": "Tawaf and departure"
+    },
+    {
+      "start": 5213,
+      "end": 5373,
+      "title": "Shopping and farewell"
+    },
+    {
+      "start": 5373,
+      "end": 5510,
+      "title": "Medina and authority"
+    },
+    {
+      "start": 5510,
+      "end": 5776,
+      "title": "Final advice"
+    }
+  ]
 }

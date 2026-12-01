@@ -6,7 +6,43 @@
   "playlists": [
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
-  "duration": 568,
-  "chapters": []
+  "uploadDate": "2014-08-16",
+  "duration": 567,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 67,
+      "title": "The crisis in Syria"
+    },
+    {
+      "start": 67,
+      "end": 130,
+      "title": "Theory versus reality"
+    },
+    {
+      "start": 130,
+      "end": 238,
+      "title": "Internal conflicts"
+    },
+    {
+      "start": 238,
+      "end": 306,
+      "title": "Dangers of intervening"
+    },
+    {
+      "start": 306,
+      "end": 381,
+      "title": "Productive ways to help"
+    },
+    {
+      "start": 381,
+      "end": 478,
+      "title": "Emotional vs rational action"
+    },
+    {
+      "start": 478,
+      "end": 567,
+      "title": "Final advice for action"
+    }
+  ]
 }

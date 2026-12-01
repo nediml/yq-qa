@@ -6,7 +6,58 @@
   "playlists": [
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
-  "duration": 1086,
-  "chapters": []
+  "uploadDate": "2012-12-19",
+  "duration": 1085,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Defining Islamic morality"
+    },
+    {
+      "start": 90,
+      "end": 180,
+      "title": "Fitra and conscience"
+    },
+    {
+      "start": 180,
+      "end": 260,
+      "title": "The necessity of divine law"
+    },
+    {
+      "start": 260,
+      "end": 413,
+      "title": "Purpose and role of Sharia"
+    },
+    {
+      "start": 413,
+      "end": 488,
+      "title": "Implementing law in states"
+    },
+    {
+      "start": 488,
+      "end": 595,
+      "title": "Western vs Islamic history"
+    },
+    {
+      "start": 595,
+      "end": 752,
+      "title": "Origin of secularism"
+    },
+    {
+      "start": 752,
+      "end": 821,
+      "title": "Challenges for US Muslims"
+    },
+    {
+      "start": 821,
+      "end": 951,
+      "title": "Coexistence and civic duty"
+    },
+    {
+      "start": 951,
+      "end": 1085,
+      "title": "Morality vs legality"
+    }
+  ]
 }

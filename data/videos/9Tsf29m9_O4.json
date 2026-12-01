@@ -6,7 +6,28 @@
   "playlists": [
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
-  "duration": 1864,
-  "chapters": []
+  "uploadDate": "2015-09-15",
+  "duration": 1863,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 1110,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 1110,
+      "end": 1329,
+      "title": "Prostitutes in Medina"
+    },
+    {
+      "start": 1329,
+      "end": 1516,
+      "title": "What Does this Mean for Us as Muslims What Should We Do about Gay Marriage Being Legal"
+    },
+    {
+      "start": 1516,
+      "end": 1863,
+      "title": "How Do We Teach Our Children"
+    }
+  ]
 }

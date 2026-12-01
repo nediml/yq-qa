@@ -6,7 +6,28 @@
   "playlists": [
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
-  "duration": 228,
-  "chapters": []
+  "uploadDate": "2012-10-29",
+  "duration": 227,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 14,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 14,
+      "end": 121,
+      "title": "Islamic Attitude towards Sex and Sexuality"
+    },
+    {
+      "start": 121,
+      "end": 177,
+      "title": "Islam Encourages Healthy Sexuality within Marriage"
+    },
+    {
+      "start": 177,
+      "end": 227,
+      "title": "The Purpose of a Marriage"
+    }
+  ]
 }

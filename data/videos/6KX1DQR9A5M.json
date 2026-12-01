@@ -6,7 +6,18 @@
   "playlists": [
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
-  "duration": 148,
-  "chapters": []
+  "uploadDate": "2013-01-12",
+  "duration": 147,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 52,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 52,
+      "end": 147,
+      "title": "How did the Prophet pray WITR?"
+    }
+  ]
 }

@@ -7,7 +7,78 @@
     "PL17AAF4654F29FB36",
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-12-23",
   "duration": 7784,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 72,
+      "title": "Introduction to celebration"
+    },
+    {
+      "start": 72,
+      "end": 221,
+      "title": "Defining Islamic celebrations"
+    },
+    {
+      "start": 221,
+      "end": 574,
+      "title": "Scholarly views on festivals"
+    },
+    {
+      "start": 574,
+      "end": 731,
+      "title": "Imitating other faiths"
+    },
+    {
+      "start": 731,
+      "end": 1286,
+      "title": "Historical context of imitation"
+    },
+    {
+      "start": 1286,
+      "end": 1810,
+      "title": "Modern views on cultural adoption"
+    },
+    {
+      "start": 1810,
+      "end": 2434,
+      "title": "Identity and colonial influence"
+    },
+    {
+      "start": 2434,
+      "end": 3500,
+      "title": "Principles of cultural practices"
+    },
+    {
+      "start": 3500,
+      "end": 4172,
+      "title": "Verdict on secular holidays"
+    },
+    {
+      "start": 4172,
+      "end": 5243,
+      "title": "Types of celebrations"
+    },
+    {
+      "start": 5243,
+      "end": 6082,
+      "title": "Q&A on interfaith relations"
+    },
+    {
+      "start": 6082,
+      "end": 6618,
+      "title": "Office holiday etiquette"
+    },
+    {
+      "start": 6618,
+      "end": 6842,
+      "title": "Cultural versus religious rituals"
+    },
+    {
+      "start": 6842,
+      "end": 7784,
+      "title": "Conclusion on social gatherings"
+    }
+  ]
 }

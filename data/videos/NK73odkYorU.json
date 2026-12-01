@@ -6,7 +6,68 @@
   "playlists": [
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-12-13",
   "duration": 3622,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 397,
+      "title": "The intersection of faith"
+    },
+    {
+      "start": 397,
+      "end": 584,
+      "title": "Prophetic activism"
+    },
+    {
+      "start": 584,
+      "end": 821,
+      "title": "Principles of leadership"
+    },
+    {
+      "start": 821,
+      "end": 1248,
+      "title": "Accountability and protection"
+    },
+    {
+      "start": 1248,
+      "end": 1665,
+      "title": "Politics and dissent"
+    },
+    {
+      "start": 1665,
+      "end": 1938,
+      "title": "Wisdom in uprisings"
+    },
+    {
+      "start": 1938,
+      "end": 2433,
+      "title": "Coalition building"
+    },
+    {
+      "start": 2433,
+      "end": 2600,
+      "title": "Learning from history"
+    },
+    {
+      "start": 2600,
+      "end": 2819,
+      "title": "Cultivating new leaders"
+    },
+    {
+      "start": 2819,
+      "end": 3026,
+      "title": "Speaking truth to power"
+    },
+    {
+      "start": 3026,
+      "end": 3343,
+      "title": "Spirituality and activism"
+    },
+    {
+      "start": 3343,
+      "end": 3622,
+      "title": "Balancing public scrutiny"
+    }
+  ]
 }

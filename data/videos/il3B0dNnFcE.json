@@ -7,7 +7,93 @@
     "PL17AAF4654F29FB36",
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
-  "duration": 3687,
-  "chapters": []
+  "uploadDate": "2018-01-29",
+  "duration": 3686,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 54,
+      "title": "Introduction"
+    },
+    {
+      "start": 54,
+      "end": 190,
+      "title": "Junaid Jamshed"
+    },
+    {
+      "start": 190,
+      "end": 307,
+      "title": "Subhan Allah"
+    },
+    {
+      "start": 307,
+      "end": 416,
+      "title": "Firebrand"
+    },
+    {
+      "start": 416,
+      "end": 605,
+      "title": "Palestine"
+    },
+    {
+      "start": 605,
+      "end": 788,
+      "title": "Leaving a Legacy"
+    },
+    {
+      "start": 788,
+      "end": 979,
+      "title": "The Two Nias"
+    },
+    {
+      "start": 979,
+      "end": 1355,
+      "title": "Your Legacy"
+    },
+    {
+      "start": 1355,
+      "end": 1524,
+      "title": "Do Something"
+    },
+    {
+      "start": 1524,
+      "end": 1815,
+      "title": "The One Who Plants"
+    },
+    {
+      "start": 1815,
+      "end": 1958,
+      "title": "The OMA"
+    },
+    {
+      "start": 1958,
+      "end": 2109,
+      "title": "Role"
+    },
+    {
+      "start": 2109,
+      "end": 2258,
+      "title": "Young"
+    },
+    {
+      "start": 2258,
+      "end": 2507,
+      "title": "Imam Malik"
+    },
+    {
+      "start": 2507,
+      "end": 3078,
+      "title": "The Sisters"
+    },
+    {
+      "start": 3078,
+      "end": 3288,
+      "title": "Yemeni Juba"
+    },
+    {
+      "start": 3288,
+      "end": 3686,
+      "title": "How should I help my family"
+    }
+  ]
 }
