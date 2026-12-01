@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2474,
-  "chapters": []
+  "uploadDate": "2014-12-30",
+  "duration": 2473,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 133,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 133,
+      "end": 467,
+      "title": "Analyzing root causes"
+    },
+    {
+      "start": 467,
+      "end": 822,
+      "title": "Differing worldviews"
+    },
+    {
+      "start": 822,
+      "end": 1047,
+      "title": "Terrorism as a last resort"
+    },
+    {
+      "start": 1047,
+      "end": 1295,
+      "title": "Avenues for reform"
+    },
+    {
+      "start": 1295,
+      "end": 1613,
+      "title": "Media and radical voices"
+    },
+    {
+      "start": 1613,
+      "end": 1977,
+      "title": "The demographic of radicalism"
+    },
+    {
+      "start": 1977,
+      "end": 2357,
+      "title": "The role of empathy"
+    },
+    {
+      "start": 2357,
+      "end": 2473,
+      "title": "Conclusion and recommendations"
+    }
+  ]
 }

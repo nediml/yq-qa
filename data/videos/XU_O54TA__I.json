@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctUjlpxyXdb4Ylusj2rAjtkM"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-07-24",
   "duration": 1008,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "The fate of false gods"
+    },
+    {
+      "start": 121,
+      "end": 203,
+      "title": "The Quran's clarity"
+    },
+    {
+      "start": 203,
+      "end": 353,
+      "title": "Argumentation in faith"
+    },
+    {
+      "start": 353,
+      "end": 435,
+      "title": "Inevitability of judgment"
+    },
+    {
+      "start": 435,
+      "end": 557,
+      "title": "Mercy and forgiveness"
+    },
+    {
+      "start": 557,
+      "end": 633,
+      "title": "Logics of faith"
+    },
+    {
+      "start": 633,
+      "end": 707,
+      "title": "Mocking the message"
+    },
+    {
+      "start": 707,
+      "end": 863,
+      "title": "Divine justice and delay"
+    },
+    {
+      "start": 863,
+      "end": 1008,
+      "title": "Final warnings"
+    }
+  ]
 }

@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUjlpxyXdb4Ylusj2rAjtkM"
   ],
-  "uploadDate": null,
-  "duration": 972,
-  "chapters": []
+  "uploadDate": "2013-07-12",
+  "duration": 971,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 88,
+      "end": 728,
+      "title": "Negate False Accusations about Allah"
+    },
+    {
+      "start": 728,
+      "end": 774,
+      "title": "We Have Made Everything on Top of this Earth a Decoration for the Earth"
+    },
+    {
+      "start": 774,
+      "end": 971,
+      "title": "Allah Is Not Looking for Quantity Allah Is Looking for Quality"
+    }
+  ]
 }

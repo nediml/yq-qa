@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctUjlpxyXdb4Ylusj2rAjtkM"
   ],
-  "uploadDate": null,
-  "duration": 1409,
-  "chapters": []
+  "uploadDate": "2013-08-04",
+  "duration": 1408,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 20,
+      "title": "Intro"
+    },
+    {
+      "start": 20,
+      "end": 55,
+      "title": "Surah AlKahf"
+    },
+    {
+      "start": 55,
+      "end": 372,
+      "title": "History of Power"
+    },
+    {
+      "start": 372,
+      "end": 574,
+      "title": "Who is DhulQarnayn"
+    },
+    {
+      "start": 574,
+      "end": 690,
+      "title": "Alexander the Great"
+    },
+    {
+      "start": 690,
+      "end": 1408,
+      "title": "Prophets"
+    }
+  ]
 }

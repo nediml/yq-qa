@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUjlpxyXdb4Ylusj2rAjtkM"
   ],
-  "uploadDate": null,
-  "duration": 1166,
-  "chapters": []
+  "uploadDate": "2013-07-21",
+  "duration": 1165,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "The owner of two gardens"
+    },
+    {
+      "start": 97,
+      "end": 221,
+      "title": "Responding with faith"
+    },
+    {
+      "start": 221,
+      "end": 378,
+      "title": "Phrases of gratitude"
+    },
+    {
+      "start": 378,
+      "end": 535,
+      "title": "The cure for jealousy"
+    },
+    {
+      "start": 535,
+      "end": 680,
+      "title": "True meaning of power"
+    },
+    {
+      "start": 680,
+      "end": 851,
+      "title": "Warnings of destruction"
+    },
+    {
+      "start": 851,
+      "end": 1053,
+      "title": "The garden destroyed"
+    },
+    {
+      "start": 1053,
+      "end": 1165,
+      "title": "The best end result"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctUR-T51Mp9w5ZiByiCPLvjY"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-08-06",
   "duration": 1423,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 68,
+      "title": "The special dua of Suleiman"
+    },
+    {
+      "start": 68,
+      "end": 155,
+      "title": "Powers granted to Suleiman"
+    },
+    {
+      "start": 155,
+      "end": 263,
+      "title": "Suleiman and the queen's throne"
+    },
+    {
+      "start": 263,
+      "end": 373,
+      "title": "Nature and creation of jinn"
+    },
+    {
+      "start": 373,
+      "end": 522,
+      "title": "Capabilities of the jinn"
+    },
+    {
+      "start": 522,
+      "end": 641,
+      "title": "Transportation of matter"
+    },
+    {
+      "start": 641,
+      "end": 773,
+      "title": "Human superiority over jinn"
+    },
+    {
+      "start": 773,
+      "end": 880,
+      "title": "Life and food of the jinn"
+    },
+    {
+      "start": 880,
+      "end": 1050,
+      "title": "Dealing with the paranormal"
+    },
+    {
+      "start": 1050,
+      "end": 1267,
+      "title": "Protection against the jinn"
+    },
+    {
+      "start": 1267,
+      "end": 1423,
+      "title": "Reality of black magic"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctUR-T51Mp9w5ZiByiCPLvjY"
   ],
-  "uploadDate": null,
-  "duration": 1124,
-  "chapters": []
+  "uploadDate": "2013-08-06",
+  "duration": 1123,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 57,
+      "title": "Opening remarks and updates"
+    },
+    {
+      "start": 57,
+      "end": 178,
+      "title": "The story of Prophet Ayub"
+    },
+    {
+      "start": 178,
+      "end": 264,
+      "title": "Background of Ayub's trials"
+    },
+    {
+      "start": 264,
+      "end": 383,
+      "title": "Loss and suffering"
+    },
+    {
+      "start": 383,
+      "end": 498,
+      "title": "Patience and prayer"
+    },
+    {
+      "start": 498,
+      "end": 549,
+      "title": "Relief and restoration"
+    },
+    {
+      "start": 549,
+      "end": 644,
+      "title": "The importance of patience"
+    },
+    {
+      "start": 644,
+      "end": 734,
+      "title": "Rewards for patience"
+    },
+    {
+      "start": 734,
+      "end": 922,
+      "title": "Fasting as patience"
+    },
+    {
+      "start": 922,
+      "end": 1010,
+      "title": "Types of patience"
+    },
+    {
+      "start": 1010,
+      "end": 1123,
+      "title": "How to cultivate patience"
+    }
+  ]
 }

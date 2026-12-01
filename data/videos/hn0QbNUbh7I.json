@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4205,
-  "chapters": []
+  "uploadDate": "2015-02-19",
+  "duration": 4204,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 228,
+      "title": "Introduction to the speaker"
+    },
+    {
+      "start": 228,
+      "end": 927,
+      "title": "Context of the dissertation"
+    },
+    {
+      "start": 927,
+      "end": 1276,
+      "title": "Ibn Taymiyyah's intellectual approach"
+    },
+    {
+      "start": 1276,
+      "end": 1614,
+      "title": "Analysis of the book's core arguments"
+    },
+    {
+      "start": 1614,
+      "end": 2193,
+      "title": "Refuting the binary distinction"
+    },
+    {
+      "start": 2193,
+      "end": 2614,
+      "title": "Addressing logical fallacies and double standards"
+    },
+    {
+      "start": 2614,
+      "end": 2928,
+      "title": "The repentant philosopher motif"
+    },
+    {
+      "start": 2928,
+      "end": 3287,
+      "title": "Categorizing the 44 arguments"
+    },
+    {
+      "start": 3287,
+      "end": 3772,
+      "title": "Critique of defining reason"
+    },
+    {
+      "start": 3772,
+      "end": 4204,
+      "title": "Relevance to modern challenges"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUR-T51Mp9w5ZiByiCPLvjY"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-08-07",
   "duration": 1086,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "The importance of Dua"
+    },
+    {
+      "start": 121,
+      "end": 189,
+      "title": "External etiquettes of Dua"
+    },
+    {
+      "start": 189,
+      "end": 392,
+      "title": "Proper hand gestures"
+    },
+    {
+      "start": 392,
+      "end": 523,
+      "title": "Extreme gestures and methods"
+    },
+    {
+      "start": 523,
+      "end": 613,
+      "title": "Praising Allah and etiquette"
+    },
+    {
+      "start": 613,
+      "end": 867,
+      "title": "Content and priorities of Dua"
+    },
+    {
+      "start": 867,
+      "end": 1026,
+      "title": "Recommended duas and books"
+    },
+    {
+      "start": 1026,
+      "end": 1086,
+      "title": "Concluding with blessings"
+    }
+  ]
 }

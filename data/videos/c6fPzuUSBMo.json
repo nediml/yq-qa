@@ -6,7 +6,83 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4962,
-  "chapters": []
+  "uploadDate": "2015-02-17",
+  "duration": 4961,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 99,
+      "title": "Introduction"
+    },
+    {
+      "start": 99,
+      "end": 173,
+      "title": "Context of the talk"
+    },
+    {
+      "start": 173,
+      "end": 334,
+      "title": "The need for reform"
+    },
+    {
+      "start": 334,
+      "end": 686,
+      "title": "Impact of modern politics"
+    },
+    {
+      "start": 686,
+      "end": 880,
+      "title": "Democratic changes"
+    },
+    {
+      "start": 880,
+      "end": 1061,
+      "title": "Secularism and morality"
+    },
+    {
+      "start": 1061,
+      "end": 1335,
+      "title": "Gender roles and feminism"
+    },
+    {
+      "start": 1335,
+      "end": 1651,
+      "title": "Slogans vs solutions"
+    },
+    {
+      "start": 1651,
+      "end": 2031,
+      "title": "Specialization in solutions"
+    },
+    {
+      "start": 2031,
+      "end": 2246,
+      "title": "Historical tolerance"
+    },
+    {
+      "start": 2246,
+      "end": 2409,
+      "title": "Bridging community gaps"
+    },
+    {
+      "start": 2409,
+      "end": 2725,
+      "title": "Rethinking sectarianism"
+    },
+    {
+      "start": 2725,
+      "end": 3131,
+      "title": "Productive activism"
+    },
+    {
+      "start": 3131,
+      "end": 3337,
+      "title": "Focus on sincerity"
+    },
+    {
+      "start": 3337,
+      "end": 4961,
+      "title": "Q&A and conclusion"
+    }
+  ]
 }
