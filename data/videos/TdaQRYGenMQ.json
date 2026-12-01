@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctVcI9uVCcxiniU2J0MhumDA"
   ],
-  "uploadDate": null,
-  "duration": 1097,
-  "chapters": []
+  "uploadDate": "2018-06-09",
+  "duration": 1096,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 342,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 342,
+      "end": 930,
+      "title": "Seek the Knowledge of Islam"
+    },
+    {
+      "start": 930,
+      "end": 1020,
+      "title": "The Believer Follows the Quran"
+    },
+    {
+      "start": 1020,
+      "end": 1096,
+      "title": "Blessings of a Religious Nature Iman"
+    }
+  ]
 }
