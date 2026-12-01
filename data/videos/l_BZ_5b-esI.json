@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-03-08",
   "duration": 2561,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 57,
+      "title": "Purification requirements"
+    },
+    {
+      "start": 57,
+      "end": 97,
+      "title": "Salah timing and exceptions"
+    },
+    {
+      "start": 97,
+      "end": 140,
+      "title": "Requirements for covering aura"
+    },
+    {
+      "start": 140,
+      "end": 300,
+      "title": "Aura for men outside salah"
+    },
+    {
+      "start": 300,
+      "end": 472,
+      "title": "Aura for men during salah"
+    },
+    {
+      "start": 472,
+      "end": 641,
+      "title": "Aura for slave women"
+    },
+    {
+      "start": 641,
+      "end": 851,
+      "title": "Aura for free women"
+    },
+    {
+      "start": 851,
+      "end": 965,
+      "title": "Historical context of slaves"
+    },
+    {
+      "start": 965,
+      "end": 1130,
+      "title": "Slave status and freedom"
+    },
+    {
+      "start": 1130,
+      "end": 1260,
+      "title": "Worship with stolen items"
+    },
+    {
+      "start": 1260,
+      "end": 1520,
+      "title": "Use of silk and gold"
+    },
+    {
+      "start": 1520,
+      "end": 1883,
+      "title": "Exceptions for silk and gold"
+    },
+    {
+      "start": 1883,
+      "end": 2045,
+      "title": "Praying with limited clothing"
+    },
+    {
+      "start": 2045,
+      "end": 2120,
+      "title": "Praying without clothing"
+    },
+    {
+      "start": 2120,
+      "end": 2387,
+      "title": "Praying with unclean clothing"
+    },
+    {
+      "start": 2387,
+      "end": 2561,
+      "title": "Importance of proper covering"
+    }
+  ]
 }

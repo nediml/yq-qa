@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
-  "duration": 1688,
-  "chapters": []
+  "uploadDate": "2022-06-13",
+  "duration": 1687,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 89,
+      "title": "Introduction to sajdah"
+    },
+    {
+      "start": 89,
+      "end": 293,
+      "title": "Hadith of Abdullah"
+    },
+    {
+      "start": 293,
+      "end": 657,
+      "title": "Hadith of Abu Hurairah"
+    },
+    {
+      "start": 657,
+      "end": 753,
+      "title": "Correcting extra raka'at"
+    },
+    {
+      "start": 753,
+      "end": 898,
+      "title": "Handling doubt in salah"
+    },
+    {
+      "start": 898,
+      "end": 1160,
+      "title": "Final hadith and summary"
+    },
+    {
+      "start": 1160,
+      "end": 1323,
+      "title": "Types of mistakes: additions"
+    },
+    {
+      "start": 1323,
+      "end": 1515,
+      "title": "Handling missed actions"
+    },
+    {
+      "start": 1515,
+      "end": 1687,
+      "title": "Non-salah actions"
+    }
+  ]
 }

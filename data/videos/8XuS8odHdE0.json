@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-11-21",
   "duration": 1177,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 220,
+      "title": "Understanding Eid prayer"
+    },
+    {
+      "start": 220,
+      "end": 358,
+      "title": "Timing and location"
+    },
+    {
+      "start": 358,
+      "end": 420,
+      "title": "Sunnah practices"
+    },
+    {
+      "start": 420,
+      "end": 464,
+      "title": "Performing the prayer"
+    },
+    {
+      "start": 464,
+      "end": 690,
+      "title": "Takbeers and recitation"
+    },
+    {
+      "start": 690,
+      "end": 785,
+      "title": "The Eid sermon"
+    },
+    {
+      "start": 785,
+      "end": 854,
+      "title": "Missed prayer rulings"
+    },
+    {
+      "start": 854,
+      "end": 1004,
+      "title": "Takbeer traditions"
+    },
+    {
+      "start": 1004,
+      "end": 1177,
+      "title": "Sermon topics and conclusion"
+    }
+  ]
 }

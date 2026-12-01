@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
-  "duration": 1764,
-  "chapters": []
+  "uploadDate": "2022-05-17",
+  "duration": 1763,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 70,
+      "title": "Introduction to salah"
+    },
+    {
+      "start": 70,
+      "end": 236,
+      "title": "Differences in salah rulings"
+    },
+    {
+      "start": 236,
+      "end": 752,
+      "title": "The twelve arkan of salah"
+    },
+    {
+      "start": 752,
+      "end": 1115,
+      "title": "The seven wajibat of salah"
+    },
+    {
+      "start": 1115,
+      "end": 1324,
+      "title": "Sunnah practices in salah"
+    },
+    {
+      "start": 1324,
+      "end": 1426,
+      "title": "Summary and conclusion"
+    },
+    {
+      "start": 1426,
+      "end": 1763,
+      "title": "Q&A session"
+    }
+  ]
 }

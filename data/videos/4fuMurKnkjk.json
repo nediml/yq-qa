@@ -6,7 +6,13 @@
   "playlists": [
     "PLYZxc42QNctUIsBRE5XCY6eICwl_W8jnj"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-04-16",
   "duration": 960,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 960,
+      "title": "The virtue of charity"
+    }
+  ]
 }

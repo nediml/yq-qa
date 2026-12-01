@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-10-17",
   "duration": 3428,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 551,
+      "title": "Qualifications of the Imam"
+    },
+    {
+      "start": 551,
+      "end": 765,
+      "title": "Invalidating circumstances"
+    },
+    {
+      "start": 765,
+      "end": 950,
+      "title": "Prayer posture and sickness"
+    },
+    {
+      "start": 950,
+      "end": 1186,
+      "title": "Exclusions from leadership"
+    },
+    {
+      "start": 1186,
+      "end": 1460,
+      "title": "The importance of Tajweed"
+    },
+    {
+      "start": 1460,
+      "end": 1841,
+      "title": "Secondary Imamate factors"
+    },
+    {
+      "start": 1841,
+      "end": 2096,
+      "title": "Positioning in congregation"
+    },
+    {
+      "start": 2096,
+      "end": 2323,
+      "title": "Group prayer configurations"
+    },
+    {
+      "start": 2323,
+      "end": 2631,
+      "title": "Complex social scenarios"
+    },
+    {
+      "start": 2631,
+      "end": 2843,
+      "title": "Joining the congregational prayer"
+    },
+    {
+      "start": 2843,
+      "end": 3428,
+      "title": "Q&A on prayer rulings"
+    }
+  ]
 }

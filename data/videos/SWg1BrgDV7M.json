@@ -6,7 +6,123 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
-  "duration": 2822,
-  "chapters": []
+  "uploadDate": "2022-03-30",
+  "duration": 2821,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "The prayer of the bad actor"
+    },
+    {
+      "start": 90,
+      "end": 201,
+      "title": "Comprehensive salah rules"
+    },
+    {
+      "start": 201,
+      "end": 313,
+      "title": "Forbidden actions and dhikr"
+    },
+    {
+      "start": 313,
+      "end": 464,
+      "title": "Praise in salah"
+    },
+    {
+      "start": 464,
+      "end": 570,
+      "title": "Seven limbs of prostration"
+    },
+    {
+      "start": 570,
+      "end": 690,
+      "title": "Proper prostration posture"
+    },
+    {
+      "start": 690,
+      "end": 823,
+      "title": "Ruku and upright position"
+    },
+    {
+      "start": 823,
+      "end": 926,
+      "title": "Dhikir in ruku and sujud"
+    },
+    {
+      "start": 926,
+      "end": 1051,
+      "title": "Raising from ruku"
+    },
+    {
+      "start": 1051,
+      "end": 1183,
+      "title": "Falling into sujud"
+    },
+    {
+      "start": 1183,
+      "end": 1332,
+      "title": "Camel posture in sujud"
+    },
+    {
+      "start": 1332,
+      "end": 1453,
+      "title": "Prostration etiquette for women"
+    },
+    {
+      "start": 1453,
+      "end": 1584,
+      "title": "Sitting between prostrations"
+    },
+    {
+      "start": 1584,
+      "end": 1656,
+      "title": "Finishing the second rakah"
+    },
+    {
+      "start": 1656,
+      "end": 1754,
+      "title": "Hand position in tashahhud"
+    },
+    {
+      "start": 1754,
+      "end": 1884,
+      "title": "Finger movement in salah"
+    },
+    {
+      "start": 1884,
+      "end": 2045,
+      "title": "Spiritual significance of movement"
+    },
+    {
+      "start": 2045,
+      "end": 2226,
+      "title": "The tashahhud of Ibn Mas'ud"
+    },
+    {
+      "start": 2226,
+      "end": 2338,
+      "title": "Salawat Ibrahimiyah"
+    },
+    {
+      "start": 2338,
+      "end": 2415,
+      "title": "Dua before taslim"
+    },
+    {
+      "start": 2415,
+      "end": 2523,
+      "title": "Concluding with taslim"
+    },
+    {
+      "start": 2523,
+      "end": 2733,
+      "title": "Tawarruk position"
+    },
+    {
+      "start": 2733,
+      "end": 2821,
+      "title": "Post-prayer adhkar"
+    }
+  ]
 }

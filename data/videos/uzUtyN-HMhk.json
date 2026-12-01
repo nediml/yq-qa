@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-03-14",
   "duration": 1208,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 132,
+      "title": "Conditions of purity"
+    },
+    {
+      "start": 132,
+      "end": 363,
+      "title": "Overlooked impurities"
+    },
+    {
+      "start": 363,
+      "end": 488,
+      "title": "Handling impurities"
+    },
+    {
+      "start": 488,
+      "end": 734,
+      "title": "Impurities during prayer"
+    },
+    {
+      "start": 734,
+      "end": 813,
+      "title": "Places suitable for prayer"
+    },
+    {
+      "start": 813,
+      "end": 1012,
+      "title": "Forbidden places"
+    },
+    {
+      "start": 1012,
+      "end": 1208,
+      "title": "Animal pens and dung"
+    }
+  ]
 }

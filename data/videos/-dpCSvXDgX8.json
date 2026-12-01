@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
-  "duration": 2518,
-  "chapters": []
+  "uploadDate": "2022-11-14",
+  "duration": 2517,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 181,
+      "title": "Requirements for Jumu'ah"
+    },
+    {
+      "start": 181,
+      "end": 402,
+      "title": "Exemptions from Attendance"
+    },
+    {
+      "start": 402,
+      "end": 506,
+      "title": "Valid Excuses for Absence"
+    },
+    {
+      "start": 506,
+      "end": 595,
+      "title": "Validating the Congregation"
+    },
+    {
+      "start": 595,
+      "end": 783,
+      "title": "Geographic Conditions"
+    },
+    {
+      "start": 783,
+      "end": 931,
+      "title": "Timing and Location Rules"
+    },
+    {
+      "start": 931,
+      "end": 1101,
+      "title": "Required Number of People"
+    },
+    {
+      "start": 1101,
+      "end": 1363,
+      "title": "Local vs. Traveler Status"
+    },
+    {
+      "start": 1363,
+      "end": 1545,
+      "title": "Components of the Khutbah"
+    },
+    {
+      "start": 1545,
+      "end": 1702,
+      "title": "Procedure and Manners"
+    },
+    {
+      "start": 1702,
+      "end": 1804,
+      "title": "Late Attendees Rulings"
+    },
+    {
+      "start": 1804,
+      "end": 2035,
+      "title": "Contingencies During Prayer"
+    },
+    {
+      "start": 2035,
+      "end": 2108,
+      "title": "Multiple Locations Rulings"
+    },
+    {
+      "start": 2108,
+      "end": 2262,
+      "title": "Etiquette and Sunnah Acts"
+    },
+    {
+      "start": 2262,
+      "end": 2517,
+      "title": "Speaking During the Khutbah"
+    }
+  ]
 }

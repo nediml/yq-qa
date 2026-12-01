@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-03-21",
   "duration": 1052,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 230,
+      "title": "Conditions for prayer on mount"
+    },
+    {
+      "start": 230,
+      "end": 357,
+      "title": "Exceptions to facing Qibla"
+    },
+    {
+      "start": 357,
+      "end": 575,
+      "title": "Determining the Qibla direction"
+    },
+    {
+      "start": 575,
+      "end": 748,
+      "title": "Rulings on incorrect Qibla"
+    },
+    {
+      "start": 748,
+      "end": 826,
+      "title": "Concluding remarks and schedule"
+    },
+    {
+      "start": 826,
+      "end": 1052,
+      "title": "Q&A on prayer situations"
+    }
+  ]
 }

@@ -6,7 +6,78 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-22",
   "duration": 2391,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "Fajr time definition"
+    },
+    {
+      "start": 97,
+      "end": 215,
+      "title": "Sunrise and prayer equations"
+    },
+    {
+      "start": 215,
+      "end": 349,
+      "title": "Calculating prayer angles"
+    },
+    {
+      "start": 349,
+      "end": 506,
+      "title": "Understanding Fajr in Quran"
+    },
+    {
+      "start": 506,
+      "end": 674,
+      "title": "Catching prayer times"
+    },
+    {
+      "start": 674,
+      "end": 936,
+      "title": "Optimal prayer timing"
+    },
+    {
+      "start": 936,
+      "end": 1073,
+      "title": "Summer prayer adjustments"
+    },
+    {
+      "start": 1073,
+      "end": 1202,
+      "title": "Question and answer session"
+    },
+    {
+      "start": 1202,
+      "end": 1309,
+      "title": "Hadith on Asr timing"
+    },
+    {
+      "start": 1309,
+      "end": 1398,
+      "title": "Maghrib and Isha evidence"
+    },
+    {
+      "start": 1398,
+      "end": 1490,
+      "title": "Length of Fajr prayer"
+    },
+    {
+      "start": 1490,
+      "end": 1616,
+      "title": "Fajr timing differences"
+    },
+    {
+      "start": 1616,
+      "end": 1735,
+      "title": "Rules for catching prayers"
+    },
+    {
+      "start": 1735,
+      "end": 2391,
+      "title": "Final Q&A and session close"
+    }
+  ]
 }

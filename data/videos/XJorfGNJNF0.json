@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
-  "duration": 1204,
-  "chapters": []
+  "uploadDate": "2022-07-06",
+  "duration": 1203,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 108,
+      "title": "Timing of Witr Prayer"
+    },
+    {
+      "start": 108,
+      "end": 375,
+      "title": "Witr and Tahajjud Relation"
+    },
+    {
+      "start": 375,
+      "end": 617,
+      "title": "Number of Rakat in Witr"
+    },
+    {
+      "start": 617,
+      "end": 760,
+      "title": "Variations in Night Prayer"
+    },
+    {
+      "start": 760,
+      "end": 1152,
+      "title": "Qunut and Legal Rulings"
+    },
+    {
+      "start": 1152,
+      "end": 1203,
+      "title": "Concluding Remarks"
+    }
+  ]
 }

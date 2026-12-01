@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-10-24",
   "duration": 1044,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 131,
+      "title": "Five prohibited prayer times"
+    },
+    {
+      "start": 131,
+      "end": 311,
+      "title": "Detailed forbidden timings"
+    },
+    {
+      "start": 311,
+      "end": 534,
+      "title": "Exceptions: Masjid prayers"
+    },
+    {
+      "start": 534,
+      "end": 635,
+      "title": "Exceptions: Tawaf prayer"
+    },
+    {
+      "start": 635,
+      "end": 746,
+      "title": "Exceptions: Funeral prayers"
+    },
+    {
+      "start": 746,
+      "end": 901,
+      "title": "Exceptions: Making up prayers"
+    },
+    {
+      "start": 901,
+      "end": 1044,
+      "title": "Making up obligatory prayers"
+    }
+  ]
 }

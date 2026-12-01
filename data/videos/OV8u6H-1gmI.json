@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-07-19",
   "duration": 719,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 28,
+      "title": "Encouraging congregation"
+    },
+    {
+      "start": 28,
+      "end": 112,
+      "title": "Origin of taraweeh"
+    },
+    {
+      "start": 112,
+      "end": 214,
+      "title": "Prophet's sunnah"
+    },
+    {
+      "start": 214,
+      "end": 300,
+      "title": "Formalization under Umar"
+    },
+    {
+      "start": 300,
+      "end": 474,
+      "title": "Differing madhhab views"
+    },
+    {
+      "start": 474,
+      "end": 577,
+      "title": "Rationale for fewer raka'at"
+    },
+    {
+      "start": 577,
+      "end": 719,
+      "title": "Practicality and consensus"
+    }
+  ]
 }

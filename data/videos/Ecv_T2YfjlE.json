@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
-  "duration": 2262,
-  "chapters": []
+  "uploadDate": "2022-06-20",
+  "duration": 2261,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 378,
+      "title": "Excessive actions in salah"
+    },
+    {
+      "start": 378,
+      "end": 601,
+      "title": "Omission of obligatory acts"
+    },
+    {
+      "start": 601,
+      "end": 1075,
+      "title": "Forgetting essential pillars"
+    },
+    {
+      "start": 1075,
+      "end": 1395,
+      "title": "Doubt in prayer"
+    },
+    {
+      "start": 1395,
+      "end": 1755,
+      "title": "Timing of prostration"
+    },
+    {
+      "start": 1755,
+      "end": 1957,
+      "title": "Congregational dynamics"
+    },
+    {
+      "start": 1957,
+      "end": 2261,
+      "title": "Summary and Q&A"
+    }
+  ]
 }
