@@ -6,7 +6,158 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4816,
-  "chapters": []
+  "uploadDate": "2015-10-23",
+  "duration": 4815,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to RDA wars"
+    },
+    {
+      "start": 90,
+      "end": 210,
+      "title": "The false prophet Tulayhah"
+    },
+    {
+      "start": 210,
+      "end": 389,
+      "title": "Tulayhah's repentance and life"
+    },
+    {
+      "start": 389,
+      "end": 501,
+      "title": "The theological controversy"
+    },
+    {
+      "start": 501,
+      "end": 634,
+      "title": "Refusal to pay Zakat"
+    },
+    {
+      "start": 634,
+      "end": 797,
+      "title": "Reinterpretation of Quran"
+    },
+    {
+      "start": 797,
+      "end": 937,
+      "title": "Abu Bakr's decision to fight"
+    },
+    {
+      "start": 937,
+      "end": 1106,
+      "title": "The definition of faith"
+    },
+    {
+      "start": 1106,
+      "end": 1228,
+      "title": "Extremes in theological views"
+    },
+    {
+      "start": 1228,
+      "end": 1391,
+      "title": "Evidences for actions and faith"
+    },
+    {
+      "start": 1391,
+      "end": 1490,
+      "title": "Pairing of Zakat and Salah"
+    },
+    {
+      "start": 1490,
+      "end": 1603,
+      "title": "Scenarios of belief and action"
+    },
+    {
+      "start": 1603,
+      "end": 1782,
+      "title": "Orthodox Sunni position"
+    },
+    {
+      "start": 1782,
+      "end": 1927,
+      "title": "The Zakat controversy"
+    },
+    {
+      "start": 1927,
+      "end": 2051,
+      "title": "Importance of prayer"
+    },
+    {
+      "start": 2051,
+      "end": 2186,
+      "title": "Salah as synonym for faith"
+    },
+    {
+      "start": 2186,
+      "end": 2327,
+      "title": "The essence of worship"
+    },
+    {
+      "start": 2327,
+      "end": 2422,
+      "title": "Salah and Zakat combined"
+    },
+    {
+      "start": 2422,
+      "end": 2682,
+      "title": "Outward indicators of faith"
+    },
+    {
+      "start": 2682,
+      "end": 2813,
+      "title": "The nature of the rebellion"
+    },
+    {
+      "start": 2813,
+      "end": 2988,
+      "title": "Treatment of rebels"
+    },
+    {
+      "start": 2988,
+      "end": 3125,
+      "title": "Historical inconsistencies"
+    },
+    {
+      "start": 3125,
+      "end": 3312,
+      "title": "Mistakes of individual companions"
+    },
+    {
+      "start": 3312,
+      "end": 3502,
+      "title": "The marriage of Khalid"
+    },
+    {
+      "start": 3502,
+      "end": 3654,
+      "title": "Rebels vs. apostates"
+    },
+    {
+      "start": 3654,
+      "end": 3784,
+      "title": "Defining unbelief"
+    },
+    {
+      "start": 3784,
+      "end": 3936,
+      "title": "Abu Bakr's legacy"
+    },
+    {
+      "start": 3936,
+      "end": 4034,
+      "title": "Conclusion and future plan"
+    },
+    {
+      "start": 4034,
+      "end": 4208,
+      "title": "Q&A: Malik's death"
+    },
+    {
+      "start": 4208,
+      "end": 4815,
+      "title": "Q&A: Takfir in modern times"
+    }
+  ]
 }

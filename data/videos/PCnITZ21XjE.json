@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctVBDkZjLO2gSH93kKKWcFMf"
   ],
-  "uploadDate": null,
+  "uploadDate": "2016-11-29",
   "duration": 5253,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "Introduction to Sa'd"
+    },
+    {
+      "start": 158,
+      "end": 484,
+      "title": "Conversion and family trials"
+    },
+    {
+      "start": 484,
+      "end": 614,
+      "title": "Quranic revelation on family"
+    },
+    {
+      "start": 614,
+      "end": 867,
+      "title": "First defense of Islam"
+    },
+    {
+      "start": 867,
+      "end": 1338,
+      "title": "Military command and Badr"
+    },
+    {
+      "start": 1338,
+      "end": 1603,
+      "title": "Battle of Uhud honor"
+    },
+    {
+      "start": 1603,
+      "end": 2067,
+      "title": "Conquest of Persia"
+    },
+    {
+      "start": 2067,
+      "end": 2352,
+      "title": "Capturing the capital"
+    },
+    {
+      "start": 2352,
+      "end": 2905,
+      "title": "Sights of Madain"
+    },
+    {
+      "start": 2905,
+      "end": 3205,
+      "title": "Governorship of Iraq"
+    },
+    {
+      "start": 3205,
+      "end": 3432,
+      "title": "Final years and neutrality"
+    },
+    {
+      "start": 3432,
+      "end": 3760,
+      "title": "Legacy and power of Dua"
+    },
+    {
+      "start": 3760,
+      "end": 5253,
+      "title": "Hadith narrations"
+    }
+  ]
 }

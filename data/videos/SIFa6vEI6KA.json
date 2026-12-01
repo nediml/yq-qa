@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4099,
-  "chapters": []
+  "uploadDate": "2015-11-04",
+  "duration": 4098,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "Introduction to Abu Bakr's era"
+    },
+    {
+      "start": 178,
+      "end": 569,
+      "title": "Initiating the Persian campaign"
+    },
+    {
+      "start": 569,
+      "end": 812,
+      "title": "Conquering the Persian border"
+    },
+    {
+      "start": 812,
+      "end": 1184,
+      "title": "The fall of the Persian Empire"
+    },
+    {
+      "start": 1184,
+      "end": 1553,
+      "title": "Expanding into Syria"
+    },
+    {
+      "start": 1553,
+      "end": 1919,
+      "title": "Rules of engagement in war"
+    },
+    {
+      "start": 1919,
+      "end": 2253,
+      "title": "Major battles in the Levant"
+    },
+    {
+      "start": 2253,
+      "end": 2367,
+      "title": "The death of Abu Bakr"
+    },
+    {
+      "start": 2367,
+      "end": 2866,
+      "title": "Selecting the next leader"
+    },
+    {
+      "start": 2866,
+      "end": 3353,
+      "title": "The transition to Umar"
+    },
+    {
+      "start": 3353,
+      "end": 4098,
+      "title": "Final days and burial"
+    }
+  ]
 }

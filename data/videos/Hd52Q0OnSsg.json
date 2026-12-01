@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctVBDkZjLO2gSH93kKKWcFMf"
   ],
-  "uploadDate": null,
-  "duration": 4493,
-  "chapters": []
+  "uploadDate": "2016-12-06",
+  "duration": 4492,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 785,
+      "title": "Introduction to Khalid"
+    },
+    {
+      "start": 785,
+      "end": 979,
+      "title": "The arrogance of Al-Walid"
+    },
+    {
+      "start": 979,
+      "end": 1751,
+      "title": "Quranic verses on Al-Walid"
+    },
+    {
+      "start": 1751,
+      "end": 2136,
+      "title": "Khalid's family lineage"
+    },
+    {
+      "start": 2136,
+      "end": 2273,
+      "title": "Physicality and training"
+    },
+    {
+      "start": 2273,
+      "end": 2727,
+      "title": "Early military experiences"
+    },
+    {
+      "start": 2727,
+      "end": 2776,
+      "title": "Battle of the Trench"
+    },
+    {
+      "start": 2776,
+      "end": 2806,
+      "title": "Treaty of Hudaybiyyah"
+    },
+    {
+      "start": 2806,
+      "end": 3029,
+      "title": "Conversion to Islam"
+    },
+    {
+      "start": 3029,
+      "end": 3407,
+      "title": "Battle of Muta"
+    },
+    {
+      "start": 3407,
+      "end": 3479,
+      "title": "Conquest of Mecca and idols"
+    },
+    {
+      "start": 3479,
+      "end": 4492,
+      "title": "Controversy of Banu Jodhima"
+    }
+  ]
 }

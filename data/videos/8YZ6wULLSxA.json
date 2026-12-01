@@ -6,7 +6,108 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4350,
-  "chapters": []
+  "uploadDate": "2016-10-24",
+  "duration": 4349,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 166,
+      "title": "Conversion and bravery"
+    },
+    {
+      "start": 166,
+      "end": 320,
+      "title": "Military role and battles"
+    },
+    {
+      "start": 320,
+      "end": 435,
+      "title": "The Battle of Uhud"
+    },
+    {
+      "start": 435,
+      "end": 649,
+      "title": "Lessons from battles"
+    },
+    {
+      "start": 649,
+      "end": 868,
+      "title": "Conquest of Mecca"
+    },
+    {
+      "start": 868,
+      "end": 1003,
+      "title": "The case of Hatib"
+    },
+    {
+      "start": 1003,
+      "end": 1226,
+      "title": "Confronting Abu Sufyan"
+    },
+    {
+      "start": 1226,
+      "end": 1448,
+      "title": "Genealogy and loyalty"
+    },
+    {
+      "start": 1448,
+      "end": 1655,
+      "title": "Battles of Hunayn and Tabuk"
+    },
+    {
+      "start": 1655,
+      "end": 1930,
+      "title": "Final days of the Prophet"
+    },
+    {
+      "start": 1930,
+      "end": 2124,
+      "title": "Quranic revelations"
+    },
+    {
+      "start": 2124,
+      "end": 2331,
+      "title": "The rulings of hijab"
+    },
+    {
+      "start": 2331,
+      "end": 2490,
+      "title": "Dispute and guidance"
+    },
+    {
+      "start": 2490,
+      "end": 2697,
+      "title": "The funeral of Abdullah"
+    },
+    {
+      "start": 2697,
+      "end": 2908,
+      "title": "Rules of entry and alcohol"
+    },
+    {
+      "start": 2908,
+      "end": 3112,
+      "title": "Knowledge of the Quran"
+    },
+    {
+      "start": 3112,
+      "end": 3313,
+      "title": "Sunnah and rulings"
+    },
+    {
+      "start": 3313,
+      "end": 3443,
+      "title": "Endowments and du'as"
+    },
+    {
+      "start": 3443,
+      "end": 3636,
+      "title": "Marriage of Hafsah"
+    },
+    {
+      "start": 3636,
+      "end": 4349,
+      "title": "Resolving family dispute"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3965,
-  "chapters": []
+  "uploadDate": "2015-10-30",
+  "duration": 3964,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction and refresher"
+    },
+    {
+      "start": 63,
+      "end": 317,
+      "title": "Succession controversy"
+    },
+    {
+      "start": 317,
+      "end": 652,
+      "title": "Biography of Abu Bakr"
+    },
+    {
+      "start": 652,
+      "end": 1033,
+      "title": "Family and children"
+    },
+    {
+      "start": 1033,
+      "end": 1191,
+      "title": "Virtues and Quranic status"
+    },
+    {
+      "start": 1191,
+      "end": 1663,
+      "title": "Political controversies"
+    },
+    {
+      "start": 1663,
+      "end": 1869,
+      "title": "Consolidation and Quran"
+    },
+    {
+      "start": 1869,
+      "end": 2106,
+      "title": "Expansion prelude"
+    },
+    {
+      "start": 2106,
+      "end": 3964,
+      "title": "Nature of Islamic conquests"
+    }
+  ]
 }

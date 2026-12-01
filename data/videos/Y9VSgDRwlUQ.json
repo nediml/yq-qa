@@ -6,7 +6,123 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4570,
-  "chapters": []
+  "uploadDate": "2016-01-06",
+  "duration": 4569,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 118,
+      "title": "Introduction to Persian conquest"
+    },
+    {
+      "start": 118,
+      "end": 286,
+      "title": "Significance of Ctesiphon"
+    },
+    {
+      "start": 286,
+      "end": 433,
+      "title": "March on the Persian capital"
+    },
+    {
+      "start": 433,
+      "end": 659,
+      "title": "Tactics and the role of Salman"
+    },
+    {
+      "start": 659,
+      "end": 782,
+      "title": "Siege of Ctesiphon"
+    },
+    {
+      "start": 782,
+      "end": 952,
+      "title": "Persian negotiation attempt"
+    },
+    {
+      "start": 952,
+      "end": 1120,
+      "title": "Crossing the Tigris River"
+    },
+    {
+      "start": 1120,
+      "end": 1348,
+      "title": "Sa'd enters the White Palace"
+    },
+    {
+      "start": 1348,
+      "end": 1527,
+      "title": "Governing the capital"
+    },
+    {
+      "start": 1527,
+      "end": 1783,
+      "title": "Distribution of treasury wealth"
+    },
+    {
+      "start": 1783,
+      "end": 1888,
+      "title": "Battle of Nahavand"
+    },
+    {
+      "start": 1888,
+      "end": 2182,
+      "title": "Battle of Nahavand strategy"
+    },
+    {
+      "start": 2182,
+      "end": 2361,
+      "title": "Fortifications of Nahavand"
+    },
+    {
+      "start": 2361,
+      "end": 2694,
+      "title": "Muslim tactical ruse"
+    },
+    {
+      "start": 2694,
+      "end": 2802,
+      "title": "Aftermath of Nahavand"
+    },
+    {
+      "start": 2802,
+      "end": 2968,
+      "title": "Expansion into India"
+    },
+    {
+      "start": 2968,
+      "end": 3140,
+      "title": "Death of the Persian emperor"
+    },
+    {
+      "start": 3140,
+      "end": 3323,
+      "title": "Fall of the Sassanid Empire"
+    },
+    {
+      "start": 3323,
+      "end": 3529,
+      "title": "Fate of the Persian emperor"
+    },
+    {
+      "start": 3529,
+      "end": 3760,
+      "title": "Treatment of Zoroastrians"
+    },
+    {
+      "start": 3760,
+      "end": 3944,
+      "title": "Migration of Persians to India"
+    },
+    {
+      "start": 3944,
+      "end": 4075,
+      "title": "Conclusion of Persian conquest"
+    },
+    {
+      "start": 4075,
+      "end": 4569,
+      "title": "Letter of advice and numismatics"
+    }
+  ]
 }

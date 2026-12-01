@@ -6,7 +6,103 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 5369,
-  "chapters": []
+  "uploadDate": "2015-10-27",
+  "duration": 5368,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 91,
+      "end": 172,
+      "title": "Medina's defense strategy"
+    },
+    {
+      "start": 172,
+      "end": 259,
+      "title": "Initial military response"
+    },
+    {
+      "start": 259,
+      "end": 326,
+      "title": "Usama's expedition return"
+    },
+    {
+      "start": 326,
+      "end": 418,
+      "title": "Conducting the Ridda wars"
+    },
+    {
+      "start": 418,
+      "end": 590,
+      "title": "Ali's advice to Abu Bakr"
+    },
+    {
+      "start": 590,
+      "end": 948,
+      "title": "Results of Ridda wars"
+    },
+    {
+      "start": 948,
+      "end": 1358,
+      "title": "Need for Quran compilation"
+    },
+    {
+      "start": 1358,
+      "end": 1555,
+      "title": "The decision to collect"
+    },
+    {
+      "start": 1555,
+      "end": 1778,
+      "title": "Appointing Zayd ibn Thabit"
+    },
+    {
+      "start": 1778,
+      "end": 2178,
+      "title": "Zayd's methodology"
+    },
+    {
+      "start": 2178,
+      "end": 2505,
+      "title": "Collecting the fragments"
+    },
+    {
+      "start": 2505,
+      "end": 2779,
+      "title": "Authenticity of the Quran"
+    },
+    {
+      "start": 2779,
+      "end": 3020,
+      "title": "The final verses"
+    },
+    {
+      "start": 3020,
+      "end": 3329,
+      "title": "The Mushaf of Abu Bakr"
+    },
+    {
+      "start": 3329,
+      "end": 3540,
+      "title": "Preservation of the Mushaf"
+    },
+    {
+      "start": 3540,
+      "end": 3826,
+      "title": "Comparing compilation efforts"
+    },
+    {
+      "start": 3826,
+      "end": 4511,
+      "title": "Fate of original manuscripts"
+    },
+    {
+      "start": 4511,
+      "end": 5368,
+      "title": "Q&A on Quranic history"
+    }
+  ]
 }

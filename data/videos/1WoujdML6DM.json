@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4647,
-  "chapters": []
+  "uploadDate": "2016-01-29",
+  "duration": 4646,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 65,
+      "end": 285,
+      "title": "The conditions of Umar"
+    },
+    {
+      "start": 285,
+      "end": 655,
+      "title": "Details of the conditions"
+    },
+    {
+      "start": 655,
+      "end": 989,
+      "title": "Contextualizing the conditions"
+    },
+    {
+      "start": 989,
+      "end": 1378,
+      "title": "Modern relevance and comparison"
+    },
+    {
+      "start": 1378,
+      "end": 1557,
+      "title": "Limitations of historical policy"
+    },
+    {
+      "start": 1557,
+      "end": 1874,
+      "title": "Predictions of Umar's death"
+    },
+    {
+      "start": 1874,
+      "end": 2558,
+      "title": "Signs of approaching death"
+    },
+    {
+      "start": 2558,
+      "end": 3055,
+      "title": "The assassination"
+    },
+    {
+      "start": 3055,
+      "end": 3491,
+      "title": "Final hours and burial"
+    },
+    {
+      "start": 3491,
+      "end": 3988,
+      "title": "Legacy and final resting place"
+    },
+    {
+      "start": 3988,
+      "end": 4646,
+      "title": "Succession and conclusion"
+    }
+  ]
 }

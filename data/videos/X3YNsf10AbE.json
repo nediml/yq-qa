@@ -6,7 +6,138 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4708,
-  "chapters": []
+  "uploadDate": "2015-09-04",
+  "duration": 4707,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "Introduction to Abu Bakr"
+    },
+    {
+      "start": 62,
+      "end": 152,
+      "title": "Abu Bakr in Meccan battles"
+    },
+    {
+      "start": 152,
+      "end": 352,
+      "title": "Abu Bakr at Battle of Badr"
+    },
+    {
+      "start": 352,
+      "end": 491,
+      "title": "Post-Badr and the prisoners"
+    },
+    {
+      "start": 491,
+      "end": 790,
+      "title": "Quranic insights on Badr"
+    },
+    {
+      "start": 790,
+      "end": 907,
+      "title": "Abu Bakr at Battle of Uhud"
+    },
+    {
+      "start": 907,
+      "end": 1029,
+      "title": "Post-Uhud and diplomacy"
+    },
+    {
+      "start": 1029,
+      "end": 1166,
+      "title": "The necklace incident"
+    },
+    {
+      "start": 1166,
+      "end": 1346,
+      "title": "The slander incident"
+    },
+    {
+      "start": 1346,
+      "end": 1501,
+      "title": "Treaty of Hudaibiyah"
+    },
+    {
+      "start": 1501,
+      "end": 1826,
+      "title": "Rage during Hudaibiyah"
+    },
+    {
+      "start": 1826,
+      "end": 1969,
+      "title": "Conquest of Makkah"
+    },
+    {
+      "start": 1969,
+      "end": 2225,
+      "title": "Battles of Hunayn and Ta'if"
+    },
+    {
+      "start": 2225,
+      "end": 2420,
+      "title": "Battle of Tabuk and Hajj"
+    },
+    {
+      "start": 2420,
+      "end": 2547,
+      "title": "Death of the Prophet"
+    },
+    {
+      "start": 2547,
+      "end": 2766,
+      "title": "Debate with a rabbi"
+    },
+    {
+      "start": 2766,
+      "end": 2924,
+      "title": "Honesty and scruples"
+    },
+    {
+      "start": 2924,
+      "end": 3164,
+      "title": "Personal life and laughter"
+    },
+    {
+      "start": 3164,
+      "end": 3263,
+      "title": "Introduction to his blessings"
+    },
+    {
+      "start": 3263,
+      "end": 3505,
+      "title": "Superiority among Sahabah"
+    },
+    {
+      "start": 3505,
+      "end": 3684,
+      "title": "Defense and companionship"
+    },
+    {
+      "start": 3684,
+      "end": 3835,
+      "title": "Dreams and predictions"
+    },
+    {
+      "start": 3835,
+      "end": 4043,
+      "title": "Humility and rewards"
+    },
+    {
+      "start": 4043,
+      "end": 4275,
+      "title": "The well incident"
+    },
+    {
+      "start": 4275,
+      "end": 4575,
+      "title": "Burial with the Prophet"
+    },
+    {
+      "start": 4575,
+      "end": 4707,
+      "title": "Final incidents and closing"
+    }
+  ]
 }
