@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1324,
-  "chapters": []
+  "uploadDate": "2015-06-29",
+  "duration": 1323,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 142,
+      "title": "Welcome to Ramadan"
+    },
+    {
+      "start": 142,
+      "end": 351,
+      "title": "Purpose and spirituality"
+    },
+    {
+      "start": 351,
+      "end": 504,
+      "title": "Finding true satisfaction"
+    },
+    {
+      "start": 504,
+      "end": 585,
+      "title": "Path to guidance"
+    },
+    {
+      "start": 585,
+      "end": 714,
+      "title": "Cultural dress in Islam"
+    },
+    {
+      "start": 714,
+      "end": 823,
+      "title": "Reflections on mortality"
+    },
+    {
+      "start": 823,
+      "end": 882,
+      "title": "Intermission and support"
+    },
+    {
+      "start": 882,
+      "end": 1008,
+      "title": "Contextualizing extremism"
+    },
+    {
+      "start": 1008,
+      "end": 1102,
+      "title": "Media double standards"
+    },
+    {
+      "start": 1102,
+      "end": 1262,
+      "title": "Advice for seekers"
+    },
+    {
+      "start": 1262,
+      "end": 1323,
+      "title": "Concluding thoughts"
+    }
+  ]
 }

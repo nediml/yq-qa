@@ -6,7 +6,28 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-11-20",
   "duration": 1042,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 93,
+      "end": 474,
+      "title": "Why Is the Ummah in the State that It Is in Today"
+    },
+    {
+      "start": 474,
+      "end": 499,
+      "title": "Knowledge Knowledge Is the Lifeline of Islam"
+    },
+    {
+      "start": 499,
+      "end": 1042,
+      "title": "Absence of Knowledge"
+    }
+  ]
 }

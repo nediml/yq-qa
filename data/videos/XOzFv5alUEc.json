@@ -6,7 +6,123 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4136,
-  "chapters": []
+  "uploadDate": "2019-11-03",
+  "duration": 4135,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 44,
+      "title": "Intro"
+    },
+    {
+      "start": 44,
+      "end": 337,
+      "title": "Why this topic"
+    },
+    {
+      "start": 337,
+      "end": 610,
+      "title": "To be a leader"
+    },
+    {
+      "start": 610,
+      "end": 753,
+      "title": "He was sincere"
+    },
+    {
+      "start": 753,
+      "end": 905,
+      "title": "He was confident"
+    },
+    {
+      "start": 905,
+      "end": 1199,
+      "title": "He was courageous"
+    },
+    {
+      "start": 1199,
+      "end": 1280,
+      "title": "Gandhi"
+    },
+    {
+      "start": 1280,
+      "end": 1382,
+      "title": "Humble"
+    },
+    {
+      "start": 1382,
+      "end": 1490,
+      "title": "Strategic Excellence"
+    },
+    {
+      "start": 1490,
+      "end": 1631,
+      "title": "Self Management"
+    },
+    {
+      "start": 1631,
+      "end": 1830,
+      "title": "Leo Tolstoy"
+    },
+    {
+      "start": 1830,
+      "end": 1910,
+      "title": "Edward Gibbon"
+    },
+    {
+      "start": 1910,
+      "end": 1998,
+      "title": "Lead by example"
+    },
+    {
+      "start": 1998,
+      "end": 2130,
+      "title": "Manage diverse groups"
+    },
+    {
+      "start": 2130,
+      "end": 2300,
+      "title": "Nurture talent"
+    },
+    {
+      "start": 2300,
+      "end": 2455,
+      "title": "Emotional stability"
+    },
+    {
+      "start": 2455,
+      "end": 2593,
+      "title": "Ethical behavior"
+    },
+    {
+      "start": 2593,
+      "end": 2693,
+      "title": "Recovery"
+    },
+    {
+      "start": 2693,
+      "end": 2780,
+      "title": "Swiftness of Success"
+    },
+    {
+      "start": 2780,
+      "end": 2898,
+      "title": "Impact on History"
+    },
+    {
+      "start": 2898,
+      "end": 3221,
+      "title": "Family"
+    },
+    {
+      "start": 3221,
+      "end": 3358,
+      "title": "Successful Leaders"
+    },
+    {
+      "start": 3358,
+      "end": 4135,
+      "title": "Success of Islam"
+    }
+  ]
 }

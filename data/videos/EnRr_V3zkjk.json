@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2014-07-06",
   "duration": 2211,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 208,
+      "title": "The shepherd metaphor"
+    },
+    {
+      "start": 208,
+      "end": 537,
+      "title": "The role of a shepherd"
+    },
+    {
+      "start": 537,
+      "end": 903,
+      "title": "The leader as a shepherd"
+    },
+    {
+      "start": 903,
+      "end": 1271,
+      "title": "Family responsibilities"
+    },
+    {
+      "start": 1271,
+      "end": 1666,
+      "title": "Nurturing the next generation"
+    },
+    {
+      "start": 1666,
+      "end": 2027,
+      "title": "Handling family challenges"
+    },
+    {
+      "start": 2027,
+      "end": 2211,
+      "title": "Conclusion and reflections"
+    }
+  ]
 }

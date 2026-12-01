@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2114,
-  "chapters": []
+  "uploadDate": "2015-04-07",
+  "duration": 2113,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 170,
+      "title": "Identifying current crises"
+    },
+    {
+      "start": 170,
+      "end": 266,
+      "title": "The need for local leadership"
+    },
+    {
+      "start": 266,
+      "end": 662,
+      "title": "Training relevant scholars"
+    },
+    {
+      "start": 662,
+      "end": 794,
+      "title": "Inclusivity in the masjid"
+    },
+    {
+      "start": 794,
+      "end": 1448,
+      "title": "Overcoming sectarian divisions"
+    },
+    {
+      "start": 1448,
+      "end": 1839,
+      "title": "Adaptation and tradition"
+    },
+    {
+      "start": 1839,
+      "end": 2113,
+      "title": "An optimistic future"
+    }
+  ]
 }

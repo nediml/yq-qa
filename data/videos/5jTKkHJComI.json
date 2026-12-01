@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4932,
-  "chapters": []
+  "uploadDate": "2020-03-19",
+  "duration": 4931,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 266,
+      "title": "Introduction to epidemics"
+    },
+    {
+      "start": 266,
+      "end": 759,
+      "title": "The Plague of Amwas"
+    },
+    {
+      "start": 759,
+      "end": 1122,
+      "title": "Lessons from Amwas"
+    },
+    {
+      "start": 1122,
+      "end": 1512,
+      "title": "The deaths of leaders"
+    },
+    {
+      "start": 1512,
+      "end": 1993,
+      "title": "Containment strategies"
+    },
+    {
+      "start": 1993,
+      "end": 2224,
+      "title": "Historical plague impact"
+    },
+    {
+      "start": 2224,
+      "end": 2628,
+      "title": "Scholarly treatises"
+    },
+    {
+      "start": 2628,
+      "end": 3113,
+      "title": "Contagion in Islam"
+    },
+    {
+      "start": 3113,
+      "end": 3447,
+      "title": "Balancing faith and facts"
+    },
+    {
+      "start": 3447,
+      "end": 4931,
+      "title": "Modern quarantine debates"
+    }
+  ]
 }

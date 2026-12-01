@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-11-21",
   "duration": 3702,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 31,
+      "title": "Introduction"
+    },
+    {
+      "start": 31,
+      "end": 242,
+      "title": "Dawah and language"
+    },
+    {
+      "start": 242,
+      "end": 332,
+      "title": "Prioritizing Iman"
+    },
+    {
+      "start": 332,
+      "end": 735,
+      "title": "Theological developments"
+    },
+    {
+      "start": 735,
+      "end": 925,
+      "title": "Democratization of knowledge"
+    },
+    {
+      "start": 925,
+      "end": 1020,
+      "title": "Sunni unity"
+    },
+    {
+      "start": 1020,
+      "end": 1450,
+      "title": "Interpreting Gog and Magog"
+    },
+    {
+      "start": 1450,
+      "end": 1602,
+      "title": "Dawah for the youth"
+    },
+    {
+      "start": 1602,
+      "end": 2200,
+      "title": "Political engagement"
+    },
+    {
+      "start": 2200,
+      "end": 2320,
+      "title": "Alliances with activists"
+    },
+    {
+      "start": 2320,
+      "end": 2707,
+      "title": "Weighing benefits and risks"
+    },
+    {
+      "start": 2707,
+      "end": 2849,
+      "title": "Unity and advice"
+    },
+    {
+      "start": 2849,
+      "end": 3505,
+      "title": "Political pragmatism"
+    },
+    {
+      "start": 3505,
+      "end": 3702,
+      "title": "Steps for learning Islam"
+    }
+  ]
 }

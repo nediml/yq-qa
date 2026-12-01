@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2014-07-25",
   "duration": 1978,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 16,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 16,
+      "end": 57,
+      "title": "Controlling Your Tongue"
+    },
+    {
+      "start": 57,
+      "end": 242,
+      "title": "Guarding the Tongue"
+    },
+    {
+      "start": 242,
+      "end": 636,
+      "title": "What Do We Learn from the Quran Monofil"
+    },
+    {
+      "start": 636,
+      "end": 789,
+      "title": "Monitor Our Tongue"
+    },
+    {
+      "start": 789,
+      "end": 1481,
+      "title": "Punishment of the Grave"
+    },
+    {
+      "start": 1481,
+      "end": 1765,
+      "title": "Learn To Speak Less"
+    },
+    {
+      "start": 1765,
+      "end": 1978,
+      "title": "The Body Is Subjugated by the Tongue"
+    }
+  ]
 }
