@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctVEy6RzAa0fDt3Qve_MZnT1"
   ],
-  "uploadDate": null,
-  "duration": 1665,
-  "chapters": []
+  "uploadDate": "2019-03-19",
+  "duration": 1664,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 399,
+      "title": "Introduction to the story"
+    },
+    {
+      "start": 399,
+      "end": 712,
+      "title": "Dreams of the prisoners"
+    },
+    {
+      "start": 712,
+      "end": 865,
+      "title": "The call to tawheed"
+    },
+    {
+      "start": 865,
+      "end": 1512,
+      "title": "Defining monotheism"
+    },
+    {
+      "start": 1512,
+      "end": 1664,
+      "title": "Interpretation and conclusion"
+    }
+  ]
 }

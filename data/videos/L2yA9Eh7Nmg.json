@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctVEy6RzAa0fDt3Qve_MZnT1"
   ],
-  "uploadDate": null,
-  "duration": 1643,
-  "chapters": []
+  "uploadDate": "2019-02-28",
+  "duration": 1642,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to episode"
+    },
+    {
+      "start": 90,
+      "end": 305,
+      "title": "Recitation of verses"
+    },
+    {
+      "start": 305,
+      "end": 515,
+      "title": "Plotting in the well"
+    },
+    {
+      "start": 515,
+      "end": 819,
+      "title": "The brothers' deception"
+    },
+    {
+      "start": 819,
+      "end": 1052,
+      "title": "Divine inspiration to Yusuf"
+    },
+    {
+      "start": 1052,
+      "end": 1254,
+      "title": "Yusuf is discovered"
+    },
+    {
+      "start": 1254,
+      "end": 1642,
+      "title": "Sale and conclusion"
+    }
+  ]
 }
