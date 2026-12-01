@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWnTXBuIZsfxRkmuD-_SM6d"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-05-27",
   "duration": 573,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction to Surah Baqarah"
+    },
+    {
+      "start": 63,
+      "end": 135,
+      "title": "Purpose of creation"
+    },
+    {
+      "start": 135,
+      "end": 224,
+      "title": "Worshiping Allah's majesty"
+    },
+    {
+      "start": 224,
+      "end": 325,
+      "title": "Worshiping the creator"
+    },
+    {
+      "start": 325,
+      "end": 405,
+      "title": "Blessings and gratitude"
+    },
+    {
+      "start": 405,
+      "end": 470,
+      "title": "Achieving taqwa"
+    },
+    {
+      "start": 470,
+      "end": 573,
+      "title": "Seeking paradise"
+    }
+  ]
 }

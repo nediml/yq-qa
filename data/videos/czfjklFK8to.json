@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3106,
-  "chapters": []
+  "uploadDate": "2020-06-15",
+  "duration": 3105,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "Intro"
+    },
+    {
+      "start": 26,
+      "end": 254,
+      "title": "What is Salafism"
+    },
+    {
+      "start": 254,
+      "end": 640,
+      "title": "Hate and bigotry"
+    },
+    {
+      "start": 640,
+      "end": 1119,
+      "title": "Medieval Islamic law"
+    },
+    {
+      "start": 1119,
+      "end": 1462,
+      "title": "Women in hijab"
+    },
+    {
+      "start": 1462,
+      "end": 1782,
+      "title": "Guidance to law enforcement"
+    },
+    {
+      "start": 1782,
+      "end": 2015,
+      "title": "Slavery in Islam"
+    },
+    {
+      "start": 2015,
+      "end": 2324,
+      "title": "Racism"
+    },
+    {
+      "start": 2324,
+      "end": 3105,
+      "title": "Radical Islam"
+    }
+  ]
 }

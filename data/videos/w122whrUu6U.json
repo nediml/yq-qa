@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWnTXBuIZsfxRkmuD-_SM6d"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-06-12",
   "duration": 652,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 104,
+      "title": "The Quran as guidance"
+    },
+    {
+      "start": 104,
+      "end": 208,
+      "title": "Rejoicing in blessings"
+    },
+    {
+      "start": 208,
+      "end": 298,
+      "title": "The mercy of recitation"
+    },
+    {
+      "start": 298,
+      "end": 426,
+      "title": "Rewards of recitation"
+    },
+    {
+      "start": 426,
+      "end": 536,
+      "title": "Intercession and rank"
+    },
+    {
+      "start": 536,
+      "end": 652,
+      "title": "Conclusion and prayer"
+    }
+  ]
 }

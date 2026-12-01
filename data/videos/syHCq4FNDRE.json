@@ -4,7 +4,73 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 1891,
-  "chapters": []
+  "uploadDate": "2020-08-05",
+  "duration": 1890,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction to the question"
+    },
+    {
+      "start": 63,
+      "end": 133,
+      "title": "Defining Istikhara"
+    },
+    {
+      "start": 133,
+      "end": 177,
+      "title": "When to perform the prayer"
+    },
+    {
+      "start": 177,
+      "end": 233,
+      "title": "Consultation and dialogue"
+    },
+    {
+      "start": 233,
+      "end": 355,
+      "title": "Performing the prayer"
+    },
+    {
+      "start": 355,
+      "end": 436,
+      "title": "The dua of Istikhara"
+    },
+    {
+      "start": 436,
+      "end": 643,
+      "title": "Understanding the dua"
+    },
+    {
+      "start": 643,
+      "end": 828,
+      "title": "Correcting misconceptions"
+    },
+    {
+      "start": 828,
+      "end": 1053,
+      "title": "Myths about dreams"
+    },
+    {
+      "start": 1053,
+      "end": 1119,
+      "title": "Interpreting the results"
+    },
+    {
+      "start": 1119,
+      "end": 1412,
+      "title": "Personal experience"
+    },
+    {
+      "start": 1412,
+      "end": 1579,
+      "title": "Pain and trial"
+    },
+    {
+      "start": 1579,
+      "end": 1890,
+      "title": "Closing and final advice"
+    }
+  ]
 }

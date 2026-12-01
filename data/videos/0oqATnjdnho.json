@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWnTXBuIZsfxRkmuD-_SM6d"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-06-09",
   "duration": 537,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 4,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 4,
+      "end": 8,
+      "title": "PEARLS FROM THE QU'RAN PART 13"
+    },
+    {
+      "start": 8,
+      "end": 24,
+      "title": "THE REALITY OF TAWAKKUL"
+    },
+    {
+      "start": 24,
+      "end": 537,
+      "title": "Memphis Islamic Center"
+    }
+  ]
 }

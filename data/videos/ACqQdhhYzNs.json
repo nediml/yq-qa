@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWnTXBuIZsfxRkmuD-_SM6d"
   ],
-  "uploadDate": null,
-  "duration": 614,
-  "chapters": []
+  "uploadDate": "2017-06-21",
+  "duration": 613,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "The characteristic of believers"
+    },
+    {
+      "start": 62,
+      "end": 120,
+      "title": "Importance of guarding speech"
+    },
+    {
+      "start": 120,
+      "end": 185,
+      "title": "Dangers of the tongue"
+    },
+    {
+      "start": 185,
+      "end": 241,
+      "title": "Signs of a pure heart"
+    },
+    {
+      "start": 241,
+      "end": 313,
+      "title": "Backbiting and its impact"
+    },
+    {
+      "start": 313,
+      "end": 368,
+      "title": "Lying and vulgarity"
+    },
+    {
+      "start": 368,
+      "end": 440,
+      "title": "Controlling the tongue while fasting"
+    },
+    {
+      "start": 440,
+      "end": 530,
+      "title": "Consequences of speech"
+    },
+    {
+      "start": 530,
+      "end": 613,
+      "title": "Practical ways to control speech"
+    }
+  ]
 }
