@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2757,
-  "chapters": []
+  "uploadDate": "2013-07-23",
+  "duration": 2756,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "The life of Mut'im ibn Adi"
+    },
+    {
+      "start": 178,
+      "end": 771,
+      "title": "The Hilf al-Fudul treaty"
+    },
+    {
+      "start": 771,
+      "end": 1072,
+      "title": "Lessons for Muslims in the West"
+    },
+    {
+      "start": 1072,
+      "end": 1488,
+      "title": "Breaking the Meccan boycott"
+    },
+    {
+      "start": 1488,
+      "end": 2043,
+      "title": "Political protection of the Prophet"
+    },
+    {
+      "start": 2043,
+      "end": 2756,
+      "title": "Conclusion and call to action"
+    }
+  ]
 }

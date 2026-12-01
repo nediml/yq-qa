@@ -7,7 +7,88 @@
     "PLYZxc42QNctUvuSLLV8sg_0zSiwD2dwVK",
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3203,
-  "chapters": []
+  "uploadDate": "2012-11-14",
+  "duration": 3202,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 149,
+      "title": "Introduction"
+    },
+    {
+      "start": 149,
+      "end": 208,
+      "title": "Addressing criticisms"
+    },
+    {
+      "start": 208,
+      "end": 303,
+      "title": "Preaching to the choir"
+    },
+    {
+      "start": 303,
+      "end": 438,
+      "title": "Role and responsibility"
+    },
+    {
+      "start": 438,
+      "end": 568,
+      "title": "Analogy of the fire"
+    },
+    {
+      "start": 568,
+      "end": 641,
+      "title": "Learning from history"
+    },
+    {
+      "start": 641,
+      "end": 827,
+      "title": "Prophetic warnings"
+    },
+    {
+      "start": 827,
+      "end": 1140,
+      "title": "Characteristics of extremism"
+    },
+    {
+      "start": 1140,
+      "end": 1395,
+      "title": "Juhayman movement"
+    },
+    {
+      "start": 1395,
+      "end": 1531,
+      "title": "The Mecca incident"
+    },
+    {
+      "start": 1531,
+      "end": 1853,
+      "title": "Siege and aftermath"
+    },
+    {
+      "start": 1853,
+      "end": 2336,
+      "title": "Analysis of Juhayman"
+    },
+    {
+      "start": 2336,
+      "end": 2588,
+      "title": "Egyptian militant movements"
+    },
+    {
+      "start": 2588,
+      "end": 2833,
+      "title": "Dr. Fadl's ideological shift"
+    },
+    {
+      "start": 2833,
+      "end": 3031,
+      "title": "Criticism of militancy"
+    },
+    {
+      "start": 3031,
+      "end": 3202,
+      "title": "Conclusion"
+    }
+  ]
 }

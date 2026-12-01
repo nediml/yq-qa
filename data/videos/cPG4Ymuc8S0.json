@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2538,
-  "chapters": []
+  "uploadDate": "2013-05-18",
+  "duration": 2537,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 102,
+      "title": "The relevance of the Sira"
+    },
+    {
+      "start": 102,
+      "end": 208,
+      "title": "Introducing a unique subject"
+    },
+    {
+      "start": 208,
+      "end": 610,
+      "title": "The Pact of the Perfumed"
+    },
+    {
+      "start": 610,
+      "end": 839,
+      "title": "Lessons in civic engagement"
+    },
+    {
+      "start": 839,
+      "end": 1085,
+      "title": "Building social capital"
+    },
+    {
+      "start": 1085,
+      "end": 1407,
+      "title": "Critique of current strategies"
+    },
+    {
+      "start": 1407,
+      "end": 1723,
+      "title": "The boycott and protection"
+    },
+    {
+      "start": 1723,
+      "end": 2016,
+      "title": "The Prophet's return to Mecca"
+    },
+    {
+      "start": 2016,
+      "end": 2217,
+      "title": "Honoring the legacy of Mut'im"
+    },
+    {
+      "start": 2217,
+      "end": 2537,
+      "title": "Conclusion and call to action"
+    }
+  ]
 }

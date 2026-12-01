@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctURgkeFzyGxuomB3k2zdCL0"
   ],
-  "uploadDate": null,
-  "duration": 1124,
-  "chapters": []
+  "uploadDate": "2016-06-13",
+  "duration": 1123,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "The meaning of Al-Afuw"
+    },
+    {
+      "start": 128,
+      "end": 223,
+      "title": "Names derived from forgiveness"
+    },
+    {
+      "start": 223,
+      "end": 382,
+      "title": "Differences in forgiveness names"
+    },
+    {
+      "start": 382,
+      "end": 475,
+      "title": "Stories of Allah's forgiveness"
+    },
+    {
+      "start": 475,
+      "end": 632,
+      "title": "Pairs of Allah's attributes"
+    },
+    {
+      "start": 632,
+      "end": 801,
+      "title": "Forgiveness and entering Jannah"
+    },
+    {
+      "start": 801,
+      "end": 936,
+      "title": "How to seek Allah's forgiveness"
+    },
+    {
+      "start": 936,
+      "end": 1123,
+      "title": "Forgiving others and hope"
+    }
+  ]
 }

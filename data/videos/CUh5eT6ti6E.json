@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWJ7ItVjaDb0yI_ZJyHd3Xd"
   ],
-  "uploadDate": null,
+  "uploadDate": "2015-06-20",
   "duration": 972,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 28,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 28,
+      "end": 203,
+      "title": "The Change of Qibla"
+    },
+    {
+      "start": 203,
+      "end": 222,
+      "title": "Five Pillars of Iman"
+    },
+    {
+      "start": 222,
+      "end": 972,
+      "title": "Why Is Belief So Important"
+    }
+  ]
 }

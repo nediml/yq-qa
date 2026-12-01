@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2614,
-  "chapters": []
+  "uploadDate": "2013-02-19",
+  "duration": 2613,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 288,
+      "title": "Introduction to conflict"
+    },
+    {
+      "start": 288,
+      "end": 379,
+      "title": "Approaches to reconciliation"
+    },
+    {
+      "start": 379,
+      "end": 633,
+      "title": "Scriptural evidence for Adam"
+    },
+    {
+      "start": 633,
+      "end": 811,
+      "title": "Limitations of reinterpretation"
+    },
+    {
+      "start": 811,
+      "end": 1131,
+      "title": "Historical context of scholars"
+    },
+    {
+      "start": 1131,
+      "end": 1262,
+      "title": "The role of science"
+    },
+    {
+      "start": 1262,
+      "end": 1374,
+      "title": "Islamic history and science"
+    },
+    {
+      "start": 1374,
+      "end": 1631,
+      "title": "Accepting evolution in part"
+    },
+    {
+      "start": 1631,
+      "end": 2320,
+      "title": "Rebuttal and Quranic analysis"
+    },
+    {
+      "start": 2320,
+      "end": 2613,
+      "title": "Conclusion on faith and science"
+    }
+  ]
 }

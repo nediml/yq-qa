@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2012-11-16",
   "duration": 3940,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 149,
+      "title": "Introduction"
+    },
+    {
+      "start": 149,
+      "end": 211,
+      "title": "Opening Dua and Remarks"
+    },
+    {
+      "start": 211,
+      "end": 444,
+      "title": "The Current State of the Umah"
+    },
+    {
+      "start": 444,
+      "end": 808,
+      "title": "Prophetic Warning of the Future"
+    },
+    {
+      "start": 808,
+      "end": 1018,
+      "title": "Successive Trials and Tribulations"
+    },
+    {
+      "start": 1018,
+      "end": 1297,
+      "title": "Understanding the Meaning of Fitna"
+    },
+    {
+      "start": 1297,
+      "end": 1502,
+      "title": "The Frequency of Trials"
+    },
+    {
+      "start": 1502,
+      "end": 1876,
+      "title": "Six Responses to Trials"
+    },
+    {
+      "start": 1876,
+      "end": 2131,
+      "title": "Increasing Worship and Faith"
+    },
+    {
+      "start": 2131,
+      "end": 2410,
+      "title": "The Importance of Islamic Knowledge"
+    },
+    {
+      "start": 2410,
+      "end": 2527,
+      "title": "Teaching and Spreading the Message"
+    },
+    {
+      "start": 2527,
+      "end": 2817,
+      "title": "Patience and Countering Terrorism"
+    },
+    {
+      "start": 2817,
+      "end": 3940,
+      "title": "Question and Answer Session"
+    }
+  ]
 }

@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2406,
-  "chapters": []
+  "uploadDate": "2012-07-23",
+  "duration": 2405,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 235,
+      "title": "The significance of Ramadan"
+    },
+    {
+      "start": 235,
+      "end": 810,
+      "title": "The primacy of the Quran"
+    },
+    {
+      "start": 810,
+      "end": 1023,
+      "title": "Iman and consciousness"
+    },
+    {
+      "start": 1023,
+      "end": 1314,
+      "title": "Neglecting the physical body"
+    },
+    {
+      "start": 1314,
+      "end": 1445,
+      "title": "Generosity and community"
+    },
+    {
+      "start": 1445,
+      "end": 1561,
+      "title": "Reconnecting with the Masjid"
+    },
+    {
+      "start": 1561,
+      "end": 1654,
+      "title": "The importance of Dua"
+    },
+    {
+      "start": 1654,
+      "end": 1800,
+      "title": "Realizing spiritual potential"
+    },
+    {
+      "start": 1800,
+      "end": 2182,
+      "title": "Maintaining progress after"
+    },
+    {
+      "start": 2182,
+      "end": 2405,
+      "title": "Welcoming seasonal attendees"
+    }
+  ]
 }

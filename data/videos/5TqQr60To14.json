@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctURgkeFzyGxuomB3k2zdCL0"
   ],
-  "uploadDate": null,
-  "duration": 1015,
-  "chapters": []
+  "uploadDate": "2016-06-18",
+  "duration": 1014,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 145,
+      "title": "Intro"
+    },
+    {
+      "start": 145,
+      "end": 400,
+      "title": "AlWadud"
+    },
+    {
+      "start": 400,
+      "end": 570,
+      "title": "Love"
+    },
+    {
+      "start": 570,
+      "end": 840,
+      "title": "Love of Allah"
+    },
+    {
+      "start": 840,
+      "end": 1014,
+      "title": "How to Love Allah"
+    }
+  ]
 }

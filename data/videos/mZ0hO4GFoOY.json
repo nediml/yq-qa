@@ -6,7 +6,88 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2012-09-01",
   "duration": 2527,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Introduction to Khalid"
+    },
+    {
+      "start": 60,
+      "end": 185,
+      "title": "Lineage and upbringing"
+    },
+    {
+      "start": 185,
+      "end": 374,
+      "title": "Types of Quraysh opposition"
+    },
+    {
+      "start": 374,
+      "end": 600,
+      "title": "Khalid's father and Islam"
+    },
+    {
+      "start": 600,
+      "end": 855,
+      "title": "Quranic verses on Waleed"
+    },
+    {
+      "start": 855,
+      "end": 1097,
+      "title": "Battle of Badr aftermath"
+    },
+    {
+      "start": 1097,
+      "end": 1222,
+      "title": "Battle of Uhud leadership"
+    },
+    {
+      "start": 1222,
+      "end": 1367,
+      "title": "Uhud tactical genius"
+    },
+    {
+      "start": 1367,
+      "end": 1494,
+      "title": "Battle of the Trench"
+    },
+    {
+      "start": 1494,
+      "end": 1577,
+      "title": "Hudaibiya and conversion"
+    },
+    {
+      "start": 1577,
+      "end": 1791,
+      "title": "Conversion to Islam"
+    },
+    {
+      "start": 1791,
+      "end": 1947,
+      "title": "Battle of Muta"
+    },
+    {
+      "start": 1947,
+      "end": 2043,
+      "title": "Conquests and Yarmouk"
+    },
+    {
+      "start": 2043,
+      "end": 2185,
+      "title": "Removal from command"
+    },
+    {
+      "start": 2185,
+      "end": 2322,
+      "title": "Death and legacy"
+    },
+    {
+      "start": 2322,
+      "end": 2527,
+      "title": "Lessons from Khalid's life"
+    }
+  ]
 }

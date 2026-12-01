@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-04-23",
   "duration": 2427,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "The first revelation"
+    },
+    {
+      "start": 120,
+      "end": 236,
+      "title": "Islam and science"
+    },
+    {
+      "start": 236,
+      "end": 480,
+      "title": "Reconciling reason and faith"
+    },
+    {
+      "start": 480,
+      "end": 1233,
+      "title": "Quranic role of the intellect"
+    },
+    {
+      "start": 1233,
+      "end": 1623,
+      "title": "Purpose of the intellect"
+    },
+    {
+      "start": 1623,
+      "end": 2427,
+      "title": "Dangers of misusing reason"
+    }
+  ]
 }
