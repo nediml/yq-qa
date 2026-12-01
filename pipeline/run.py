@@ -171,6 +171,10 @@ def main() -> int:
             bot_strikes = 0
             i += 1
             nxt = pool.submit(download, todo[i]) if i < len(todo) else None  # prefetch while Whisper runs
+            if (TRANSCRIPTS / f"{vid}.json").exists():  # transcribed meanwhile by transcribe.py
+                for f in audio_files(vid):
+                    f.unlink()
+                continue
             if info:
                 update_meta(vid, info)
             try:
