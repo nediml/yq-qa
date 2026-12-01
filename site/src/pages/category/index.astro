@@ -1,10 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Search from '../../components/Search.astro';
 import { categories, inCategory, url } from '../../lib/data';
 ---
 <Base title="Topics" section="topics">
   <h1>Topics</h1>
   <p class="lede">Every question is filed under one topic and sub-topic.</p>
+  <Search scope="Q&A" />
   {categories.map((c) => (
     <section>
       <h2><a href={url(`/category/${c.slug}/`)} style="color:inherit">{c.name}</a> <span class="muted" style="font-weight:400">· {inCategory(c.slug).length}</span></h2>

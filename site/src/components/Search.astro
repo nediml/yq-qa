@@ -1,28 +1,28 @@
 ---
 // Full-text search over every transcript and Q&A answer, built on Pagefind's JS API.
 // Results are grouped by video, each with its best-matching timestamped passages.
+// "Q&A" is a pseudo-playlist: every edited answer page carries that playlist filter.
+// scope="Q&A" pins the search to it and drops the playlist picker.
 import { url, allPlaylists, aliases } from '../lib/data';
-interface Props { autofocus?: boolean }
-const { autofocus = false } = Astro.props;
-const playlistNames = [...new Set(allPlaylists.filter((p) => p.videos.length).map((p) => p.title))];
+interface Props { autofocus?: boolean; scope?: string }
+const { autofocus = false, scope } = Astro.props;
+const QA = 'Q&A';
+const playlistNames = [QA, ...new Set(allPlaylists.filter((p) => p.videos.length).map((p) => p.title))];
 ---
-<div class="search" id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined}>
+<div class="search" id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined} data-scope={scope}>
   <form class="search-bar" role="search" action={url('/search/')}>
     <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input type="search" name="q" placeholder="Search every lecture, khutbah and Q&A…" autocomplete="off" aria-label="Search transcripts" />
-    <div class="search-filters">
-      <select name="playlist" aria-label="Playlist">
-        <option value="">All playlists</option>
-        {playlistNames.map((t) => <option value={t}>{t}</option>)}
-      </select>
-      <select name="type" aria-label="Kind of result">
-        <option value="">Transcripts and answers</option>
-        <option value="Transcript">Transcripts only</option>
-        <option value="Q&A answer">Q&amp;A answers only</option>
-      </select>
-    </div>
+    <input type="search" name="q" placeholder={scope === QA ? 'Search the Q&A answers…' : 'Search every lecture, khutbah and Q&A…'} autocomplete="off" aria-label={scope === QA ? 'Search Q&A answers' : 'Search transcripts'} />
+    {scope
+      ? <input type="hidden" name="playlist" value={scope} />
+      : <div class="search-filters" hidden>
+          <select name="playlist" aria-label="Playlist">
+            <option value="">All playlists</option>
+            {playlistNames.map((t) => <option value={t}>{t}</option>)}
+          </select>
+        </div>}
   </form>
-  <p class="search-hint muted">Searches every word spoken. Put a phrase in quotes for an exact match, e.g. <code>"ibn taymiyyah"</code>.</p>
+  <p class="search-hint muted">{scope ? '' : 'Searches every word spoken. '}Put a phrase in quotes for an exact match, e.g. <code>"ibn taymiyyah"</code>.</p>
   <p class="search-status muted" aria-live="polite"></p>
   <ol class="results"></ol>
   <button class="btn more" type="button" hidden>Show more results</button>
@@ -34,7 +34,11 @@ const playlistNames = [...new Set(allPlaylists.filter((p) => p.videos.length).ma
     const root = document.getElementById('search');
     const base = root.dataset.base;
     const form = root.querySelector('form');
-    const input = form.elements.q, selP = form.elements.playlist, selT = form.elements.type;
+    const input = form.elements.q, selP = form.elements.playlist;
+    const scope = root.dataset.scope, filterRow = root.querySelector('.search-filters');
+    // The playlist picker appears once the query is long enough to be worth narrowing,
+    // or right away when a playlist is already chosen (a shared link), so it is never hidden while active.
+    const showFilters = () => { if (filterRow) filterRow.hidden = input.value.trim().length < 3 && !selP.value; };
     const status = root.querySelector('.search-status');
     const list = root.querySelector('.results');
     const more = root.querySelector('.more');
@@ -45,11 +49,11 @@ const playlistNames = [...new Set(allPlaylists.filter((p) => p.videos.length).ma
     // Same spelling rules as the transcripts (glossary.yaml): "madhab" finds "madhhab".
     const normalise = (q) => rules.reduce((s, [re, c]) => s.replace(re, (_, pre) => pre + c), q);
 
-    // Restore state from the URL (?q=…&playlist=…&type=…) so searches can be shared.
+    // Restore state from the URL (?q=…&playlist=…) so searches can be shared.
     const params = new URLSearchParams(location.search);
     input.value = params.get('q') ?? '';
-    selP.value = params.get('playlist') ?? '';
-    selT.value = params.get('type') ?? '';
+    if (!scope) selP.value = params.get('playlist') ?? '';
+    showFilters();
 
     let pf;
     try {
@@ -100,8 +104,9 @@ const playlistNames = [...new Set(allPlaylists.filter((p) => p.videos.length).ma
 
     async function run() {
       const q = input.value.trim();
+      showFilters();
       const u = new URL(location.href);
-      for (const [k, el] of [['q', input], ['playlist', selP], ['type', selT]]) {
+      for (const [k, el] of scope ? [['q', input]] : [['q', input], ['playlist', selP]]) {
         const v = el.value.trim();
         v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
       }
@@ -110,7 +115,6 @@ const playlistNames = [...new Set(allPlaylists.filter((p) => p.videos.length).ma
       if (!q) { list.replaceChildren(); status.textContent = ''; more.hidden = true; return; }
       const filters = {};
       if (selP.value) filters.playlist = selP.value;
-      if (selT.value) filters.type = selT.value;
       status.textContent = 'Searching…';
       const s = await pf.debouncedSearch(normalise(q), { filters }, 250);
       if (s === null || my !== seq) return;
@@ -124,7 +128,6 @@ const playlistNames = [...new Set(allPlaylists.filter((p) => p.videos.length).ma
 
     input.addEventListener('input', run);
     selP.addEventListener('change', run);
-    selT.addEventListener('change', run);
     form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
     more.addEventListener('click', () => showMore(seq));
     if (input.value) run();

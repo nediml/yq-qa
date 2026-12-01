@@ -246,6 +246,7 @@ h2 { font-size: 1.25rem; margin: 40px 0 14px; }
 .search-icon { color: var(--muted); }
 .search-bar input { border: 0; outline: 0; background: none; font: inherit; font-size: 1.05rem; color: var(--text); min-width: 0; padding: 4px 0; }
 .search-filters { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }
+.search-filters[hidden] { display: none; }
 .search-filters select { font: inherit; font-size: 0.85rem; color: var(--text); background: var(--surface-2);
   border: 1px solid var(--border); border-radius: 8px; padding: 4px 8px; max-width: 100%; }
 .search-hint { font-size: 0.82rem; margin: 8px 2px 0; }

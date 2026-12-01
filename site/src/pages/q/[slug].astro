@@ -32,7 +32,7 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
     </div>
 
     <h1 class="q-title" data-pagefind-meta="title">{q.question}</h1>
-    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span><span data-pagefind-filter="type">Q&amp;A answer</span>{playlistsOf(q.video).map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}{q.video.uploadDate && <span data-pagefind-meta="date">{formatDate(q.video.uploadDate)}</span>}</span>
+    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span><span data-pagefind-filter="type">Q&amp;A answer</span><span data-pagefind-filter="playlist">Q&amp;A</span>{playlistsOf(q.video).map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}{q.video.uploadDate && <span data-pagefind-meta="date">{formatDate(q.video.uploadDate)}</span>}</span>
 
     <div class="byline" data-pagefind-ignore>
       <span>Answered by <a href={url("/about/")}>{SCHOLAR}</a></span>
