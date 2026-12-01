@@ -8,12 +8,17 @@ and fills the video's upload date and chapters from the download.
 import sys
 import time
 
+import mlx.core as mx
 import mlx_whisper
 import yt_dlp
 
 from common import AUDIO, TRANSCRIPTS, VIDEOS, read_json, write_json
 
 MODEL = "mlx-community/whisper-large-v3-turbo"
+# MLX keeps freed GPU buffers cached, by default up to most of the machine's RAM
+# (~26 GB per process seen). Cap the cache and empty it after each video; the model
+# itself needs only ~2–4 GB while transcribing.
+mx.set_cache_limit(1 << 30)
 # Biases spelling of recurring names and terms.
 # (export.py drops segments that only echo a prompt; add a new prompt there too.)
 PROMPT = (
@@ -84,6 +89,7 @@ def whisper(video_id: str, audio) -> int:
         for s in result["segments"]
         if s["text"].strip()
     ]
+    mx.clear_cache()
     write_json(TRANSCRIPTS / f"{video_id}.json", {"model": MODEL, "segments": segments})
     print(f"{video_id}: {len(segments)} segments in {time.time() - t0:.0f}s", flush=True)
     return len(segments)
