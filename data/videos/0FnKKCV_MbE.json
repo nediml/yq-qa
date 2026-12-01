@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-24",
   "duration": 1011,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 164,
+      "title": "The importance of justice"
+    },
+    {
+      "start": 164,
+      "end": 308,
+      "title": "Justice over family"
+    },
+    {
+      "start": 308,
+      "end": 424,
+      "title": "Justice against enemies"
+    },
+    {
+      "start": 424,
+      "end": 611,
+      "title": "Consequences of injustice"
+    },
+    {
+      "start": 611,
+      "end": 710,
+      "title": "Justice sustains civilizations"
+    },
+    {
+      "start": 710,
+      "end": 1011,
+      "title": "Applying justice today"
+    }
+  ]
 }

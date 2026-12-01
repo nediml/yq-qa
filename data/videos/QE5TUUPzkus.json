@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1508,
-  "chapters": []
+  "uploadDate": "2021-07-14",
+  "duration": 1507,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 162,
+      "title": "Introduction to nutmeg"
+    },
+    {
+      "start": 162,
+      "end": 300,
+      "title": "The problem with nutmeg"
+    },
+    {
+      "start": 300,
+      "end": 533,
+      "title": "Historical rulings"
+    },
+    {
+      "start": 533,
+      "end": 762,
+      "title": "Categories of intoxicants"
+    },
+    {
+      "start": 762,
+      "end": 1030,
+      "title": "Medical and culinary use"
+    },
+    {
+      "start": 1030,
+      "end": 1507,
+      "title": "Conclusion on the ruling"
+    }
+  ]
 }

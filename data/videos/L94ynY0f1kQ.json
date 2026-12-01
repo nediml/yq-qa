@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-01",
   "duration": 2053,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 64,
+      "end": 222,
+      "title": "Understanding Madhhabs"
+    },
+    {
+      "start": 222,
+      "end": 332,
+      "title": "About the textbook"
+    },
+    {
+      "start": 332,
+      "end": 647,
+      "title": "Biography of the author"
+    },
+    {
+      "start": 647,
+      "end": 765,
+      "title": "Methodology of teaching"
+    },
+    {
+      "start": 765,
+      "end": 927,
+      "title": "Virtues of prayer"
+    },
+    {
+      "start": 927,
+      "end": 1243,
+      "title": "Conditions for obligation"
+    },
+    {
+      "start": 1243,
+      "end": 1412,
+      "title": "Exceptions and menstruation"
+    },
+    {
+      "start": 1412,
+      "end": 1582,
+      "title": "Rejecting prayer obligation"
+    },
+    {
+      "start": 1582,
+      "end": 1788,
+      "title": "Delaying the prayer"
+    },
+    {
+      "start": 1788,
+      "end": 2053,
+      "title": "Punishment for neglect"
+    }
+  ]
 }

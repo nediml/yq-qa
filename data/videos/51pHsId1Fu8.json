@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 921,
-  "chapters": []
+  "uploadDate": "2022-04-14",
+  "duration": 920,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "The characteristic of pride"
+    },
+    {
+      "start": 91,
+      "end": 177,
+      "title": "Defining true spiritual pride"
+    },
+    {
+      "start": 177,
+      "end": 234,
+      "title": "Responsibility and faith"
+    },
+    {
+      "start": 234,
+      "end": 345,
+      "title": "Dignity in the face of mockery"
+    },
+    {
+      "start": 345,
+      "end": 546,
+      "title": "Clash of identities"
+    },
+    {
+      "start": 546,
+      "end": 629,
+      "title": "Historical example of Umar"
+    },
+    {
+      "start": 629,
+      "end": 920,
+      "title": "Living as an ambassador"
+    }
+  ]
 }

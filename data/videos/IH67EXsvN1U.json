@@ -6,7 +6,23 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-29",
   "duration": 901,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 68,
+      "title": "Introduction"
+    },
+    {
+      "start": 68,
+      "end": 445,
+      "title": "Mutual Consultation"
+    },
+    {
+      "start": 445,
+      "end": 901,
+      "title": "Advice"
+    }
+  ]
 }

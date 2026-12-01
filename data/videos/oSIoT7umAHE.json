@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 943,
-  "chapters": []
+  "uploadDate": "2022-04-19",
+  "duration": 942,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 101,
+      "title": "Defending a believer's honor"
+    },
+    {
+      "start": 101,
+      "end": 217,
+      "title": "Rewards for defending honor"
+    },
+    {
+      "start": 217,
+      "end": 357,
+      "title": "Prophetic examples of defense"
+    },
+    {
+      "start": 357,
+      "end": 492,
+      "title": "Sahaba defending each other"
+    },
+    {
+      "start": 492,
+      "end": 731,
+      "title": "Case study of Uthman"
+    },
+    {
+      "start": 731,
+      "end": 846,
+      "title": "Defending your own honor"
+    },
+    {
+      "start": 846,
+      "end": 942,
+      "title": "Final thoughts on brotherhood"
+    }
+  ]
 }

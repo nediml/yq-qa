@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-16",
   "duration": 851,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "The virtue of compassion"
+    },
+    {
+      "start": 65,
+      "end": 238,
+      "title": "Prophetic mercy for the ummah"
+    },
+    {
+      "start": 238,
+      "end": 336,
+      "title": "Universal compassion"
+    },
+    {
+      "start": 336,
+      "end": 851,
+      "title": "Compassion for all beings"
+    }
+  ]
 }

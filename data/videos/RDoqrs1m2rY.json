@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctXL1IAj-BPlGRb3tMLQJuBM"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-01-13",
   "duration": 1014,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 86,
+      "title": "Context of Pre-Islamic Arabia"
+    },
+    {
+      "start": 86,
+      "end": 260,
+      "title": "Origins of Arabian Paganism"
+    },
+    {
+      "start": 260,
+      "end": 371,
+      "title": "The spread of idolatry"
+    },
+    {
+      "start": 371,
+      "end": 504,
+      "title": "The Idols Naila and Asaf"
+    },
+    {
+      "start": 504,
+      "end": 609,
+      "title": "Pagan practices in Mecca"
+    },
+    {
+      "start": 609,
+      "end": 717,
+      "title": "The necessity of prophethood"
+    },
+    {
+      "start": 717,
+      "end": 849,
+      "title": "Divine guidance vs philosophy"
+    },
+    {
+      "start": 849,
+      "end": 966,
+      "title": "Lessons on faith and sincerity"
+    },
+    {
+      "start": 966,
+      "end": 1014,
+      "title": "Concluding remarks"
+    }
+  ]
 }

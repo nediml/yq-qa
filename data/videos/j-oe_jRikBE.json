@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 695,
-  "chapters": []
+  "uploadDate": "2021-07-14",
+  "duration": 694,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "Introduction to Khula"
+    },
+    {
+      "start": 97,
+      "end": 226,
+      "title": "Differences from Talaq"
+    },
+    {
+      "start": 226,
+      "end": 353,
+      "title": "Technicalities of Khula"
+    },
+    {
+      "start": 353,
+      "end": 445,
+      "title": "Post-Khula rules and context"
+    },
+    {
+      "start": 445,
+      "end": 694,
+      "title": "Request for Talaq vs Khula"
+    }
+  ]
 }

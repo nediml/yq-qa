@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctXL1IAj-BPlGRb3tMLQJuBM"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-03-19",
   "duration": 371,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 119,
+      "title": "Introduction to Prophet"
+    },
+    {
+      "start": 119,
+      "end": 213,
+      "title": "Prophet as mercy to world"
+    },
+    {
+      "start": 213,
+      "end": 266,
+      "title": "Finality of prophethood"
+    },
+    {
+      "start": 266,
+      "end": 371,
+      "title": "The miracle of the Quran"
+    }
+  ]
 }

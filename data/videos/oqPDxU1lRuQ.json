@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-25",
   "duration": 991,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 174,
+      "title": "The importance of reconciliation"
+    },
+    {
+      "start": 174,
+      "end": 272,
+      "title": "Scriptural basis for mending bonds"
+    },
+    {
+      "start": 272,
+      "end": 353,
+      "title": "The role of secret gatherings"
+    },
+    {
+      "start": 353,
+      "end": 452,
+      "title": "Prophetic teachings on unity"
+    },
+    {
+      "start": 452,
+      "end": 637,
+      "title": "Historical examples of peace"
+    },
+    {
+      "start": 637,
+      "end": 744,
+      "title": "Actively resolving disputes"
+    },
+    {
+      "start": 744,
+      "end": 888,
+      "title": "Wisdom in reconciliation"
+    },
+    {
+      "start": 888,
+      "end": 991,
+      "title": "Final reflections on peace"
+    }
+  ]
 }

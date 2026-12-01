@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 984,
-  "chapters": []
+  "uploadDate": "2022-05-01",
+  "duration": 983,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 78,
+      "title": "Introduction"
+    },
+    {
+      "start": 78,
+      "end": 251,
+      "title": "Story"
+    },
+    {
+      "start": 251,
+      "end": 377,
+      "title": "Motivation"
+    },
+    {
+      "start": 377,
+      "end": 636,
+      "title": "Love for Allah"
+    },
+    {
+      "start": 636,
+      "end": 875,
+      "title": "When is the day of judgment"
+    },
+    {
+      "start": 875,
+      "end": 983,
+      "title": "Conclusion"
+    }
+  ]
 }

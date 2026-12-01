@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 1142,
-  "chapters": []
+  "uploadDate": "2022-04-17",
+  "duration": 1141,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "Welcome and introductions"
+    },
+    {
+      "start": 128,
+      "end": 201,
+      "title": "Community appreciation"
+    },
+    {
+      "start": 201,
+      "end": 321,
+      "title": "The importance of unity"
+    },
+    {
+      "start": 321,
+      "end": 473,
+      "title": "Understanding gratitude"
+    },
+    {
+      "start": 473,
+      "end": 791,
+      "title": "Practicing shukur"
+    },
+    {
+      "start": 791,
+      "end": 854,
+      "title": "Gratitude for small things"
+    },
+    {
+      "start": 854,
+      "end": 1141,
+      "title": "Loyalty over time"
+    }
+  ]
 }

@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-15",
   "duration": 992,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 206,
+      "title": "The importance of haya"
+    },
+    {
+      "start": 206,
+      "end": 292,
+      "title": "Defining haya"
+    },
+    {
+      "start": 292,
+      "end": 448,
+      "title": "Haya in modern times"
+    },
+    {
+      "start": 448,
+      "end": 640,
+      "title": "Society without modesty"
+    },
+    {
+      "start": 640,
+      "end": 992,
+      "title": "Practicing modesty"
+    }
+  ]
 }

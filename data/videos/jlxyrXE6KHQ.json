@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 793,
-  "chapters": []
+  "uploadDate": "2022-04-18",
+  "duration": 792,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 124,
+      "title": "Humility and idle talk"
+    },
+    {
+      "start": 124,
+      "end": 202,
+      "title": "Importance of tongue control"
+    },
+    {
+      "start": 202,
+      "end": 351,
+      "title": "Consequences of speech"
+    },
+    {
+      "start": 351,
+      "end": 416,
+      "title": "Avoiding vain talk"
+    },
+    {
+      "start": 416,
+      "end": 508,
+      "title": "Sins of the tongue"
+    },
+    {
+      "start": 508,
+      "end": 612,
+      "title": "Foul speech and behavior"
+    },
+    {
+      "start": 612,
+      "end": 792,
+      "title": "Silence as a virtue"
+    }
+  ]
 }

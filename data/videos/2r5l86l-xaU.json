@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-08",
   "duration": 3072,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 40,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 40,
+      "end": 191,
+      "title": "The Word Adhan"
+    },
+    {
+      "start": 191,
+      "end": 370,
+      "title": "Status of the Adhan"
+    },
+    {
+      "start": 370,
+      "end": 1111,
+      "title": "Hadith of Abdullah Ibn Zaid"
+    },
+    {
+      "start": 1111,
+      "end": 2679,
+      "title": "Why Should You Choose Somebody Whose Lifestyle Is in Flagrant Violation"
+    },
+    {
+      "start": 2679,
+      "end": 3072,
+      "title": "Questions about the Adhan and Akama"
+    }
+  ]
 }

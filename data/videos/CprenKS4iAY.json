@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 916,
-  "chapters": []
+  "uploadDate": "2022-04-28",
+  "duration": 915,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 81,
+      "title": "Introduction"
+    },
+    {
+      "start": 81,
+      "end": 114,
+      "title": "Todays characteristic"
+    },
+    {
+      "start": 114,
+      "end": 163,
+      "title": "Giving freely"
+    },
+    {
+      "start": 163,
+      "end": 223,
+      "title": "Giving from the heart"
+    },
+    {
+      "start": 223,
+      "end": 480,
+      "title": "Defining karam"
+    },
+    {
+      "start": 480,
+      "end": 599,
+      "title": "The Hadith"
+    },
+    {
+      "start": 599,
+      "end": 745,
+      "title": "Aisha"
+    },
+    {
+      "start": 745,
+      "end": 915,
+      "title": "Conclusion"
+    }
+  ]
 }

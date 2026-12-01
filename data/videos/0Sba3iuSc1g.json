@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-14",
   "duration": 2814,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 239,
+      "title": "Introduction and preconditions"
+    },
+    {
+      "start": 239,
+      "end": 500,
+      "title": "Physical and spiritual purity"
+    },
+    {
+      "start": 500,
+      "end": 876,
+      "title": "Timing of salah"
+    },
+    {
+      "start": 876,
+      "end": 1060,
+      "title": "Timing of dhuhr and asr"
+    },
+    {
+      "start": 1060,
+      "end": 1333,
+      "title": "Emphasis on asr prayer"
+    },
+    {
+      "start": 1333,
+      "end": 1513,
+      "title": "Completion of asr timing"
+    },
+    {
+      "start": 1513,
+      "end": 1741,
+      "title": "Legitimate delays"
+    },
+    {
+      "start": 1741,
+      "end": 1970,
+      "title": "Timing of maghrib"
+    },
+    {
+      "start": 1970,
+      "end": 2226,
+      "title": "Defining twilight"
+    },
+    {
+      "start": 2226,
+      "end": 2814,
+      "title": "Timing of isha"
+    }
+  ]
 }

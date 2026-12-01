@@ -6,7 +6,118 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 3635,
-  "chapters": []
+  "uploadDate": "2021-04-07",
+  "duration": 3634,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Tragic Dallas incident"
+    },
+    {
+      "start": 91,
+      "end": 272,
+      "title": "Extrapolating lessons"
+    },
+    {
+      "start": 272,
+      "end": 497,
+      "title": "Theological perspective"
+    },
+    {
+      "start": 497,
+      "end": 672,
+      "title": "Mental health crisis"
+    },
+    {
+      "start": 672,
+      "end": 880,
+      "title": "Misconceptions of faith"
+    },
+    {
+      "start": 880,
+      "end": 1051,
+      "title": "Role of clergy"
+    },
+    {
+      "start": 1051,
+      "end": 1272,
+      "title": "Separating spheres"
+    },
+    {
+      "start": 1272,
+      "end": 1404,
+      "title": "Need for empathy"
+    },
+    {
+      "start": 1404,
+      "end": 1544,
+      "title": "Warning signs"
+    },
+    {
+      "start": 1544,
+      "end": 1678,
+      "title": "Faith and therapy"
+    },
+    {
+      "start": 1678,
+      "end": 1843,
+      "title": "Islamic support"
+    },
+    {
+      "start": 1843,
+      "end": 1976,
+      "title": "Prophetic trials"
+    },
+    {
+      "start": 1976,
+      "end": 2096,
+      "title": "Patience and validation"
+    },
+    {
+      "start": 2096,
+      "end": 2200,
+      "title": "Shallowness of life"
+    },
+    {
+      "start": 2200,
+      "end": 2334,
+      "title": "Generational struggles"
+    },
+    {
+      "start": 2334,
+      "end": 2512,
+      "title": "Seeking higher purpose"
+    },
+    {
+      "start": 2512,
+      "end": 2697,
+      "title": "Community responsibility"
+    },
+    {
+      "start": 2697,
+      "end": 2820,
+      "title": "Addressing the crime"
+    },
+    {
+      "start": 2820,
+      "end": 2967,
+      "title": "Importance of love"
+    },
+    {
+      "start": 2967,
+      "end": 3117,
+      "title": "Janazah discussion"
+    },
+    {
+      "start": 3117,
+      "end": 3326,
+      "title": "Gun control issue"
+    },
+    {
+      "start": 3326,
+      "end": 3634,
+      "title": "Future prevention"
+    }
+  ]
 }

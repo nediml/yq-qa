@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-23",
   "duration": 881,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 70,
+      "title": "Intro"
+    },
+    {
+      "start": 70,
+      "end": 320,
+      "title": "Todays characteristic"
+    },
+    {
+      "start": 320,
+      "end": 468,
+      "title": "Some are hard"
+    },
+    {
+      "start": 468,
+      "end": 881,
+      "title": "Gentleness"
+    }
+  ]
 }

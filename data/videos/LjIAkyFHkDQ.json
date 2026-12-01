@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-20",
   "duration": 1001,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 404,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 404,
+      "end": 777,
+      "title": "Aiming High"
+    },
+    {
+      "start": 777,
+      "end": 888,
+      "title": "Highest Level of Jannah"
+    },
+    {
+      "start": 888,
+      "end": 919,
+      "title": "The Believer Does Not Strive for Mediocrity the Believer Aims for the Highest of the High"
+    },
+    {
+      "start": 919,
+      "end": 1001,
+      "title": "Characteristics of the Believer"
+    }
+  ]
 }

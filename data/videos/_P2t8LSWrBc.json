@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1779,
-  "chapters": []
+  "uploadDate": "2021-06-16",
+  "duration": 1778,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 442,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 442,
+      "end": 744,
+      "title": "Why Is Muraba Interesting in Islamic Finance and Modern Islamic Finance"
+    },
+    {
+      "start": 744,
+      "end": 986,
+      "title": "Musharraka"
+    },
+    {
+      "start": 986,
+      "end": 1574,
+      "title": "How Do Islamic Banks Function on the Musharraka Model"
+    },
+    {
+      "start": 1574,
+      "end": 1778,
+      "title": "Modern Islamic Finance"
+    }
+  ]
 }
