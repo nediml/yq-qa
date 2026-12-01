@@ -6,7 +6,103 @@
   "playlists": [
     "PLYZxc42QNctVjKA2ulHYeZsnuI_tieZoc"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-09-20",
   "duration": 4052,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 33,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 33,
+      "end": 139,
+      "title": "Critique of interpretations"
+    },
+    {
+      "start": 139,
+      "end": 320,
+      "title": "Theological methodology"
+    },
+    {
+      "start": 320,
+      "end": 435,
+      "title": "Dangers of symbolism"
+    },
+    {
+      "start": 435,
+      "end": 560,
+      "title": "Consequences of metaphor"
+    },
+    {
+      "start": 560,
+      "end": 729,
+      "title": "Literal vs metaphor"
+    },
+    {
+      "start": 729,
+      "end": 835,
+      "title": "The faith challenge"
+    },
+    {
+      "start": 835,
+      "end": 1006,
+      "title": "Rationality and faith"
+    },
+    {
+      "start": 1006,
+      "end": 1255,
+      "title": "The essence of belief"
+    },
+    {
+      "start": 1255,
+      "end": 1595,
+      "title": "Signs of judgment day"
+    },
+    {
+      "start": 1595,
+      "end": 1795,
+      "title": "Analyzing prophecies"
+    },
+    {
+      "start": 1795,
+      "end": 2031,
+      "title": "The final battle"
+    },
+    {
+      "start": 2031,
+      "end": 2201,
+      "title": "An era of peace"
+    },
+    {
+      "start": 2201,
+      "end": 2552,
+      "title": "The fate of Isa"
+    },
+    {
+      "start": 2552,
+      "end": 2774,
+      "title": "The end of Islam"
+    },
+    {
+      "start": 2774,
+      "end": 3017,
+      "title": "Loss of knowledge"
+    },
+    {
+      "start": 3017,
+      "end": 3390,
+      "title": "Historical anecdotes"
+    },
+    {
+      "start": 3390,
+      "end": 3729,
+      "title": "Final remnants"
+    },
+    {
+      "start": 3729,
+      "end": 4052,
+      "title": "Q&A session"
+    }
+  ]
 }

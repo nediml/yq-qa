@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN"
   ],
-  "uploadDate": null,
-  "duration": 4217,
-  "chapters": []
+  "uploadDate": "2019-11-11",
+  "duration": 4216,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 71,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 71,
+      "end": 188,
+      "title": "Wailing over the dead"
+    },
+    {
+      "start": 188,
+      "end": 447,
+      "title": "Controversy and interpretation"
+    },
+    {
+      "start": 447,
+      "end": 694,
+      "title": "Understanding crying vs wailing"
+    },
+    {
+      "start": 694,
+      "end": 1089,
+      "title": "Various scholarly views"
+    },
+    {
+      "start": 1089,
+      "end": 1202,
+      "title": "Summary of wailing punishment"
+    },
+    {
+      "start": 1202,
+      "end": 1296,
+      "title": "Stealing from the battlefield"
+    },
+    {
+      "start": 1296,
+      "end": 1489,
+      "title": "Dying in a state of debt"
+    },
+    {
+      "start": 1489,
+      "end": 1965,
+      "title": "Major sins and grave punishment"
+    },
+    {
+      "start": 1965,
+      "end": 2106,
+      "title": "Protection from grave punishment"
+    },
+    {
+      "start": 2106,
+      "end": 2338,
+      "title": "Blessings of dying on Friday"
+    },
+    {
+      "start": 2338,
+      "end": 2610,
+      "title": "Reciting Surah Al-Mulk"
+    },
+    {
+      "start": 2610,
+      "end": 3038,
+      "title": "Supplication and dua"
+    },
+    {
+      "start": 3038,
+      "end": 3220,
+      "title": "Dua for the deceased"
+    },
+    {
+      "start": 3220,
+      "end": 4216,
+      "title": "Finality of grave punishment"
+    }
+  ]
 }

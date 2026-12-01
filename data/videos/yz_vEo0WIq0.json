@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-12-06",
   "duration": 3313,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "Introduction to deceased"
+    },
+    {
+      "start": 83,
+      "end": 290,
+      "title": "Benefiting the dead"
+    },
+    {
+      "start": 290,
+      "end": 504,
+      "title": "Three lasting deeds"
+    },
+    {
+      "start": 504,
+      "end": 715,
+      "title": "Perpetual charity & knowledge"
+    },
+    {
+      "start": 715,
+      "end": 1053,
+      "title": "Dawa and righteous children"
+    },
+    {
+      "start": 1053,
+      "end": 1444,
+      "title": "Guarding the borders"
+    },
+    {
+      "start": 1444,
+      "end": 1980,
+      "title": "Dua and forgiveness"
+    },
+    {
+      "start": 1980,
+      "end": 2218,
+      "title": "Supplication impact"
+    },
+    {
+      "start": 2218,
+      "end": 2482,
+      "title": "Duties to the deceased"
+    },
+    {
+      "start": 2482,
+      "end": 3253,
+      "title": "Charity on behalf of dead"
+    },
+    {
+      "start": 3253,
+      "end": 3313,
+      "title": "Conclusion"
+    }
+  ]
 }

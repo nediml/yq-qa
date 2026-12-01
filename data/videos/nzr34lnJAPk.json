@@ -6,7 +6,123 @@
   "playlists": [
     "PLYZxc42QNctVjKA2ulHYeZsnuI_tieZoc"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-09-10",
   "duration": 4955,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "title": "Introduction"
+    },
+    {
+      "start": 9,
+      "end": 41,
+      "title": "Lecture commencement"
+    },
+    {
+      "start": 41,
+      "end": 71,
+      "title": "Categories of signs"
+    },
+    {
+      "start": 71,
+      "end": 289,
+      "title": "Rise of the Turks"
+    },
+    {
+      "start": 289,
+      "end": 451,
+      "title": "Rise of the Ottoman Empire"
+    },
+    {
+      "start": 451,
+      "end": 786,
+      "title": "Conquest of Constantinople"
+    },
+    {
+      "start": 786,
+      "end": 1056,
+      "title": "Future conquest of Constantinople"
+    },
+    {
+      "start": 1056,
+      "end": 1295,
+      "title": "Skyscrapers in Arabia"
+    },
+    {
+      "start": 1295,
+      "end": 1474,
+      "title": "Excess wealth trends"
+    },
+    {
+      "start": 1474,
+      "end": 1625,
+      "title": "Social and moral decline"
+    },
+    {
+      "start": 1625,
+      "end": 2243,
+      "title": "Proliferation of indecency"
+    },
+    {
+      "start": 2243,
+      "end": 2374,
+      "title": "Loss of modesty"
+    },
+    {
+      "start": 2374,
+      "end": 2625,
+      "title": "Empty, decorated mosques"
+    },
+    {
+      "start": 2625,
+      "end": 2764,
+      "title": "Shifting social hierarchies"
+    },
+    {
+      "start": 2764,
+      "end": 2883,
+      "title": "Increase in markets"
+    },
+    {
+      "start": 2883,
+      "end": 3020,
+      "title": "Global obesity crisis"
+    },
+    {
+      "start": 3020,
+      "end": 3236,
+      "title": "Rise in natural disasters"
+    },
+    {
+      "start": 3236,
+      "end": 3553,
+      "title": "Western domination"
+    },
+    {
+      "start": 3553,
+      "end": 3771,
+      "title": "Spread of literacy and ignorance"
+    },
+    {
+      "start": 3771,
+      "end": 3903,
+      "title": "Arrival of the Mahdi"
+    },
+    {
+      "start": 3903,
+      "end": 4006,
+      "title": "Twelve righteous leaders"
+    },
+    {
+      "start": 4006,
+      "end": 4071,
+      "title": "Closing remarks and break"
+    },
+    {
+      "start": 4071,
+      "end": 4955,
+      "title": "Question and answer session"
+    }
+  ]
 }

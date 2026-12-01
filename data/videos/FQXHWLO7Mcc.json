@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctVjKA2ulHYeZsnuI_tieZoc"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-09-14",
   "duration": 4151,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 863,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 863,
+      "end": 2251,
+      "title": "People Will Not Be Able To Divide Their Inheritance"
+    },
+    {
+      "start": 2251,
+      "end": 3319,
+      "title": "The Conquest of Constantinople"
+    },
+    {
+      "start": 3319,
+      "end": 3341,
+      "title": "The Rise of Islam"
+    },
+    {
+      "start": 3341,
+      "end": 3493,
+      "title": "Conquest of Jerusalem"
+    },
+    {
+      "start": 3493,
+      "end": 3658,
+      "title": "Third Enemy"
+    },
+    {
+      "start": 3658,
+      "end": 3726,
+      "title": "Christian Understanding of the Armageddon"
+    },
+    {
+      "start": 3726,
+      "end": 4047,
+      "title": "The Book of Revelations"
+    },
+    {
+      "start": 4047,
+      "end": 4151,
+      "title": "Who Is the Antichrist"
+    }
+  ]
 }

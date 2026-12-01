@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctXqgEpxF8L-ZItU3uBAjtOR"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-08-06",
   "duration": 3701,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 139,
+      "title": "Introduction and recap"
+    },
+    {
+      "start": 139,
+      "end": 322,
+      "title": "Separation of groups"
+    },
+    {
+      "start": 322,
+      "end": 523,
+      "title": "Hadith of the believers"
+    },
+    {
+      "start": 523,
+      "end": 643,
+      "title": "Separation of idolaters"
+    },
+    {
+      "start": 643,
+      "end": 818,
+      "title": "Test of the believers"
+    },
+    {
+      "start": 818,
+      "end": 1162,
+      "title": "Prostration and hypocrites"
+    },
+    {
+      "start": 1162,
+      "end": 1373,
+      "title": "The bridge over Hell"
+    },
+    {
+      "start": 1373,
+      "end": 1653,
+      "title": "Intercession for believers"
+    },
+    {
+      "start": 1653,
+      "end": 1841,
+      "title": "Saving the last batch"
+    },
+    {
+      "start": 1841,
+      "end": 2057,
+      "title": "Allah's pleasure and mercy"
+    },
+    {
+      "start": 2057,
+      "end": 2480,
+      "title": "Theological points of interest"
+    },
+    {
+      "start": 2480,
+      "end": 3701,
+      "title": "Lessons from the hadith"
+    }
+  ]
 }

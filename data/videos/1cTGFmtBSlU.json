@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctVjKA2ulHYeZsnuI_tieZoc"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-09-17",
   "duration": 4692,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 125,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 125,
+      "end": 507,
+      "title": "Ya'juj and Ma'juj in Quran"
+    },
+    {
+      "start": 507,
+      "end": 1016,
+      "title": "Identifying Dhul-Qarnayn"
+    },
+    {
+      "start": 1016,
+      "end": 1636,
+      "title": "Hadith on Ya'juj and Ma'juj"
+    },
+    {
+      "start": 1636,
+      "end": 2135,
+      "title": "Events leading to the end"
+    },
+    {
+      "start": 2135,
+      "end": 2375,
+      "title": "Their destruction and aftermath"
+    },
+    {
+      "start": 2375,
+      "end": 2740,
+      "title": "Historical and biblical roots"
+    },
+    {
+      "start": 2740,
+      "end": 3348,
+      "title": "Classical scholar views"
+    },
+    {
+      "start": 3348,
+      "end": 3940,
+      "title": "Modern interpretations"
+    },
+    {
+      "start": 3940,
+      "end": 4692,
+      "title": "Concluding thoughts and Q&A"
+    }
+  ]
 }

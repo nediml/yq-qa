@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-10-13",
   "duration": 3820,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 102,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 102,
+      "end": 523,
+      "title": "How Is the Rooh Used in the Quran"
+    },
+    {
+      "start": 523,
+      "end": 1765,
+      "title": "Types of Neffs"
+    },
+    {
+      "start": 1765,
+      "end": 2457,
+      "title": "The Seven Heavens"
+    },
+    {
+      "start": 2457,
+      "end": 3089,
+      "title": "Second Half of the Hadith"
+    },
+    {
+      "start": 3089,
+      "end": 3820,
+      "title": "The Sinful Muslim"
+    }
+  ]
 }

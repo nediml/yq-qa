@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN"
   ],
-  "uploadDate": null,
-  "duration": 4134,
-  "chapters": []
+  "uploadDate": "2019-12-15",
+  "duration": 4133,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "Introduction"
+    },
+    {
+      "start": 26,
+      "end": 86,
+      "title": "Consensus on good deeds"
+    },
+    {
+      "start": 86,
+      "end": 128,
+      "title": "Charity on behalf of dead"
+    },
+    {
+      "start": 128,
+      "end": 596,
+      "title": "Hajj and Umrah for deceased"
+    },
+    {
+      "start": 596,
+      "end": 725,
+      "title": "Fasting for the deceased"
+    },
+    {
+      "start": 725,
+      "end": 893,
+      "title": "Vowed sacrifices (Udhiyah)"
+    },
+    {
+      "start": 893,
+      "end": 1105,
+      "title": "Reciting Quran for the dead"
+    },
+    {
+      "start": 1105,
+      "end": 1245,
+      "title": "Overview of school opinions"
+    },
+    {
+      "start": 1245,
+      "end": 1363,
+      "title": "Hanafi school position"
+    },
+    {
+      "start": 1363,
+      "end": 1657,
+      "title": "Shafi'i and Maliki views"
+    },
+    {
+      "start": 1657,
+      "end": 1927,
+      "title": "Hanbali school view"
+    },
+    {
+      "start": 1927,
+      "end": 2237,
+      "title": "Position of Ibn Taymiyah"
+    },
+    {
+      "start": 2237,
+      "end": 2612,
+      "title": "Deeds gifted to the Prophet"
+    },
+    {
+      "start": 2612,
+      "end": 2932,
+      "title": "Rationality of gifting deeds"
+    },
+    {
+      "start": 2932,
+      "end": 3568,
+      "title": "Modern controversies"
+    },
+    {
+      "start": 3568,
+      "end": 4133,
+      "title": "Conclusion and advice"
+    }
+  ]
 }

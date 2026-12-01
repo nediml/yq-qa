@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-11-23",
   "duration": 3801,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction to barzakh"
+    },
+    {
+      "start": 64,
+      "end": 196,
+      "title": "Overview of the controversy"
+    },
+    {
+      "start": 196,
+      "end": 491,
+      "title": "Viewpoint of no hearing"
+    },
+    {
+      "start": 491,
+      "end": 816,
+      "title": "Evidence for hearing"
+    },
+    {
+      "start": 816,
+      "end": 1253,
+      "title": "Supporting narrations"
+    },
+    {
+      "start": 1253,
+      "end": 1426,
+      "title": "Interpreting the Quran"
+    },
+    {
+      "start": 1426,
+      "end": 1563,
+      "title": "Reconciling the viewpoints"
+    },
+    {
+      "start": 1563,
+      "end": 1958,
+      "title": "Scholarly consensus"
+    },
+    {
+      "start": 1958,
+      "end": 2371,
+      "title": "Analyzing specific Hadith"
+    },
+    {
+      "start": 2371,
+      "end": 2635,
+      "title": "Conclusion on hearing"
+    },
+    {
+      "start": 2635,
+      "end": 2831,
+      "title": "Practical implications"
+    },
+    {
+      "start": 2831,
+      "end": 3108,
+      "title": "Final stance and nuances"
+    },
+    {
+      "start": 3108,
+      "end": 3801,
+      "title": "Question and answer session"
+    }
+  ]
 }

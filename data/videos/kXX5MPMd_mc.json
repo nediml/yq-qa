@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-10-12",
   "duration": 3647,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 28,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 28,
+      "end": 145,
+      "title": "Understanding Barzakh"
+    },
+    {
+      "start": 145,
+      "end": 226,
+      "title": "Barzakh in the Quran"
+    },
+    {
+      "start": 226,
+      "end": 432,
+      "title": "Implicit Quranic references"
+    },
+    {
+      "start": 432,
+      "end": 568,
+      "title": "The case of Pharaoh"
+    },
+    {
+      "start": 568,
+      "end": 689,
+      "title": "Timeline of Barzakh"
+    },
+    {
+      "start": 689,
+      "end": 831,
+      "title": "The nature of the soul"
+    },
+    {
+      "start": 831,
+      "end": 1085,
+      "title": "Creation of Adam"
+    },
+    {
+      "start": 1085,
+      "end": 1407,
+      "title": "The soul is not divine"
+    },
+    {
+      "start": 1407,
+      "end": 1981,
+      "title": "Origin of human souls"
+    },
+    {
+      "start": 1981,
+      "end": 2087,
+      "title": "Soul entering the fetus"
+    },
+    {
+      "start": 2087,
+      "end": 2416,
+      "title": "Five stages of the soul"
+    },
+    {
+      "start": 2416,
+      "end": 2550,
+      "title": "Barzakh and final resurrection"
+    },
+    {
+      "start": 2550,
+      "end": 2839,
+      "title": "Souls recognizing each other"
+    },
+    {
+      "start": 2839,
+      "end": 3647,
+      "title": "Q&A: Soul, dreams, and death"
+    }
+  ]
 }

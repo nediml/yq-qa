@@ -6,7 +6,108 @@
   "playlists": [
     "PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN"
   ],
-  "uploadDate": null,
-  "duration": 4683,
-  "chapters": []
+  "uploadDate": "2019-12-21",
+  "duration": 4682,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 60,
+      "end": 269,
+      "title": "Interaction of souls"
+    },
+    {
+      "start": 269,
+      "end": 377,
+      "title": "Visiting the deceased"
+    },
+    {
+      "start": 377,
+      "end": 613,
+      "title": "Cognizance of the dead"
+    },
+    {
+      "start": 613,
+      "end": 827,
+      "title": "Interaction with the living"
+    },
+    {
+      "start": 827,
+      "end": 970,
+      "title": "Dreams and legal rulings"
+    },
+    {
+      "start": 970,
+      "end": 1162,
+      "title": "Dreams as spiritual gifts"
+    },
+    {
+      "start": 1162,
+      "end": 1255,
+      "title": "Conclusion of the series"
+    },
+    {
+      "start": 1255,
+      "end": 1442,
+      "title": "Theological views on Barzakh"
+    },
+    {
+      "start": 1442,
+      "end": 1673,
+      "title": "Shi'ite perspectives"
+    },
+    {
+      "start": 1673,
+      "end": 1866,
+      "title": "Ismaili perspectives"
+    },
+    {
+      "start": 1866,
+      "end": 2033,
+      "title": "Ismaili theology overview"
+    },
+    {
+      "start": 2033,
+      "end": 2267,
+      "title": "Aga Khan and souls"
+    },
+    {
+      "start": 2267,
+      "end": 2427,
+      "title": "Transmigration in Ismaili"
+    },
+    {
+      "start": 2427,
+      "end": 2668,
+      "title": "The Druze perspective"
+    },
+    {
+      "start": 2668,
+      "end": 2880,
+      "title": "The Alawis or Nosairis"
+    },
+    {
+      "start": 2880,
+      "end": 3076,
+      "title": "Reincarnation in Alawis"
+    },
+    {
+      "start": 3076,
+      "end": 3247,
+      "title": "Unity and difference"
+    },
+    {
+      "start": 3247,
+      "end": 3433,
+      "title": "Call for action"
+    },
+    {
+      "start": 3433,
+      "end": 4682,
+      "title": "Question and answer session"
+    }
+  ]
 }

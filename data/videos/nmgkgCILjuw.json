@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctXRZ_-Fstu4z7fH_kYGUxcb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-06-20",
   "duration": 609,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 29,
+      "title": "Introduction to Khiva"
+    },
+    {
+      "start": 29,
+      "end": 92,
+      "title": "Exploring the old city"
+    },
+    {
+      "start": 92,
+      "end": 156,
+      "title": "Iconic minarets and culture"
+    },
+    {
+      "start": 156,
+      "end": 248,
+      "title": "Life in the ancient city"
+    },
+    {
+      "start": 248,
+      "end": 330,
+      "title": "History of the Silk Road"
+    },
+    {
+      "start": 330,
+      "end": 415,
+      "title": "Architecture and craftsmanship"
+    },
+    {
+      "start": 415,
+      "end": 520,
+      "title": "Tourism and modern use"
+    },
+    {
+      "start": 520,
+      "end": 609,
+      "title": "Conclusion and future travel"
+    }
+  ]
 }

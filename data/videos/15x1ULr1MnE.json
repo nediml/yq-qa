@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctVjKA2ulHYeZsnuI_tieZoc"
   ],
-  "uploadDate": null,
-  "duration": 4695,
-  "chapters": []
+  "uploadDate": "2019-09-29",
+  "duration": 4694,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 275,
+      "title": "The first facade of Bani Israel"
+    },
+    {
+      "start": 275,
+      "end": 565,
+      "title": "The second rise and fall"
+    },
+    {
+      "start": 565,
+      "end": 1035,
+      "title": "Historical vs modern interpretations"
+    },
+    {
+      "start": 1035,
+      "end": 1530,
+      "title": "The new interpretation of Al-Aqsa"
+    },
+    {
+      "start": 1530,
+      "end": 1788,
+      "title": "The three major earthquakes"
+    },
+    {
+      "start": 1788,
+      "end": 1968,
+      "title": "The sign of smoke and fog"
+    },
+    {
+      "start": 1968,
+      "end": 2406,
+      "title": "Sun rising from the West"
+    },
+    {
+      "start": 2406,
+      "end": 2988,
+      "title": "The beast of the earth"
+    },
+    {
+      "start": 2988,
+      "end": 3535,
+      "title": "The great fire of Yemen"
+    },
+    {
+      "start": 3535,
+      "end": 4271,
+      "title": "The trumpet and conclusion"
+    },
+    {
+      "start": 4271,
+      "end": 4694,
+      "title": "Question and answer session"
+    }
+  ]
 }

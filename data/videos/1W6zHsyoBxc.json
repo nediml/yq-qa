@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctVjKA2ulHYeZsnuI_tieZoc"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-09-11",
   "duration": 4765,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 247,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 247,
+      "end": 1852,
+      "title": "The Promised Messiah and the False Messiah"
+    },
+    {
+      "start": 1852,
+      "end": 1980,
+      "title": "He Shall Not Enter Mecca or Medina"
+    },
+    {
+      "start": 1980,
+      "end": 2844,
+      "title": "Definition of a Sahabi"
+    },
+    {
+      "start": 2844,
+      "end": 2915,
+      "title": "Hadith of Tami Madadi"
+    },
+    {
+      "start": 2915,
+      "end": 3841,
+      "title": "Is It Allowed To Problematize Hadith Based upon the Content and Not Based upon the Chain"
+    },
+    {
+      "start": 3841,
+      "end": 3881,
+      "title": "The Great Flood"
+    },
+    {
+      "start": 3881,
+      "end": 4165,
+      "title": "The Great Flood Myth"
+    },
+    {
+      "start": 4165,
+      "end": 4765,
+      "title": "Curly Hair"
+    }
+  ]
 }
