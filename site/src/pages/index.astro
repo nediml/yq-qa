@@ -28,17 +28,12 @@ const card = (p: Playlist) => {
 };
 ---
 <Base>
-  <section class="hero hero-compact">
-    <img class="hero-avatar" src={url('/yq.jpg')} alt={SCHOLAR} width="72" height="72" />
-    <div>
-      <h1>Every talk by {SCHOLAR}, searchable</h1>
-      <div class="stats">
-        <span><b>{fmt(indexVideos.length)}</b> videos</span>
-        <span><b>{fmt(hours(indexVideos))}</b> hours</span>
-        <span><b>{fmt(done.length)}</b> transcribed so far</span>
-      </div>
-    </div>
-  </section>
+  <h1 class="sr-only">Yasir Qadhi Index: every talk by {SCHOLAR}, searchable</h1>
+  <div class="stats home-stats">
+    <span><b>{fmt(indexVideos.length)}</b> videos</span>
+    <span><b>{fmt(hours(indexVideos))}</b> hours</span>
+    <span><b>{fmt(done.length)}</b> transcribed so far</span>
+  </div>
   <Search />
 
   <h2 id="playlists">Playlists</h2>
