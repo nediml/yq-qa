@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 867,
-  "chapters": []
+  "uploadDate": "2021-01-27",
+  "duration": 866,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "The challenge of emulation"
+    },
+    {
+      "start": 69,
+      "end": 147,
+      "title": "Understanding the pure heart"
+    },
+    {
+      "start": 147,
+      "end": 227,
+      "title": "The nature of the heart"
+    },
+    {
+      "start": 227,
+      "end": 312,
+      "title": "Components of a pure heart"
+    },
+    {
+      "start": 312,
+      "end": 395,
+      "title": "The Prophet's unique status"
+    },
+    {
+      "start": 395,
+      "end": 475,
+      "title": "Striving for the goal"
+    },
+    {
+      "start": 475,
+      "end": 571,
+      "title": "Miraculous purification"
+    },
+    {
+      "start": 571,
+      "end": 657,
+      "title": "Allah's love and judgment"
+    },
+    {
+      "start": 657,
+      "end": 802,
+      "title": "Practical steps for emulation"
+    },
+    {
+      "start": 802,
+      "end": 866,
+      "title": "Conclusion and prayer"
+    }
+  ]
 }

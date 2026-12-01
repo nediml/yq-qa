@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWkkdGNf2u_3r-dEY2ZKga9"
   ],
-  "uploadDate": null,
-  "duration": 981,
-  "chapters": []
+  "uploadDate": "2023-08-19",
+  "duration": 980,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 198,
+      "title": "Contextualizing history"
+    },
+    {
+      "start": 198,
+      "end": 301,
+      "title": "Political science focus"
+    },
+    {
+      "start": 301,
+      "end": 607,
+      "title": "Cross-cultural research"
+    },
+    {
+      "start": 607,
+      "end": 980,
+      "title": "Source criticism"
+    }
+  ]
 }

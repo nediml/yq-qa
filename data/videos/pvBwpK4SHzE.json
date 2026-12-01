@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1051,
-  "chapters": []
+  "uploadDate": "2021-01-20",
+  "duration": 1050,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "The conflict of time"
+    },
+    {
+      "start": 74,
+      "end": 191,
+      "title": "Archaeological evidence"
+    },
+    {
+      "start": 191,
+      "end": 258,
+      "title": "Reconciling science and faith"
+    },
+    {
+      "start": 258,
+      "end": 353,
+      "title": "Origins of the 6000 years"
+    },
+    {
+      "start": 353,
+      "end": 517,
+      "title": "Islamic chronology freedom"
+    },
+    {
+      "start": 517,
+      "end": 736,
+      "title": "Generational gaps in history"
+    },
+    {
+      "start": 736,
+      "end": 1050,
+      "title": "Interpreting hadith on time"
+    }
+  ]
 }

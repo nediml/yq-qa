@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1602,
-  "chapters": []
+  "uploadDate": "2021-01-27",
+  "duration": 1601,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 157,
+      "title": "Introduction and questions"
+    },
+    {
+      "start": 157,
+      "end": 286,
+      "title": "Verbalizing intentions"
+    },
+    {
+      "start": 286,
+      "end": 530,
+      "title": "Types of charity defined"
+    },
+    {
+      "start": 530,
+      "end": 710,
+      "title": "Most beneficial charity"
+    },
+    {
+      "start": 710,
+      "end": 901,
+      "title": "Diversifying charity"
+    },
+    {
+      "start": 901,
+      "end": 1107,
+      "title": "Maximizing reward"
+    },
+    {
+      "start": 1107,
+      "end": 1212,
+      "title": "Importance of secrecy"
+    },
+    {
+      "start": 1212,
+      "end": 1571,
+      "title": "Charity for worldly gain"
+    },
+    {
+      "start": 1571,
+      "end": 1601,
+      "title": "Conclusion"
+    }
+  ]
 }

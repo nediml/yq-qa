@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWkkdGNf2u_3r-dEY2ZKga9"
   ],
-  "uploadDate": null,
-  "duration": 1014,
-  "chapters": []
+  "uploadDate": "2023-12-09",
+  "duration": 1013,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Iraq's golden era"
+    },
+    {
+      "start": 90,
+      "end": 209,
+      "title": "War and initial decline"
+    },
+    {
+      "start": 209,
+      "end": 404,
+      "title": "The devastating sanctions"
+    },
+    {
+      "start": 404,
+      "end": 568,
+      "title": "The 2003 invasion"
+    },
+    {
+      "start": 568,
+      "end": 656,
+      "title": "The human cost of war"
+    },
+    {
+      "start": 656,
+      "end": 1013,
+      "title": "Contextualizing extremism"
+    }
+  ]
 }

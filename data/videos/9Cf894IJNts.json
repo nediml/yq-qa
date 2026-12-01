@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 512,
-  "chapters": []
+  "uploadDate": "2021-02-03",
+  "duration": 511,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 184,
+      "title": "Importance of zikr"
+    },
+    {
+      "start": 184,
+      "end": 325,
+      "title": "Permissibility in all states"
+    },
+    {
+      "start": 325,
+      "end": 415,
+      "title": "Consciousness and rewards"
+    },
+    {
+      "start": 415,
+      "end": 511,
+      "title": "Building a habit of zikr"
+    }
+  ]
 }

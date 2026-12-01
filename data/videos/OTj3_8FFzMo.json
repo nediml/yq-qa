@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 949,
-  "chapters": []
+  "uploadDate": "2021-01-20",
+  "duration": 948,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Intro"
+    },
+    {
+      "start": 91,
+      "end": 270,
+      "title": "Response"
+    },
+    {
+      "start": 270,
+      "end": 460,
+      "title": "The Norm"
+    },
+    {
+      "start": 460,
+      "end": 580,
+      "title": "The Hadith"
+    },
+    {
+      "start": 580,
+      "end": 690,
+      "title": "What if everything is normal"
+    },
+    {
+      "start": 690,
+      "end": 948,
+      "title": "The fatwa"
+    }
+  ]
 }

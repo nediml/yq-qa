@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctWkkdGNf2u_3r-dEY2ZKga9"
   ],
-  "uploadDate": null,
-  "duration": 1166,
-  "chapters": []
+  "uploadDate": "2023-10-17",
+  "duration": 1165,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 130,
+      "title": "Intro"
+    },
+    {
+      "start": 130,
+      "end": 260,
+      "title": "Every Ummah was Sent a Prophet"
+    },
+    {
+      "start": 260,
+      "end": 340,
+      "title": "Every large civilization had a Prophet"
+    },
+    {
+      "start": 340,
+      "end": 480,
+      "title": "Corruption of Prophetic Messages"
+    },
+    {
+      "start": 480,
+      "end": 703,
+      "title": "Disconnected from the Mainstream"
+    },
+    {
+      "start": 703,
+      "end": 806,
+      "title": "The Gap Between Prophets"
+    },
+    {
+      "start": 806,
+      "end": 889,
+      "title": "The People of the Fatra"
+    },
+    {
+      "start": 889,
+      "end": 1165,
+      "title": "Sign Language"
+    }
+  ]
 }
