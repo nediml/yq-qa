@@ -6,7 +6,338 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4728,
-  "chapters": []
+  "uploadDate": "2018-02-16",
+  "duration": 4727,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 22,
+      "title": "Introduction to Umrah"
+    },
+    {
+      "start": 22,
+      "end": 80,
+      "title": "Virtues of Umrah"
+    },
+    {
+      "start": 80,
+      "end": 143,
+      "title": "Sanctity of Mecca"
+    },
+    {
+      "start": 143,
+      "end": 213,
+      "title": "Spiritual Benefits"
+    },
+    {
+      "start": 213,
+      "end": 281,
+      "title": "Forgiveness and Reward"
+    },
+    {
+      "start": 281,
+      "end": 341,
+      "title": "Umrah as Jihad"
+    },
+    {
+      "start": 341,
+      "end": 430,
+      "title": "The Talbiyah"
+    },
+    {
+      "start": 430,
+      "end": 511,
+      "title": "Talbiyah Etiquette"
+    },
+    {
+      "start": 511,
+      "end": 621,
+      "title": "Touching the Corners"
+    },
+    {
+      "start": 621,
+      "end": 716,
+      "title": "Rewards of Tawaf"
+    },
+    {
+      "start": 716,
+      "end": 801,
+      "title": "The Black Stone"
+    },
+    {
+      "start": 801,
+      "end": 896,
+      "title": "Continuous Worship"
+    },
+    {
+      "start": 896,
+      "end": 966,
+      "title": "The Multazam"
+    },
+    {
+      "start": 966,
+      "end": 1043,
+      "title": "Making Dua"
+    },
+    {
+      "start": 1043,
+      "end": 1106,
+      "title": "Drinking Zamzam"
+    },
+    {
+      "start": 1106,
+      "end": 1165,
+      "title": "Shaving and Children"
+    },
+    {
+      "start": 1165,
+      "end": 1266,
+      "title": "Entering Ihram"
+    },
+    {
+      "start": 1266,
+      "end": 1335,
+      "title": "Preparation for Tawaf"
+    },
+    {
+      "start": 1335,
+      "end": 1426,
+      "title": "Group Logistics"
+    },
+    {
+      "start": 1426,
+      "end": 1562,
+      "title": "Starting Tawaf"
+    },
+    {
+      "start": 1562,
+      "end": 1689,
+      "title": "Counting Rounds"
+    },
+    {
+      "start": 1689,
+      "end": 1761,
+      "title": "Praying After Tawaf"
+    },
+    {
+      "start": 1761,
+      "end": 1845,
+      "title": "Performing Sa'i"
+    },
+    {
+      "start": 1845,
+      "end": 1874,
+      "title": "Completing Umrah"
+    },
+    {
+      "start": 1874,
+      "end": 2002,
+      "title": "Multiple Umrahs"
+    },
+    {
+      "start": 2002,
+      "end": 2042,
+      "title": "Q&A Session"
+    },
+    {
+      "start": 2042,
+      "end": 2125,
+      "title": "Dua During Sa'i"
+    },
+    {
+      "start": 2125,
+      "end": 2193,
+      "title": "Shaving Guidelines"
+    },
+    {
+      "start": 2193,
+      "end": 2222,
+      "title": "Changing Clothes"
+    },
+    {
+      "start": 2222,
+      "end": 2301,
+      "title": "Masks in Ihram"
+    },
+    {
+      "start": 2301,
+      "end": 2371,
+      "title": "Kaffarah for Masks"
+    },
+    {
+      "start": 2371,
+      "end": 2420,
+      "title": "Prayer Times"
+    },
+    {
+      "start": 2420,
+      "end": 2461,
+      "title": "Zamzam Etiquette"
+    },
+    {
+      "start": 2461,
+      "end": 2490,
+      "title": "Subsequent Umrahs"
+    },
+    {
+      "start": 2490,
+      "end": 2785,
+      "title": "Charity in Mecca"
+    },
+    {
+      "start": 2785,
+      "end": 2866,
+      "title": "Sa'i Sunnahs"
+    },
+    {
+      "start": 2866,
+      "end": 2889,
+      "title": "Grooming"
+    },
+    {
+      "start": 2889,
+      "end": 3037,
+      "title": "Women and Menses"
+    },
+    {
+      "start": 3037,
+      "end": 3118,
+      "title": "Medina Rituals"
+    },
+    {
+      "start": 3118,
+      "end": 3143,
+      "title": "Hijama Explained"
+    },
+    {
+      "start": 3143,
+      "end": 3201,
+      "title": "Hijama and Shaving"
+    },
+    {
+      "start": 3201,
+      "end": 3287,
+      "title": "Hijama Logistics"
+    },
+    {
+      "start": 3287,
+      "end": 3343,
+      "title": "Wudu and Tawaf"
+    },
+    {
+      "start": 3343,
+      "end": 3360,
+      "title": "Wudu and Sa'i"
+    },
+    {
+      "start": 3360,
+      "end": 3405,
+      "title": "Pausing Tawaf"
+    },
+    {
+      "start": 3405,
+      "end": 3439,
+      "title": "Multazam Access"
+    },
+    {
+      "start": 3439,
+      "end": 3538,
+      "title": "Kaaba Etiquette"
+    },
+    {
+      "start": 3538,
+      "end": 3611,
+      "title": "Congregation Prayer"
+    },
+    {
+      "start": 3611,
+      "end": 3711,
+      "title": "Praying in Hatim"
+    },
+    {
+      "start": 3711,
+      "end": 3813,
+      "title": "Zamzam Flavor"
+    },
+    {
+      "start": 3813,
+      "end": 3939,
+      "title": "Authentic Zamzam"
+    },
+    {
+      "start": 3939,
+      "end": 3975,
+      "title": "First Sight Dua"
+    },
+    {
+      "start": 3975,
+      "end": 4033,
+      "title": "Prayer Focus"
+    },
+    {
+      "start": 4033,
+      "end": 4105,
+      "title": "Time in Haram"
+    },
+    {
+      "start": 4105,
+      "end": 4140,
+      "title": "Breastfeeding in Tawaf"
+    },
+    {
+      "start": 4140,
+      "end": 4165,
+      "title": "Zamzam Wudu"
+    },
+    {
+      "start": 4165,
+      "end": 4181,
+      "title": "Farewell Tawaf"
+    },
+    {
+      "start": 4181,
+      "end": 4220,
+      "title": "Bleeding and Rituals"
+    },
+    {
+      "start": 4220,
+      "end": 4260,
+      "title": "Dua Etiquette"
+    },
+    {
+      "start": 4260,
+      "end": 4323,
+      "title": "Medina Activities"
+    },
+    {
+      "start": 4323,
+      "end": 4371,
+      "title": "Taking Photos"
+    },
+    {
+      "start": 4371,
+      "end": 4518,
+      "title": "Traveling Prayer"
+    },
+    {
+      "start": 4518,
+      "end": 4571,
+      "title": "Prayer Reward"
+    },
+    {
+      "start": 4571,
+      "end": 4614,
+      "title": "Donating Quran"
+    },
+    {
+      "start": 4614,
+      "end": 4660,
+      "title": "Women's Rituals"
+    },
+    {
+      "start": 4660,
+      "end": 4727,
+      "title": "Closing Dua"
+    }
+  ]
 }

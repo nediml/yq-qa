@@ -6,7 +6,73 @@
   "playlists": [
     "PLFDFA7BF9D392BAF3"
   ],
-  "uploadDate": null,
-  "duration": 1545,
-  "chapters": []
+  "uploadDate": "2014-01-24",
+  "duration": 1544,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 47,
+      "title": "Intro"
+    },
+    {
+      "start": 47,
+      "end": 109,
+      "title": "What is your favorite subject to teach"
+    },
+    {
+      "start": 109,
+      "end": 268,
+      "title": "Islam is more than creed"
+    },
+    {
+      "start": 268,
+      "end": 364,
+      "title": "Women and religion"
+    },
+    {
+      "start": 364,
+      "end": 490,
+      "title": "What can change"
+    },
+    {
+      "start": 490,
+      "end": 580,
+      "title": "Science in Islam"
+    },
+    {
+      "start": 580,
+      "end": 606,
+      "title": "What is your first step"
+    },
+    {
+      "start": 606,
+      "end": 682,
+      "title": "What is your second step"
+    },
+    {
+      "start": 682,
+      "end": 784,
+      "title": "Women in the working field"
+    },
+    {
+      "start": 784,
+      "end": 878,
+      "title": "Diversity"
+    },
+    {
+      "start": 878,
+      "end": 1000,
+      "title": "Salafi"
+    },
+    {
+      "start": 1000,
+      "end": 1238,
+      "title": "Modern Views"
+    },
+    {
+      "start": 1238,
+      "end": 1544,
+      "title": "Future Projects"
+    }
+  ]
 }

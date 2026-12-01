@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctUvuSLLV8sg_0zSiwD2dwVK"
   ],
-  "uploadDate": null,
-  "duration": 4526,
-  "chapters": []
+  "uploadDate": "2012-11-30",
+  "duration": 4525,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 140,
+      "title": "Blessings of Knowledge"
+    },
+    {
+      "start": 140,
+      "end": 483,
+      "title": "AlMaghrib Institute Vision"
+    },
+    {
+      "start": 483,
+      "end": 718,
+      "title": "Evolution to Ilm Summit"
+    },
+    {
+      "start": 718,
+      "end": 1052,
+      "title": "Post-Summit Responsibilities"
+    },
+    {
+      "start": 1052,
+      "end": 1544,
+      "title": "Practical Application"
+    },
+    {
+      "start": 1544,
+      "end": 1965,
+      "title": "Philosophy of Education"
+    },
+    {
+      "start": 1965,
+      "end": 2263,
+      "title": "Curriculum and Depth"
+    },
+    {
+      "start": 2263,
+      "end": 2607,
+      "title": "Importance of Reading"
+    },
+    {
+      "start": 2607,
+      "end": 3103,
+      "title": "Sincerity and Action"
+    },
+    {
+      "start": 3103,
+      "end": 3664,
+      "title": "Types of Knowledge"
+    },
+    {
+      "start": 3664,
+      "end": 4525,
+      "title": "Application and Legacy"
+    }
+  ]
 }

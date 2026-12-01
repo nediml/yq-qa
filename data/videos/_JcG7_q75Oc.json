@@ -6,7 +6,28 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2550,
-  "chapters": []
+  "uploadDate": "2018-10-21",
+  "duration": 2549,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 158,
+      "end": 1270,
+      "title": "Make Us Role Models for the Believers"
+    },
+    {
+      "start": 1270,
+      "end": 1428,
+      "title": "True Glory Is Given to those Who Do Not Seek It"
+    },
+    {
+      "start": 1428,
+      "end": 2549,
+      "title": "Humility"
+    }
+  ]
 }

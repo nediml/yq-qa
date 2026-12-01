@@ -6,7 +6,38 @@
   "playlists": [
     "PLFDFA7BF9D392BAF3"
   ],
-  "uploadDate": null,
-  "duration": 741,
-  "chapters": []
+  "uploadDate": "2013-12-18",
+  "duration": 740,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "The sectarian debate"
+    },
+    {
+      "start": 83,
+      "end": 152,
+      "title": "Rejecting physical violence"
+    },
+    {
+      "start": 152,
+      "end": 268,
+      "title": "Responsibility of scholars"
+    },
+    {
+      "start": 268,
+      "end": 464,
+      "title": "Circles of cooperation"
+    },
+    {
+      "start": 464,
+      "end": 631,
+      "title": "Lessons from history"
+    },
+    {
+      "start": 631,
+      "end": 740,
+      "title": "True faith and humility"
+    }
+  ]
 }

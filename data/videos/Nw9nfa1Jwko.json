@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctUvuSLLV8sg_0zSiwD2dwVK"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-08-12",
   "duration": 1173,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "A decade of vision"
+    },
+    {
+      "start": 65,
+      "end": 133,
+      "title": "Beyond weekend seminars"
+    },
+    {
+      "start": 133,
+      "end": 261,
+      "title": "The necessity of local knowledge"
+    },
+    {
+      "start": 261,
+      "end": 403,
+      "title": "Lessons from global examples"
+    },
+    {
+      "start": 403,
+      "end": 567,
+      "title": "The role of madrasas"
+    },
+    {
+      "start": 567,
+      "end": 687,
+      "title": "Our future goals"
+    },
+    {
+      "start": 687,
+      "end": 847,
+      "title": "The waqf endowment"
+    },
+    {
+      "start": 847,
+      "end": 1046,
+      "title": "Three goals of the endowment"
+    },
+    {
+      "start": 1046,
+      "end": 1173,
+      "title": "Call to action"
+    }
+  ]
 }

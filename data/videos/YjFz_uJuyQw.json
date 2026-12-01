@@ -6,7 +6,48 @@
   "playlists": [
     "PLFDFA7BF9D392BAF3"
   ],
-  "uploadDate": null,
-  "duration": 1351,
-  "chapters": []
+  "uploadDate": "2013-09-08",
+  "duration": 1350,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 37,
+      "title": "Introduction and welcome"
+    },
+    {
+      "start": 37,
+      "end": 135,
+      "title": "The miracle of the Quran"
+    },
+    {
+      "start": 135,
+      "end": 361,
+      "title": "Ease of memorization"
+    },
+    {
+      "start": 361,
+      "end": 403,
+      "title": "Documented preservation"
+    },
+    {
+      "start": 403,
+      "end": 647,
+      "title": "Advice for the student"
+    },
+    {
+      "start": 647,
+      "end": 773,
+      "title": "Beyond memorization"
+    },
+    {
+      "start": 773,
+      "end": 1068,
+      "title": "Guidance for parents"
+    },
+    {
+      "start": 1068,
+      "end": 1350,
+      "title": "Lessons for the community"
+    }
+  ]
 }

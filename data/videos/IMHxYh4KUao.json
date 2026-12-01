@@ -6,7 +6,28 @@
   "playlists": [
     "PLFDFA7BF9D392BAF3"
   ],
-  "uploadDate": null,
-  "duration": 190,
-  "chapters": []
+  "uploadDate": "2012-10-11",
+  "duration": 189,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 30,
+      "end": 76,
+      "title": "fold it six inches or more"
+    },
+    {
+      "start": 76,
+      "end": 87,
+      "title": "put the belt on the navel"
+    },
+    {
+      "start": 87,
+      "end": 189,
+      "title": "wear the belt on your navel"
+    }
+  ]
 }

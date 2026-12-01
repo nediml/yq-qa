@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctUvuSLLV8sg_0zSiwD2dwVK"
   ],
-  "uploadDate": null,
-  "duration": 2019,
-  "chapters": []
+  "uploadDate": "2014-01-10",
+  "duration": 2018,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 53,
+      "title": "Introductions and banter"
+    },
+    {
+      "start": 53,
+      "end": 358,
+      "title": "The alternative Christmas message"
+    },
+    {
+      "start": 358,
+      "end": 864,
+      "title": "Legal discourse and desert stories"
+    },
+    {
+      "start": 864,
+      "end": 1454,
+      "title": "Reflections on wudu and faith"
+    },
+    {
+      "start": 1454,
+      "end": 1654,
+      "title": "Spiritual traditions and humorous tales"
+    },
+    {
+      "start": 1654,
+      "end": 1915,
+      "title": "Parenting and public practice"
+    },
+    {
+      "start": 1915,
+      "end": 2018,
+      "title": "Conclusion and closing remarks"
+    }
+  ]
 }

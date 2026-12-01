@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4551,
-  "chapters": []
+  "uploadDate": "2017-11-15",
+  "duration": 4550,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 331,
+      "title": "Introduction and welcome"
+    },
+    {
+      "start": 331,
+      "end": 570,
+      "title": "Foundations of justice"
+    },
+    {
+      "start": 570,
+      "end": 1332,
+      "title": "Christian view of justice"
+    },
+    {
+      "start": 1332,
+      "end": 1964,
+      "title": "Islamic view of justice"
+    },
+    {
+      "start": 1964,
+      "end": 2040,
+      "title": "Interfaith prayer pause"
+    },
+    {
+      "start": 2040,
+      "end": 2461,
+      "title": "Jewish view of justice"
+    },
+    {
+      "start": 2461,
+      "end": 4550,
+      "title": "Q&A and closing remarks"
+    }
+  ]
 }

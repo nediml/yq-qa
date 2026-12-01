@@ -6,7 +6,118 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-07-31",
   "duration": 7168,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Introduction to China trip"
+    },
+    {
+      "start": 74,
+      "end": 169,
+      "title": "History of Islam in China"
+    },
+    {
+      "start": 169,
+      "end": 412,
+      "title": "Spread through trade"
+    },
+    {
+      "start": 412,
+      "end": 810,
+      "title": "First Chinese mosques"
+    },
+    {
+      "start": 810,
+      "end": 1123,
+      "title": "Hui Muslim ethnicity"
+    },
+    {
+      "start": 1123,
+      "end": 1408,
+      "title": "Personal reflections"
+    },
+    {
+      "start": 1408,
+      "end": 1543,
+      "title": "Ancient history"
+    },
+    {
+      "start": 1543,
+      "end": 1774,
+      "title": "Prophetic predictions"
+    },
+    {
+      "start": 1774,
+      "end": 2212,
+      "title": "Cultural blend of Islam"
+    },
+    {
+      "start": 2212,
+      "end": 2658,
+      "title": "Religious restrictions"
+    },
+    {
+      "start": 2658,
+      "end": 3058,
+      "title": "Uighur persecution"
+    },
+    {
+      "start": 3058,
+      "end": 3133,
+      "title": "Gratitude for freedom"
+    },
+    {
+      "start": 3133,
+      "end": 4443,
+      "title": "Q&A and additional reflections"
+    },
+    {
+      "start": 4443,
+      "end": 4655,
+      "title": "Reflections on adaptation"
+    },
+    {
+      "start": 4655,
+      "end": 4824,
+      "title": "Great Wall bonus clips"
+    },
+    {
+      "start": 4824,
+      "end": 4936,
+      "title": "Beijing mosque tour"
+    },
+    {
+      "start": 4936,
+      "end": 5262,
+      "title": "Xi'an mosque tour"
+    },
+    {
+      "start": 5262,
+      "end": 5601,
+      "title": "Qur'an on the walls"
+    },
+    {
+      "start": 5601,
+      "end": 5922,
+      "title": "Calligraphy and conclusion"
+    },
+    {
+      "start": 5922,
+      "end": 6623,
+      "title": "More Xi'an mosque tour"
+    },
+    {
+      "start": 6623,
+      "end": 6937,
+      "title": "Dragon symbol discussion"
+    },
+    {
+      "start": 6937,
+      "end": 7168,
+      "title": "Correcting misconceptions"
+    }
+  ]
 }

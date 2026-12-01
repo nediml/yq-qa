@@ -6,7 +6,28 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4487,
-  "chapters": []
+  "uploadDate": "2018-05-16",
+  "duration": 4486,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 966,
+      "title": "Spiritual advice for youth"
+    },
+    {
+      "start": 966,
+      "end": 1362,
+      "title": "Medical tips for fasting"
+    },
+    {
+      "start": 1362,
+      "end": 3312,
+      "title": "Fiqh and rulings of fasting"
+    },
+    {
+      "start": 3312,
+      "end": 4486,
+      "title": "Community Q&A"
+    }
+  ]
 }

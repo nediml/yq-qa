@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 5507,
-  "chapters": []
+  "uploadDate": "2018-12-16",
+  "duration": 5506,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 164,
+      "title": "Introduction to Bid'ah"
+    },
+    {
+      "start": 164,
+      "end": 325,
+      "title": "Definition of Bid'ah"
+    },
+    {
+      "start": 325,
+      "end": 535,
+      "title": "Dangers of Innovation"
+    },
+    {
+      "start": 535,
+      "end": 706,
+      "title": "Islam as a Perfect Religion"
+    },
+    {
+      "start": 706,
+      "end": 953,
+      "title": "Worldly Matters vs Religion"
+    },
+    {
+      "start": 953,
+      "end": 1492,
+      "title": "Two Philosophies of Bid'ah"
+    },
+    {
+      "start": 1492,
+      "end": 2090,
+      "title": "Categories of Bid'ah"
+    },
+    {
+      "start": 2090,
+      "end": 2380,
+      "title": "Examples of Bid'ah"
+    },
+    {
+      "start": 2380,
+      "end": 3102,
+      "title": "Evidence and Interpretation"
+    },
+    {
+      "start": 3102,
+      "end": 3524,
+      "title": "Historical Examples of Change"
+    },
+    {
+      "start": 3524,
+      "end": 3866,
+      "title": "Tolerating Differences"
+    },
+    {
+      "start": 3866,
+      "end": 4516,
+      "title": "Perspective on Celebration"
+    },
+    {
+      "start": 4516,
+      "end": 4727,
+      "title": "Profound Verse Reflection"
+    },
+    {
+      "start": 4727,
+      "end": 5506,
+      "title": "Conclusion and Q&A"
+    }
+  ]
 }

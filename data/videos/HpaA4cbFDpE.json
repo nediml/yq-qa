@@ -6,7 +6,108 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2683,
-  "chapters": []
+  "uploadDate": "2017-12-19",
+  "duration": 2682,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 20,
+      "title": "Intro"
+    },
+    {
+      "start": 20,
+      "end": 540,
+      "title": "The sensitivity of the change"
+    },
+    {
+      "start": 540,
+      "end": 940,
+      "title": "Mecca vs Jerusalem"
+    },
+    {
+      "start": 940,
+      "end": 1270,
+      "title": "The compound"
+    },
+    {
+      "start": 1270,
+      "end": 1470,
+      "title": "The entire city of Makkah"
+    },
+    {
+      "start": 1470,
+      "end": 1705,
+      "title": "Footnote 9065"
+    },
+    {
+      "start": 1705,
+      "end": 1765,
+      "title": "Can we pray inside the camera"
+    },
+    {
+      "start": 1765,
+      "end": 1855,
+      "title": "The reality of the original city"
+    },
+    {
+      "start": 1855,
+      "end": 1915,
+      "title": "The Balfour Declaration"
+    },
+    {
+      "start": 1915,
+      "end": 1975,
+      "title": "United Nations and League of Nations"
+    },
+    {
+      "start": 1975,
+      "end": 2035,
+      "title": "Nobody has this right"
+    },
+    {
+      "start": 2035,
+      "end": 2095,
+      "title": "You overstepped the bounds"
+    },
+    {
+      "start": 2095,
+      "end": 2155,
+      "title": "Israeli Occupation"
+    },
+    {
+      "start": 2155,
+      "end": 2215,
+      "title": "What Can We Learn"
+    },
+    {
+      "start": 2215,
+      "end": 2275,
+      "title": "Personal Issue"
+    },
+    {
+      "start": 2275,
+      "end": 2335,
+      "title": "Empty Land"
+    },
+    {
+      "start": 2335,
+      "end": 2395,
+      "title": "Is it back to us"
+    },
+    {
+      "start": 2395,
+      "end": 2515,
+      "title": "Is it worth it"
+    },
+    {
+      "start": 2515,
+      "end": 2575,
+      "title": "The clear double standard"
+    },
+    {
+      "start": 2575,
+      "end": 2682,
+      "title": "How people used to live"
+    }
+  ]
 }

@@ -6,7 +6,93 @@
   "playlists": [
     "PLYZxc42QNctUvuSLLV8sg_0zSiwD2dwVK"
   ],
-  "uploadDate": null,
-  "duration": 2500,
-  "chapters": []
+  "uploadDate": "2012-09-07",
+  "duration": 2499,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 16,
+      "title": "Introduction and welcome"
+    },
+    {
+      "start": 16,
+      "end": 98,
+      "title": "Authenticity in Islam"
+    },
+    {
+      "start": 98,
+      "end": 198,
+      "title": "The Jaza system"
+    },
+    {
+      "start": 198,
+      "end": 327,
+      "title": "Documented chains of narration"
+    },
+    {
+      "start": 327,
+      "end": 416,
+      "title": "Comparing religious traditions"
+    },
+    {
+      "start": 416,
+      "end": 540,
+      "title": "Personal Ijazat experience"
+    },
+    {
+      "start": 540,
+      "end": 740,
+      "title": "Nodes of scholars"
+    },
+    {
+      "start": 740,
+      "end": 1005,
+      "title": "Chain of narrators"
+    },
+    {
+      "start": 1005,
+      "end": 1247,
+      "title": "Shortest chains"
+    },
+    {
+      "start": 1247,
+      "end": 1375,
+      "title": "Numerical analysis"
+    },
+    {
+      "start": 1375,
+      "end": 1655,
+      "title": "Preservation of the Sunnah"
+    },
+    {
+      "start": 1655,
+      "end": 1815,
+      "title": "Structure of the class"
+    },
+    {
+      "start": 1815,
+      "end": 1937,
+      "title": "First hadith analyzed"
+    },
+    {
+      "start": 1937,
+      "end": 2166,
+      "title": "Bukhari's genius"
+    },
+    {
+      "start": 2166,
+      "end": 2243,
+      "title": "Authentic isnad analysis"
+    },
+    {
+      "start": 2243,
+      "end": 2332,
+      "title": "Context of the hadith"
+    },
+    {
+      "start": 2332,
+      "end": 2499,
+      "title": "Final intention reflection"
+    }
+  ]
 }
