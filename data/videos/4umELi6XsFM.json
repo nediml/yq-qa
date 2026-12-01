@@ -6,7 +6,18 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
-  "duration": 1441,
-  "chapters": []
+  "uploadDate": "2014-12-25",
+  "duration": 1440,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 534,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 534,
+      "end": 1440,
+      "title": "How many types of Hajj are there?"
+    }
+  ]
 }

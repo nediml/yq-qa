@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
-  "duration": 1482,
-  "chapters": []
+  "uploadDate": "2012-11-29",
+  "duration": 1481,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 173,
+      "title": "Digging the trench"
+    },
+    {
+      "start": 173,
+      "end": 354,
+      "title": "Miracles during construction"
+    },
+    {
+      "start": 354,
+      "end": 863,
+      "title": "Prophecies and morale"
+    },
+    {
+      "start": 863,
+      "end": 1051,
+      "title": "Defensive strategy"
+    },
+    {
+      "start": 1051,
+      "end": 1481,
+      "title": "Enemy arrival and betrayal"
+    }
+  ]
 }

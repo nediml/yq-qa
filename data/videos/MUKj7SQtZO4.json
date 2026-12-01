@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-02-06",
   "duration": 982,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 154,
+      "title": "Post-battle rewards"
+    },
+    {
+      "start": 154,
+      "end": 344,
+      "title": "Creating the Prophet's seal"
+    },
+    {
+      "start": 344,
+      "end": 644,
+      "title": "Letter to King Negus"
+    },
+    {
+      "start": 644,
+      "end": 982,
+      "title": "Letter to the Persian Emperor"
+    }
+  ]
 }

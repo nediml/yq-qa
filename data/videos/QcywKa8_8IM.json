@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
-  "duration": 1360,
-  "chapters": []
+  "uploadDate": "2013-03-01",
+  "duration": 1359,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 15,
+      "title": "Preparation and departure"
+    },
+    {
+      "start": 15,
+      "end": 508,
+      "title": "Al-Abbas and Abu Sufyan"
+    },
+    {
+      "start": 508,
+      "end": 735,
+      "title": "Psychological strategy"
+    },
+    {
+      "start": 735,
+      "end": 831,
+      "title": "Marching on Mecca"
+    },
+    {
+      "start": 831,
+      "end": 884,
+      "title": "Entry and amnesty"
+    },
+    {
+      "start": 884,
+      "end": 903,
+      "title": "Last-minute resistance"
+    },
+    {
+      "start": 903,
+      "end": 1156,
+      "title": "Conquest and justice"
+    },
+    {
+      "start": 1156,
+      "end": 1359,
+      "title": "A new chapter for Islam"
+    }
+  ]
 }

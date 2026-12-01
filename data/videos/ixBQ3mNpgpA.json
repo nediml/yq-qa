@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUvuSLLV8sg_0zSiwD2dwVK"
   ],
-  "uploadDate": null,
-  "duration": 668,
-  "chapters": []
+  "uploadDate": "2012-06-27",
+  "duration": 667,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 75,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 75,
+      "end": 426,
+      "title": "Believing in the Ultimate Unity of Allah"
+    },
+    {
+      "start": 426,
+      "end": 546,
+      "title": "Categories of Tawheed"
+    },
+    {
+      "start": 546,
+      "end": 667,
+      "title": "Tawheed Is Found in the Sunnah"
+    }
+  ]
 }

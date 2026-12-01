@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4229,
-  "chapters": []
+  "uploadDate": "2015-04-29",
+  "duration": 4228,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 186,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 186,
+      "end": 500,
+      "title": "Challenges in the masjid"
+    },
+    {
+      "start": 500,
+      "end": 1003,
+      "title": "Women and children in the masjid"
+    },
+    {
+      "start": 1003,
+      "end": 1502,
+      "title": "Tradition, culture, and unity"
+    },
+    {
+      "start": 1502,
+      "end": 2140,
+      "title": "Islamophobia and extremism"
+    },
+    {
+      "start": 2140,
+      "end": 2662,
+      "title": "The crisis of young activism"
+    },
+    {
+      "start": 2662,
+      "end": 3749,
+      "title": "Sectarianism and cooperation"
+    },
+    {
+      "start": 3749,
+      "end": 4228,
+      "title": "Future outlook and conclusion"
+    }
+  ]
 }

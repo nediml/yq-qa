@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
-  "duration": 1452,
-  "chapters": []
+  "uploadDate": "2015-01-04",
+  "duration": 1451,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Introduction"
+    },
+    {
+      "start": 96,
+      "end": 188,
+      "title": "The Worldwide Stage"
+    },
+    {
+      "start": 188,
+      "end": 386,
+      "title": "Tribalism"
+    },
+    {
+      "start": 386,
+      "end": 450,
+      "title": "Legacy"
+    },
+    {
+      "start": 450,
+      "end": 606,
+      "title": "Miracle"
+    },
+    {
+      "start": 606,
+      "end": 649,
+      "title": "Shepherd"
+    },
+    {
+      "start": 649,
+      "end": 704,
+      "title": "Honest Job"
+    },
+    {
+      "start": 704,
+      "end": 754,
+      "title": "Establishing Character"
+    },
+    {
+      "start": 754,
+      "end": 839,
+      "title": "Rejecting Idol Worship"
+    },
+    {
+      "start": 839,
+      "end": 997,
+      "title": "Becoming a Shepherd"
+    },
+    {
+      "start": 997,
+      "end": 1230,
+      "title": "Rebuilding the Kaaba"
+    },
+    {
+      "start": 1230,
+      "end": 1451,
+      "title": "Prophet Muhammad SAW"
+    }
+  ]
 }

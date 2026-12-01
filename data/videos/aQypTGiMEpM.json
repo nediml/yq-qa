@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
-  "duration": 1526,
-  "chapters": []
+  "uploadDate": "2013-06-26",
+  "duration": 1525,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 147,
+      "title": "The aftermath of Hunayn"
+    },
+    {
+      "start": 147,
+      "end": 292,
+      "title": "The Prophet's Umrahs"
+    },
+    {
+      "start": 292,
+      "end": 612,
+      "title": "Distributing war spoils"
+    },
+    {
+      "start": 612,
+      "end": 815,
+      "title": "Softening hearts through wealth"
+    },
+    {
+      "start": 815,
+      "end": 978,
+      "title": "Addressing the Ansar"
+    },
+    {
+      "start": 978,
+      "end": 1133,
+      "title": "Lessons in generosity"
+    },
+    {
+      "start": 1133,
+      "end": 1339,
+      "title": "Patience during hardship"
+    },
+    {
+      "start": 1339,
+      "end": 1525,
+      "title": "Reconciliation with Hawazin"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
-  "duration": 1449,
-  "chapters": []
+  "uploadDate": "2012-12-20",
+  "duration": 1448,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 64,
+      "end": 175,
+      "title": "Addressing common misconceptions"
+    },
+    {
+      "start": 175,
+      "end": 372,
+      "title": "Neutrality in historical analysis"
+    },
+    {
+      "start": 372,
+      "end": 584,
+      "title": "Islam and anti-semitism"
+    },
+    {
+      "start": 584,
+      "end": 1263,
+      "title": "Origins of Medina's Jewish tribes"
+    },
+    {
+      "start": 1263,
+      "end": 1448,
+      "title": "Conclusion and future episodes"
+    }
+  ]
 }

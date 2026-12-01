@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2526,
-  "chapters": []
+  "uploadDate": "2015-06-28",
+  "duration": 2525,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 188,
+      "title": "The significance of Ramadan"
+    },
+    {
+      "start": 188,
+      "end": 350,
+      "title": "The purpose of fasting"
+    },
+    {
+      "start": 350,
+      "end": 416,
+      "title": "Maximizing limited time"
+    },
+    {
+      "start": 416,
+      "end": 692,
+      "title": "Ramadan and the Quran"
+    },
+    {
+      "start": 692,
+      "end": 883,
+      "title": "Sunnah of Quran recitation"
+    },
+    {
+      "start": 883,
+      "end": 1042,
+      "title": "Fasting statistics and wisdom"
+    },
+    {
+      "start": 1042,
+      "end": 1422,
+      "title": "Ease in hardship"
+    },
+    {
+      "start": 1422,
+      "end": 1502,
+      "title": "Gratitude and remembrance"
+    },
+    {
+      "start": 1502,
+      "end": 1695,
+      "title": "The power of Dua"
+    },
+    {
+      "start": 1695,
+      "end": 1792,
+      "title": "Q&A: Quran in English"
+    },
+    {
+      "start": 1792,
+      "end": 2003,
+      "title": "Q&A: Etiquette of Dua"
+    },
+    {
+      "start": 2003,
+      "end": 2169,
+      "title": "Personal goals for Ramadan"
+    },
+    {
+      "start": 2169,
+      "end": 2294,
+      "title": "Q&A: Sincerity and Waswasa"
+    },
+    {
+      "start": 2294,
+      "end": 2525,
+      "title": "Q&A: Family and Da'wah"
+    }
+  ]
 }

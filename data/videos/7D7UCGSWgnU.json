@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-04-10",
   "duration": 1378,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "Intro"
+    },
+    {
+      "start": 92,
+      "end": 150,
+      "title": "The Kaaba"
+    },
+    {
+      "start": 150,
+      "end": 227,
+      "title": "Forgiveness"
+    },
+    {
+      "start": 227,
+      "end": 325,
+      "title": "Embracing Islam"
+    },
+    {
+      "start": 325,
+      "end": 531,
+      "title": "Subhan Allah"
+    },
+    {
+      "start": 531,
+      "end": 714,
+      "title": "Tawaf"
+    },
+    {
+      "start": 714,
+      "end": 777,
+      "title": "Racism"
+    },
+    {
+      "start": 777,
+      "end": 1014,
+      "title": "Ex Slave"
+    },
+    {
+      "start": 1014,
+      "end": 1378,
+      "title": "Ibuka Hoffa"
+    }
+  ]
 }

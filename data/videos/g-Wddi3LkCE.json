@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4446,
-  "chapters": []
+  "uploadDate": "2015-06-14",
+  "duration": 4445,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 119,
+      "title": "Introduction to Ramadan"
+    },
+    {
+      "start": 119,
+      "end": 813,
+      "title": "Quranic verses on fasting"
+    },
+    {
+      "start": 813,
+      "end": 1260,
+      "title": "History and rulings"
+    },
+    {
+      "start": 1260,
+      "end": 1694,
+      "title": "Ramadan and the Quran"
+    },
+    {
+      "start": 1694,
+      "end": 2135,
+      "title": "Ease and exemptions"
+    },
+    {
+      "start": 2135,
+      "end": 2523,
+      "title": "The importance of Dua"
+    },
+    {
+      "start": 2523,
+      "end": 3720,
+      "title": "Legal rulings of fasting"
+    },
+    {
+      "start": 3720,
+      "end": 3934,
+      "title": "Spiritual advice"
+    },
+    {
+      "start": 3934,
+      "end": 4445,
+      "title": "Health benefits and tips"
+    }
+  ]
 }
