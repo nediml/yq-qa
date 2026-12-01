@@ -6,7 +6,83 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 5018,
-  "chapters": []
+  "uploadDate": "2015-04-02",
+  "duration": 5017,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 93,
+      "end": 115,
+      "title": "Rise of Isis"
+    },
+    {
+      "start": 115,
+      "end": 484,
+      "title": "Isis"
+    },
+    {
+      "start": 484,
+      "end": 805,
+      "title": "What Isis Really Wants"
+    },
+    {
+      "start": 805,
+      "end": 1248,
+      "title": "The Kkk in America"
+    },
+    {
+      "start": 1248,
+      "end": 1496,
+      "title": "Iraq Eventually Invaded Kuwait"
+    },
+    {
+      "start": 1496,
+      "end": 2555,
+      "title": "Tragedy of September 11th"
+    },
+    {
+      "start": 2555,
+      "end": 2772,
+      "title": "Fight against Isis and Radical Islam"
+    },
+    {
+      "start": 2772,
+      "end": 3141,
+      "title": "Wahhabism"
+    },
+    {
+      "start": 3141,
+      "end": 3211,
+      "title": "Philosophy of Our Founding Fathers"
+    },
+    {
+      "start": 3211,
+      "end": 4275,
+      "title": "Examples of Definitions of Terrorists"
+    },
+    {
+      "start": 4275,
+      "end": 4439,
+      "title": "Jihad"
+    },
+    {
+      "start": 4439,
+      "end": 4486,
+      "title": "How Can One Mosque Substitute for a Government's Role"
+    },
+    {
+      "start": 4486,
+      "end": 4594,
+      "title": "Afghanistan"
+    },
+    {
+      "start": 4594,
+      "end": 5017,
+      "title": "Is Islam in Need of a Reformation"
+    }
+  ]
 }

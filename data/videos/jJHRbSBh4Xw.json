@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2839,
-  "chapters": []
+  "uploadDate": "2015-03-23",
+  "duration": 2838,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 207,
+      "title": "Introduction of the speaker"
+    },
+    {
+      "start": 207,
+      "end": 654,
+      "title": "Iman as a tree"
+    },
+    {
+      "start": 654,
+      "end": 1314,
+      "title": "Stability and roots"
+    },
+    {
+      "start": 1314,
+      "end": 1506,
+      "title": "Branches and visibility"
+    },
+    {
+      "start": 1506,
+      "end": 1705,
+      "title": "Continuous fruits"
+    },
+    {
+      "start": 1705,
+      "end": 2332,
+      "title": "Specific fruits of Iman"
+    },
+    {
+      "start": 2332,
+      "end": 2456,
+      "title": "The greatest fruit"
+    },
+    {
+      "start": 2456,
+      "end": 2838,
+      "title": "Nurturing and conclusion"
+    }
+  ]
 }

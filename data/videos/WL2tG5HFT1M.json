@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4180,
-  "chapters": []
+  "uploadDate": "2015-02-21",
+  "duration": 4179,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 108,
+      "title": "Introduction and background"
+    },
+    {
+      "start": 108,
+      "end": 181,
+      "title": "The life of the prophet"
+    },
+    {
+      "start": 181,
+      "end": 423,
+      "title": "Genuine concern for others"
+    },
+    {
+      "start": 423,
+      "end": 712,
+      "title": "Levels of da'wah"
+    },
+    {
+      "start": 712,
+      "end": 834,
+      "title": "Knowing your audience"
+    },
+    {
+      "start": 834,
+      "end": 963,
+      "title": "The content of the message"
+    },
+    {
+      "start": 963,
+      "end": 1213,
+      "title": "Approaching diverse people"
+    },
+    {
+      "start": 1213,
+      "end": 1457,
+      "title": "Respect and cultural norms"
+    },
+    {
+      "start": 1457,
+      "end": 1665,
+      "title": "Actions speak louder"
+    },
+    {
+      "start": 1665,
+      "end": 1803,
+      "title": "Gentleness and compassion"
+    },
+    {
+      "start": 1803,
+      "end": 1903,
+      "title": "Leading by example"
+    },
+    {
+      "start": 1903,
+      "end": 2039,
+      "title": "Availing every opportunity"
+    },
+    {
+      "start": 2039,
+      "end": 2342,
+      "title": "Never trivialize efforts"
+    },
+    {
+      "start": 2342,
+      "end": 4179,
+      "title": "Questions and answers"
+    }
+  ]
 }
