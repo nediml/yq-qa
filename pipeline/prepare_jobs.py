@@ -6,13 +6,16 @@ segmentation mode, chapters, and the timestamped transcript.
 import re
 import sys
 
-from common import JOBS, TRANSCRIPTS, mmss, read_json, stage, videos, qa_ids
+from common import JOBS, TRANSCRIPTS, mmss, qa_ids, qa_section, read_json, stage, videos
 
 SINGLE_MAX_SECONDS = 600
+LEAD_IN = 120  # a section job starts this many seconds before the estimated Q&A start
 SKIP_CHAPTER = re.compile(r"(?i)^(intro(duction)?|outro|conclusion|closing|du'?a|announcements?)\b")
 
 
 def mode(v: dict) -> str:
+    if qa_section(v["id"]) is not None:
+        return "section"  # a lecture: only its closing Q&A is edited
     real = [c for c in v["chapters"] if not SKIP_CHAPTER.match(c["title"])]
     if len(real) >= 2:
         return "chapters"
@@ -33,6 +36,10 @@ def coverage(v: dict) -> float:
 def build(v: dict) -> str:
     t = read_json(TRANSCRIPTS / f"{v['id']}.json")
     m = mode(v)
+    sec = qa_section(v["id"])
+    since = max(0, sec - LEAD_IN) if sec is not None else 0
+    chapters = [c for c in v["chapters"] if c["end"] > since]
+    segments = [s for s in t["segments"] if s["end"] > since]
     out = [
         f"# Job {v['id']}",
         "",
@@ -43,14 +50,17 @@ def build(v: dict) -> str:
         f"- duration: {mmss(v['duration'])} ({v['duration']}s)",
         f"- mode: **{m}**",
         f"- output: data/questions/{v['id']}-NN.json",
-        "",
     ]
-    if v["chapters"]:
+    if sec is not None:
+        out.append(f"- Q&A section: starts at about {mmss(sec)} ({int(sec)}s); the lecture before it is "
+                   f"not edited, and the transcript below begins at {mmss(since)}")
+    out.append("")
+    if chapters:
         out += ["## Chapters", ""]
-        out += [f"- [{mmss(c['start'])} | {int(c['start'])}s] {c['title']}" for c in v["chapters"]]
+        out += [f"- [{mmss(c['start'])} | {int(c['start'])}s] {c['title']}" for c in chapters]
         out.append("")
     out += ["## Transcript", ""]
-    out += [f"[{mmss(s['start'])} | {int(s['start'])}s] {s['text']}" for s in t["segments"]]
+    out += [f"[{mmss(s['start'])} | {int(s['start'])}s] {s['text']}" for s in segments]
     return "\n".join(out) + "\n"
 
 
@@ -58,7 +68,7 @@ def main() -> None:
     JOBS.mkdir(parents=True, exist_ok=True)
     ids = set(sys.argv[1:])
     vids = videos()
-    qa = qa_ids(vids)  # lectures are transcript-only; only Q&A playlists get edited
+    qa = qa_ids(vids)  # lectures are transcript-only, apart from a Q&A section (qa_sections.yaml)
     for v in vids:
         if (ids and v["id"] not in ids) or v["id"] not in qa:
             continue

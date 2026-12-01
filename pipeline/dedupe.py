@@ -17,20 +17,25 @@ import statistics
 import sys
 from collections import defaultdict
 
-from common import (DUPLICATES, QUESTIONS, TRANSCRIPTS, duplicates, qa_ids, read_json, stage,
-                    videos, write_json)
+from common import (DUPLICATES, QUESTIONS, TRANSCRIPTS, duplicates, qa_ids, qa_section, read_json,
+                    stage, videos, write_json)
 
 N = 6            # words per shingle
 DUP = 0.5        # share of a candidate's shingles found in one session => duplicate
 REVIEW = 0.15    # between REVIEW and DUP => a human decides
 COMMON = 3       # shingles seen in this many sessions are boilerplate ("allah knows best…")
+PARTIAL = 25     # shingles shared with one done video => a lecture Q&A question may already be published
 WORD = re.compile(r"[a-z0-9']+")
 
 
 def shingles(video_id: str) -> dict[tuple, float]:
-    """shingle -> time (s) of its first occurrence. Word times are interpolated within segments."""
+    """shingle -> time (s) of its first occurrence. Word times are interpolated within segments.
+    For a lecture with a Q&A section (qa_sections.yaml), only the section counts."""
     ws: list[tuple[str, float]] = []
+    since = qa_section(video_id) or 0
     for s in read_json(TRANSCRIPTS / f"{video_id}.json")["segments"]:
+        if s["end"] < since:
+            continue
         toks = WORD.findall(s["text"].lower().replace("’", "'"))
         span = max(s["end"] - s["start"], 0)
         ws += [(w, s["start"] + span * i / max(len(toks), 1)) for i, w in enumerate(toks)]
@@ -70,6 +75,27 @@ def match(cand: dict[tuple, float], index, exclude: str) -> dict | None:
     offset = statistics.median(c - s for s, c in h)  # clip time - session time
     return {"of": best, "from": round(lo), "to": round(hi), "score": round(len(h) / len(keys), 2),
             "offset": offset}
+
+
+def partials(cand: dict[tuple, float], index, exclude: str) -> list[dict]:
+    """Done videos that share a stretch of a lecture's Q&A section: the questions there may
+    already be published (e.g. as an Ask YQ clip), so the editor skips them."""
+    hits: dict[str, list[tuple[float, float]]] = defaultdict(list)  # vid -> [(done t, cand t)]
+    for k, t in cand.items():
+        if len(index.get(k, ())) < COMMON:
+            for vid, st in index.get(k, ()):
+                if vid != exclude:
+                    hits[vid].append((st, t))
+    out = []
+    for vid, h in hits.items():
+        if len(h) < PARTIAL:
+            continue
+        cs, ds = sorted(c for _, c in h), sorted(d for d, _ in h)
+        cut = lambda xs: (xs[int(len(xs) * 0.05)], xs[min(len(xs) - 1, int(len(xs) * 0.95))])  # noqa: E731
+        (lo, hi), (dlo, dhi) = cut(cs), cut(ds)
+        qids = [q["id"] for q in questions_of(vid) if min(q["end"], dhi) > max(q["start"], dlo)]
+        out.append({"of": vid, "n": len(h), "from": lo, "to": hi, "questions": qids})
+    return sorted(out, key=lambda p: p["from"])
 
 
 def map_questions(m: dict) -> list[dict]:
@@ -116,6 +142,10 @@ def main() -> int:
     for c in cands:
         m = match(cand_sh[c], index, exclude=c)
         title = vids[c]["title"][:70]
+        if not args.audit and qa_section(c) is not None:
+            for p in partials(cand_sh[c], index, exclude=c):
+                print(f"{c}  PARTIAL {p['n']:>4} shingles at {mmss(p['from'])}–{mmss(p['to'])} ~ {p['of']} "
+                      f"{' '.join(p['questions']) or '(no question)'}")
         if not m or m["score"] < REVIEW:
             if not args.audit:
                 print(f"{c}  unique  {m['score'] if m else 0:.2f}  | {title}")

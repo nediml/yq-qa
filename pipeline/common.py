@@ -1,4 +1,5 @@
 """Shared paths and helpers for the pipeline scripts."""
+import functools
 import json
 from pathlib import Path
 
@@ -38,11 +39,25 @@ def has_questions(video_id: str) -> bool:
     return any(QUESTIONS.glob(f"{video_id}-*.json"))
 
 
+@functools.cache
+def qa_sections() -> dict[str, float | None]:
+    """qa_sections.yaml: lecture id -> second its closing Q&A starts, or None (screened, no Q&A)."""
+    path = ROOT / "qa_sections.yaml"
+    raw = (yaml.safe_load(path.read_text()) or {}) if path.exists() else {}
+    return {str(k): (v if isinstance(v, (int, float)) and not isinstance(v, bool) else None)
+            for k, v in raw.items()}
+
+
+def qa_section(video_id: str) -> float | None:
+    return qa_sections().get(video_id)
+
+
 def qa_ids(vids: list[dict] | None = None) -> set[str]:
-    """Videos that go through curated Q&A editing: in a qa_playlist or qa_videos, and not no_qa."""
+    """Videos that go through curated Q&A editing: in a qa_playlist or qa_videos, or a lecture
+    with a Q&A section; never no_qa."""
     src = load_yaml("sources.yaml")
     qa, no = set(src.get("qa_playlists") or []), set(src.get("no_qa") or {})
-    single = set(src.get("qa_videos") or {})
+    single = set(src.get("qa_videos") or {}) | {k for k, v in qa_sections().items() if v is not None}
     return {v["id"] for v in (vids if vids is not None else videos())
             if (qa & set(v.get("playlists") or []) or v["id"] in single) and v["id"] not in no}
 

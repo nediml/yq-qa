@@ -1,0 +1,6 @@
+# Lectures whose closing Q&A is edited into question pages (pipeline/find_qa_sections.py
+# lists candidates). Value: the second the Q&A starts (approximate; the job begins 2 min
+# earlier and the editor finds the real start), or `none` when screening found no Q&A.
+# Quote the ids: an id can look like a number or a boolean to YAML.
+"dcK9ZxX3P1g": 1660
+"Zbs9zcjzyew": 3433

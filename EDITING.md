@@ -12,6 +12,7 @@ Output: one JSON file per question in `data/questions/<videoId>-<NN>.json`
 | `single` | The whole clip is one question. `start` = when he starts on the question (usually 0). |
 | `chapters` | Each chapter is a candidate question. Skip intro, outro, du'a, announcements. If one chapter holds two separate questions, split it; if a chapter title is wrong, trust the transcript. Some videos use chapters as sub-topic markers inside one long answer ("The term itself", "Where did it come from"): merge consecutive chapters that answer the same question into one. |
 | `free` | Read the transcript and find each question being read out or asked, and where his answer ends. |
+| `section` | A lecture: only the Q&A at its end is edited. The job's transcript starts about 2 min before the estimated start (the `Q&A section` line); find where the Q&A really begins ("let's take some questions", the first question read out). Skip the lecture, questions he poses rhetorically while teaching, closing du'a and announcements. Inside the Q&A, use the chapter/free rules. If the excerpt has no Q&A at all, write nothing and say so in your report. |
 
 - `start`: the second the **question is read out** (or, if not read out, when he
   starts answering). Pick it from the transcript line timestamps. A viewer clicking

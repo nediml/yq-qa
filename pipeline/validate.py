@@ -7,7 +7,7 @@ import sys
 from collections import Counter
 
 from common import (CHANNEL, QUESTIONS, ROOT, SITE_TRANSCRIPTS, duplicates, has_questions, load_yaml,
-                    qa_ids, read_json, stage, videos)
+                    qa_ids, qa_section, read_json, stage, videos)
 
 REQUIRED = {"id", "videoId", "index", "slug", "question", "answer", "start", "end",
             "category", "subcategory", "tags"}
@@ -46,6 +46,8 @@ def main() -> int:
             continue
         if not (0 <= q["start"] < q["end"] <= (v["duration"] or 0) + 1):
             err(f"bad range {q['start']}–{q['end']} (duration {v['duration']})")
+        if (sec := qa_section(q["videoId"])) is not None and q["start"] < sec - 180:
+            warns.append(f"{rel}: starts {q['start']}s, before the Q&A section ({sec}s) — lecture content?")
         if q["category"] not in tax:
             err(f"unknown category {q['category']}")
         elif q["subcategory"] not in tax[q["category"]]:
