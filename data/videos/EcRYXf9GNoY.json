@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-07-18",
   "duration": 130,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 13,
+      "title": "Intro"
+    },
+    {
+      "start": 13,
+      "end": 34,
+      "title": "Unity of the Muslims"
+    },
+    {
+      "start": 34,
+      "end": 47,
+      "title": "Unity of the community"
+    },
+    {
+      "start": 47,
+      "end": 73,
+      "title": "Follow the majority"
+    },
+    {
+      "start": 73,
+      "end": 130,
+      "title": "Conclusion"
+    }
+  ]
 }

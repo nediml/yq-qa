@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T"
   ],
-  "uploadDate": null,
-  "duration": 113,
-  "chapters": []
+  "uploadDate": "2017-07-10",
+  "duration": 112,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 20,
+      "title": "Intro"
+    },
+    {
+      "start": 20,
+      "end": 40,
+      "title": "Purpose of fasting"
+    },
+    {
+      "start": 40,
+      "end": 60,
+      "title": "The goal of fasting"
+    },
+    {
+      "start": 60,
+      "end": 75,
+      "title": "When does the fast break"
+    },
+    {
+      "start": 75,
+      "end": 112,
+      "title": "Technically the fast will break"
+    }
+  ]
 }

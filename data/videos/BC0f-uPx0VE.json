@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-07-27",
   "duration": 81,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 18,
+      "title": "Intro"
+    },
+    {
+      "start": 18,
+      "end": 30,
+      "title": "What is Taraweeh"
+    },
+    {
+      "start": 30,
+      "end": 42,
+      "title": "Is Taraweeh sinful"
+    },
+    {
+      "start": 42,
+      "end": 52,
+      "title": "Is Taraweeh permissible"
+    },
+    {
+      "start": 52,
+      "end": 81,
+      "title": "Conclusion"
+    }
+  ]
 }

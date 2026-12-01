@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-02-23",
   "duration": 58,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 13,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 13,
+      "end": 17,
+      "title": "EVERYBODY WHO DESERVES TO BE FORGIVEN"
+    },
+    {
+      "start": 17,
+      "end": 25,
+      "title": "BUT WHAT DO YOU DO WITH PEOPLE WHO DON'T WANT TO BE FORGIVEN?"
+    },
+    {
+      "start": 25,
+      "end": 33,
+      "title": "THERE HAS TO BE PUNISHMENT AS WELL."
+    },
+    {
+      "start": 33,
+      "end": 58,
+      "title": "AND YES, THERE WILL BE PUNISHMENT FOR THOSE WHO DESERVE"
+    }
+  ]
 }

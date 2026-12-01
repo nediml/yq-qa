@@ -6,7 +6,23 @@
   "playlists": [
     "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T"
   ],
-  "uploadDate": null,
-  "duration": 90,
-  "chapters": []
+  "uploadDate": "2017-08-14",
+  "duration": 89,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Does kissing my spouse break my fast"
+    },
+    {
+      "start": 30,
+      "end": 60,
+      "title": "What if kissing leads to intimacy"
+    },
+    {
+      "start": 60,
+      "end": 89,
+      "title": "The penalty for breaking your fast"
+    }
+  ]
 }

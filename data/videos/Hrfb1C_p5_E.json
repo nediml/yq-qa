@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUqcLZyIx-QA3pdAOoU0m9T"
   ],
-  "uploadDate": null,
-  "duration": 84,
-  "chapters": []
+  "uploadDate": "2017-07-08",
+  "duration": 83,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 11,
+      "title": "Intro"
+    },
+    {
+      "start": 11,
+      "end": 28,
+      "title": "Can I break my fast if I have a headache"
+    },
+    {
+      "start": 28,
+      "end": 47,
+      "title": "How severe is a headache"
+    },
+    {
+      "start": 47,
+      "end": 83,
+      "title": "Repercussions"
+    }
+  ]
 }
