@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctXqgEpxF8L-ZItU3uBAjtOR"
   ],
-  "uploadDate": null,
-  "duration": 3163,
-  "chapters": []
+  "uploadDate": "2020-02-08",
+  "duration": 3162,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "The role of Israfil"
+    },
+    {
+      "start": 120,
+      "end": 356,
+      "title": "Will angels die"
+    },
+    {
+      "start": 356,
+      "end": 791,
+      "title": "Understanding weak hadith"
+    },
+    {
+      "start": 791,
+      "end": 1104,
+      "title": "The long narration of death"
+    },
+    {
+      "start": 1104,
+      "end": 1888,
+      "title": "Alternative scholarly views"
+    },
+    {
+      "start": 1888,
+      "end": 2156,
+      "title": "The gathering of creation"
+    },
+    {
+      "start": 2156,
+      "end": 2593,
+      "title": "Resurrection from the earth"
+    },
+    {
+      "start": 2593,
+      "end": 3162,
+      "title": "Honoring the righteous"
+    }
+  ]
 }

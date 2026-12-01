@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctUnn09Of4rBuakQhu-Q2qpc"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-05-20",
   "duration": 3575,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 522,
+      "title": "Introduction to the 28th Juz"
+    },
+    {
+      "start": 522,
+      "end": 854,
+      "title": "Lessons from Surah al-Mujadila"
+    },
+    {
+      "start": 854,
+      "end": 1165,
+      "title": "Reflections on Surah al-Hashr"
+    },
+    {
+      "start": 1165,
+      "end": 1686,
+      "title": "Interfaith and Social Relations"
+    },
+    {
+      "start": 1686,
+      "end": 1978,
+      "title": "Faithful commitment in Surah as-Saff"
+    },
+    {
+      "start": 1978,
+      "end": 2341,
+      "title": "Surah al-Jumu'ah and Al-Munafiqun"
+    },
+    {
+      "start": 2341,
+      "end": 2612,
+      "title": "Warning against hypocrisy"
+    },
+    {
+      "start": 2612,
+      "end": 3054,
+      "title": "Surah at-Taghabun and Divine Decree"
+    },
+    {
+      "start": 3054,
+      "end": 3343,
+      "title": "Laws of divorce in Surah at-Talaq"
+    },
+    {
+      "start": 3343,
+      "end": 3575,
+      "title": "Family ethics in Surah at-Tahrim"
+    }
+  ]
 }

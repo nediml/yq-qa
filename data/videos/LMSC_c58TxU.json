@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctXqgEpxF8L-ZItU3uBAjtOR"
   ],
-  "uploadDate": null,
-  "duration": 3749,
-  "chapters": []
+  "uploadDate": "2020-03-06",
+  "duration": 3748,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 21,
+      "title": "Introduction"
+    },
+    {
+      "start": 21,
+      "end": 49,
+      "title": "Recap and context"
+    },
+    {
+      "start": 49,
+      "end": 1024,
+      "title": "Methods for gaining intercession"
+    },
+    {
+      "start": 1024,
+      "end": 1791,
+      "title": "Who can intercede"
+    },
+    {
+      "start": 1791,
+      "end": 2531,
+      "title": "Types of intercession"
+    },
+    {
+      "start": 2531,
+      "end": 3748,
+      "title": "Additional intercession scenarios"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctUnn09Of4rBuakQhu-Q2qpc"
   ],
-  "uploadDate": null,
-  "duration": 3844,
-  "chapters": []
+  "uploadDate": "2020-05-19",
+  "duration": 3843,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 691,
+      "title": "Introduction"
+    },
+    {
+      "start": 691,
+      "end": 1058,
+      "title": "Surat al-Tur overview"
+    },
+    {
+      "start": 1058,
+      "end": 1774,
+      "title": "Surat al-Najm analysis"
+    },
+    {
+      "start": 1774,
+      "end": 2003,
+      "title": "Surat al-Qamar explanation"
+    },
+    {
+      "start": 2003,
+      "end": 2972,
+      "title": "Surat al-Rahman analysis"
+    },
+    {
+      "start": 2972,
+      "end": 3332,
+      "title": "Surat al-Waqi'ah overview"
+    },
+    {
+      "start": 3332,
+      "end": 3843,
+      "title": "Surat al-Hadid analysis"
+    }
+  ]
 }

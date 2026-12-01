@@ -6,7 +6,103 @@
   "playlists": [
     "PLYZxc42QNctXqgEpxF8L-ZItU3uBAjtOR"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-02-14",
   "duration": 3306,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 100,
+      "title": "Introduction to resurrection"
+    },
+    {
+      "start": 100,
+      "end": 223,
+      "title": "Humiliation of the arrogant"
+    },
+    {
+      "start": 223,
+      "end": 304,
+      "title": "Punishment for the prideful"
+    },
+    {
+      "start": 304,
+      "end": 445,
+      "title": "Appearance of the shameless"
+    },
+    {
+      "start": 445,
+      "end": 536,
+      "title": "Resurrection of the righteous"
+    },
+    {
+      "start": 536,
+      "end": 662,
+      "title": "Deeds and resurrection"
+    },
+    {
+      "start": 662,
+      "end": 864,
+      "title": "Clothing of the prophets"
+    },
+    {
+      "start": 864,
+      "end": 1044,
+      "title": "Resurrection of animals"
+    },
+    {
+      "start": 1044,
+      "end": 1243,
+      "title": "Justice for all creatures"
+    },
+    {
+      "start": 1243,
+      "end": 1504,
+      "title": "Loss of senses and sight"
+    },
+    {
+      "start": 1504,
+      "end": 1604,
+      "title": "The Gathering (Al-Hashr)"
+    },
+    {
+      "start": 1604,
+      "end": 1926,
+      "title": "The land of resurrection"
+    },
+    {
+      "start": 1926,
+      "end": 2043,
+      "title": "Locating others on judgment"
+    },
+    {
+      "start": 2043,
+      "end": 2231,
+      "title": "Terror and the close sun"
+    },
+    {
+      "start": 2231,
+      "end": 2421,
+      "title": "Sweat based on deeds"
+    },
+    {
+      "start": 2421,
+      "end": 2609,
+      "title": "Duration of judgment day"
+    },
+    {
+      "start": 2609,
+      "end": 2860,
+      "title": "Relativity of time"
+    },
+    {
+      "start": 2860,
+      "end": 3026,
+      "title": "Finality of judgment"
+    },
+    {
+      "start": 3026,
+      "end": 3306,
+      "title": "Questions and answers"
+    }
+  ]
 }
