@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1849,
-  "chapters": []
+  "uploadDate": "2012-10-31",
+  "duration": 1848,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "The purpose of creation"
+    },
+    {
+      "start": 158,
+      "end": 284,
+      "title": "Wealth and faith"
+    },
+    {
+      "start": 284,
+      "end": 441,
+      "title": "Generosity in tradition"
+    },
+    {
+      "start": 441,
+      "end": 719,
+      "title": "Charity in the early Quran"
+    },
+    {
+      "start": 719,
+      "end": 961,
+      "title": "Language of wealth and money"
+    },
+    {
+      "start": 961,
+      "end": 1113,
+      "title": "Terminology of charity"
+    },
+    {
+      "start": 1113,
+      "end": 1445,
+      "title": "The mechanics of zakat"
+    },
+    {
+      "start": 1445,
+      "end": 1662,
+      "title": "Economic responsibility"
+    },
+    {
+      "start": 1662,
+      "end": 1848,
+      "title": "A call for community action"
+    }
+  ]
 }

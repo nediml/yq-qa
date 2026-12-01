@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1831,
-  "chapters": []
+  "uploadDate": "2012-07-10",
+  "duration": 1830,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 156,
+      "title": "Modernity and Islamic history"
+    },
+    {
+      "start": 156,
+      "end": 575,
+      "title": "The history of paper"
+    },
+    {
+      "start": 575,
+      "end": 968,
+      "title": "Banning the printing press"
+    },
+    {
+      "start": 968,
+      "end": 1595,
+      "title": "Adapting to modern life"
+    },
+    {
+      "start": 1595,
+      "end": 1830,
+      "title": "The power of Dua"
+    }
+  ]
 }

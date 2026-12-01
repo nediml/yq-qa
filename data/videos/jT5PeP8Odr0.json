@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1617,
-  "chapters": []
+  "uploadDate": "2013-09-11",
+  "duration": 1616,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 78,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 78,
+      "end": 429,
+      "title": "Understanding religious labels"
+    },
+    {
+      "start": 429,
+      "end": 639,
+      "title": "The danger of divisiveness"
+    },
+    {
+      "start": 639,
+      "end": 1042,
+      "title": "Scholarly guidance on disputes"
+    },
+    {
+      "start": 1042,
+      "end": 1525,
+      "title": "Circles of cooperation"
+    },
+    {
+      "start": 1525,
+      "end": 1616,
+      "title": "Conclusion and call for unity"
+    }
+  ]
 }

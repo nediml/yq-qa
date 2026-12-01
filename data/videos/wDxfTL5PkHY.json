@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1901,
-  "chapters": []
+  "uploadDate": "2013-08-04",
+  "duration": 1900,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 53,
+      "title": "Introduction to Zakat"
+    },
+    {
+      "start": 53,
+      "end": 242,
+      "title": "Purpose and benefits"
+    },
+    {
+      "start": 242,
+      "end": 353,
+      "title": "Obligation on wealth"
+    },
+    {
+      "start": 353,
+      "end": 442,
+      "title": "Types of zakatable wealth"
+    },
+    {
+      "start": 442,
+      "end": 521,
+      "title": "Calculating the nisab"
+    },
+    {
+      "start": 521,
+      "end": 693,
+      "title": "Handling debts"
+    },
+    {
+      "start": 693,
+      "end": 798,
+      "title": "Zakat on jewelry"
+    },
+    {
+      "start": 798,
+      "end": 1096,
+      "title": "Zakat on investments"
+    },
+    {
+      "start": 1096,
+      "end": 1391,
+      "title": "Calculation methods"
+    },
+    {
+      "start": 1391,
+      "end": 1523,
+      "title": "Business commodities"
+    },
+    {
+      "start": 1523,
+      "end": 1900,
+      "title": "Recipients of Zakat"
+    }
+  ]
 }

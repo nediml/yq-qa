@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1412,
-  "chapters": []
+  "uploadDate": "2012-09-02",
+  "duration": 1411,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 142,
+      "title": "Introduction and Role Models"
+    },
+    {
+      "start": 142,
+      "end": 228,
+      "title": "Defining the Talk's Title"
+    },
+    {
+      "start": 228,
+      "end": 425,
+      "title": "Understanding Islamic Pride"
+    },
+    {
+      "start": 425,
+      "end": 844,
+      "title": "Embracing American Identity"
+    },
+    {
+      "start": 844,
+      "end": 1049,
+      "title": "Patriotism and Islam"
+    },
+    {
+      "start": 1049,
+      "end": 1349,
+      "title": "Applying Islamic Values"
+    },
+    {
+      "start": 1349,
+      "end": 1411,
+      "title": "Conclusion and Final Thought"
+    }
+  ]
 }

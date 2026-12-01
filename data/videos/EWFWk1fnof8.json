@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2005,
-  "chapters": []
+  "uploadDate": "2012-09-04",
+  "duration": 2004,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 80,
+      "title": "Introduction and personal story"
+    },
+    {
+      "start": 80,
+      "end": 216,
+      "title": "Understanding parental perspective"
+    },
+    {
+      "start": 216,
+      "end": 331,
+      "title": "Children as blessings"
+    },
+    {
+      "start": 331,
+      "end": 476,
+      "title": "Prophetic examples of parenthood"
+    },
+    {
+      "start": 476,
+      "end": 628,
+      "title": "Responsibilities of Muslim parents"
+    },
+    {
+      "start": 628,
+      "end": 786,
+      "title": "Lessons from Ibrahim's Dawa"
+    },
+    {
+      "start": 786,
+      "end": 972,
+      "title": "Treating teenagers as adults"
+    },
+    {
+      "start": 972,
+      "end": 1127,
+      "title": "Lookman's advice to his son"
+    },
+    {
+      "start": 1127,
+      "end": 1276,
+      "title": "Consequences of parental neglect"
+    },
+    {
+      "start": 1276,
+      "end": 1406,
+      "title": "Spiritual rewards of raising children"
+    },
+    {
+      "start": 1406,
+      "end": 1480,
+      "title": "Practical steps in Islamic nurturing"
+    },
+    {
+      "start": 1480,
+      "end": 1866,
+      "title": "Role modeling and firm guidance"
+    },
+    {
+      "start": 1866,
+      "end": 2004,
+      "title": "Conclusion and final reflections"
+    }
+  ]
 }

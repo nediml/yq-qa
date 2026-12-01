@@ -6,7 +6,28 @@
   "playlists": [
     "PLFDFA7BF9D392BAF3"
   ],
-  "uploadDate": null,
-  "duration": 315,
-  "chapters": []
+  "uploadDate": "2014-11-13",
+  "duration": 314,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Prophet's social involvement"
+    },
+    {
+      "start": 60,
+      "end": 135,
+      "title": "Overcoming minority isolation"
+    },
+    {
+      "start": 135,
+      "end": 222,
+      "title": "Dawah through social action"
+    },
+    {
+      "start": 222,
+      "end": 314,
+      "title": "Upholding universal values"
+    }
+  ]
 }

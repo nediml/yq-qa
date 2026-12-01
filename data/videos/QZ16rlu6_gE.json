@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 881,
-  "chapters": []
+  "uploadDate": "2013-04-04",
+  "duration": 880,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 136,
+      "title": "Introduction and humility"
+    },
+    {
+      "start": 136,
+      "end": 286,
+      "title": "Preconditions for outreach"
+    },
+    {
+      "start": 286,
+      "end": 442,
+      "title": "Integrating into society"
+    },
+    {
+      "start": 442,
+      "end": 630,
+      "title": "The power of small actions"
+    },
+    {
+      "start": 630,
+      "end": 880,
+      "title": "The impact of individual faith"
+    }
+  ]
 }

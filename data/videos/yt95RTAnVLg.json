@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3341,
-  "chapters": []
+  "uploadDate": "2019-04-17",
+  "duration": 3340,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "Introduction and background"
+    },
+    {
+      "start": 62,
+      "end": 427,
+      "title": "Defining salafism"
+    },
+    {
+      "start": 427,
+      "end": 692,
+      "title": "Varied nature of the movement"
+    },
+    {
+      "start": 692,
+      "end": 1029,
+      "title": "Existing academic typologies"
+    },
+    {
+      "start": 1029,
+      "end": 1407,
+      "title": "Critique of current models"
+    },
+    {
+      "start": 1407,
+      "end": 2267,
+      "title": "Egypt as a case study"
+    },
+    {
+      "start": 2267,
+      "end": 2654,
+      "title": "Regional impact and analysis"
+    },
+    {
+      "start": 2654,
+      "end": 2932,
+      "title": "Shifting institutional alliances"
+    },
+    {
+      "start": 2932,
+      "end": 3340,
+      "title": "Proposed typology and conclusion"
+    }
+  ]
 }

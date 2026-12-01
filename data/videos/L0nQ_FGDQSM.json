@@ -6,7 +6,163 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-10-24",
   "duration": 8472,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 33,
+      "title": "Introduction to Dawa"
+    },
+    {
+      "start": 33,
+      "end": 209,
+      "title": "Rethinking Dawa strategies"
+    },
+    {
+      "start": 209,
+      "end": 489,
+      "title": "Psychological aspects of Dawa"
+    },
+    {
+      "start": 489,
+      "end": 711,
+      "title": "Understanding groupthink"
+    },
+    {
+      "start": 711,
+      "end": 911,
+      "title": "Cultural barriers in Dawa"
+    },
+    {
+      "start": 911,
+      "end": 1370,
+      "title": "In-group bias and terrorism"
+    },
+    {
+      "start": 1370,
+      "end": 1642,
+      "title": "Limitations of arguments"
+    },
+    {
+      "start": 1642,
+      "end": 1944,
+      "title": "Perception of the Sira"
+    },
+    {
+      "start": 1944,
+      "end": 2164,
+      "title": "Emotional and psychological conversion"
+    },
+    {
+      "start": 2164,
+      "end": 2657,
+      "title": "Role of character in Dawa"
+    },
+    {
+      "start": 2657,
+      "end": 2778,
+      "title": "Historical context of Islamic expansion"
+    },
+    {
+      "start": 2778,
+      "end": 3148,
+      "title": "Reaffirming Muslim faith"
+    },
+    {
+      "start": 3148,
+      "end": 3401,
+      "title": "Q&A: The role of the Quran"
+    },
+    {
+      "start": 3401,
+      "end": 3622,
+      "title": "Tapping into the fitrah"
+    },
+    {
+      "start": 3622,
+      "end": 3815,
+      "title": "Q&A: Challenges for youth"
+    },
+    {
+      "start": 3815,
+      "end": 4220,
+      "title": "Addressing misconceptions about the Sira"
+    },
+    {
+      "start": 4220,
+      "end": 4753,
+      "title": "The miracle of the Quran"
+    },
+    {
+      "start": 4753,
+      "end": 5003,
+      "title": "Q&A: Raiding caravans"
+    },
+    {
+      "start": 5003,
+      "end": 5233,
+      "title": "Q&A: Religion and politics"
+    },
+    {
+      "start": 5233,
+      "end": 5540,
+      "title": "Q&A: Charges of instability"
+    },
+    {
+      "start": 5540,
+      "end": 5903,
+      "title": "Q&A: The age of Aisha"
+    },
+    {
+      "start": 5903,
+      "end": 6340,
+      "title": "Q&A: Role of political pressure"
+    },
+    {
+      "start": 6340,
+      "end": 6535,
+      "title": "Q&A: Social context of historical events"
+    },
+    {
+      "start": 6535,
+      "end": 6994,
+      "title": "Q&A: The Banu Qurayza incident"
+    },
+    {
+      "start": 6994,
+      "end": 7328,
+      "title": "Q&A: Political context and traitors"
+    },
+    {
+      "start": 7328,
+      "end": 7613,
+      "title": "Q&A: Marriages of the Prophet"
+    },
+    {
+      "start": 7613,
+      "end": 7823,
+      "title": "Q&A: The miracle of admiration"
+    },
+    {
+      "start": 7823,
+      "end": 8107,
+      "title": "Q&A: Fanaticism and love"
+    },
+    {
+      "start": 8107,
+      "end": 8343,
+      "title": "Q&A: Disenfranchisement and reaction"
+    },
+    {
+      "start": 8343,
+      "end": 8448,
+      "title": "Q&A: The Satanic Verses"
+    },
+    {
+      "start": 8448,
+      "end": 8472,
+      "title": "Conclusion"
+    }
+  ]
 }

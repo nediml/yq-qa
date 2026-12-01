@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1964,
-  "chapters": []
+  "uploadDate": "2012-12-07",
+  "duration": 1963,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 153,
+      "title": "Introduction to the guest"
+    },
+    {
+      "start": 153,
+      "end": 418,
+      "title": "Defining the Islamic stance"
+    },
+    {
+      "start": 418,
+      "end": 694,
+      "title": "Managing natural temptations"
+    },
+    {
+      "start": 694,
+      "end": 915,
+      "title": "Personal stories and advice"
+    },
+    {
+      "start": 915,
+      "end": 1140,
+      "title": "Societal impacts on morality"
+    },
+    {
+      "start": 1140,
+      "end": 1331,
+      "title": "Finding purpose in faith"
+    },
+    {
+      "start": 1331,
+      "end": 1514,
+      "title": "Eddie's personal transformation"
+    },
+    {
+      "start": 1514,
+      "end": 1752,
+      "title": "Spiritual healing and hope"
+    },
+    {
+      "start": 1752,
+      "end": 1963,
+      "title": "Accountability and closing"
+    }
+  ]
 }

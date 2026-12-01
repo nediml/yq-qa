@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1964,
-  "chapters": []
+  "uploadDate": "2012-09-12",
+  "duration": 1963,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "Introduction to the panel"
+    },
+    {
+      "start": 88,
+      "end": 269,
+      "title": "Defining terms and concepts"
+    },
+    {
+      "start": 269,
+      "end": 448,
+      "title": "Reason, Revelation, and faith"
+    },
+    {
+      "start": 448,
+      "end": 641,
+      "title": "The role of cultural norms"
+    },
+    {
+      "start": 641,
+      "end": 939,
+      "title": "Reconciling Islam and modernity"
+    },
+    {
+      "start": 939,
+      "end": 1207,
+      "title": "Advice for new families"
+    },
+    {
+      "start": 1207,
+      "end": 1584,
+      "title": "Identity as a Muslim in the West"
+    },
+    {
+      "start": 1584,
+      "end": 1822,
+      "title": "Raising children in modern schools"
+    },
+    {
+      "start": 1822,
+      "end": 1963,
+      "title": "Addressing marital challenges"
+    }
+  ]
 }
