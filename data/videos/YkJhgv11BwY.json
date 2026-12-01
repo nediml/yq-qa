@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctWaIADnVffXRg3YbYowtlyf"
   ],
-  "uploadDate": null,
-  "duration": 1474,
-  "chapters": []
+  "uploadDate": "2012-10-16",
+  "duration": 1473,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 71,
+      "title": "Introduction"
+    },
+    {
+      "start": 71,
+      "end": 388,
+      "title": "Mob mentality"
+    },
+    {
+      "start": 388,
+      "end": 664,
+      "title": "The hypocrites"
+    },
+    {
+      "start": 664,
+      "end": 1041,
+      "title": "Expulsion from Islam"
+    },
+    {
+      "start": 1041,
+      "end": 1473,
+      "title": "Surat al Munafiq"
+    }
+  ]
 }
