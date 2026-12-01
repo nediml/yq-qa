@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-07-01",
   "duration": 3023,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 99,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 99,
+      "end": 526,
+      "title": "Prophetic ranks and levels"
+    },
+    {
+      "start": 526,
+      "end": 920,
+      "title": "The concept of ulul azmi"
+    },
+    {
+      "start": 920,
+      "end": 1201,
+      "title": "Hierarchy of the messengers"
+    },
+    {
+      "start": 1201,
+      "end": 1334,
+      "title": "The status of Prophet Muhammad"
+    },
+    {
+      "start": 1334,
+      "end": 1731,
+      "title": "Tafdil vs. tafriq"
+    },
+    {
+      "start": 1731,
+      "end": 2834,
+      "title": "Reconciling hadith and Quran"
+    },
+    {
+      "start": 2834,
+      "end": 3023,
+      "title": "Future course of the series"
+    }
+  ]
 }

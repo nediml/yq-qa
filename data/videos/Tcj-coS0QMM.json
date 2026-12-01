@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUIsBRE5XCY6eICwl_W8jnj"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-05-09",
   "duration": 630,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 73,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 73,
+      "end": 172,
+      "title": "The Companions"
+    },
+    {
+      "start": 172,
+      "end": 291,
+      "title": "Marks on Their Faces"
+    },
+    {
+      "start": 291,
+      "end": 601,
+      "title": "The Parable of the Seed"
+    },
+    {
+      "start": 601,
+      "end": 630,
+      "title": "The Parable for the Sahaba"
+    }
+  ]
 }

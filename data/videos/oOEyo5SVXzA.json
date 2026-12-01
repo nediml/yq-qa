@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-07-15",
   "duration": 3392,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 69,
+      "end": 248,
+      "title": "Sources of prophetic stories"
+    },
+    {
+      "start": 248,
+      "end": 358,
+      "title": "Tafsir and hadith commentaries"
+    },
+    {
+      "start": 358,
+      "end": 608,
+      "title": "Folklore and unreliable books"
+    },
+    {
+      "start": 608,
+      "end": 778,
+      "title": "Modern interest and synthesis"
+    },
+    {
+      "start": 778,
+      "end": 1051,
+      "title": "Changing educational paradigms"
+    },
+    {
+      "start": 1051,
+      "end": 1537,
+      "title": "Balancing academic and lectures"
+    },
+    {
+      "start": 1537,
+      "end": 1905,
+      "title": "The issue of Israeli narrations"
+    },
+    {
+      "start": 1905,
+      "end": 2211,
+      "title": "Reconciling contradictory reports"
+    },
+    {
+      "start": 2211,
+      "end": 2536,
+      "title": "Scholarly use of Israeli sources"
+    },
+    {
+      "start": 2536,
+      "end": 3392,
+      "title": "Integrating history and theology"
+    }
+  ]
 }

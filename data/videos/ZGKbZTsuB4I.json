@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-05-27",
   "duration": 2587,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 493,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 493,
+      "end": 944,
+      "title": "They Are Tested More than Anyone Else"
+    },
+    {
+      "start": 944,
+      "end": 1026,
+      "title": "The Infallibility of the Prophets"
+    },
+    {
+      "start": 1026,
+      "end": 1412,
+      "title": "The Infallibility of the Prophets"
+    },
+    {
+      "start": 1412,
+      "end": 2030,
+      "title": "The Prophets Are Protected"
+    },
+    {
+      "start": 2030,
+      "end": 2587,
+      "title": "The Flying Cranes"
+    }
+  ]
 }
