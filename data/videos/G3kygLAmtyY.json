@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
-  "duration": 314,
-  "chapters": []
+  "uploadDate": "2019-05-01",
+  "duration": 313,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 158,
+      "end": 171,
+      "title": "WIVES, RESPECT YOUR HUSBAND'S KNOWLEDGE AND JUDGMENT"
+    },
+    {
+      "start": 171,
+      "end": 203,
+      "title": "DON'T TREAT HIM LIKE A CHILD"
+    },
+    {
+      "start": 203,
+      "end": 248,
+      "title": "WHEN A HUSBAND IS CHALLENGED, HE BECOMES ARGUMENTATIVE"
+    },
+    {
+      "start": 248,
+      "end": 313,
+      "title": "HE DOESN'T WANT HIS WIFE TO START LECTURING HIM"
+    }
+  ]
 }

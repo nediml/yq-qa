@@ -6,7 +6,18 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
-  "duration": 706,
-  "chapters": []
+  "uploadDate": "2019-08-23",
+  "duration": 705,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 148,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 148,
+      "end": 705,
+      "title": "Was Prophet Muhammad born in the year of the elephant?"
+    }
+  ]
 }

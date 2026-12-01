@@ -6,7 +6,98 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
-  "duration": 442,
-  "chapters": []
+  "uploadDate": "2019-10-15",
+  "duration": 441,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 25,
+      "title": "Intro"
+    },
+    {
+      "start": 25,
+      "end": 55,
+      "title": "Minimum and Maximum"
+    },
+    {
+      "start": 55,
+      "end": 67,
+      "title": "Trim after certain length"
+    },
+    {
+      "start": 67,
+      "end": 106,
+      "title": "How can it be in the middle"
+    },
+    {
+      "start": 106,
+      "end": 122,
+      "title": "The obligation"
+    },
+    {
+      "start": 122,
+      "end": 145,
+      "title": "Growing the beard"
+    },
+    {
+      "start": 145,
+      "end": 184,
+      "title": "What is a beard"
+    },
+    {
+      "start": 184,
+      "end": 207,
+      "title": "Mustahab"
+    },
+    {
+      "start": 207,
+      "end": 226,
+      "title": "Beard less than a fistful"
+    },
+    {
+      "start": 226,
+      "end": 260,
+      "title": "What is the bare minimum"
+    },
+    {
+      "start": 260,
+      "end": 278,
+      "title": "Modern scholars"
+    },
+    {
+      "start": 278,
+      "end": 306,
+      "title": "Beard definition"
+    },
+    {
+      "start": 306,
+      "end": 333,
+      "title": "The draw line"
+    },
+    {
+      "start": 333,
+      "end": 350,
+      "title": "Not a beard"
+    },
+    {
+      "start": 350,
+      "end": 373,
+      "title": "Shaving hair below the eyebrows"
+    },
+    {
+      "start": 373,
+      "end": 383,
+      "title": "Shaving down to the cheek"
+    },
+    {
+      "start": 383,
+      "end": 396,
+      "title": "Using an average trimmer"
+    },
+    {
+      "start": 396,
+      "end": 441,
+      "title": "Fashionable beard"
+    }
+  ]
 }

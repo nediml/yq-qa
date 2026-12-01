@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
-  "duration": 257,
-  "chapters": []
+  "uploadDate": "2019-07-15",
+  "duration": 256,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 77,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 77,
+      "end": 111,
+      "title": "THE MAINSTREAM OF THE UMMAH SHALL ALWAYS BE RIGHTLY GUIDED"
+    },
+    {
+      "start": 111,
+      "end": 185,
+      "title": "NOT THE MAINSTREAM INTERPRETATION"
+    },
+    {
+      "start": 185,
+      "end": 256,
+      "title": "THEOLOGY WILL NOT CHANGE, BELIEVE DOES NOT CHANGE"
+    }
+  ]
 }

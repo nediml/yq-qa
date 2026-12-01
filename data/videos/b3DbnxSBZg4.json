@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
-  "duration": 400,
-  "chapters": []
+  "uploadDate": "2019-08-16",
+  "duration": 399,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 86,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 86,
+      "end": 197,
+      "title": "Prophet (SAW) is the study of somebody we need to follow"
+    },
+    {
+      "start": 197,
+      "end": 270,
+      "title": "Islamophobia"
+    },
+    {
+      "start": 270,
+      "end": 399,
+      "title": "The Seerah is A Miracle"
+    }
+  ]
 }

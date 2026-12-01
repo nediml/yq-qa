@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-10-19",
   "duration": 411,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 186,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 186,
+      "end": 211,
+      "title": "FIND A MENTOR"
+    },
+    {
+      "start": 211,
+      "end": 230,
+      "title": "YOU NEED TO HAVE SOMEBODY WHO IS MORE KNOWLEDGEABLE THAN YOU"
+    },
+    {
+      "start": 230,
+      "end": 411,
+      "title": "CERTAIN THINGS, YOU NEED TO STUDY, WITHOUT ANY EXCEPTION"
+    }
+  ]
 }
