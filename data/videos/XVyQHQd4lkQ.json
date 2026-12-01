@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctVGlCOkwu7QRajWXNRfQsAg"
   ],
-  "uploadDate": null,
-  "duration": 931,
-  "chapters": []
+  "uploadDate": "2014-07-19",
+  "duration": 930,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Introduction"
+    },
+    {
+      "start": 30,
+      "end": 260,
+      "title": "What is Rabbi Allamn"
+    },
+    {
+      "start": 260,
+      "end": 420,
+      "title": "What does Rabbi Allamn exclude"
+    },
+    {
+      "start": 420,
+      "end": 580,
+      "title": "What does Rabbi Allamn mean"
+    },
+    {
+      "start": 580,
+      "end": 930,
+      "title": "Synthesis and Harmony"
+    }
+  ]
 }

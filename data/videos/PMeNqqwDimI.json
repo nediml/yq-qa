@@ -6,7 +6,93 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2014-05-13",
   "duration": 5634,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 70,
+      "title": "Introduction"
+    },
+    {
+      "start": 70,
+      "end": 273,
+      "title": "Tension and Reconcilliation"
+    },
+    {
+      "start": 273,
+      "end": 430,
+      "title": "Modern Context"
+    },
+    {
+      "start": 430,
+      "end": 643,
+      "title": "Defining Intellect in Islam"
+    },
+    {
+      "start": 643,
+      "end": 907,
+      "title": "Restraint and Wisdom"
+    },
+    {
+      "start": 907,
+      "end": 1330,
+      "title": "The Four Arenas of Thought"
+    },
+    {
+      "start": 1330,
+      "end": 1500,
+      "title": "Thinking for Believers"
+    },
+    {
+      "start": 1500,
+      "end": 1731,
+      "title": "Ignorance and Disobedience"
+    },
+    {
+      "start": 1731,
+      "end": 2020,
+      "title": "Ibn Taymiyyah's Perspective"
+    },
+    {
+      "start": 2020,
+      "end": 2352,
+      "title": "Precedence of Scripture"
+    },
+    {
+      "start": 2352,
+      "end": 2626,
+      "title": "The Role of Authority"
+    },
+    {
+      "start": 2626,
+      "end": 2806,
+      "title": "Subservient Intellect"
+    },
+    {
+      "start": 2806,
+      "end": 3535,
+      "title": "Q&A: Interpretation"
+    },
+    {
+      "start": 3535,
+      "end": 4073,
+      "title": "Q&A: Cultural Pressures"
+    },
+    {
+      "start": 4073,
+      "end": 4459,
+      "title": "Q&A: Literalism vs Context"
+    },
+    {
+      "start": 4459,
+      "end": 5060,
+      "title": "Q&A: The Fitra"
+    },
+    {
+      "start": 5060,
+      "end": 5634,
+      "title": "Final Thoughts"
+    }
+  ]
 }

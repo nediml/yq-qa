@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctUR-T51Mp9w5ZiByiCPLvjY"
   ],
-  "uploadDate": null,
-  "duration": 1211,
-  "chapters": []
+  "uploadDate": "2013-07-24",
+  "duration": 1210,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to Surah Al-Ma'idah"
+    },
+    {
+      "start": 90,
+      "end": 264,
+      "title": "The concept of covenants"
+    },
+    {
+      "start": 264,
+      "end": 680,
+      "title": "Perfection of the religion"
+    },
+    {
+      "start": 680,
+      "end": 841,
+      "title": "Preservation of the faith"
+    },
+    {
+      "start": 841,
+      "end": 951,
+      "title": "Citizenship and obligations"
+    },
+    {
+      "start": 951,
+      "end": 1124,
+      "title": "Blessings and spiritual power"
+    },
+    {
+      "start": 1124,
+      "end": 1210,
+      "title": "Conclusion and celebration"
+    }
+  ]
 }

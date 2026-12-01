@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 7365,
-  "chapters": []
+  "uploadDate": "2014-11-04",
+  "duration": 7364,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 100,
+      "title": "Introduction to magic"
+    },
+    {
+      "start": 100,
+      "end": 220,
+      "title": "Defining magic"
+    },
+    {
+      "start": 220,
+      "end": 1057,
+      "title": "Story of Moses and magic"
+    },
+    {
+      "start": 1057,
+      "end": 2230,
+      "title": "Story of Solomon and magic"
+    },
+    {
+      "start": 2230,
+      "end": 2840,
+      "title": "Magic and the Prophet"
+    },
+    {
+      "start": 2840,
+      "end": 3088,
+      "title": "Types of magic"
+    },
+    {
+      "start": 3088,
+      "end": 4230,
+      "title": "The nature of Jin and magic"
+    },
+    {
+      "start": 4230,
+      "end": 5324,
+      "title": "The reality of magic"
+    },
+    {
+      "start": 5324,
+      "end": 6230,
+      "title": "Detecting magic"
+    },
+    {
+      "start": 6230,
+      "end": 7364,
+      "title": "Combating magic"
+    }
+  ]
 }

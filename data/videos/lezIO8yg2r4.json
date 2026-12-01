@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 5944,
-  "chapters": []
+  "uploadDate": "2014-08-04",
+  "duration": 5943,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 1065,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 1065,
+      "end": 1220,
+      "title": "The Hijacking of the Gaga"
+    },
+    {
+      "start": 1220,
+      "end": 2605,
+      "title": "The Movement of Accountability"
+    },
+    {
+      "start": 2605,
+      "end": 2840,
+      "title": "The Luxor Massacre"
+    },
+    {
+      "start": 2840,
+      "end": 3582,
+      "title": "The Encyclopedia of Jihad"
+    },
+    {
+      "start": 3582,
+      "end": 4180,
+      "title": "Should We Go to Syria"
+    },
+    {
+      "start": 4180,
+      "end": 5664,
+      "title": "The Basics of Islam"
+    },
+    {
+      "start": 5664,
+      "end": 5943,
+      "title": "Muslim Rulers and Leadership"
+    }
+  ]
 }
