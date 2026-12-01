@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWLce56Y-GMiHrRImIWXcAY"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-07-27",
   "duration": 721,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 303,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 303,
+      "end": 392,
+      "title": "make the salah a primary pillar of our daily lives"
+    },
+    {
+      "start": 392,
+      "end": 657,
+      "title": "increase your duas in the sajdah"
+    },
+    {
+      "start": 657,
+      "end": 721,
+      "title": "start praying with only the father prayers"
+    }
+  ]
 }

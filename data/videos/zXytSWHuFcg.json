@@ -6,7 +6,93 @@
   "playlists": [
     "PLYZxc42QNctXlLy7ahBIdnB6xRoyNrCiF"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-07-21",
   "duration": 4336,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "Introduction"
+    },
+    {
+      "start": 158,
+      "end": 294,
+      "title": "Uniqueness of Surah Yusuf"
+    },
+    {
+      "start": 294,
+      "end": 382,
+      "title": "Context of Revelation"
+    },
+    {
+      "start": 382,
+      "end": 571,
+      "title": "Personal and Public Trials"
+    },
+    {
+      "start": 571,
+      "end": 710,
+      "title": "The Ta'if Incident"
+    },
+    {
+      "start": 710,
+      "end": 973,
+      "title": "Reasons for Revelation"
+    },
+    {
+      "start": 973,
+      "end": 1322,
+      "title": "The Broken Letters"
+    },
+    {
+      "start": 1322,
+      "end": 1554,
+      "title": "Nature of the Quran"
+    },
+    {
+      "start": 1554,
+      "end": 1845,
+      "title": "Clarity and Authenticity"
+    },
+    {
+      "start": 1845,
+      "end": 2023,
+      "title": "Preservation and Structure"
+    },
+    {
+      "start": 2023,
+      "end": 2231,
+      "title": "The Royal Plural"
+    },
+    {
+      "start": 2231,
+      "end": 2323,
+      "title": "Descent of the Quran"
+    },
+    {
+      "start": 2323,
+      "end": 2503,
+      "title": "An Arabic Quran"
+    },
+    {
+      "start": 2503,
+      "end": 2722,
+      "title": "Foreign Words in Quran"
+    },
+    {
+      "start": 2722,
+      "end": 3026,
+      "title": "Translation and Understanding"
+    },
+    {
+      "start": 3026,
+      "end": 3352,
+      "title": "Importance of Learning Arabic"
+    },
+    {
+      "start": 3352,
+      "end": 4336,
+      "title": "The Best of Stories"
+    }
+  ]
 }

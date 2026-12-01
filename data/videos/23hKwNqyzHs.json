@@ -6,7 +6,23 @@
   "playlists": [
     "PL6525094FC0C68B78"
   ],
-  "uploadDate": null,
-  "duration": 111,
-  "chapters": []
+  "uploadDate": "2012-06-13",
+  "duration": 110,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 20,
+      "title": "Intro"
+    },
+    {
+      "start": 20,
+      "end": 35,
+      "title": "Question"
+    },
+    {
+      "start": 35,
+      "end": 110,
+      "title": "Conclusion"
+    }
+  ]
 }

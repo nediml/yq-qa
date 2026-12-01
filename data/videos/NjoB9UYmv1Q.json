@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-02",
   "duration": 3308,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 67,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 67,
+      "end": 429,
+      "title": "Disclaimer"
+    },
+    {
+      "start": 429,
+      "end": 473,
+      "title": "Ibn Kullab and El Mohasibi"
+    },
+    {
+      "start": 473,
+      "end": 496,
+      "title": "Ibn Kullab"
+    },
+    {
+      "start": 496,
+      "end": 1422,
+      "title": "Al-Muhasibi"
+    },
+    {
+      "start": 1422,
+      "end": 1914,
+      "title": "Ibn Huzaima"
+    },
+    {
+      "start": 1914,
+      "end": 2437,
+      "title": "An Elucidation on the Foundations of the Religion"
+    },
+    {
+      "start": 2437,
+      "end": 2873,
+      "title": "The Kadhiri Creed"
+    },
+    {
+      "start": 2873,
+      "end": 3308,
+      "title": "Ibn Furak"
+    }
+  ]
 }

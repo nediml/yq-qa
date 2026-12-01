@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 2915,
-  "chapters": []
+  "uploadDate": "2024-04-13",
+  "duration": 2914,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 216,
+      "title": "Introduction and updates"
+    },
+    {
+      "start": 216,
+      "end": 403,
+      "title": "Overview of the poem"
+    },
+    {
+      "start": 403,
+      "end": 931,
+      "title": "The story of the poem (Level 1)"
+    },
+    {
+      "start": 931,
+      "end": 1770,
+      "title": "Reciting the poem (Level 1)"
+    },
+    {
+      "start": 1770,
+      "end": 1927,
+      "title": "Academic analysis (Level 2)"
+    },
+    {
+      "start": 1927,
+      "end": 2914,
+      "title": "Deconstructing the myth (Level 3)"
+    }
+  ]
 }

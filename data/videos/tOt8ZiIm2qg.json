@@ -6,7 +6,128 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-07-18",
   "duration": 4449,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "The dream and the quest"
+    },
+    {
+      "start": 88,
+      "end": 204,
+      "title": "Salam's expedition"
+    },
+    {
+      "start": 204,
+      "end": 300,
+      "title": "Historical recording"
+    },
+    {
+      "start": 300,
+      "end": 451,
+      "title": "Legends of the inhabitants"
+    },
+    {
+      "start": 451,
+      "end": 575,
+      "title": "Geographical descriptions"
+    },
+    {
+      "start": 575,
+      "end": 736,
+      "title": "Folkloric tradition analysis"
+    },
+    {
+      "start": 736,
+      "end": 837,
+      "title": "Topic overview"
+    },
+    {
+      "start": 837,
+      "end": 927,
+      "title": "Alexander the Great debate"
+    },
+    {
+      "start": 927,
+      "end": 1056,
+      "title": "Historical identification of the wall"
+    },
+    {
+      "start": 1056,
+      "end": 1212,
+      "title": "Quranic analysis"
+    },
+    {
+      "start": 1212,
+      "end": 1383,
+      "title": "Clarifying personal position"
+    },
+    {
+      "start": 1383,
+      "end": 1561,
+      "title": "Interpreting the barrier"
+    },
+    {
+      "start": 1561,
+      "end": 1744,
+      "title": "Prophecy interpretations"
+    },
+    {
+      "start": 1744,
+      "end": 1973,
+      "title": "The Mongol invasion theory"
+    },
+    {
+      "start": 1973,
+      "end": 2133,
+      "title": "Review of the discussion"
+    },
+    {
+      "start": 2133,
+      "end": 2539,
+      "title": "Hadith examination"
+    },
+    {
+      "start": 2539,
+      "end": 2826,
+      "title": "The daily digging narration"
+    },
+    {
+      "start": 2826,
+      "end": 3133,
+      "title": "Critique of the digging Hadith"
+    },
+    {
+      "start": 3133,
+      "end": 3390,
+      "title": "Scholarly consensus on the narration"
+    },
+    {
+      "start": 3390,
+      "end": 3666,
+      "title": "Rational analysis of beliefs"
+    },
+    {
+      "start": 3666,
+      "end": 3890,
+      "title": "Scholarly dissenting views"
+    },
+    {
+      "start": 3890,
+      "end": 4033,
+      "title": "Conclusion on theology"
+    },
+    {
+      "start": 4033,
+      "end": 4218,
+      "title": "The danger of fanaticism"
+    },
+    {
+      "start": 4218,
+      "end": 4449,
+      "title": "Final remarks"
+    }
+  ]
 }

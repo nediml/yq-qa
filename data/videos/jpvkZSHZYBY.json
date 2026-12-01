@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 5380,
-  "chapters": []
+  "uploadDate": "2022-12-13",
+  "duration": 5379,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 327,
+      "title": "Introduction"
+    },
+    {
+      "start": 327,
+      "end": 732,
+      "title": "Dr. Fadel's background"
+    },
+    {
+      "start": 732,
+      "end": 1845,
+      "title": "Defining riba"
+    },
+    {
+      "start": 1845,
+      "end": 2045,
+      "title": "Riba in pre-Islamic times"
+    },
+    {
+      "start": 2045,
+      "end": 2390,
+      "title": "Technical rules of riba"
+    },
+    {
+      "start": 2390,
+      "end": 2723,
+      "title": "Prohibited exchanges"
+    },
+    {
+      "start": 2723,
+      "end": 3273,
+      "title": "Riba in debt contracts"
+    },
+    {
+      "start": 3273,
+      "end": 3811,
+      "title": "Loan exceptions"
+    },
+    {
+      "start": 3811,
+      "end": 4223,
+      "title": "Realities of pre-modern economies"
+    },
+    {
+      "start": 4223,
+      "end": 4606,
+      "title": "Modern banking application"
+    },
+    {
+      "start": 4606,
+      "end": 5040,
+      "title": "Dispensations and needs"
+    },
+    {
+      "start": 5040,
+      "end": 5379,
+      "title": "Future of Islamic finance"
+    }
+  ]
 }

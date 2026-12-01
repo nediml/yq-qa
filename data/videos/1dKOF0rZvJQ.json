@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 5718,
-  "chapters": []
+  "uploadDate": "2023-03-21",
+  "duration": 5717,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 302,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 302,
+      "end": 971,
+      "title": "Dr. Yasir Qadhi's perspective"
+    },
+    {
+      "start": 971,
+      "end": 1844,
+      "title": "Ustad Uthman's perspective"
+    },
+    {
+      "start": 1844,
+      "end": 2513,
+      "title": "Imam Tom's perspective"
+    },
+    {
+      "start": 2513,
+      "end": 3356,
+      "title": "Negotiating points of agreement"
+    },
+    {
+      "start": 3356,
+      "end": 4173,
+      "title": "Modern power and statecraft"
+    },
+    {
+      "start": 4173,
+      "end": 5218,
+      "title": "Minority roles and priorities"
+    },
+    {
+      "start": 5218,
+      "end": 5717,
+      "title": "Concluding thoughts"
+    }
+  ]
 }

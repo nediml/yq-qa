@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWLce56Y-GMiHrRImIWXcAY"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-07-26",
   "duration": 754,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "The importance of kinship"
+    },
+    {
+      "start": 92,
+      "end": 204,
+      "title": "Defining silat al-rahim"
+    },
+    {
+      "start": 204,
+      "end": 340,
+      "title": "Historical and divine context"
+    },
+    {
+      "start": 340,
+      "end": 463,
+      "title": "The sanctity of family bonds"
+    },
+    {
+      "start": 463,
+      "end": 600,
+      "title": "Managing family conflicts"
+    },
+    {
+      "start": 600,
+      "end": 754,
+      "title": "Reconciliation and rewards"
+    }
+  ]
 }

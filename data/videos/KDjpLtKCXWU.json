@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 5883,
-  "chapters": []
+  "uploadDate": "2021-06-28",
+  "duration": 5882,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 159,
+      "title": "Introduction and goals"
+    },
+    {
+      "start": 159,
+      "end": 416,
+      "title": "Post-9/11 context"
+    },
+    {
+      "start": 416,
+      "end": 704,
+      "title": "Breaking the silence"
+    },
+    {
+      "start": 704,
+      "end": 974,
+      "title": "Vocal criticism of policy"
+    },
+    {
+      "start": 974,
+      "end": 1251,
+      "title": "The student trust dilemma"
+    },
+    {
+      "start": 1251,
+      "end": 1560,
+      "title": "Basil's perspective"
+    },
+    {
+      "start": 1560,
+      "end": 1804,
+      "title": "Romanticizing jihad"
+    },
+    {
+      "start": 1804,
+      "end": 2134,
+      "title": "Radicalization and accountability"
+    },
+    {
+      "start": 2134,
+      "end": 2332,
+      "title": "Grace and regret"
+    },
+    {
+      "start": 2332,
+      "end": 2704,
+      "title": "Anger and policy realities"
+    },
+    {
+      "start": 2704,
+      "end": 3133,
+      "title": "The problem with DIY Islam"
+    },
+    {
+      "start": 3133,
+      "end": 3393,
+      "title": "Cycles of fanaticism"
+    },
+    {
+      "start": 3393,
+      "end": 3656,
+      "title": "Extremism and hypocrisy"
+    },
+    {
+      "start": 3656,
+      "end": 4216,
+      "title": "Navigating difficult times"
+    },
+    {
+      "start": 4216,
+      "end": 5882,
+      "title": "Final advice and reflections"
+    }
+  ]
 }

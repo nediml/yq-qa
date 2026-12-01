@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-06-05",
   "duration": 7036,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 289,
+      "title": "Introduction and disclaimer"
+    },
+    {
+      "start": 289,
+      "end": 540,
+      "title": "The human factor in theology"
+    },
+    {
+      "start": 540,
+      "end": 739,
+      "title": "Political context of kalam"
+    },
+    {
+      "start": 739,
+      "end": 1152,
+      "title": "Political context of Baghdad"
+    },
+    {
+      "start": 1152,
+      "end": 1556,
+      "title": "Rise of Nizam al-Mulk"
+    },
+    {
+      "start": 1556,
+      "end": 2049,
+      "title": "The Nizamiya madrasa system"
+    },
+    {
+      "start": 2049,
+      "end": 2544,
+      "title": "The fitna of Baghdad"
+    },
+    {
+      "start": 2544,
+      "end": 3527,
+      "title": "The fitna of Al-Qushayri"
+    },
+    {
+      "start": 3527,
+      "end": 3773,
+      "title": "Arrest of Abu Jafar"
+    },
+    {
+      "start": 3773,
+      "end": 4410,
+      "title": "Historical analysis of dominance"
+    },
+    {
+      "start": 4410,
+      "end": 5053,
+      "title": "Rise of Al-Ghazali"
+    },
+    {
+      "start": 5053,
+      "end": 5600,
+      "title": "Spreading to Egypt"
+    },
+    {
+      "start": 5600,
+      "end": 7036,
+      "title": "Conclusion and reflections"
+    }
+  ]
 }

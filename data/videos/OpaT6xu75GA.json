@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-09-24",
   "duration": 3976,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 66,
+      "title": "Introduction to topic"
+    },
+    {
+      "start": 66,
+      "end": 218,
+      "title": "Bridging faith traditions"
+    },
+    {
+      "start": 218,
+      "end": 384,
+      "title": "Academic and community work"
+    },
+    {
+      "start": 384,
+      "end": 533,
+      "title": "The Islamic Seminary"
+    },
+    {
+      "start": 533,
+      "end": 838,
+      "title": "Fiqh Council of America"
+    },
+    {
+      "start": 838,
+      "end": 981,
+      "title": "Balancing academy and faith"
+    },
+    {
+      "start": 981,
+      "end": 1275,
+      "title": "The Covenant verse"
+    },
+    {
+      "start": 1275,
+      "end": 1606,
+      "title": "Mainstream Sunni views"
+    },
+    {
+      "start": 1606,
+      "end": 1843,
+      "title": "Alternative viewpoints"
+    },
+    {
+      "start": 1843,
+      "end": 2089,
+      "title": "Ibn Taymiyyah's analysis"
+    },
+    {
+      "start": 2089,
+      "end": 2269,
+      "title": "Role of fitra"
+    },
+    {
+      "start": 2269,
+      "end": 2779,
+      "title": "Taymiyyah's hermeneutics"
+    },
+    {
+      "start": 2779,
+      "end": 3976,
+      "title": "Discussion and conclusion"
+    }
+  ]
 }

@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-09-28",
   "duration": 3726,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 278,
+      "title": "Withdrawal from social media"
+    },
+    {
+      "start": 278,
+      "end": 366,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 366,
+      "end": 516,
+      "title": "Historical context of Nishapur"
+    },
+    {
+      "start": 516,
+      "end": 643,
+      "title": "The Karamiyyah school"
+    },
+    {
+      "start": 643,
+      "end": 775,
+      "title": "Ibn Karam and his teachings"
+    },
+    {
+      "start": 775,
+      "end": 1008,
+      "title": "Karamiyyah theological beliefs"
+    },
+    {
+      "start": 1008,
+      "end": 1334,
+      "title": "Iman and anthropomorphism"
+    },
+    {
+      "start": 1334,
+      "end": 1569,
+      "title": "Sectarianism in Nishapur"
+    },
+    {
+      "start": 1569,
+      "end": 1723,
+      "title": "Rise of the Seljuks"
+    },
+    {
+      "start": 1723,
+      "end": 2045,
+      "title": "The Mehna of Nishapur"
+    },
+    {
+      "start": 2045,
+      "end": 2362,
+      "title": "Fall of Al-Kunduri"
+    },
+    {
+      "start": 2362,
+      "end": 2642,
+      "title": "Analysis of the persecution"
+    },
+    {
+      "start": 2642,
+      "end": 3048,
+      "title": "Letters of complaint"
+    },
+    {
+      "start": 3048,
+      "end": 3340,
+      "title": "Toleration of the Atharis"
+    },
+    {
+      "start": 3340,
+      "end": 3726,
+      "title": "Nizam al-Mulk and impact"
+    }
+  ]
 }

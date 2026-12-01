@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 4334,
-  "chapters": []
+  "uploadDate": "2021-02-23",
+  "duration": 4333,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 196,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 196,
+      "end": 364,
+      "title": "Quranic evidence on Jesus"
+    },
+    {
+      "start": 364,
+      "end": 791,
+      "title": "Analyzing Surah An-Nisa"
+    },
+    {
+      "start": 791,
+      "end": 1211,
+      "title": "Surah Az-Zukhruf interpretation"
+    },
+    {
+      "start": 1211,
+      "end": 1735,
+      "title": "Hadith on Jesus's return"
+    },
+    {
+      "start": 1735,
+      "end": 2228,
+      "title": "Early Islamic theological views"
+    },
+    {
+      "start": 2228,
+      "end": 2507,
+      "title": "Consensus in Islamic theology"
+    },
+    {
+      "start": 2507,
+      "end": 3968,
+      "title": "Modern controversies and debate"
+    },
+    {
+      "start": 3968,
+      "end": 4333,
+      "title": "Summary and final thoughts"
+    }
+  ]
 }
