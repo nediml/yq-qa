@@ -98,6 +98,7 @@ const channelFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/channel.jso
   playlists: { id: string; title: string; videos: string[] }[];
   other: string[];
   extra: { id: string; title: string; channel: string; videos: string[] }[];
+  uploads?: [string, string | null][];  // newest first, approximate dates
 };
 const resolve = (ids: string[]) => ids.filter((id) => videos.has(id)).map((id) => videos.get(id)!);
 export const channelPlaylists: Playlist[] = channelFile.playlists.map((p) => ({
@@ -118,6 +119,24 @@ export const qaPlaylistIds = new Set<string>(
 const memberOf = new Map<string, Playlist[]>();
 for (const p of allPlaylists) for (const v of p.videos) memberOf.set(v.id, [...(memberOf.get(v.id) ?? []), p]);
 export const playlistsOf = (v: Video) => memberOf.get(v.id) ?? [];
+
+// When a playlist last got a video: the exact upload date once a video is downloaded,
+// else the channel tab's approximate one ("3 years ago"). Ties go by upload order.
+const uploadOrder = new Map((channelFile.uploads ?? []).map(([id, d], i) => [id, { i, d }]));
+const dated = (v: Video) => v.uploadDate ?? uploadOrder.get(v.id)?.d ?? '';
+export const latest = (p: Playlist) => {
+  let date = '', rank = Infinity;
+  for (const v of p.videos) {
+    const d = dated(v);
+    if (d > date) date = d;
+    rank = Math.min(rank, uploadOrder.get(v.id)?.i ?? Infinity);
+  }
+  return { date, rank };
+};
+export const byLatest = (a: Playlist, b: Playlist) => {
+  const x = latest(a), y = latest(b);
+  return y.date.localeCompare(x.date) || x.rank - y.rank;
+};
 
 // Every video gets a page, transcribed or not.
 export const allVideos = [...videos.values()];

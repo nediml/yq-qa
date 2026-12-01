@@ -20,7 +20,9 @@ import yt_dlp
 from common import CHANNEL, VIDEOS, load_yaml, read_json, videos, write_json
 
 FLAT = {"quiet": True, "no_warnings": True, "skip_download": True,
-        "extract_flat": "in_playlist", "ignoreerrors": True}
+        "extract_flat": "in_playlist", "ignoreerrors": True,
+        # "3 years ago" -> an approximate timestamp on channel-tab entries (sorting only).
+        "extractor_args": {"youtubetab": {"approximate_date": [""]}}}
 
 
 def flat(url: str) -> list[dict]:
@@ -107,6 +109,10 @@ def main() -> int:
         "playlists": playlists,
         "other": other,
         "extra": extra,
+        # Every upload, newest first, with its approximate date ("3 years ago" resolved).
+        # Exact dates come with the download; this orders playlists by their newest video.
+        "uploads": [[e["id"], datetime.date.fromtimestamp(e["timestamp"]).isoformat() if e.get("timestamp") else None]
+                    for e in uploads if e["id"] not in shorts],
     })
     n = len(set(member) | set(other))
     print(f"wrote {CHANNEL.name}: {len(playlists)} playlists, {n} videos ({added} new stubs), "

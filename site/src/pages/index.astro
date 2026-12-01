@@ -1,71 +1,55 @@
 ---
 import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
-import QuestionList from '../components/QuestionList.astro';
-import Pager from '../components/Pager.astro';
 import {
-  categories, questions, inCategory, pages, url, channelPlaylists, otherUploads, extraPlaylists,
-  hasTranscript, hours, SCHOLAR, type Playlist,
+  url, channelPlaylists, otherUploads, extraPlaylists, hasTranscript, hours, latest, byLatest, SCHOLAR,
+  type Playlist,
 } from '../lib/data';
 
-const all = pages(questions);
+// The Q&A playlist leads; the rest go by their newest video, newest first.
+const FIRST = 'PLYZxc42QNctU5eNYDR02fdqWl900PQCH3'; // Q&A With Shaykh YQ
+const shown = [...channelPlaylists, otherUploads, ...extraPlaylists].filter((p) => p.videos.length);
+const ordered = [
+  ...shown.filter((p) => p.id === FIRST),
+  ...shown.filter((p) => p.id !== FIRST).sort(byLatest),
+];
+
 const indexVideos = [...new Map([...channelPlaylists, otherUploads].flatMap((p) => p.videos).map((v) => [v.id, v])).values()];
 const done = indexVideos.filter((v) => hasTranscript(v.id));
 const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
+const monthYear = (d: string) =>
+  d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
 const card = (p: Playlist) => {
   const t = p.videos.filter((v) => hasTranscript(v.id)).length;
-  return { p, t, pct: Math.round((100 * t) / p.videos.length), h: Math.round(hours(p.videos) * 10) / 10 };
+  return {
+    p, t, pct: Math.round((100 * t) / p.videos.length), h: Math.round(hours(p.videos) * 10) / 10,
+    last: monthYear(latest(p).date),
+  };
 };
-const grid = channelPlaylists.filter((p) => p.videos.length).map(card);
-const other = card(otherUploads);
 ---
 <Base>
   <section class="hero">
     <h1>Everything {SCHOLAR} has taught on YouTube, searchable</h1>
-    <p class="lede">
-      Every playlist on his channel, with a full transcript of each video. Search for any word or phrase and jump
-      straight to the moment it is said.
-    </p>
     <div class="stats">
       <span><b>{fmt(indexVideos.length)}</b> videos</span>
       <span><b>{fmt(hours(indexVideos))}</b> hours</span>
       <span><b>{fmt(done.length)}</b> transcribed so far</span>
-      <span><b>{questions.length}</b> edited Q&amp;A answers</span>
     </div>
     <Search />
   </section>
 
   <h2 id="playlists">Playlists</h2>
-  <p class="muted">In the order they appear on his channel. Transcripts are being added playlist by playlist.</p>
   <div class="pl-grid">
-    {[...grid, other].map(({ p, t, pct, h }) => (
+    {ordered.map(card).map(({ p, t, pct, h, last }) => (
       <a class="pl-card card" href={url(`/playlist/${p.id}/`)}>
         <strong>{p.title}</strong>
-        <span class="muted">{p.videos.length} {p.videos.length === 1 ? 'video' : 'videos'} · {h} h</span>
+        <span class="muted">
+          {p.videos.length} {p.videos.length === 1 ? 'video' : 'videos'} · {h} h{last && ` · latest ${last}`}
+          {p.kind === 'extra' && ` · ${p.channel}`}
+        </span>
         <span class="progress" title={`${t} of ${p.videos.length} transcribed`}><span style={`width:${pct}%`}></span></span>
         <span class="muted small">{t === p.videos.length ? 'All transcribed' : t ? `${t} of ${p.videos.length} transcribed` : 'Transcripts coming'}</span>
       </a>
     ))}
   </div>
-
-  <h2 id="qa">Q&amp;A answers</h2>
-  <p class="muted">
-    Questions from his Q&amp;A sessions, each edited into a readable answer and filed by topic.
-    {extraPlaylists.map((p) => <> Includes <a href={url(`/playlist/${p.id}/`)}>{p.title}</a> ({p.channel}).</>)}
-  </p>
-  <div class="cat-grid">
-    {categories.map((c) => {
-      const n = inCategory(c.slug).length;
-      return (
-        <a class:list={['cat-card card', { empty: n === 0 }]} href={url(`/category/${c.slug}/`)}>
-          <span class="row"><strong>{c.name}</strong><span class="count">{n}</span></span>
-          <p>{c.description}</p>
-        </a>
-      );
-    })}
-  </div>
-
-  <h2>Latest answered</h2>
-  <QuestionList items={all[0]} />
-  <Pager base="/latest/" current={1} total={all.length} />
 </Base>
