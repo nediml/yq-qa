@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWJ7ItVjaDb0yI_ZJyHd3Xd"
   ],
-  "uploadDate": null,
+  "uploadDate": "2015-07-11",
   "duration": 774,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 33,
+      "title": "Intro"
+    },
+    {
+      "start": 33,
+      "end": 117,
+      "title": "A Community Garden"
+    },
+    {
+      "start": 117,
+      "end": 156,
+      "title": "The People"
+    },
+    {
+      "start": 156,
+      "end": 290,
+      "title": "Allah Knows"
+    },
+    {
+      "start": 290,
+      "end": 423,
+      "title": "Diversity"
+    },
+    {
+      "start": 423,
+      "end": 556,
+      "title": "The Rat Race"
+    },
+    {
+      "start": 556,
+      "end": 610,
+      "title": "One or Two Projects"
+    },
+    {
+      "start": 610,
+      "end": 704,
+      "title": "Anecdote"
+    },
+    {
+      "start": 704,
+      "end": 774,
+      "title": "Conclusion"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWJ7ItVjaDb0yI_ZJyHd3Xd"
   ],
-  "uploadDate": null,
-  "duration": 1016,
-  "chapters": []
+  "uploadDate": "2015-06-28",
+  "duration": 1015,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 169,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 169,
+      "end": 316,
+      "title": "Quranic Stories"
+    },
+    {
+      "start": 316,
+      "end": 386,
+      "title": "Three Types of Quranic Stories"
+    },
+    {
+      "start": 386,
+      "end": 620,
+      "title": "The Story of the Prophets of Old What Is the Wisdom in this Narrative"
+    },
+    {
+      "start": 620,
+      "end": 968,
+      "title": "The Intellectual Status of Arabia"
+    },
+    {
+      "start": 968,
+      "end": 1015,
+      "title": "The Stories of the Quran Are One of the Most Important Facets of the Quran"
+    }
+  ]
 }

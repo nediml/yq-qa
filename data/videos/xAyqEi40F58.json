@@ -6,7 +6,103 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 5922,
-  "chapters": []
+  "uploadDate": "2014-02-11",
+  "duration": 5921,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 108,
+      "title": "Context before 1914"
+    },
+    {
+      "start": 108,
+      "end": 291,
+      "title": "Catalyst of World War I"
+    },
+    {
+      "start": 291,
+      "end": 440,
+      "title": "Impact on the Muslim World"
+    },
+    {
+      "start": 440,
+      "end": 686,
+      "title": "The European Alliances"
+    },
+    {
+      "start": 686,
+      "end": 884,
+      "title": "Ottoman Empire's position"
+    },
+    {
+      "start": 884,
+      "end": 1151,
+      "title": "The declaration of Jihad"
+    },
+    {
+      "start": 1151,
+      "end": 1357,
+      "title": "The Gallipoli campaign"
+    },
+    {
+      "start": 1357,
+      "end": 1756,
+      "title": "Fall of Muslim capitals"
+    },
+    {
+      "start": 1756,
+      "end": 1927,
+      "title": "Symbolic humiliation"
+    },
+    {
+      "start": 1927,
+      "end": 2482,
+      "title": "Promises to the Arabs"
+    },
+    {
+      "start": 2482,
+      "end": 2861,
+      "title": "Sykes-Picot Agreement"
+    },
+    {
+      "start": 2861,
+      "end": 3530,
+      "title": "The Balfour Declaration"
+    },
+    {
+      "start": 3530,
+      "end": 3971,
+      "title": "Anti-Zionism vs Anti-Semitism"
+    },
+    {
+      "start": 3971,
+      "end": 4232,
+      "title": "Aftermath of the war"
+    },
+    {
+      "start": 4232,
+      "end": 4548,
+      "title": "Paris Peace Conference"
+    },
+    {
+      "start": 4548,
+      "end": 4903,
+      "title": "King-Crane Commission"
+    },
+    {
+      "start": 4903,
+      "end": 5245,
+      "title": "Treaty of Versailles"
+    },
+    {
+      "start": 5245,
+      "end": 5530,
+      "title": "Collapse of the Caliphate"
+    },
+    {
+      "start": 5530,
+      "end": 5921,
+      "title": "Looking to the future"
+    }
+  ]
 }

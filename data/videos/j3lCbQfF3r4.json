@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWJ7ItVjaDb0yI_ZJyHd3Xd"
   ],
-  "uploadDate": null,
+  "uploadDate": "2015-06-23",
   "duration": 897,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 145,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 145,
+      "end": 724,
+      "title": "Shaitaan Defends Himself"
+    },
+    {
+      "start": 724,
+      "end": 852,
+      "title": "The Fortress of the Believer"
+    },
+    {
+      "start": 852,
+      "end": 897,
+      "title": "Month of Protecting Ourselves from Shaitaan"
+    }
+  ]
 }

@@ -6,7 +6,18 @@
   "playlists": [
     "PLYZxc42QNctVGlCOkwu7QRajWXNRfQsAg"
   ],
-  "uploadDate": null,
-  "duration": 778,
-  "chapters": []
+  "uploadDate": "2014-07-14",
+  "duration": 777,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 549,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 549,
+      "end": 777,
+      "title": "Who said Alhamdulillah first?"
+    }
+  ]
 }

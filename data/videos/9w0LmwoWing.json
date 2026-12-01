@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3933,
-  "chapters": []
+  "uploadDate": "2014-01-22",
+  "duration": 3932,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 257,
+      "title": "The global Ummah"
+    },
+    {
+      "start": 257,
+      "end": 690,
+      "title": "Love for the sake of Allah"
+    },
+    {
+      "start": 690,
+      "end": 882,
+      "title": "The power of hadith"
+    },
+    {
+      "start": 882,
+      "end": 1205,
+      "title": "Concept of brotherhood"
+    },
+    {
+      "start": 1205,
+      "end": 1450,
+      "title": "Rights and responsibilities"
+    },
+    {
+      "start": 1450,
+      "end": 1856,
+      "title": "Transcending boundaries"
+    },
+    {
+      "start": 1856,
+      "end": 2152,
+      "title": "Caring for the unseen"
+    },
+    {
+      "start": 2152,
+      "end": 2634,
+      "title": "True faith and unity"
+    },
+    {
+      "start": 2634,
+      "end": 3055,
+      "title": "Consequences of disunity"
+    },
+    {
+      "start": 3055,
+      "end": 3932,
+      "title": "Strengthening the bonds"
+    }
+  ]
 }

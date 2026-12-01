@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctWJ7ItVjaDb0yI_ZJyHd3Xd"
   ],
-  "uploadDate": null,
-  "duration": 1388,
-  "chapters": []
+  "uploadDate": "2015-07-08",
+  "duration": 1387,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 57,
+      "title": "Introduction"
+    },
+    {
+      "start": 57,
+      "end": 101,
+      "title": "The story of Prophet Lut"
+    },
+    {
+      "start": 101,
+      "end": 340,
+      "title": "The three angels"
+    },
+    {
+      "start": 340,
+      "end": 403,
+      "title": "His wife punished"
+    },
+    {
+      "start": 403,
+      "end": 533,
+      "title": "Rape not consensual"
+    },
+    {
+      "start": 533,
+      "end": 607,
+      "title": "Hobbies"
+    },
+    {
+      "start": 607,
+      "end": 679,
+      "title": "Samesex"
+    },
+    {
+      "start": 679,
+      "end": 755,
+      "title": "Healthy entertainment"
+    },
+    {
+      "start": 755,
+      "end": 924,
+      "title": "Real example"
+    },
+    {
+      "start": 924,
+      "end": 1007,
+      "title": "Pagan parents"
+    },
+    {
+      "start": 1007,
+      "end": 1387,
+      "title": "LGBT community"
+    }
+  ]
 }
