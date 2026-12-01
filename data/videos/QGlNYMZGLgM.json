@@ -6,7 +6,78 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
+  "uploadDate": "2016-10-20",
   "duration": 3814,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 212,
+      "title": "Tensions and reconciliation"
+    },
+    {
+      "start": 212,
+      "end": 394,
+      "title": "Historical context of unity"
+    },
+    {
+      "start": 394,
+      "end": 628,
+      "title": "Evidence of mutual respect"
+    },
+    {
+      "start": 628,
+      "end": 860,
+      "title": "Testimony of companionship"
+    },
+    {
+      "start": 860,
+      "end": 1097,
+      "title": "Shared faith and narrations"
+    },
+    {
+      "start": 1097,
+      "end": 1391,
+      "title": "Legacy and succession"
+    },
+    {
+      "start": 1391,
+      "end": 1524,
+      "title": "Addressing misconceptions"
+    },
+    {
+      "start": 1524,
+      "end": 1775,
+      "title": "Intermarriages and bonds"
+    },
+    {
+      "start": 1775,
+      "end": 1944,
+      "title": "Names and lineages"
+    },
+    {
+      "start": 1944,
+      "end": 2245,
+      "title": "Cross-generational unity"
+    },
+    {
+      "start": 2245,
+      "end": 2607,
+      "title": "Scholarly and familial praise"
+    },
+    {
+      "start": 2607,
+      "end": 3103,
+      "title": "Political vs theological views"
+    },
+    {
+      "start": 3103,
+      "end": 3687,
+      "title": "The testimony of Zayd"
+    },
+    {
+      "start": 3687,
+      "end": 3814,
+      "title": "Final reflections"
+    }
+  ]
 }

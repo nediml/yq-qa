@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3544,
-  "chapters": []
+  "uploadDate": "2016-10-19",
+  "duration": 3543,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 85,
+      "title": "Introduction to Ali"
+    },
+    {
+      "start": 85,
+      "end": 281,
+      "title": "The duel at Badr"
+    },
+    {
+      "start": 281,
+      "end": 357,
+      "title": "Post-battle roles"
+    },
+    {
+      "start": 357,
+      "end": 516,
+      "title": "Ali and Aisha"
+    },
+    {
+      "start": 516,
+      "end": 688,
+      "title": "Human dynamics"
+    },
+    {
+      "start": 688,
+      "end": 816,
+      "title": "Kinship with the Prophet"
+    },
+    {
+      "start": 816,
+      "end": 1051,
+      "title": "Dispute over guardianship"
+    },
+    {
+      "start": 1051,
+      "end": 1377,
+      "title": "Victory at Khaybar"
+    },
+    {
+      "start": 1377,
+      "end": 1670,
+      "title": "Station of Harun"
+    },
+    {
+      "start": 1670,
+      "end": 1907,
+      "title": "Mission to Mecca"
+    },
+    {
+      "start": 1907,
+      "end": 2132,
+      "title": "The event of Mubahala"
+    },
+    {
+      "start": 2132,
+      "end": 2321,
+      "title": "Purification of the family"
+    },
+    {
+      "start": 2321,
+      "end": 2833,
+      "title": "Ali's role in Yemen"
+    },
+    {
+      "start": 2833,
+      "end": 3031,
+      "title": "Pilgrimage and Hajj"
+    },
+    {
+      "start": 3031,
+      "end": 3202,
+      "title": "The Prophet's passing"
+    },
+    {
+      "start": 3202,
+      "end": 3543,
+      "title": "Allegiance to Abu Bakr"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3578,
-  "chapters": []
+  "uploadDate": "2016-10-20",
+  "duration": 3577,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 74,
+      "end": 292,
+      "title": "Ali takes leadership"
+    },
+    {
+      "start": 292,
+      "end": 610,
+      "title": "Challenges of the caliphate"
+    },
+    {
+      "start": 610,
+      "end": 910,
+      "title": "Dealing with the rebels"
+    },
+    {
+      "start": 910,
+      "end": 1255,
+      "title": "Senior sahabah intervention"
+    },
+    {
+      "start": 1255,
+      "end": 1539,
+      "title": "March to Basra"
+    },
+    {
+      "start": 1539,
+      "end": 1748,
+      "title": "Sunni view of the battle"
+    },
+    {
+      "start": 1748,
+      "end": 2160,
+      "title": "Failed negotiations"
+    },
+    {
+      "start": 2160,
+      "end": 2606,
+      "title": "The battle of the camel"
+    },
+    {
+      "start": 2606,
+      "end": 3154,
+      "title": "Aftermath and honor"
+    },
+    {
+      "start": 3154,
+      "end": 3577,
+      "title": "Final reflections and Q&A"
+    }
+  ]
 }

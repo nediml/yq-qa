@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3833,
-  "chapters": []
+  "uploadDate": "2016-03-04",
+  "duration": 3832,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 105,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 105,
+      "end": 314,
+      "title": "Prophetic predictions"
+    },
+    {
+      "start": 314,
+      "end": 613,
+      "title": "Uthman's shy nature"
+    },
+    {
+      "start": 613,
+      "end": 876,
+      "title": "Predictions of hardship"
+    },
+    {
+      "start": 876,
+      "end": 1115,
+      "title": "The shirt of caliphate"
+    },
+    {
+      "start": 1115,
+      "end": 1553,
+      "title": "Service under Abu Bakr"
+    },
+    {
+      "start": 1553,
+      "end": 2059,
+      "title": "Service under Umar"
+    },
+    {
+      "start": 2059,
+      "end": 3722,
+      "title": "Appointment of Uthman"
+    },
+    {
+      "start": 3722,
+      "end": 3832,
+      "title": "Conclusion"
+    }
+  ]
 }

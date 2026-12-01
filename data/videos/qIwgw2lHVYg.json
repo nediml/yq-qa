@@ -6,7 +6,143 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3710,
-  "chapters": []
+  "uploadDate": "2016-02-12",
+  "duration": 3709,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 170,
+      "title": "Introduction to hadith"
+    },
+    {
+      "start": 170,
+      "end": 319,
+      "title": "Three inquiries to Umar"
+    },
+    {
+      "start": 319,
+      "end": 402,
+      "title": "Wiping over leather socks"
+    },
+    {
+      "start": 402,
+      "end": 586,
+      "title": "Umar's final sermon"
+    },
+    {
+      "start": 586,
+      "end": 718,
+      "title": "The treaty of Khaybar"
+    },
+    {
+      "start": 718,
+      "end": 899,
+      "title": "Institution of the Adhan"
+    },
+    {
+      "start": 899,
+      "end": 1072,
+      "title": "Cautioning against luxury"
+    },
+    {
+      "start": 1072,
+      "end": 1204,
+      "title": "Wealth and animosity"
+    },
+    {
+      "start": 1204,
+      "end": 1418,
+      "title": "Funeral of a hypocrite"
+    },
+    {
+      "start": 1418,
+      "end": 1470,
+      "title": "The Black Stone tradition"
+    },
+    {
+      "start": 1470,
+      "end": 1680,
+      "title": "Accepting halal income"
+    },
+    {
+      "start": 1680,
+      "end": 1858,
+      "title": "Hajj and marriage rules"
+    },
+    {
+      "start": 1858,
+      "end": 1933,
+      "title": "Sleeping in janaba"
+    },
+    {
+      "start": 1933,
+      "end": 2027,
+      "title": "Handling the plague"
+    },
+    {
+      "start": 2027,
+      "end": 2067,
+      "title": "Restricted prayer times"
+    },
+    {
+      "start": 2067,
+      "end": 2201,
+      "title": "Swearing by forefathers"
+    },
+    {
+      "start": 2201,
+      "end": 2333,
+      "title": "Virtues of prayer"
+    },
+    {
+      "start": 2333,
+      "end": 2426,
+      "title": "The future of Medina"
+    },
+    {
+      "start": 2426,
+      "end": 2501,
+      "title": "Distributing wealth"
+    },
+    {
+      "start": 2501,
+      "end": 2575,
+      "title": "Leadership after the Prophet"
+    },
+    {
+      "start": 2575,
+      "end": 2704,
+      "title": "Three instances of agreement"
+    },
+    {
+      "start": 2704,
+      "end": 2857,
+      "title": "The power of intention"
+    },
+    {
+      "start": 2857,
+      "end": 2989,
+      "title": "Paternity and legitimacy"
+    },
+    {
+      "start": 2989,
+      "end": 3089,
+      "title": "Shortening prayers"
+    },
+    {
+      "start": 3089,
+      "end": 3296,
+      "title": "Reciting the Quran"
+    },
+    {
+      "start": 3296,
+      "end": 3443,
+      "title": "Personal moments with the Prophet"
+    },
+    {
+      "start": 3443,
+      "end": 3709,
+      "title": "Conclusion and future series"
+    }
+  ]
 }

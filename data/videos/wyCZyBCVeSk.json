@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4542,
-  "chapters": []
+  "uploadDate": "2017-10-24",
+  "duration": 4541,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 369,
+      "title": "The controversy of Malik"
+    },
+    {
+      "start": 369,
+      "end": 968,
+      "title": "Analyzing the incident"
+    },
+    {
+      "start": 968,
+      "end": 1452,
+      "title": "Campaign in Persia"
+    },
+    {
+      "start": 1452,
+      "end": 1964,
+      "title": "Military genius and tactics"
+    },
+    {
+      "start": 1964,
+      "end": 2627,
+      "title": "March to Syria"
+    },
+    {
+      "start": 2627,
+      "end": 3334,
+      "title": "Leadership changes under Umar"
+    },
+    {
+      "start": 3334,
+      "end": 3583,
+      "title": "Battle of Yarmouk"
+    },
+    {
+      "start": 3583,
+      "end": 4541,
+      "title": "Death and legacy"
+    }
+  ]
 }

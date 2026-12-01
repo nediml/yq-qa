@@ -6,7 +6,123 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4510,
-  "chapters": []
+  "uploadDate": "2017-10-19",
+  "duration": 4509,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 188,
+      "title": "The promised ten"
+    },
+    {
+      "start": 188,
+      "end": 381,
+      "title": "Hadith evidence"
+    },
+    {
+      "start": 381,
+      "end": 551,
+      "title": "Sa'id ibn Zayd's account"
+    },
+    {
+      "start": 551,
+      "end": 671,
+      "title": "List of the ten"
+    },
+    {
+      "start": 671,
+      "end": 728,
+      "title": "Lineage of the ten"
+    },
+    {
+      "start": 728,
+      "end": 1089,
+      "title": "Genealogical details"
+    },
+    {
+      "start": 1089,
+      "end": 1278,
+      "title": "Other companions"
+    },
+    {
+      "start": 1278,
+      "end": 1502,
+      "title": "Additional paradisals"
+    },
+    {
+      "start": 1502,
+      "end": 1704,
+      "title": "Biography of Talha"
+    },
+    {
+      "start": 1704,
+      "end": 1933,
+      "title": "Talha's virtues"
+    },
+    {
+      "start": 1933,
+      "end": 2063,
+      "title": "Talha's conversion"
+    },
+    {
+      "start": 2063,
+      "end": 2232,
+      "title": "Life in Makkah"
+    },
+    {
+      "start": 2232,
+      "end": 2338,
+      "title": "Migration to Medina"
+    },
+    {
+      "start": 2338,
+      "end": 2490,
+      "title": "Role at Badr"
+    },
+    {
+      "start": 2490,
+      "end": 2830,
+      "title": "Battle of Uhud"
+    },
+    {
+      "start": 2830,
+      "end": 3125,
+      "title": "Aftermath of Uhud"
+    },
+    {
+      "start": 3125,
+      "end": 3324,
+      "title": "Time of the Caliphs"
+    },
+    {
+      "start": 3324,
+      "end": 3451,
+      "title": "Fitna period"
+    },
+    {
+      "start": 3451,
+      "end": 3584,
+      "title": "Battle of Camel"
+    },
+    {
+      "start": 3584,
+      "end": 3775,
+      "title": "Legacy of Talha"
+    },
+    {
+      "start": 3775,
+      "end": 4032,
+      "title": "Talha's generosity"
+    },
+    {
+      "start": 4032,
+      "end": 4220,
+      "title": "Final reflections"
+    },
+    {
+      "start": 4220,
+      "end": 4509,
+      "title": "Q&A and schedule"
+    }
+  ]
 }

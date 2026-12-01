@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3752,
-  "chapters": []
+  "uploadDate": "2016-10-17",
+  "duration": 3751,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 62,
+      "end": 204,
+      "title": "Controversy of Abu Dharr"
+    },
+    {
+      "start": 204,
+      "end": 332,
+      "title": "Background of Abu Dharr"
+    },
+    {
+      "start": 332,
+      "end": 536,
+      "title": "Conversion to Islam"
+    },
+    {
+      "start": 536,
+      "end": 637,
+      "title": "Miracle of Zamzam"
+    },
+    {
+      "start": 637,
+      "end": 893,
+      "title": "Dawa to his tribe"
+    },
+    {
+      "start": 893,
+      "end": 1011,
+      "title": "Migration to Medina"
+    },
+    {
+      "start": 1011,
+      "end": 1300,
+      "title": "Reunion with the Prophet"
+    },
+    {
+      "start": 1300,
+      "end": 1522,
+      "title": "Prophecy about Abu Dharr"
+    },
+    {
+      "start": 1522,
+      "end": 1855,
+      "title": "Economic philosophy"
+    },
+    {
+      "start": 1855,
+      "end": 2023,
+      "title": "Frugality and honesty"
+    },
+    {
+      "start": 2023,
+      "end": 2217,
+      "title": "Leadership warning"
+    },
+    {
+      "start": 2217,
+      "end": 2464,
+      "title": "Conflict in Sham"
+    },
+    {
+      "start": 2464,
+      "end": 2695,
+      "title": "Moving to Al-Rabadhah"
+    },
+    {
+      "start": 2695,
+      "end": 2996,
+      "title": "Death and legacy"
+    },
+    {
+      "start": 2996,
+      "end": 3751,
+      "title": "Rebels' use of Abu Dharr"
+    }
+  ]
 }

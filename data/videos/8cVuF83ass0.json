@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4091,
-  "chapters": []
+  "uploadDate": "2016-10-18",
+  "duration": 4090,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 211,
+      "title": "Lineage and birth of Ali"
+    },
+    {
+      "start": 211,
+      "end": 354,
+      "title": "Early life and upbringing"
+    },
+    {
+      "start": 354,
+      "end": 673,
+      "title": "Motherhood of Fatima bint Asad"
+    },
+    {
+      "start": 673,
+      "end": 2034,
+      "title": "Siblings of Ali"
+    },
+    {
+      "start": 2034,
+      "end": 2481,
+      "title": "Wives and children"
+    },
+    {
+      "start": 2481,
+      "end": 2601,
+      "title": "Physical description of Ali"
+    },
+    {
+      "start": 2601,
+      "end": 3102,
+      "title": "Conversion to Islam"
+    },
+    {
+      "start": 3102,
+      "end": 3434,
+      "title": "Migration to Medina"
+    },
+    {
+      "start": 3434,
+      "end": 4090,
+      "title": "Marriage to Fatima"
+    }
+  ]
 }

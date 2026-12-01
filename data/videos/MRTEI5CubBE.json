@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3957,
-  "chapters": []
+  "uploadDate": "2016-10-18",
+  "duration": 3956,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 188,
+      "title": "The road to insurrection"
+    },
+    {
+      "start": 188,
+      "end": 476,
+      "title": "The meeting and grievances"
+    },
+    {
+      "start": 476,
+      "end": 649,
+      "title": "Emergence of extremism"
+    },
+    {
+      "start": 649,
+      "end": 1078,
+      "title": "Negotiation and peace effort"
+    },
+    {
+      "start": 1078,
+      "end": 2405,
+      "title": "The forged letter incident"
+    },
+    {
+      "start": 2405,
+      "end": 2727,
+      "title": "Marching on Medina"
+    },
+    {
+      "start": 2727,
+      "end": 3130,
+      "title": "The architecture of the siege"
+    },
+    {
+      "start": 3130,
+      "end": 3956,
+      "title": "Uthman's firm stance"
+    }
+  ]
 }

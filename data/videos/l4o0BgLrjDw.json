@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4733,
-  "chapters": []
+  "uploadDate": "2016-10-14",
+  "duration": 4732,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 78,
+      "title": "Introduction"
+    },
+    {
+      "start": 78,
+      "end": 348,
+      "title": "Eastern conquests"
+    },
+    {
+      "start": 348,
+      "end": 724,
+      "title": "Iran's religious history"
+    },
+    {
+      "start": 724,
+      "end": 1011,
+      "title": "Conflicts with the Turks"
+    },
+    {
+      "start": 1011,
+      "end": 1060,
+      "title": "Northern military activity"
+    },
+    {
+      "start": 1060,
+      "end": 1706,
+      "title": "Naval force establishment"
+    },
+    {
+      "start": 1706,
+      "end": 2268,
+      "title": "Conquest of Cyprus"
+    },
+    {
+      "start": 2268,
+      "end": 2606,
+      "title": "The story of Umm Haram"
+    },
+    {
+      "start": 2606,
+      "end": 2915,
+      "title": "Treaty and history of Cyprus"
+    },
+    {
+      "start": 2915,
+      "end": 3299,
+      "title": "Conquests in Africa and Nubia"
+    },
+    {
+      "start": 3299,
+      "end": 3784,
+      "title": "Compiling the Quran"
+    },
+    {
+      "start": 3784,
+      "end": 4323,
+      "title": "Standardization and dialects"
+    },
+    {
+      "start": 4323,
+      "end": 4732,
+      "title": "Q&A on historical relics"
+    }
+  ]
 }
