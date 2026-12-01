@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4505,
-  "chapters": []
+  "uploadDate": "2020-10-24",
+  "duration": 4504,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 124,
+      "title": "Introduction and background"
+    },
+    {
+      "start": 124,
+      "end": 353,
+      "title": "Journey with Surah Yusuf"
+    },
+    {
+      "start": 353,
+      "end": 668,
+      "title": "Lessons from Surah Yusuf"
+    },
+    {
+      "start": 668,
+      "end": 1102,
+      "title": "Reflections on lockdown"
+    },
+    {
+      "start": 1102,
+      "end": 1354,
+      "title": "Conversions during pandemic"
+    },
+    {
+      "start": 1354,
+      "end": 1606,
+      "title": "Ramadan and family"
+    },
+    {
+      "start": 1606,
+      "end": 1809,
+      "title": "Muslims in the West"
+    },
+    {
+      "start": 1809,
+      "end": 2261,
+      "title": "Diversity in thought"
+    },
+    {
+      "start": 2261,
+      "end": 2656,
+      "title": "Islamic identity and revival"
+    },
+    {
+      "start": 2656,
+      "end": 3120,
+      "title": "Evolving Muslim landscape"
+    },
+    {
+      "start": 3120,
+      "end": 3526,
+      "title": "Modern challenges to faith"
+    },
+    {
+      "start": 3526,
+      "end": 4504,
+      "title": "Role of scholars and wisdom"
+    }
+  ]
 }

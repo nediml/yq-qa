@@ -6,7 +6,98 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-11-02",
   "duration": 5421,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 98,
+      "title": "Intro"
+    },
+    {
+      "start": 98,
+      "end": 458,
+      "title": "Can you explain your thinking behind this chef"
+    },
+    {
+      "start": 458,
+      "end": 503,
+      "title": "Is there a strain in the Muslim community"
+    },
+    {
+      "start": 503,
+      "end": 848,
+      "title": "The two phases of Islam"
+    },
+    {
+      "start": 848,
+      "end": 888,
+      "title": "The Islamic duty"
+    },
+    {
+      "start": 888,
+      "end": 1189,
+      "title": "How can we understand this"
+    },
+    {
+      "start": 1189,
+      "end": 1432,
+      "title": "How can we respond"
+    },
+    {
+      "start": 1432,
+      "end": 1665,
+      "title": "Can Muslims have it both ways"
+    },
+    {
+      "start": 1665,
+      "end": 1729,
+      "title": "Should a Muslim in France"
+    },
+    {
+      "start": 1729,
+      "end": 1975,
+      "title": "The laws of the land"
+    },
+    {
+      "start": 1975,
+      "end": 2103,
+      "title": "The hostile environment in France"
+    },
+    {
+      "start": 2103,
+      "end": 2376,
+      "title": "Is there enough leeway in Islam"
+    },
+    {
+      "start": 2376,
+      "end": 2575,
+      "title": "Is Islam in crisis"
+    },
+    {
+      "start": 2575,
+      "end": 2847,
+      "title": "Islam needs reformation"
+    },
+    {
+      "start": 2847,
+      "end": 3134,
+      "title": "Are Muslims the problem"
+    },
+    {
+      "start": 3134,
+      "end": 3162,
+      "title": "What about other communities"
+    },
+    {
+      "start": 3162,
+      "end": 3245,
+      "title": "Is Islam antagonistic to secularism"
+    },
+    {
+      "start": 3245,
+      "end": 5421,
+      "title": "Is Islam different from Christianity"
+    }
+  ]
 }

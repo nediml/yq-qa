@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4212,
-  "chapters": []
+  "uploadDate": "2020-12-03",
+  "duration": 4211,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 133,
+      "title": "Introduction to the crisis"
+    },
+    {
+      "start": 133,
+      "end": 370,
+      "title": "Historical context"
+    },
+    {
+      "start": 370,
+      "end": 599,
+      "title": "Stages of oppression"
+    },
+    {
+      "start": 599,
+      "end": 832,
+      "title": "Concentration camps"
+    },
+    {
+      "start": 832,
+      "end": 1226,
+      "title": "Personal observations"
+    },
+    {
+      "start": 1226,
+      "end": 1752,
+      "title": "Profiteering and abuses"
+    },
+    {
+      "start": 1752,
+      "end": 2177,
+      "title": "Political discourse"
+    },
+    {
+      "start": 2177,
+      "end": 2429,
+      "title": "Call for independence"
+    },
+    {
+      "start": 2429,
+      "end": 2816,
+      "title": "Population and surveillance"
+    },
+    {
+      "start": 2816,
+      "end": 3231,
+      "title": "Practical action"
+    },
+    {
+      "start": 3231,
+      "end": 3537,
+      "title": "Muslim state complicity"
+    },
+    {
+      "start": 3537,
+      "end": 4211,
+      "title": "Conclusion and call to faith"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3413,
-  "chapters": []
+  "uploadDate": "2020-08-16",
+  "duration": 3412,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Introduction to new studio"
+    },
+    {
+      "start": 96,
+      "end": 2043,
+      "title": "Critique of online critiques"
+    },
+    {
+      "start": 2043,
+      "end": 2434,
+      "title": "Refuting previous positions"
+    },
+    {
+      "start": 2434,
+      "end": 2786,
+      "title": "Addressing labels and beliefs"
+    },
+    {
+      "start": 2786,
+      "end": 3044,
+      "title": "Fatwa on family holidays"
+    },
+    {
+      "start": 3044,
+      "end": 3412,
+      "title": "Slogans vs solutions"
+    }
+  ]
 }

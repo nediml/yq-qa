@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4040,
-  "chapters": []
+  "uploadDate": "2020-08-15",
+  "duration": 4039,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "Introduction"
+    },
+    {
+      "start": 92,
+      "end": 387,
+      "title": "Academic and Personal Path"
+    },
+    {
+      "start": 387,
+      "end": 517,
+      "title": "Balancing Roles"
+    },
+    {
+      "start": 517,
+      "end": 844,
+      "title": "Salafism Research"
+    },
+    {
+      "start": 844,
+      "end": 908,
+      "title": "Book Details"
+    },
+    {
+      "start": 908,
+      "end": 1269,
+      "title": "Role of Fitrah"
+    },
+    {
+      "start": 1269,
+      "end": 1672,
+      "title": "Fitrah and Theology"
+    },
+    {
+      "start": 1672,
+      "end": 1863,
+      "title": "Fitrah Interpretations"
+    },
+    {
+      "start": 1863,
+      "end": 2243,
+      "title": "Reason and Revelation"
+    },
+    {
+      "start": 2243,
+      "end": 2601,
+      "title": "Defining Revelation"
+    },
+    {
+      "start": 2601,
+      "end": 3338,
+      "title": "Interpretive Methodology"
+    },
+    {
+      "start": 3338,
+      "end": 3572,
+      "title": "Q&A: Detail of Fitrah"
+    },
+    {
+      "start": 3572,
+      "end": 4039,
+      "title": "Q&A: Previous Scriptures"
+    }
+  ]
 }

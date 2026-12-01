@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-06-15",
   "duration": 3041,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 184,
+      "title": "Introduction and perspective"
+    },
+    {
+      "start": 184,
+      "end": 376,
+      "title": "Historical rise of ISIS"
+    },
+    {
+      "start": 376,
+      "end": 556,
+      "title": "Nature of the ISIS state"
+    },
+    {
+      "start": 556,
+      "end": 791,
+      "title": "Global Muslim condemnation"
+    },
+    {
+      "start": 791,
+      "end": 1026,
+      "title": "Challenging extremist narratives"
+    },
+    {
+      "start": 1026,
+      "end": 1254,
+      "title": "Geopolitical context of Iraq"
+    },
+    {
+      "start": 1254,
+      "end": 1507,
+      "title": "Human cost of foreign policy"
+    },
+    {
+      "start": 1507,
+      "end": 1825,
+      "title": "Socio-political root causes"
+    },
+    {
+      "start": 1825,
+      "end": 2137,
+      "title": "Personal risks and rhetoric"
+    },
+    {
+      "start": 2137,
+      "end": 2528,
+      "title": "Actionable solutions for all"
+    },
+    {
+      "start": 2528,
+      "end": 3041,
+      "title": "Call for dialogue and peace"
+    }
+  ]
 }

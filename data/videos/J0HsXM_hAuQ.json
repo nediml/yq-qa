@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3332,
-  "chapters": []
+  "uploadDate": "2020-10-30",
+  "duration": 3331,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 238,
+      "title": "Introduction to Marwan Muhammad"
+    },
+    {
+      "start": 238,
+      "end": 466,
+      "title": "Demographics of French Muslims"
+    },
+    {
+      "start": 466,
+      "end": 995,
+      "title": "History of French colonization"
+    },
+    {
+      "start": 995,
+      "end": 1441,
+      "title": "Understanding French laicity"
+    },
+    {
+      "start": 1441,
+      "end": 1644,
+      "title": "Discrimination and civil rights"
+    },
+    {
+      "start": 1644,
+      "end": 1974,
+      "title": "Ghettoization and social struggle"
+    },
+    {
+      "start": 1974,
+      "end": 2176,
+      "title": "Hypocrisy in political integration"
+    },
+    {
+      "start": 2176,
+      "end": 2404,
+      "title": "The role of political parties"
+    },
+    {
+      "start": 2404,
+      "end": 2612,
+      "title": "Political engagement challenges"
+    },
+    {
+      "start": 2612,
+      "end": 2916,
+      "title": "The CCIF and advocacy"
+    },
+    {
+      "start": 2916,
+      "end": 3331,
+      "title": "Future outlook and advice"
+    }
+  ]
 }

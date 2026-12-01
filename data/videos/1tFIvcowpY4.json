@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-06-06",
   "duration": 3958,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "Introduction of Imam Zaid"
+    },
+    {
+      "start": 175,
+      "end": 553,
+      "title": "Early life and conversion"
+    },
+    {
+      "start": 553,
+      "end": 965,
+      "title": "Bridging community gaps"
+    },
+    {
+      "start": 965,
+      "end": 1362,
+      "title": "Addressing generational divides"
+    },
+    {
+      "start": 1362,
+      "end": 1547,
+      "title": "Building genuine bonds"
+    },
+    {
+      "start": 1547,
+      "end": 1741,
+      "title": "Practical joint programs"
+    },
+    {
+      "start": 1741,
+      "end": 2187,
+      "title": "Ethics in Muslim business"
+    },
+    {
+      "start": 2187,
+      "end": 2470,
+      "title": "Protests and political action"
+    },
+    {
+      "start": 2470,
+      "end": 2837,
+      "title": "Perspective on violence"
+    },
+    {
+      "start": 2837,
+      "end": 3110,
+      "title": "Addressing looting issues"
+    },
+    {
+      "start": 3110,
+      "end": 3435,
+      "title": "Alliances with BLM"
+    },
+    {
+      "start": 3435,
+      "end": 3958,
+      "title": "Resources and concluding remarks"
+    }
+  ]
 }

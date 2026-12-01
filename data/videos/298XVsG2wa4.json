@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2263,
-  "chapters": []
+  "uploadDate": "2020-02-06",
+  "duration": 2262,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 210,
+      "title": "Introduction"
+    },
+    {
+      "start": 210,
+      "end": 250,
+      "title": "Why did you leave Islam"
+    },
+    {
+      "start": 250,
+      "end": 543,
+      "title": "How did you come back"
+    },
+    {
+      "start": 543,
+      "end": 777,
+      "title": "Tolerance"
+    },
+    {
+      "start": 777,
+      "end": 942,
+      "title": "Awards"
+    },
+    {
+      "start": 942,
+      "end": 1070,
+      "title": "Kobe Bryant"
+    },
+    {
+      "start": 1070,
+      "end": 1150,
+      "title": "QA"
+    },
+    {
+      "start": 1150,
+      "end": 1196,
+      "title": "How to sustain yourself financially"
+    },
+    {
+      "start": 1196,
+      "end": 1367,
+      "title": "How to produce a series"
+    },
+    {
+      "start": 1367,
+      "end": 1656,
+      "title": "Resources for youth"
+    },
+    {
+      "start": 1656,
+      "end": 1678,
+      "title": "Question about Islam"
+    },
+    {
+      "start": 1678,
+      "end": 1963,
+      "title": "Answer"
+    },
+    {
+      "start": 1963,
+      "end": 2262,
+      "title": "Cartoons for Children"
+    }
+  ]
 }
