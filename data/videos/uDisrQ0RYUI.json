@@ -6,7 +6,103 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 6083,
-  "chapters": []
+  "uploadDate": "2023-08-08",
+  "duration": 6082,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 140,
+      "title": "Introduction"
+    },
+    {
+      "start": 140,
+      "end": 353,
+      "title": "Islamic theology and sects"
+    },
+    {
+      "start": 353,
+      "end": 541,
+      "title": "Interpreting Quranic verses"
+    },
+    {
+      "start": 541,
+      "end": 884,
+      "title": "Nature of Allah's attributes"
+    },
+    {
+      "start": 884,
+      "end": 1344,
+      "title": "Free will vs predestination"
+    },
+    {
+      "start": 1344,
+      "end": 1660,
+      "title": "Divine wisdom and human logic"
+    },
+    {
+      "start": 1660,
+      "end": 1778,
+      "title": "Praying for non-Muslims"
+    },
+    {
+      "start": 1778,
+      "end": 2215,
+      "title": "Hope and divine mercy"
+    },
+    {
+      "start": 2215,
+      "end": 2654,
+      "title": "Muslims in politics"
+    },
+    {
+      "start": 2654,
+      "end": 3025,
+      "title": "Political strategy and ethics"
+    },
+    {
+      "start": 3025,
+      "end": 3464,
+      "title": "Music in Islamic law"
+    },
+    {
+      "start": 3464,
+      "end": 3848,
+      "title": "Marriage and divorce rules"
+    },
+    {
+      "start": 3848,
+      "end": 4387,
+      "title": "Polygamy and family issues"
+    },
+    {
+      "start": 4387,
+      "end": 4584,
+      "title": "Personal matters and ethics"
+    },
+    {
+      "start": 4584,
+      "end": 4803,
+      "title": "Pets and religious purity"
+    },
+    {
+      "start": 4803,
+      "end": 5049,
+      "title": "Physical appearance and piety"
+    },
+    {
+      "start": 5049,
+      "end": 5516,
+      "title": "The hijab and modesty"
+    },
+    {
+      "start": 5516,
+      "end": 6059,
+      "title": "Sin and divine mercy"
+    },
+    {
+      "start": 6059,
+      "end": 6082,
+      "title": "Closing remarks"
+    }
+  ]
 }
