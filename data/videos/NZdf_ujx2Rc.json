@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctWH0rBUezV3IEU84jUOqSC4"
   ],
-  "uploadDate": null,
-  "duration": 3430,
-  "chapters": []
+  "uploadDate": "2020-11-05",
+  "duration": 3429,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 382,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 382,
+      "end": 732,
+      "title": "Constant Prayer"
+    },
+    {
+      "start": 732,
+      "end": 770,
+      "title": "Continual Fasting for the Sake of Allah"
+    },
+    {
+      "start": 770,
+      "end": 1211,
+      "title": "Whoever Fasts a Day in the Way of Allah"
+    },
+    {
+      "start": 1211,
+      "end": 1362,
+      "title": "Demonstrate Patience in Times of Severe Adversity in Times of Great Distress"
+    },
+    {
+      "start": 1362,
+      "end": 2318,
+      "title": "Good Deed of Charity"
+    },
+    {
+      "start": 2318,
+      "end": 2389,
+      "title": "The Ten Factors That Cause One's Sins To Be Dissolved"
+    },
+    {
+      "start": 2389,
+      "end": 3240,
+      "title": "Tawba"
+    },
+    {
+      "start": 3240,
+      "end": 3332,
+      "title": "The Pure Generosity of Allah Subhanahu Wa Ta'ala"
+    },
+    {
+      "start": 3332,
+      "end": 3429,
+      "title": "Conclusion"
+    }
+  ]
 }

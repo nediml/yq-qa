@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 3296,
-  "chapters": []
+  "uploadDate": "2020-09-22",
+  "duration": 3295,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 115,
+      "title": "Introduction and theology"
+    },
+    {
+      "start": 115,
+      "end": 549,
+      "title": "The concept of irab"
+    },
+    {
+      "start": 549,
+      "end": 849,
+      "title": "Morphology and derivation"
+    },
+    {
+      "start": 849,
+      "end": 953,
+      "title": "Word structure and brevity"
+    },
+    {
+      "start": 953,
+      "end": 1386,
+      "title": "Preservation of the language"
+    },
+    {
+      "start": 1386,
+      "end": 1651,
+      "title": "The unique letter bod"
+    },
+    {
+      "start": 1651,
+      "end": 3295,
+      "title": "Pronunciation controversy"
+    }
+  ]
 }

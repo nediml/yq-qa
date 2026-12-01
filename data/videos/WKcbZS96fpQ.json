@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 3293,
-  "chapters": []
+  "uploadDate": "2022-09-29",
+  "duration": 3292,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 1014,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 1014,
+      "end": 1495,
+      "title": "Abortion"
+    },
+    {
+      "start": 1495,
+      "end": 1959,
+      "title": "The Floodgate Argument"
+    },
+    {
+      "start": 1959,
+      "end": 2051,
+      "title": "First Revelations of the Quran"
+    },
+    {
+      "start": 2051,
+      "end": 2066,
+      "title": "The Ultimate Goal of the Sharia Is Not the Hijab"
+    },
+    {
+      "start": 2066,
+      "end": 3292,
+      "title": "What Would an Ideal Land Look like"
+    }
+  ]
 }

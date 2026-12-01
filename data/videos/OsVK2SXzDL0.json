@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 3130,
-  "chapters": []
+  "uploadDate": "2021-01-02",
+  "duration": 3129,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 84,
+      "title": "Introduction to Al-Biruni"
+    },
+    {
+      "start": 84,
+      "end": 379,
+      "title": "Life and context of Al-Biruni"
+    },
+    {
+      "start": 379,
+      "end": 737,
+      "title": "Intellectual environment"
+    },
+    {
+      "start": 737,
+      "end": 876,
+      "title": "Religious and theological views"
+    },
+    {
+      "start": 876,
+      "end": 1156,
+      "title": "Major scientific works"
+    },
+    {
+      "start": 1156,
+      "end": 1404,
+      "title": "Tension with the clergy"
+    },
+    {
+      "start": 1404,
+      "end": 1523,
+      "title": "Scientific contributions"
+    },
+    {
+      "start": 1523,
+      "end": 2135,
+      "title": "Study of India"
+    },
+    {
+      "start": 2135,
+      "end": 2614,
+      "title": "Measuring Earth's radius"
+    },
+    {
+      "start": 2614,
+      "end": 3129,
+      "title": "Conclusion and reflections"
+    }
+  ]
 }

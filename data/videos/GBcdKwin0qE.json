@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 3640,
-  "chapters": []
+  "uploadDate": "2022-02-23",
+  "duration": 3639,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "Intro"
+    },
+    {
+      "start": 88,
+      "end": 390,
+      "title": "Disclaimer"
+    },
+    {
+      "start": 390,
+      "end": 540,
+      "title": "Effects of pornography"
+    },
+    {
+      "start": 540,
+      "end": 705,
+      "title": "Dopamine"
+    },
+    {
+      "start": 705,
+      "end": 1125,
+      "title": "Selfesteem issues"
+    },
+    {
+      "start": 1125,
+      "end": 1305,
+      "title": "The Islamic side of things"
+    },
+    {
+      "start": 1305,
+      "end": 1485,
+      "title": "The meat of the matter"
+    },
+    {
+      "start": 1485,
+      "end": 1605,
+      "title": "Verses of hijab"
+    },
+    {
+      "start": 1605,
+      "end": 1725,
+      "title": "What is beyond your control"
+    },
+    {
+      "start": 1725,
+      "end": 1905,
+      "title": "What is alcohol"
+    },
+    {
+      "start": 1905,
+      "end": 2205,
+      "title": "What is a jabe"
+    },
+    {
+      "start": 2205,
+      "end": 2505,
+      "title": "Dont stomp your feet"
+    },
+    {
+      "start": 2505,
+      "end": 2805,
+      "title": "What is Hijab"
+    },
+    {
+      "start": 2805,
+      "end": 3105,
+      "title": "What are the requirements of the hijab"
+    },
+    {
+      "start": 3105,
+      "end": 3405,
+      "title": "What is the bare minimal types of covering"
+    },
+    {
+      "start": 3405,
+      "end": 3639,
+      "title": "Is it obligatory to cover your entire body"
+    }
+  ]
 }

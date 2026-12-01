@@ -6,7 +6,93 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-10-25",
   "duration": 3769,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 56,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 56,
+      "end": 211,
+      "title": "The infamous YouTube video"
+    },
+    {
+      "start": 211,
+      "end": 358,
+      "title": "Global context of WWI"
+    },
+    {
+      "start": 358,
+      "end": 503,
+      "title": "The Ottoman fatwa"
+    },
+    {
+      "start": 503,
+      "end": 665,
+      "title": "Indian troops in Singapore"
+    },
+    {
+      "start": 665,
+      "end": 837,
+      "title": "Hardships and Ramadan"
+    },
+    {
+      "start": 837,
+      "end": 1019,
+      "title": "Internal and external tensions"
+    },
+    {
+      "start": 1019,
+      "end": 1281,
+      "title": "The influence of local leaders"
+    },
+    {
+      "start": 1281,
+      "end": 1513,
+      "title": "The American connection"
+    },
+    {
+      "start": 1513,
+      "end": 1705,
+      "title": "The Komagata Maru incident"
+    },
+    {
+      "start": 1705,
+      "end": 1884,
+      "title": "The final straw"
+    },
+    {
+      "start": 1884,
+      "end": 2105,
+      "title": "The mutiny begins"
+    },
+    {
+      "start": 2105,
+      "end": 2284,
+      "title": "Chaos on the island"
+    },
+    {
+      "start": 2284,
+      "end": 2434,
+      "title": "International intervention"
+    },
+    {
+      "start": 2434,
+      "end": 2645,
+      "title": "Consequences of the mutiny"
+    },
+    {
+      "start": 2645,
+      "end": 2804,
+      "title": "Aftermath and historical view"
+    },
+    {
+      "start": 2804,
+      "end": 3769,
+      "title": "Lessons from history"
+    }
+  ]
 }

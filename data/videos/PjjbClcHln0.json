@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-10-05",
   "duration": 3707,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 152,
+      "title": "The history of refutation"
+    },
+    {
+      "start": 152,
+      "end": 355,
+      "title": "Context for today's talk"
+    },
+    {
+      "start": 355,
+      "end": 645,
+      "title": "The spectrum of acceptability"
+    },
+    {
+      "start": 645,
+      "end": 893,
+      "title": "Imam Ahmed and the mihna"
+    },
+    {
+      "start": 893,
+      "end": 1105,
+      "title": "Ibn Taymiyyah's trials"
+    },
+    {
+      "start": 1105,
+      "end": 1447,
+      "title": "Imam al-Bukhari's incident"
+    },
+    {
+      "start": 1447,
+      "end": 1845,
+      "title": "Tragic consequences of hatred"
+    },
+    {
+      "start": 1845,
+      "end": 2045,
+      "title": "Imam an-Nasa'i's death"
+    },
+    {
+      "start": 2045,
+      "end": 2435,
+      "title": "State involvement in debate"
+    },
+    {
+      "start": 2435,
+      "end": 2838,
+      "title": "The case of Ibn Aqil"
+    },
+    {
+      "start": 2838,
+      "end": 3707,
+      "title": "Lessons on refutation"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctWKaxyCdZpN4xM3wQMPseHV"
   ],
-  "uploadDate": null,
-  "duration": 12466,
-  "chapters": []
+  "uploadDate": "2021-02-08",
+  "duration": 12465,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 512,
+      "title": "Introduction and journey"
+    },
+    {
+      "start": 512,
+      "end": 1268,
+      "title": "Mastering Najdi theology"
+    },
+    {
+      "start": 1268,
+      "end": 1559,
+      "title": "Doubts and reflections"
+    },
+    {
+      "start": 1559,
+      "end": 1845,
+      "title": "Isis and the catalysts"
+    },
+    {
+      "start": 1845,
+      "end": 2444,
+      "title": "Rethinking and open mind"
+    },
+    {
+      "start": 2444,
+      "end": 2864,
+      "title": "Academic points of contention"
+    },
+    {
+      "start": 2864,
+      "end": 4279,
+      "title": "Paganism of the Quraysh"
+    },
+    {
+      "start": 4279,
+      "end": 5262,
+      "title": "Dua and shirk clarified"
+    },
+    {
+      "start": 5262,
+      "end": 12465,
+      "title": "Consequences of theology"
+    }
+  ]
 }

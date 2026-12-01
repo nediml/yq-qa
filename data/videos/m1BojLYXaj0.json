@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 2894,
-  "chapters": []
+  "uploadDate": "2022-02-09",
+  "duration": 2893,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 122,
+      "title": "Introduction to Q&A"
+    },
+    {
+      "start": 122,
+      "end": 326,
+      "title": "Understanding Nikah"
+    },
+    {
+      "start": 326,
+      "end": 571,
+      "title": "Ideal vs atypical marriage"
+    },
+    {
+      "start": 571,
+      "end": 931,
+      "title": "Understanding misyar marriage"
+    },
+    {
+      "start": 931,
+      "end": 1384,
+      "title": "Scholarly views on misyar"
+    },
+    {
+      "start": 1384,
+      "end": 1900,
+      "title": "Reality of misyar marriage"
+    },
+    {
+      "start": 1900,
+      "end": 2106,
+      "title": "Misyar vs mut'ah marriage"
+    },
+    {
+      "start": 2106,
+      "end": 2382,
+      "title": "Secret marriage definition"
+    },
+    {
+      "start": 2382,
+      "end": 2893,
+      "title": "Zawaj urfi explained"
+    }
+  ]
 }

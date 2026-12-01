@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 3782,
-  "chapters": []
+  "uploadDate": "2025-12-03",
+  "duration": 3781,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "Introduction"
+    },
+    {
+      "start": 38,
+      "end": 688,
+      "title": "Responding to Islamophobic claims"
+    },
+    {
+      "start": 688,
+      "end": 1132,
+      "title": "Parent on ventilator: Islamic guidance"
+    },
+    {
+      "start": 1132,
+      "end": 1240,
+      "title": "Pregnancy outside marriage & abortion ruling"
+    },
+    {
+      "start": 1240,
+      "end": 1473,
+      "title": "Resolving common marital issues"
+    },
+    {
+      "start": 1473,
+      "end": 1584,
+      "title": "Meaning of “uff” in English"
+    },
+    {
+      "start": 1584,
+      "end": 1685,
+      "title": "What does SubhanAllah mean?"
+    },
+    {
+      "start": 1685,
+      "end": 1838,
+      "title": "Long separation vs. divorce—does it count?"
+    },
+    {
+      "start": 1838,
+      "end": 2006,
+      "title": "Married daughter’s duties to parents vs. family"
+    },
+    {
+      "start": 2006,
+      "end": 2038,
+      "title": "Shortening Salah while traveling for leisure"
+    },
+    {
+      "start": 2038,
+      "end": 2118,
+      "title": "Dementia parent & prayer obligations"
+    },
+    {
+      "start": 2118,
+      "end": 3005,
+      "title": "Ruling on mortgages and riba today"
+    },
+    {
+      "start": 3005,
+      "end": 3365,
+      "title": "Divorced with no support—how to seek marriage"
+    },
+    {
+      "start": 3365,
+      "end": 3653,
+      "title": "Women’s leadership & visibility in the masjid"
+    },
+    {
+      "start": 3653,
+      "end": 3781,
+      "title": "Is leaving a negative review backbiting?"
+    }
+  ]
 }

@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 2881,
-  "chapters": []
+  "uploadDate": "2022-02-16",
+  "duration": 2880,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "Introduction to hijab bans"
+    },
+    {
+      "start": 92,
+      "end": 285,
+      "title": "Sociological context of veiling"
+    },
+    {
+      "start": 285,
+      "end": 566,
+      "title": "Colonialism and the veil"
+    },
+    {
+      "start": 566,
+      "end": 882,
+      "title": "Theories of post-colonialism"
+    },
+    {
+      "start": 882,
+      "end": 1166,
+      "title": "Secularism vs religion"
+    },
+    {
+      "start": 1166,
+      "end": 1544,
+      "title": "My body, my choice"
+    },
+    {
+      "start": 1544,
+      "end": 1886,
+      "title": "The white man's burden"
+    },
+    {
+      "start": 1886,
+      "end": 2205,
+      "title": "Resurgence of Islamic identity"
+    },
+    {
+      "start": 2205,
+      "end": 2425,
+      "title": "Identity politics and power"
+    },
+    {
+      "start": 2425,
+      "end": 2880,
+      "title": "Historical universality of covering"
+    }
+  ]
 }

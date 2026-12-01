@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1703,
-  "chapters": []
+  "uploadDate": "2022-03-03",
+  "duration": 1702,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 105,
+      "title": "Common career dilemmas"
+    },
+    {
+      "start": 105,
+      "end": 283,
+      "title": "Sharia on forbidden aid"
+    },
+    {
+      "start": 283,
+      "end": 423,
+      "title": "Categorizing involvement"
+    },
+    {
+      "start": 423,
+      "end": 627,
+      "title": "Four types of involvement"
+    },
+    {
+      "start": 627,
+      "end": 1702,
+      "title": "Five criteria for evaluation"
+    }
+  ]
 }

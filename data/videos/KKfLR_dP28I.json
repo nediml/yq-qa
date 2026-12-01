@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 2523,
-  "chapters": []
+  "uploadDate": "2022-03-09",
+  "duration": 2522,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 61,
+      "title": "Introduction to the issue"
+    },
+    {
+      "start": 61,
+      "end": 178,
+      "title": "Cultural and legal contexts"
+    },
+    {
+      "start": 178,
+      "end": 387,
+      "title": "Historical perspectives on dogs"
+    },
+    {
+      "start": 387,
+      "end": 745,
+      "title": "Dogs in the Quran"
+    },
+    {
+      "start": 745,
+      "end": 1033,
+      "title": "Ritual impurity of dogs"
+    },
+    {
+      "start": 1033,
+      "end": 1455,
+      "title": "The Maliki view on impurity"
+    },
+    {
+      "start": 1455,
+      "end": 1819,
+      "title": "Permissibility of owning dogs"
+    },
+    {
+      "start": 1819,
+      "end": 2253,
+      "title": "Angels and dog ownership"
+    },
+    {
+      "start": 2253,
+      "end": 2522,
+      "title": "Mercy towards animals"
+    }
+  ]
 }

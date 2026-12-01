@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWH0rBUezV3IEU84jUOqSC4"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-10-08",
   "duration": 2630,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 320,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 320,
+      "end": 1089,
+      "title": "Key Verse"
+    },
+    {
+      "start": 1089,
+      "end": 1196,
+      "title": "The Sinners of the Muslims"
+    },
+    {
+      "start": 1196,
+      "end": 2630,
+      "title": "The Children of the Pagans"
+    }
+  ]
 }

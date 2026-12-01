@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctWH0rBUezV3IEU84jUOqSC4"
   ],
-  "uploadDate": null,
-  "duration": 3009,
-  "chapters": []
+  "uploadDate": "2020-09-10",
+  "duration": 3008,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 160,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 160,
+      "end": 273,
+      "title": "Location of Jahannam Where Is Jahannam Located"
+    },
+    {
+      "start": 273,
+      "end": 304,
+      "title": "The Cosmology of the Quran"
+    },
+    {
+      "start": 304,
+      "end": 810,
+      "title": "Jahannam Is under the Seven Oceans"
+    },
+    {
+      "start": 810,
+      "end": 832,
+      "title": "The Guards of Jahannam"
+    },
+    {
+      "start": 832,
+      "end": 1768,
+      "title": "There Are no Guards in Jannah"
+    },
+    {
+      "start": 1768,
+      "end": 1789,
+      "title": "In the Lowest Layer of Jahannam"
+    },
+    {
+      "start": 1789,
+      "end": 2094,
+      "title": "Seven Darakat of Jahannam"
+    },
+    {
+      "start": 2094,
+      "end": 2758,
+      "title": "Seven Categories the Evil Scholars"
+    },
+    {
+      "start": 2758,
+      "end": 3008,
+      "title": "Categories of Punishment"
+    }
+  ]
 }
