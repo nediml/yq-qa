@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2020-04-07",
   "duration": 3898,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 13,
+      "title": "Introduction of the speaker"
+    },
+    {
+      "start": 13,
+      "end": 181,
+      "title": "Context of the dissertation"
+    },
+    {
+      "start": 181,
+      "end": 396,
+      "title": "Al-Razi's theological views"
+    },
+    {
+      "start": 396,
+      "end": 785,
+      "title": "Rational vs textual proofs"
+    },
+    {
+      "start": 785,
+      "end": 1034,
+      "title": "Introduction to Ibn Taymiyyah"
+    },
+    {
+      "start": 1034,
+      "end": 1202,
+      "title": "Dar' al-Ta'arud overview"
+    },
+    {
+      "start": 1202,
+      "end": 1440,
+      "title": "Ibn Taymiyyah's refutation"
+    },
+    {
+      "start": 1440,
+      "end": 2138,
+      "title": "Critique of rational priority"
+    },
+    {
+      "start": 2138,
+      "end": 2561,
+      "title": "Historical examples of repentance"
+    },
+    {
+      "start": 2561,
+      "end": 2875,
+      "title": "Critique of philosophical jargon"
+    },
+    {
+      "start": 2875,
+      "end": 3305,
+      "title": "Arguments against logical rules"
+    },
+    {
+      "start": 3305,
+      "end": 3898,
+      "title": "Relevance to modern challenges"
+    }
+  ]
 }

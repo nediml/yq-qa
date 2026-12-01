@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-01-31",
   "duration": 2189,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 524,
+      "title": "Intro"
+    },
+    {
+      "start": 524,
+      "end": 788,
+      "title": "How should a woman treat her husband"
+    },
+    {
+      "start": 788,
+      "end": 1017,
+      "title": "What is respect"
+    },
+    {
+      "start": 1017,
+      "end": 1523,
+      "title": "The rights of the wife"
+    },
+    {
+      "start": 1523,
+      "end": 1643,
+      "title": "How can one beat his wife"
+    },
+    {
+      "start": 1643,
+      "end": 1763,
+      "title": "The perfect marriage"
+    },
+    {
+      "start": 1763,
+      "end": 1883,
+      "title": "Every marriage has its ups downs"
+    },
+    {
+      "start": 1883,
+      "end": 2003,
+      "title": "You are not perfect"
+    },
+    {
+      "start": 2003,
+      "end": 2189,
+      "title": "Listen to this promise"
+    }
+  ]
 }

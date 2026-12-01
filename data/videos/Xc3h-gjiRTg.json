@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3252,
-  "chapters": []
+  "uploadDate": "2020-04-23",
+  "duration": 3251,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction to discussion"
+    },
+    {
+      "start": 63,
+      "end": 272,
+      "title": "Life in Malaysia and Hijra"
+    },
+    {
+      "start": 272,
+      "end": 447,
+      "title": "Reasons for choosing Malaysia"
+    },
+    {
+      "start": 447,
+      "end": 583,
+      "title": "The viral post controversy"
+    },
+    {
+      "start": 583,
+      "end": 822,
+      "title": "Declining government offer"
+    },
+    {
+      "start": 822,
+      "end": 1039,
+      "title": "Shifting to social media"
+    },
+    {
+      "start": 1039,
+      "end": 1575,
+      "title": "Future of Peace TV"
+    },
+    {
+      "start": 1575,
+      "end": 2182,
+      "title": "Muslims in India crisis"
+    },
+    {
+      "start": 2182,
+      "end": 2514,
+      "title": "Global rise of Islamophobia"
+    },
+    {
+      "start": 2514,
+      "end": 3000,
+      "title": "Countering atheism and doubt"
+    },
+    {
+      "start": 3000,
+      "end": 3251,
+      "title": "Parting advice for Ramadan"
+    }
+  ]
 }

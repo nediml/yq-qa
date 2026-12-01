@@ -7,7 +7,48 @@
     "PL17AAF4654F29FB36",
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1798,
-  "chapters": []
+  "uploadDate": "2018-03-07",
+  "duration": 1797,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 216,
+      "title": "Personal experiences of trials"
+    },
+    {
+      "start": 216,
+      "end": 355,
+      "title": "Understanding suffering in Islam"
+    },
+    {
+      "start": 355,
+      "end": 577,
+      "title": "The angels and the divine decree"
+    },
+    {
+      "start": 577,
+      "end": 701,
+      "title": "Faith, humility, and arrogance"
+    },
+    {
+      "start": 701,
+      "end": 909,
+      "title": "Wisdoms behind divine tests"
+    },
+    {
+      "start": 909,
+      "end": 1408,
+      "title": "The purposes of calamities"
+    },
+    {
+      "start": 1408,
+      "end": 1490,
+      "title": "Life is a test for paradise"
+    },
+    {
+      "start": 1490,
+      "end": 1797,
+      "title": "Current events and the end times"
+    }
+  ]
 }

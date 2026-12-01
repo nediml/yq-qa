@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1204,
-  "chapters": []
+  "uploadDate": "2018-05-01",
+  "duration": 1203,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 129,
+      "title": "The Prohibition debate"
+    },
+    {
+      "start": 129,
+      "end": 179,
+      "title": "Failures and successes"
+    },
+    {
+      "start": 179,
+      "end": 270,
+      "title": "Muslim perspective then"
+    },
+    {
+      "start": 270,
+      "end": 392,
+      "title": "Modern societal challenges"
+    },
+    {
+      "start": 392,
+      "end": 518,
+      "title": "Evolution of American Islam"
+    },
+    {
+      "start": 518,
+      "end": 710,
+      "title": "The need for holistic faith"
+    },
+    {
+      "start": 710,
+      "end": 817,
+      "title": "Faith over legislation"
+    },
+    {
+      "start": 817,
+      "end": 1024,
+      "title": "Sticking to Islamic principles"
+    },
+    {
+      "start": 1024,
+      "end": 1203,
+      "title": "Conclusion"
+    }
+  ]
 }
