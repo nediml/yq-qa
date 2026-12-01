@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-10-29",
   "duration": 4318,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 172,
+      "title": "Introduction to ahl al-bayt"
+    },
+    {
+      "start": 172,
+      "end": 501,
+      "title": "Principles of status"
+    },
+    {
+      "start": 501,
+      "end": 819,
+      "title": "Understanding lineage privilege"
+    },
+    {
+      "start": 819,
+      "end": 1285,
+      "title": "Interpreting quranic verses"
+    },
+    {
+      "start": 1285,
+      "end": 1804,
+      "title": "Hadith on the prophet's family"
+    },
+    {
+      "start": 1804,
+      "end": 2173,
+      "title": "The hadith of the cloak"
+    },
+    {
+      "start": 2173,
+      "end": 2610,
+      "title": "Defining the ahl al-bayt"
+    },
+    {
+      "start": 2610,
+      "end": 3110,
+      "title": "Children and lineage"
+    },
+    {
+      "start": 3110,
+      "end": 3713,
+      "title": "Theories on family scope"
+    },
+    {
+      "start": 3713,
+      "end": 4318,
+      "title": "Conclusion on status and rank"
+    }
+  ]
 }

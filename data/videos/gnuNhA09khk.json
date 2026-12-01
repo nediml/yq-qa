@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3698,
-  "chapters": []
+  "uploadDate": "2017-10-27",
+  "duration": 3697,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 130,
+      "title": "Introduction to family"
+    },
+    {
+      "start": 130,
+      "end": 438,
+      "title": "Lineage of Abdul Muttalib"
+    },
+    {
+      "start": 438,
+      "end": 502,
+      "title": "Uncles and Islam"
+    },
+    {
+      "start": 502,
+      "end": 652,
+      "title": "Aunts of the Prophet"
+    },
+    {
+      "start": 652,
+      "end": 917,
+      "title": "Al-Harith ibn Abdul Muttalib"
+    },
+    {
+      "start": 917,
+      "end": 1136,
+      "title": "Abu Sufyan ibn Al-Harith"
+    },
+    {
+      "start": 1136,
+      "end": 1279,
+      "title": "Zubayr ibn Abdul Muttalib"
+    },
+    {
+      "start": 1279,
+      "end": 1538,
+      "title": "Children of Zubayr"
+    },
+    {
+      "start": 1538,
+      "end": 1788,
+      "title": "Abu Talib's progeny"
+    },
+    {
+      "start": 1788,
+      "end": 3304,
+      "title": "Hamza ibn Abdul Muttalib"
+    },
+    {
+      "start": 3304,
+      "end": 3697,
+      "title": "Remaining relatives"
+    }
+  ]
 }

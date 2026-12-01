@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-11-03",
   "duration": 4421,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "Birth and early life"
+    },
+    {
+      "start": 178,
+      "end": 355,
+      "title": "Migration and education"
+    },
+    {
+      "start": 355,
+      "end": 570,
+      "title": "Legacy and hadith"
+    },
+    {
+      "start": 570,
+      "end": 854,
+      "title": "Time with the Prophet"
+    },
+    {
+      "start": 854,
+      "end": 1047,
+      "title": "Prayers of the Prophet"
+    },
+    {
+      "start": 1047,
+      "end": 1333,
+      "title": "Rituals and knowledge"
+    },
+    {
+      "start": 1333,
+      "end": 1665,
+      "title": "Wisdom and guidance"
+    },
+    {
+      "start": 1665,
+      "end": 1802,
+      "title": "Seeing Jibreel"
+    },
+    {
+      "start": 1802,
+      "end": 2086,
+      "title": "Pursuit of knowledge"
+    },
+    {
+      "start": 2086,
+      "end": 2341,
+      "title": "Role under Umar"
+    },
+    {
+      "start": 2341,
+      "end": 2515,
+      "title": "Tafseer and leadership"
+    },
+    {
+      "start": 2515,
+      "end": 2746,
+      "title": "Political involvement"
+    },
+    {
+      "start": 2746,
+      "end": 3335,
+      "title": "Debate with Khawarij"
+    },
+    {
+      "start": 3335,
+      "end": 3715,
+      "title": "Refuting extremists"
+    },
+    {
+      "start": 3715,
+      "end": 3968,
+      "title": "Later life and neutrality"
+    },
+    {
+      "start": 3968,
+      "end": 4421,
+      "title": "Death and legacy"
+    }
+  ]
 }

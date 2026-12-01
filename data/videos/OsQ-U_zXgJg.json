@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 1846,
-  "chapters": []
+  "uploadDate": "2017-10-28",
+  "duration": 1845,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 125,
+      "title": "The family of Abu Lahab"
+    },
+    {
+      "start": 125,
+      "end": 308,
+      "title": "Abu Lahab and his descendants"
+    },
+    {
+      "start": 308,
+      "end": 663,
+      "title": "The children of Abu Lahab"
+    },
+    {
+      "start": 663,
+      "end": 839,
+      "title": "Dora bint Abu Lahab"
+    },
+    {
+      "start": 839,
+      "end": 1582,
+      "title": "Arwa bint Abdul Muttalib"
+    },
+    {
+      "start": 1582,
+      "end": 1845,
+      "title": "Sophia bint Abdul Muttalib"
+    }
+  ]
 }

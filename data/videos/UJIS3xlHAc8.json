@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 5124,
-  "chapters": []
+  "uploadDate": "2018-02-24",
+  "duration": 5123,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 311,
+      "title": "Salman's search for truth"
+    },
+    {
+      "start": 311,
+      "end": 609,
+      "title": "Verifying the prophethood"
+    },
+    {
+      "start": 609,
+      "end": 842,
+      "title": "Witnessing the final sign"
+    },
+    {
+      "start": 842,
+      "end": 1552,
+      "title": "Purchasing his freedom"
+    },
+    {
+      "start": 1552,
+      "end": 1966,
+      "title": "The Battle of Khandaq"
+    },
+    {
+      "start": 1966,
+      "end": 2243,
+      "title": "Miraculous predictions"
+    },
+    {
+      "start": 2243,
+      "end": 2556,
+      "title": "Lessons from early history"
+    },
+    {
+      "start": 2556,
+      "end": 2946,
+      "title": "Wisdom and moderation"
+    },
+    {
+      "start": 2946,
+      "end": 3218,
+      "title": "Governor of Al-Mada'in"
+    },
+    {
+      "start": 3218,
+      "end": 3738,
+      "title": "Final days and legacy"
+    },
+    {
+      "start": 3738,
+      "end": 4255,
+      "title": "Teachings and narrations"
+    },
+    {
+      "start": 4255,
+      "end": 5123,
+      "title": "Hadith discussions and sects"
+    }
+  ]
 }

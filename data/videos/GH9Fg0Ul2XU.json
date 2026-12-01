@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-03-27",
   "duration": 4209,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 365,
+      "title": "Introduction and lineage"
+    },
+    {
+      "start": 365,
+      "end": 725,
+      "title": "Hosting the Prophet"
+    },
+    {
+      "start": 725,
+      "end": 969,
+      "title": "Life with the Prophet"
+    },
+    {
+      "start": 969,
+      "end": 1251,
+      "title": "Defense of the faith"
+    },
+    {
+      "start": 1251,
+      "end": 1727,
+      "title": "Military and political life"
+    },
+    {
+      "start": 1727,
+      "end": 2317,
+      "title": "The siege of Constantinople"
+    },
+    {
+      "start": 2317,
+      "end": 2750,
+      "title": "Yazid and the expedition"
+    },
+    {
+      "start": 2750,
+      "end": 3040,
+      "title": "Death and final wishes"
+    },
+    {
+      "start": 3040,
+      "end": 3467,
+      "title": "The mausoleum legend"
+    },
+    {
+      "start": 3467,
+      "end": 4209,
+      "title": "Hadith and legacy"
+    }
+  ]
 }

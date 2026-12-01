@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4562,
-  "chapters": []
+  "uploadDate": "2018-01-02",
+  "duration": 4561,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 140,
+      "title": "Introduction and Shukran"
+    },
+    {
+      "start": 140,
+      "end": 346,
+      "title": "Life and death of Shukran"
+    },
+    {
+      "start": 346,
+      "end": 744,
+      "title": "The tragic story of Yasar"
+    },
+    {
+      "start": 744,
+      "end": 936,
+      "title": "Introduction to Thawban"
+    },
+    {
+      "start": 936,
+      "end": 1258,
+      "title": "Lessons from Thawban"
+    },
+    {
+      "start": 1258,
+      "end": 1407,
+      "title": "Predictions on the Mahdi"
+    },
+    {
+      "start": 1407,
+      "end": 1616,
+      "title": "Prophecies for the Ummah"
+    },
+    {
+      "start": 1616,
+      "end": 1795,
+      "title": "Predictions on India and battle"
+    },
+    {
+      "start": 1795,
+      "end": 1935,
+      "title": "Persian companion Safina"
+    },
+    {
+      "start": 1935,
+      "end": 2235,
+      "title": "Safina and Caliphate duration"
+    },
+    {
+      "start": 2235,
+      "end": 2531,
+      "title": "A lesson in loyalty"
+    },
+    {
+      "start": 2531,
+      "end": 2744,
+      "title": "Final moments with the Prophet"
+    },
+    {
+      "start": 2744,
+      "end": 2988,
+      "title": "The Prophet's final choice"
+    },
+    {
+      "start": 2988,
+      "end": 3118,
+      "title": "The unique story of Salman"
+    },
+    {
+      "start": 3118,
+      "end": 3717,
+      "title": "Female companions and wives"
+    },
+    {
+      "start": 3717,
+      "end": 4561,
+      "title": "Context on slavery in Islam"
+    }
+  ]
 }

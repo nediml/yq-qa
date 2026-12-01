@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4040,
-  "chapters": []
+  "uploadDate": "2018-02-06",
+  "duration": 4039,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 70,
+      "title": "Introduction to Bilal"
+    },
+    {
+      "start": 70,
+      "end": 207,
+      "title": "Early life and enslavement"
+    },
+    {
+      "start": 207,
+      "end": 320,
+      "title": "Conversion to Islam"
+    },
+    {
+      "start": 320,
+      "end": 890,
+      "title": "Persecution in Mecca"
+    },
+    {
+      "start": 890,
+      "end": 1025,
+      "title": "Freedom by Abu Bakr"
+    },
+    {
+      "start": 1025,
+      "end": 1236,
+      "title": "Migration and love for Mecca"
+    },
+    {
+      "start": 1236,
+      "end": 1558,
+      "title": "Becoming the first Muazzin"
+    },
+    {
+      "start": 1558,
+      "end": 1741,
+      "title": "Role as personal assistant"
+    },
+    {
+      "start": 1741,
+      "end": 2066,
+      "title": "Defending early Muslims"
+    },
+    {
+      "start": 2066,
+      "end": 2406,
+      "title": "Role in the conquest of Mecca"
+    },
+    {
+      "start": 2406,
+      "end": 2733,
+      "title": "The fate of Omayya"
+    },
+    {
+      "start": 2733,
+      "end": 3016,
+      "title": "Steps in Paradise"
+    },
+    {
+      "start": 3016,
+      "end": 3216,
+      "title": "The Adhan and the Prophet's death"
+    },
+    {
+      "start": 3216,
+      "end": 3616,
+      "title": "Life after the Prophet"
+    },
+    {
+      "start": 3616,
+      "end": 4039,
+      "title": "Hadith and legacy"
+    }
+  ]
 }

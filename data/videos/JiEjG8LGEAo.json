@@ -6,7 +6,98 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4910,
-  "chapters": []
+  "uploadDate": "2018-05-07",
+  "duration": 4909,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 95,
+      "title": "Introduction to Zaid"
+    },
+    {
+      "start": 95,
+      "end": 200,
+      "title": "Early life and conversion"
+    },
+    {
+      "start": 200,
+      "end": 388,
+      "title": "Learning languages"
+    },
+    {
+      "start": 388,
+      "end": 600,
+      "title": "Education and skills"
+    },
+    {
+      "start": 600,
+      "end": 754,
+      "title": "Scribe of revelation"
+    },
+    {
+      "start": 754,
+      "end": 864,
+      "title": "Master of inheritance"
+    },
+    {
+      "start": 864,
+      "end": 1188,
+      "title": "Trust and administration"
+    },
+    {
+      "start": 1188,
+      "end": 1334,
+      "title": "Political role and fatwa"
+    },
+    {
+      "start": 1334,
+      "end": 1516,
+      "title": "Codifying inheritance laws"
+    },
+    {
+      "start": 1516,
+      "end": 1754,
+      "title": "Compiling the Quran"
+    },
+    {
+      "start": 1754,
+      "end": 2132,
+      "title": "The first compilation"
+    },
+    {
+      "start": 2132,
+      "end": 2345,
+      "title": "Reasons for selection"
+    },
+    {
+      "start": 2345,
+      "end": 2715,
+      "title": "The compilation process"
+    },
+    {
+      "start": 2715,
+      "end": 3586,
+      "title": "Finalizing the script"
+    },
+    {
+      "start": 3586,
+      "end": 3909,
+      "title": "Standardizing the Quran"
+    },
+    {
+      "start": 3909,
+      "end": 4192,
+      "title": "The Uthmanic codex"
+    },
+    {
+      "start": 4192,
+      "end": 4467,
+      "title": "Legacy and death"
+    },
+    {
+      "start": 4467,
+      "end": 4909,
+      "title": "Hadith narrations"
+    }
+  ]
 }

@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
+  "uploadDate": "2017-11-28",
   "duration": 3914,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 79,
+      "title": "Introduction to Mu'adh ibn Jabal"
+    },
+    {
+      "start": 79,
+      "end": 242,
+      "title": "Early life and status"
+    },
+    {
+      "start": 242,
+      "end": 418,
+      "title": "Background and conversion story"
+    },
+    {
+      "start": 418,
+      "end": 679,
+      "title": "Desecration of idols"
+    },
+    {
+      "start": 679,
+      "end": 834,
+      "title": "Scholarship and military role"
+    },
+    {
+      "start": 834,
+      "end": 1166,
+      "title": "The authority on Quran and Fiqh"
+    },
+    {
+      "start": 1166,
+      "end": 1309,
+      "title": "Mission to Mecca and Yemen"
+    },
+    {
+      "start": 1309,
+      "end": 1517,
+      "title": "The methodology of Ijtihad"
+    },
+    {
+      "start": 1517,
+      "end": 1915,
+      "title": "Mission to Yemen and departure"
+    },
+    {
+      "start": 1915,
+      "end": 2182,
+      "title": "Legacy and respect among peers"
+    },
+    {
+      "start": 2182,
+      "end": 2474,
+      "title": "Service in Syria and early death"
+    },
+    {
+      "start": 2474,
+      "end": 3863,
+      "title": "Selected Hadith narrations"
+    },
+    {
+      "start": 3863,
+      "end": 3914,
+      "title": "Conclusion"
+    }
+  ]
 }
