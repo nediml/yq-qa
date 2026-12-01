@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-05",
   "duration": 950,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 64,
+      "end": 172,
+      "title": "The delegation of Bahrain"
+    },
+    {
+      "start": 172,
+      "end": 319,
+      "title": "Wisdom vs impulsiveness"
+    },
+    {
+      "start": 319,
+      "end": 437,
+      "title": "Lessons from the Prophets"
+    },
+    {
+      "start": 437,
+      "end": 605,
+      "title": "Thoughtfulness in decisions"
+    },
+    {
+      "start": 605,
+      "end": 741,
+      "title": "Avoid haste in worship"
+    },
+    {
+      "start": 741,
+      "end": 788,
+      "title": "The danger of hasty divorce"
+    },
+    {
+      "start": 788,
+      "end": 950,
+      "title": "How to avoid acting in haste"
+    }
+  ]
 }

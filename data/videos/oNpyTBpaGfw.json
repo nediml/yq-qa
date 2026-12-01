@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-08",
   "duration": 909,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "The nature of trustworthiness"
+    },
+    {
+      "start": 74,
+      "end": 153,
+      "title": "Amanah in the Quran"
+    },
+    {
+      "start": 153,
+      "end": 220,
+      "title": "Trust in spiritual figures"
+    },
+    {
+      "start": 220,
+      "end": 326,
+      "title": "The link between faith and trust"
+    },
+    {
+      "start": 326,
+      "end": 386,
+      "title": "Spiritual trusts"
+    },
+    {
+      "start": 386,
+      "end": 451,
+      "title": "Responsibility and finance"
+    },
+    {
+      "start": 451,
+      "end": 554,
+      "title": "Trust in conversations"
+    },
+    {
+      "start": 554,
+      "end": 647,
+      "title": "Advice as a trust"
+    },
+    {
+      "start": 647,
+      "end": 756,
+      "title": "Marital trusts"
+    },
+    {
+      "start": 756,
+      "end": 909,
+      "title": "The importance of integrity"
+    }
+  ]
 }

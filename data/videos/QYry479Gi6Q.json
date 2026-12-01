@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 365,
-  "chapters": []
+  "uploadDate": "2021-03-10",
+  "duration": 364,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 56,
+      "title": "The question of inheritance"
+    },
+    {
+      "start": 56,
+      "end": 189,
+      "title": "Managing disabled heir assets"
+    },
+    {
+      "start": 189,
+      "end": 300,
+      "title": "Using funds for care expenses"
+    },
+    {
+      "start": 300,
+      "end": 364,
+      "title": "Ethical considerations and fear"
+    }
+  ]
 }

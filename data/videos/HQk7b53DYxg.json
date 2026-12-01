@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-07",
   "duration": 925,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 76,
+      "title": "Intro"
+    },
+    {
+      "start": 76,
+      "end": 268,
+      "title": "Controlling your anger"
+    },
+    {
+      "start": 268,
+      "end": 375,
+      "title": "Metaphor"
+    },
+    {
+      "start": 375,
+      "end": 510,
+      "title": "Controlling Anger"
+    },
+    {
+      "start": 510,
+      "end": 663,
+      "title": "Tempers are beyond my control"
+    },
+    {
+      "start": 663,
+      "end": 872,
+      "title": "What to do when you get angry"
+    },
+    {
+      "start": 872,
+      "end": 925,
+      "title": "Conclusion"
+    }
+  ]
 }

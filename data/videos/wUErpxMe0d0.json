@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-04-04",
   "duration": 614,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 292,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 292,
+      "end": 351,
+      "title": "Give an Oath When We Swear by Allah"
+    },
+    {
+      "start": 351,
+      "end": 446,
+      "title": "Minor Exceptions"
+    },
+    {
+      "start": 446,
+      "end": 614,
+      "title": "Blessings of Speaking the Truth"
+    }
+  ]
 }

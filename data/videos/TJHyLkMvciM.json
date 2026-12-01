@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 554,
-  "chapters": []
+  "uploadDate": "2021-03-17",
+  "duration": 553,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Business Zakat inquiry"
+    },
+    {
+      "start": 90,
+      "end": 198,
+      "title": "Zakat on merchandise"
+    },
+    {
+      "start": 198,
+      "end": 360,
+      "title": "Defining possession"
+    },
+    {
+      "start": 360,
+      "end": 553,
+      "title": "Zakat on goods in transit"
+    }
+  ]
 }

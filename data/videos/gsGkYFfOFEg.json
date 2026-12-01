@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctWkkdGNf2u_3r-dEY2ZKga9"
   ],
-  "uploadDate": null,
-  "duration": 351,
-  "chapters": []
+  "uploadDate": "2024-02-19",
+  "duration": 350,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 78,
+      "title": "Context of revelation"
+    },
+    {
+      "start": 78,
+      "end": 142,
+      "title": "Historical significance"
+    },
+    {
+      "start": 142,
+      "end": 196,
+      "title": "Thematic focus on Christianity"
+    },
+    {
+      "start": 196,
+      "end": 269,
+      "title": "Laws and the banquet motif"
+    },
+    {
+      "start": 269,
+      "end": 350,
+      "title": "Core theme of faithfulness"
+    }
+  ]
 }

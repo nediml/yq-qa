@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 838,
-  "chapters": []
+  "uploadDate": "2022-04-03",
+  "duration": 837,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 194,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 194,
+      "end": 378,
+      "title": "Signs of Humility"
+    },
+    {
+      "start": 378,
+      "end": 559,
+      "title": "Fruits of Humility"
+    },
+    {
+      "start": 559,
+      "end": 621,
+      "title": "Study the Dangers of Arrogance"
+    },
+    {
+      "start": 621,
+      "end": 837,
+      "title": "Increase Our Private Actions of Worship"
+    }
+  ]
 }

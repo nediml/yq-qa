@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-03-03",
   "duration": 1441,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 89,
+      "title": "The complexity of obedience"
+    },
+    {
+      "start": 89,
+      "end": 288,
+      "title": "Defining the scope of duty"
+    },
+    {
+      "start": 288,
+      "end": 439,
+      "title": "The spectrum of parental rights"
+    },
+    {
+      "start": 439,
+      "end": 767,
+      "title": "Criteria for obligation"
+    },
+    {
+      "start": 767,
+      "end": 1022,
+      "title": "Handling unreasonable requests"
+    },
+    {
+      "start": 1022,
+      "end": 1441,
+      "title": "Maintaining kindness and grace"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctWkkdGNf2u_3r-dEY2ZKga9"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-02-23",
   "duration": 327,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 24,
+      "title": "Introduction"
+    },
+    {
+      "start": 24,
+      "end": 50,
+      "title": "Slogans Are Not Solutions"
+    },
+    {
+      "start": 50,
+      "end": 87,
+      "title": "What To Do With Slogans"
+    },
+    {
+      "start": 87,
+      "end": 160,
+      "title": "Return To The Past"
+    },
+    {
+      "start": 160,
+      "end": 189,
+      "title": "We Want To Judge By The Quran"
+    },
+    {
+      "start": 189,
+      "end": 225,
+      "title": "The Size Of The Quran"
+    },
+    {
+      "start": 225,
+      "end": 327,
+      "title": "The Quran Judge"
+    }
+  ]
 }

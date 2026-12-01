@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 589,
-  "chapters": []
+  "uploadDate": "2021-03-03",
+  "duration": 588,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "Intro"
+    },
+    {
+      "start": 38,
+      "end": 155,
+      "title": "The Etiquettes of Finishing a Khatm Quran"
+    },
+    {
+      "start": 155,
+      "end": 263,
+      "title": "How many days should I finish the whole Quran"
+    },
+    {
+      "start": 263,
+      "end": 413,
+      "title": "What is to be done when one finishes the Quran"
+    },
+    {
+      "start": 413,
+      "end": 588,
+      "title": "The best of all good deeds"
+    }
+  ]
 }

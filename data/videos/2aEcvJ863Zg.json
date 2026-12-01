@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl"
   ],
-  "uploadDate": null,
-  "duration": 755,
-  "chapters": []
+  "uploadDate": "2022-04-12",
+  "duration": 754,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 98,
+      "title": "The believer's optimism"
+    },
+    {
+      "start": 98,
+      "end": 169,
+      "title": "Iman and positivity"
+    },
+    {
+      "start": 169,
+      "end": 286,
+      "title": "Rejecting bad omens"
+    },
+    {
+      "start": 286,
+      "end": 433,
+      "title": "Practicing positivity"
+    },
+    {
+      "start": 433,
+      "end": 526,
+      "title": "Miracles of trust"
+    },
+    {
+      "start": 526,
+      "end": 754,
+      "title": "Words of comfort"
+    }
+  ]
 }
