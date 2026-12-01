@@ -6,7 +6,28 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 756,
-  "chapters": []
+  "uploadDate": "2019-08-31",
+  "duration": 755,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 170,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 170,
+      "end": 336,
+      "title": "eliminate vulgar vocabularies from your tongue"
+    },
+    {
+      "start": 336,
+      "end": 488,
+      "title": "eliminate your ego"
+    },
+    {
+      "start": 488,
+      "end": 755,
+      "title": "cover his own anger with a smile"
+    }
+  ]
 }

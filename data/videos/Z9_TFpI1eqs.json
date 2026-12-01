@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1598,
-  "chapters": []
+  "uploadDate": "2019-10-29",
+  "duration": 1597,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 23,
+      "title": "Introduction to the surah"
+    },
+    {
+      "start": 23,
+      "end": 76,
+      "title": "Origins of surah names"
+    },
+    {
+      "start": 76,
+      "end": 151,
+      "title": "The importance of surah names"
+    },
+    {
+      "start": 151,
+      "end": 322,
+      "title": "Reasons for revelation"
+    },
+    {
+      "start": 322,
+      "end": 575,
+      "title": "Virtues of Al-Ikhlas"
+    },
+    {
+      "start": 575,
+      "end": 704,
+      "title": "Tafseer of verse one"
+    },
+    {
+      "start": 704,
+      "end": 857,
+      "title": "Tafseer of the name Ahad"
+    },
+    {
+      "start": 857,
+      "end": 1024,
+      "title": "Tafseer of the name Samad"
+    },
+    {
+      "start": 1024,
+      "end": 1131,
+      "title": "Pairs of Allah's names"
+    },
+    {
+      "start": 1131,
+      "end": 1243,
+      "title": "Variations in recitation"
+    },
+    {
+      "start": 1243,
+      "end": 1375,
+      "title": "Negation of children"
+    },
+    {
+      "start": 1375,
+      "end": 1535,
+      "title": "Conclusion of tafseer"
+    },
+    {
+      "start": 1535,
+      "end": 1597,
+      "title": "Final takeaway"
+    }
+  ]
 }

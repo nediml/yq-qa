@@ -6,7 +6,93 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1624,
-  "chapters": []
+  "uploadDate": "2018-12-05",
+  "duration": 1623,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 4,
+      "title": "Introduction"
+    },
+    {
+      "start": 4,
+      "end": 105,
+      "title": "Appreciating blessings"
+    },
+    {
+      "start": 105,
+      "end": 158,
+      "title": "Food and security"
+    },
+    {
+      "start": 158,
+      "end": 228,
+      "title": "Suffering in the Ummah"
+    },
+    {
+      "start": 228,
+      "end": 313,
+      "title": "Challenges to faith"
+    },
+    {
+      "start": 313,
+      "end": 405,
+      "title": "The rising lack of faith"
+    },
+    {
+      "start": 405,
+      "end": 503,
+      "title": "The problem of evil"
+    },
+    {
+      "start": 503,
+      "end": 633,
+      "title": "Angelic perspective"
+    },
+    {
+      "start": 633,
+      "end": 757,
+      "title": "Trusting divine wisdom"
+    },
+    {
+      "start": 757,
+      "end": 840,
+      "title": "Reconciling with faith"
+    },
+    {
+      "start": 840,
+      "end": 963,
+      "title": "Purpose of suffering"
+    },
+    {
+      "start": 963,
+      "end": 1042,
+      "title": "Closer relationship with God"
+    },
+    {
+      "start": 1042,
+      "end": 1154,
+      "title": "Tests of wealth and ease"
+    },
+    {
+      "start": 1154,
+      "end": 1275,
+      "title": "Counteracting evil"
+    },
+    {
+      "start": 1275,
+      "end": 1358,
+      "title": "Salvation through action"
+    },
+    {
+      "start": 1358,
+      "end": 1529,
+      "title": "Serving humanity"
+    },
+    {
+      "start": 1529,
+      "end": 1623,
+      "title": "Conclusion"
+    }
+  ]
 }

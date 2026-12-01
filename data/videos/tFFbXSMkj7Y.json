@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1978,
-  "chapters": []
+  "uploadDate": "2019-04-22",
+  "duration": 1977,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 222,
+      "title": "Introduction"
+    },
+    {
+      "start": 222,
+      "end": 315,
+      "title": "Ramadan as a month of victory"
+    },
+    {
+      "start": 315,
+      "end": 434,
+      "title": "Battle of Badr and Makkah"
+    },
+    {
+      "start": 434,
+      "end": 528,
+      "title": "Persian empire conquest"
+    },
+    {
+      "start": 528,
+      "end": 590,
+      "title": "Conquest of Egypt"
+    },
+    {
+      "start": 590,
+      "end": 738,
+      "title": "Conquest of Andalusia"
+    },
+    {
+      "start": 738,
+      "end": 852,
+      "title": "Conquest of Sindh"
+    },
+    {
+      "start": 852,
+      "end": 1157,
+      "title": "Liberation of Jerusalem"
+    },
+    {
+      "start": 1157,
+      "end": 1421,
+      "title": "Battle of Ain Jalut"
+    },
+    {
+      "start": 1421,
+      "end": 1558,
+      "title": "Personal spiritual victory"
+    },
+    {
+      "start": 1558,
+      "end": 1977,
+      "title": "Maintaining Ramadan habits"
+    }
+  ]
 }

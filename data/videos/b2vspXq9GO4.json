@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1236,
-  "chapters": []
+  "uploadDate": "2019-01-11",
+  "duration": 1235,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 191,
+      "title": "The prohibition era"
+    },
+    {
+      "start": 191,
+      "end": 286,
+      "title": "Muslim perspective on alcohol"
+    },
+    {
+      "start": 286,
+      "end": 457,
+      "title": "Modern social activism"
+    },
+    {
+      "start": 457,
+      "end": 547,
+      "title": "Balancing faith and action"
+    },
+    {
+      "start": 547,
+      "end": 733,
+      "title": "Holistic Islamic solutions"
+    },
+    {
+      "start": 733,
+      "end": 931,
+      "title": "The power of belief"
+    },
+    {
+      "start": 931,
+      "end": 1072,
+      "title": "Preaching the true message"
+    },
+    {
+      "start": 1072,
+      "end": 1235,
+      "title": "Commitment to Islam"
+    }
+  ]
 }

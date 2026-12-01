@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1264,
-  "chapters": []
+  "uploadDate": "2019-03-21",
+  "duration": 1263,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 152,
+      "title": "Islamic perspectives on death"
+    },
+    {
+      "start": 152,
+      "end": 339,
+      "title": "The Christchurch tragedy"
+    },
+    {
+      "start": 339,
+      "end": 402,
+      "title": "Aftermath and individual stories"
+    },
+    {
+      "start": 402,
+      "end": 693,
+      "title": "Honoring the victims"
+    },
+    {
+      "start": 693,
+      "end": 864,
+      "title": "The roots of hatred"
+    },
+    {
+      "start": 864,
+      "end": 1263,
+      "title": "Unity and hope"
+    }
+  ]
 }

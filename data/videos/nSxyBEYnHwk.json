@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 711,
-  "chapters": []
+  "uploadDate": "2019-07-24",
+  "duration": 710,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 23,
+      "title": "Introduction"
+    },
+    {
+      "start": 23,
+      "end": 67,
+      "title": "Blessings of community"
+    },
+    {
+      "start": 67,
+      "end": 122,
+      "title": "New role and hometown"
+    },
+    {
+      "start": 122,
+      "end": 229,
+      "title": "The leadership team"
+    },
+    {
+      "start": 229,
+      "end": 355,
+      "title": "Vision for the center"
+    },
+    {
+      "start": 355,
+      "end": 580,
+      "title": "Upcoming educational programs"
+    },
+    {
+      "start": 580,
+      "end": 710,
+      "title": "Final remarks and prayer"
+    }
+  ]
 }

@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1712,
-  "chapters": []
+  "uploadDate": "2019-07-23",
+  "duration": 1711,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 28,
+      "title": "Intro"
+    },
+    {
+      "start": 28,
+      "end": 46,
+      "title": "Who is Allah"
+    },
+    {
+      "start": 46,
+      "end": 74,
+      "title": "There is no deity worthy of worship"
+    },
+    {
+      "start": 74,
+      "end": 194,
+      "title": "A delegation came to Abu Talib"
+    },
+    {
+      "start": 194,
+      "end": 399,
+      "title": "A compromise was reached"
+    },
+    {
+      "start": 399,
+      "end": 551,
+      "title": "Racial equality"
+    },
+    {
+      "start": 551,
+      "end": 695,
+      "title": "Abu Sufyan"
+    },
+    {
+      "start": 695,
+      "end": 710,
+      "title": "Civil Rights"
+    },
+    {
+      "start": 710,
+      "end": 939,
+      "title": "Racism"
+    },
+    {
+      "start": 939,
+      "end": 1172,
+      "title": "Wisdom of Allah"
+    },
+    {
+      "start": 1172,
+      "end": 1272,
+      "title": "The Sahaba"
+    },
+    {
+      "start": 1272,
+      "end": 1336,
+      "title": "How quickly values change"
+    },
+    {
+      "start": 1336,
+      "end": 1467,
+      "title": "Allah knows you dont know"
+    },
+    {
+      "start": 1467,
+      "end": 1711,
+      "title": "Conclusion"
+    }
+  ]
 }

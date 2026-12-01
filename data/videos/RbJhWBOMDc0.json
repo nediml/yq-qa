@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-07-27",
   "duration": 1414,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 176,
+      "title": "The historical context"
+    },
+    {
+      "start": 176,
+      "end": 301,
+      "title": "Stage one: Stereotyping"
+    },
+    {
+      "start": 301,
+      "end": 451,
+      "title": "Stage two: Political pressure"
+    },
+    {
+      "start": 451,
+      "end": 683,
+      "title": "Stage three: Building unity"
+    },
+    {
+      "start": 683,
+      "end": 892,
+      "title": "Stage four: Distorted lenses"
+    },
+    {
+      "start": 892,
+      "end": 1018,
+      "title": "Stage five: Overt violence"
+    },
+    {
+      "start": 1018,
+      "end": 1414,
+      "title": "Taking proactive responsibility"
+    }
+  ]
 }
