@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-03-22",
   "duration": 1538,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 25,
+      "title": "Intro"
+    },
+    {
+      "start": 25,
+      "end": 133,
+      "title": "Chapter 8 Crisis of Knowledge"
+    },
+    {
+      "start": 133,
+      "end": 190,
+      "title": "Chapter 9 Diversity in Islam"
+    },
+    {
+      "start": 190,
+      "end": 350,
+      "title": "Chapter 10 Choosing a Shaykh"
+    },
+    {
+      "start": 350,
+      "end": 442,
+      "title": "Chapter 11 Rethinking Islam"
+    },
+    {
+      "start": 442,
+      "end": 525,
+      "title": "Chapter 12 The triple talaq"
+    },
+    {
+      "start": 525,
+      "end": 670,
+      "title": "Chapter 13 The frank conversation"
+    },
+    {
+      "start": 670,
+      "end": 763,
+      "title": "Chapter 14 Emotional reaction"
+    },
+    {
+      "start": 763,
+      "end": 947,
+      "title": "Chapter 15 Criticism"
+    },
+    {
+      "start": 947,
+      "end": 1538,
+      "title": "Chapter 16 No Hidden Agenda"
+    }
+  ]
 }

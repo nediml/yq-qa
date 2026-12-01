@@ -6,7 +6,28 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 946,
-  "chapters": []
+  "uploadDate": "2021-05-19",
+  "duration": 945,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 394,
+      "title": "The sanctity of life"
+    },
+    {
+      "start": 394,
+      "end": 510,
+      "title": "Injustice in Palestine"
+    },
+    {
+      "start": 510,
+      "end": 697,
+      "title": "Divine justice and tyranny"
+    },
+    {
+      "start": 697,
+      "end": 945,
+      "title": "Dua for the oppressed"
+    }
+  ]
 }

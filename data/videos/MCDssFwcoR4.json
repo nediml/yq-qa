@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1244,
-  "chapters": []
+  "uploadDate": "2021-03-26",
+  "duration": 1243,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 203,
+      "title": "Introduction to the seminar"
+    },
+    {
+      "start": 203,
+      "end": 398,
+      "title": "Conceptualizing the book"
+    },
+    {
+      "start": 398,
+      "end": 491,
+      "title": "The tree of faith"
+    },
+    {
+      "start": 491,
+      "end": 832,
+      "title": "The psychology of worship"
+    },
+    {
+      "start": 832,
+      "end": 1070,
+      "title": "Stories of conversion"
+    },
+    {
+      "start": 1070,
+      "end": 1243,
+      "title": "Wisdom of pandemics"
+    }
+  ]
 }

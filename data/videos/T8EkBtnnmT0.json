@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1665,
-  "chapters": []
+  "uploadDate": "2021-02-02",
+  "duration": 1664,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Introduction to Jahm"
+    },
+    {
+      "start": 74,
+      "end": 348,
+      "title": "Political and social context"
+    },
+    {
+      "start": 348,
+      "end": 808,
+      "title": "Theological views and claims"
+    },
+    {
+      "start": 808,
+      "end": 1080,
+      "title": "Intellectual legacy"
+    },
+    {
+      "start": 1080,
+      "end": 1534,
+      "title": "Historiography and sources"
+    },
+    {
+      "start": 1534,
+      "end": 1664,
+      "title": "Current projects and conclusion"
+    }
+  ]
 }

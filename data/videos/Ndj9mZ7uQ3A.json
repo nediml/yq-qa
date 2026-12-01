@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4793,
-  "chapters": []
+  "uploadDate": "2021-02-25",
+  "duration": 4792,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 559,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 559,
+      "end": 858,
+      "title": "Joining the Nation of Islam"
+    },
+    {
+      "start": 858,
+      "end": 1938,
+      "title": "What Makes a Great Movie"
+    },
+    {
+      "start": 1938,
+      "end": 2119,
+      "title": "Was It Egyptian or Sudan"
+    },
+    {
+      "start": 2119,
+      "end": 2385,
+      "title": "Learning Basic Arabic"
+    },
+    {
+      "start": 2385,
+      "end": 2618,
+      "title": "Malcolm Left the Nation of Islam March 1964"
+    },
+    {
+      "start": 2618,
+      "end": 3049,
+      "title": "The Muslim Demographics"
+    },
+    {
+      "start": 3049,
+      "end": 3974,
+      "title": "Thomas Jefferson"
+    },
+    {
+      "start": 3974,
+      "end": 4792,
+      "title": "Is It Permissible To Vote"
+    }
+  ]
 }
