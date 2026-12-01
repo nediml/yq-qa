@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 645,
-  "chapters": []
+  "uploadDate": "2024-03-17",
+  "duration": 644,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 41,
+      "title": "Introduction to Quranic Wisdom"
+    },
+    {
+      "start": 41,
+      "end": 90,
+      "title": "The Etiquette of Greetings"
+    },
+    {
+      "start": 90,
+      "end": 145,
+      "title": "History of Islamic Greetings"
+    },
+    {
+      "start": 145,
+      "end": 196,
+      "title": "Origins of 'As-Salamu Alaykum'"
+    },
+    {
+      "start": 196,
+      "end": 256,
+      "title": "Salam in Quran and Sunnah"
+    },
+    {
+      "start": 256,
+      "end": 355,
+      "title": "Spreading Peace and Unity"
+    },
+    {
+      "start": 355,
+      "end": 479,
+      "title": "Meaning and Impact of Salam"
+    },
+    {
+      "start": 479,
+      "end": 555,
+      "title": "Obligation and Excellence"
+    },
+    {
+      "start": 555,
+      "end": 644,
+      "title": "Salam in the Hereafter"
+    }
+  ]
 }

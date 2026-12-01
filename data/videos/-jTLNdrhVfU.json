@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-03-13",
   "duration": 658,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 95,
+      "title": "The power of forgiveness"
+    },
+    {
+      "start": 95,
+      "end": 174,
+      "title": "Ramadan and repentance"
+    },
+    {
+      "start": 174,
+      "end": 319,
+      "title": "Prophets seeking forgiveness"
+    },
+    {
+      "start": 319,
+      "end": 443,
+      "title": "Simplicity of seeking mercy"
+    },
+    {
+      "start": 443,
+      "end": 658,
+      "title": "Hope and divine reward"
+    }
+  ]
 }

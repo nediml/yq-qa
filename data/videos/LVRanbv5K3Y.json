@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 848,
-  "chapters": []
+  "uploadDate": "2020-11-18",
+  "duration": 847,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 67,
+      "title": "Intro"
+    },
+    {
+      "start": 67,
+      "end": 200,
+      "title": "The 6 Pillars of Islam"
+    },
+    {
+      "start": 200,
+      "end": 295,
+      "title": "Predestination"
+    },
+    {
+      "start": 295,
+      "end": 527,
+      "title": "Difference of opinion"
+    },
+    {
+      "start": 527,
+      "end": 665,
+      "title": "Evidence"
+    },
+    {
+      "start": 665,
+      "end": 847,
+      "title": "Summary"
+    }
+  ]
 }

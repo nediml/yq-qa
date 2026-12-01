@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 410,
-  "chapters": []
+  "uploadDate": "2024-04-09",
+  "duration": 409,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 149,
+      "title": "The power of the Quran"
+    },
+    {
+      "start": 149,
+      "end": 240,
+      "title": "Generosity and healing"
+    },
+    {
+      "start": 240,
+      "end": 337,
+      "title": "Holding onto the lifeline"
+    },
+    {
+      "start": 337,
+      "end": 409,
+      "title": "Concluding prayers"
+    }
+  ]
 }

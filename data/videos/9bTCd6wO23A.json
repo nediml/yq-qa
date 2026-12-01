@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 723,
-  "chapters": []
+  "uploadDate": "2024-03-28",
+  "duration": 722,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 78,
+      "title": "Introduction to the Verse"
+    },
+    {
+      "start": 78,
+      "end": 145,
+      "title": "Context and Prophet Stories"
+    },
+    {
+      "start": 145,
+      "end": 323,
+      "title": "Real-Life Examples of Tests"
+    },
+    {
+      "start": 323,
+      "end": 476,
+      "title": "Accepting Allah's Decree"
+    },
+    {
+      "start": 476,
+      "end": 541,
+      "title": "Patience in Action"
+    },
+    {
+      "start": 541,
+      "end": 722,
+      "title": "Handling Conflict with Wisdom"
+    }
+  ]
 }

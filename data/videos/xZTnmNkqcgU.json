@@ -6,7 +6,23 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 340,
-  "chapters": []
+  "uploadDate": "2024-04-06",
+  "duration": 339,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 156,
+      "title": "The optimistic verse"
+    },
+    {
+      "start": 156,
+      "end": 242,
+      "title": "Practicing Ihsan in life"
+    },
+    {
+      "start": 242,
+      "end": 339,
+      "title": "Final prayer for excellence"
+    }
+  ]
 }

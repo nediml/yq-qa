@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-04-03",
   "duration": 714,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Introduction to the Ayah"
+    },
+    {
+      "start": 60,
+      "end": 151,
+      "title": "Theological interpretation"
+    },
+    {
+      "start": 151,
+      "end": 263,
+      "title": "Spiritual predispositions"
+    },
+    {
+      "start": 263,
+      "end": 400,
+      "title": "Variety in professions"
+    },
+    {
+      "start": 400,
+      "end": 714,
+      "title": "Individual paths to heaven"
+    }
+  ]
 }

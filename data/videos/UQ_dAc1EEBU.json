@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 765,
-  "chapters": []
+  "uploadDate": "2024-03-27",
+  "duration": 764,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "The goal of piety"
+    },
+    {
+      "start": 92,
+      "end": 168,
+      "title": "Dangers of excessive praise"
+    },
+    {
+      "start": 168,
+      "end": 301,
+      "title": "Link Iman to Allah alone"
+    },
+    {
+      "start": 301,
+      "end": 355,
+      "title": "Right way to judge people"
+    },
+    {
+      "start": 355,
+      "end": 415,
+      "title": "God chooses the pious"
+    },
+    {
+      "start": 415,
+      "end": 532,
+      "title": "Caution even after death"
+    },
+    {
+      "start": 532,
+      "end": 622,
+      "title": "The danger of arrogance"
+    },
+    {
+      "start": 622,
+      "end": 764,
+      "title": "Optimism and forgiveness"
+    }
+  ]
 }

@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-03-29",
   "duration": 725,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "Intro"
+    },
+    {
+      "start": 26,
+      "end": 192,
+      "title": "Quranic Wisdom"
+    },
+    {
+      "start": 192,
+      "end": 270,
+      "title": "Two things remain"
+    },
+    {
+      "start": 270,
+      "end": 445,
+      "title": "Social experiments"
+    },
+    {
+      "start": 445,
+      "end": 725,
+      "title": "How to overcome greed"
+    }
+  ]
 }

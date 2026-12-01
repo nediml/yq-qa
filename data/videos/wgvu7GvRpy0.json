@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-04-02",
   "duration": 700,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "The inevitable truth"
+    },
+    {
+      "start": 93,
+      "end": 206,
+      "title": "Running from reality"
+    },
+    {
+      "start": 206,
+      "end": 302,
+      "title": "Even prophets pass"
+    },
+    {
+      "start": 302,
+      "end": 399,
+      "title": "Purpose of life"
+    },
+    {
+      "start": 399,
+      "end": 515,
+      "title": "Shifting perspectives"
+    },
+    {
+      "start": 515,
+      "end": 700,
+      "title": "Living with meaning"
+    }
+  ]
 }

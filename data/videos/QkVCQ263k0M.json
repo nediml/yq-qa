@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-03-19",
   "duration": 705,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 319,
+      "title": "The importance of patience"
+    },
+    {
+      "start": 319,
+      "end": 432,
+      "title": "Defining true patience"
+    },
+    {
+      "start": 432,
+      "end": 544,
+      "title": "Acquiring patience from God"
+    },
+    {
+      "start": 544,
+      "end": 705,
+      "title": "Levels of patient faith"
+    }
+  ]
 }

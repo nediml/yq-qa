@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 583,
-  "chapters": []
+  "uploadDate": "2024-04-07",
+  "duration": 582,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "The importance of persistence"
+    },
+    {
+      "start": 60,
+      "end": 177,
+      "title": "Prophetic examples of firmness"
+    },
+    {
+      "start": 177,
+      "end": 266,
+      "title": "The challenge of staying firm"
+    },
+    {
+      "start": 266,
+      "end": 414,
+      "title": "Post-Ramadan spiritual growth"
+    },
+    {
+      "start": 414,
+      "end": 582,
+      "title": "Rewards of steadfastness"
+    }
+  ]
 }

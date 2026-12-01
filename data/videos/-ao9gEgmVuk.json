@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 649,
-  "chapters": []
+  "uploadDate": "2024-03-18",
+  "duration": 648,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "The nature of good and evil"
+    },
+    {
+      "start": 88,
+      "end": 140,
+      "title": "Truth transcends the majority"
+    },
+    {
+      "start": 140,
+      "end": 201,
+      "title": "Criticizing majority consensus"
+    },
+    {
+      "start": 201,
+      "end": 289,
+      "title": "Applying the principle to life"
+    },
+    {
+      "start": 289,
+      "end": 418,
+      "title": "The role of Sharia in ethics"
+    },
+    {
+      "start": 418,
+      "end": 510,
+      "title": "Purity in sustenance"
+    },
+    {
+      "start": 510,
+      "end": 648,
+      "title": "Final reflections on faith"
+    }
+  ]
 }

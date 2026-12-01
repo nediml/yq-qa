@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-04-01",
   "duration": 649,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "Generosity as divine wisdom"
+    },
+    {
+      "start": 62,
+      "end": 204,
+      "title": "Investing in the hereafter"
+    },
+    {
+      "start": 204,
+      "end": 354,
+      "title": "Balancing worldly life"
+    },
+    {
+      "start": 354,
+      "end": 445,
+      "title": "Permissibility of worldly enjoyment"
+    },
+    {
+      "start": 445,
+      "end": 574,
+      "title": "The impact of charitable actions"
+    },
+    {
+      "start": 574,
+      "end": 649,
+      "title": "Conclusion"
+    }
+  ]
 }

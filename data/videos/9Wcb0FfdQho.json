@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 487,
-  "chapters": []
+  "uploadDate": "2024-04-05",
+  "duration": 486,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "The concept of Taqwa"
+    },
+    {
+      "start": 64,
+      "end": 170,
+      "title": "Taqwa and ultimate victory"
+    },
+    {
+      "start": 170,
+      "end": 299,
+      "title": "Context of Taqwa verses"
+    },
+    {
+      "start": 299,
+      "end": 486,
+      "title": "Applying Taqwa in life"
+    }
+  ]
 }

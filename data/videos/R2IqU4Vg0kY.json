@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 702,
-  "chapters": []
+  "uploadDate": "2024-03-15",
+  "duration": 701,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Five words of trust"
+    },
+    {
+      "start": 64,
+      "end": 188,
+      "title": "Applying trust in hardship"
+    },
+    {
+      "start": 188,
+      "end": 313,
+      "title": "Moses and absolute reliance"
+    },
+    {
+      "start": 313,
+      "end": 406,
+      "title": "Building unwavering faith"
+    },
+    {
+      "start": 406,
+      "end": 571,
+      "title": "Consistent worship and action"
+    },
+    {
+      "start": 571,
+      "end": 701,
+      "title": "The power of prayer"
+    }
+  ]
 }

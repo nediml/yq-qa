@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-03-23",
   "duration": 652,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Intro"
+    },
+    {
+      "start": 30,
+      "end": 210,
+      "title": "Todays Wisdom"
+    },
+    {
+      "start": 210,
+      "end": 290,
+      "title": "Double Standards"
+    },
+    {
+      "start": 290,
+      "end": 520,
+      "title": "Spiritual Manifestation"
+    },
+    {
+      "start": 520,
+      "end": 652,
+      "title": "Summary"
+    }
+  ]
 }
