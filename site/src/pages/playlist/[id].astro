@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Search from '../../components/Search.astro';
 import { allPlaylists, inVideo, hasTranscript, hours, formatDate, mmss, url, type Playlist } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -20,6 +21,7 @@ const done = p.videos.filter((v) => hasTranscript(v.id)).length;
     {p.kind === 'extra' && <> · from {p.channel}</>}
   </p>
   {p.kind === 'other' && <p class="muted">Uploads on his channel that aren't in any playlist, newest first.</p>}
+  <Search scope={p.title} />
   <ol class="v-list">
     {p.videos.map((v, i) => {
       const nq = inVideo(v.id).length;

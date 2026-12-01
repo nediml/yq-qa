@@ -2,7 +2,8 @@
 // Full-text search over every transcript and Q&A answer, built on Pagefind's JS API.
 // Results are grouped by video, each with its best-matching timestamped passages.
 // "Q&A" is a pseudo-playlist: every edited answer page carries that playlist filter.
-// scope="Q&A" pins the search to it and drops the playlist picker. The channel's own
+// scope="Q&A" pins the search to it and drops the playlist picker; a playlist page
+// passes its own title the same way. The channel's own
 // Q&A playlists aren't offered: their videos end up in "Q&A" as they are edited.
 import { url, allPlaylists, aliases, qaPlaylistIds } from '../lib/data';
 interface Props { autofocus?: boolean; scope?: string }
@@ -14,7 +15,7 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
 <div class="search" id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined} data-scope={scope}>
   <form class="search-bar" role="search" action={url('/search/')}>
     <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input type="search" name="q" placeholder={scope === QA ? 'Search the Q&A answers…' : 'Search every lecture, khutbah and Q&A…'} autocomplete="off" aria-label={scope === QA ? 'Search Q&A answers' : 'Search transcripts'} />
+    <input type="search" name="q" placeholder={scope === QA ? 'Search the Q&A answers…' : scope ? 'Search this playlist…' : 'Search every lecture, khutbah and Q&A…'} autocomplete="off" aria-label={scope === QA ? 'Search Q&A answers' : scope ? `Search ${scope}` : 'Search transcripts'} />
     {scope
       ? <input type="hidden" name="playlist" value={scope} />
       : <div class="search-filters" hidden>
