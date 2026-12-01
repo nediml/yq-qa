@@ -6,7 +6,18 @@
   "playlists": [
     "PLYZxc42QNctWSoaTwzgBfvIXva0DC4faD"
   ],
-  "uploadDate": null,
-  "duration": 205,
-  "chapters": []
+  "uploadDate": "2018-12-23",
+  "duration": 204,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 141,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 141,
+      "end": 204,
+      "title": "Does the Great Wall of China have steps?"
+    }
+  ]
 }

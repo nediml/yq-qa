@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctWSoaTwzgBfvIXva0DC4faD"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-12-27",
   "duration": 1148,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "Introduction"
+    },
+    {
+      "start": 38,
+      "end": 664,
+      "title": "Exploring the Niujie complex"
+    },
+    {
+      "start": 664,
+      "end": 1124,
+      "title": "Inside the worship hall"
+    },
+    {
+      "start": 1124,
+      "end": 1148,
+      "title": "Concluding thoughts"
+    }
+  ]
 }

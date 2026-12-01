@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctW-4polIQzkq7eDBbzifHvQ"
   ],
-  "uploadDate": null,
-  "duration": 1246,
-  "chapters": []
+  "uploadDate": "2018-08-24",
+  "duration": 1245,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "Praise and acknowledgement"
+    },
+    {
+      "start": 92,
+      "end": 135,
+      "title": "Testimony of belief"
+    },
+    {
+      "start": 135,
+      "end": 255,
+      "title": "Confession of sins"
+    },
+    {
+      "start": 255,
+      "end": 362,
+      "title": "Seeking divine mercy"
+    },
+    {
+      "start": 362,
+      "end": 448,
+      "title": "Request for worldly good"
+    },
+    {
+      "start": 448,
+      "end": 524,
+      "title": "Balance of world and faith"
+    },
+    {
+      "start": 524,
+      "end": 614,
+      "title": "Prayer for family"
+    },
+    {
+      "start": 614,
+      "end": 712,
+      "title": "Protection of children"
+    },
+    {
+      "start": 712,
+      "end": 817,
+      "title": "Guidance and legacy"
+    },
+    {
+      "start": 817,
+      "end": 932,
+      "title": "Life and death prayers"
+    },
+    {
+      "start": 932,
+      "end": 1017,
+      "title": "Judgement Day requests"
+    },
+    {
+      "start": 1017,
+      "end": 1245,
+      "title": "Closing supplication"
+    }
+  ]
 }

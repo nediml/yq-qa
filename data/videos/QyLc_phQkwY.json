@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctVcI9uVCcxiniU2J0MhumDA"
   ],
-  "uploadDate": null,
-  "duration": 932,
-  "chapters": []
+  "uploadDate": "2018-05-19",
+  "duration": 931,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 272,
+      "title": "The gift of Iman"
+    },
+    {
+      "start": 272,
+      "end": 590,
+      "title": "The sweetness of faith"
+    },
+    {
+      "start": 590,
+      "end": 728,
+      "title": "Iman as a source of blessings"
+    },
+    {
+      "start": 728,
+      "end": 801,
+      "title": "Overcoming anxiety with faith"
+    },
+    {
+      "start": 801,
+      "end": 931,
+      "title": "Iman as a guiding light"
+    }
+  ]
 }
