@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-09-17",
   "duration": 2765,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 36,
+      "title": "Highlights"
+    },
+    {
+      "start": 36,
+      "end": 85,
+      "title": "Introduction"
+    },
+    {
+      "start": 85,
+      "end": 466,
+      "title": "The Psychology Behind Every Argument"
+    },
+    {
+      "start": 466,
+      "end": 654,
+      "title": "Why I Won't Take a Side"
+    },
+    {
+      "start": 654,
+      "end": 890,
+      "title": "Same Evidence, Opposite Conclusions"
+    },
+    {
+      "start": 890,
+      "end": 1205,
+      "title": "Common Ground & Defining Bid'ah"
+    },
+    {
+      "start": 1205,
+      "end": 2001,
+      "title": "Examples Both Sides Use"
+    },
+    {
+      "start": 2001,
+      "end": 2414,
+      "title": "The Practices Nobody Questions"
+    },
+    {
+      "start": 2414,
+      "end": 2765,
+      "title": "The Ayah That Settles Everything"
+    }
+  ]
 }

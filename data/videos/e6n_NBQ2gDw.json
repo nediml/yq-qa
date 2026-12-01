@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 5167,
-  "chapters": []
+  "uploadDate": "2026-07-30",
+  "duration": 5166,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 251,
+      "title": "Introduction"
+    },
+    {
+      "start": 251,
+      "end": 706,
+      "title": "Spiritual Reminder"
+    },
+    {
+      "start": 706,
+      "end": 732,
+      "title": "Q&A"
+    },
+    {
+      "start": 732,
+      "end": 1170,
+      "title": "Q: War Ethics"
+    },
+    {
+      "start": 1170,
+      "end": 1390,
+      "title": "Q: Conversion & Marriage Validity"
+    },
+    {
+      "start": 1390,
+      "end": 1565,
+      "title": "Q: 401k & Zakat"
+    },
+    {
+      "start": 1565,
+      "end": 2595,
+      "title": "Q: The \"Suhoor Fest\" Controversy"
+    },
+    {
+      "start": 2595,
+      "end": 3014,
+      "title": "Q: Sunnah & Hadith"
+    },
+    {
+      "start": 3014,
+      "end": 3400,
+      "title": "Q: Gender Interactions"
+    },
+    {
+      "start": 3400,
+      "end": 3770,
+      "title": "Q: Jinn vs. Mental Health"
+    },
+    {
+      "start": 3770,
+      "end": 5150,
+      "title": "Q: Charity Misuse & Paid Influencers"
+    },
+    {
+      "start": 5150,
+      "end": 5166,
+      "title": "Ending"
+    }
+  ]
 }

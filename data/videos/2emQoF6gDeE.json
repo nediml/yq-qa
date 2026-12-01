@@ -6,7 +6,153 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 3606,
-  "chapters": []
+  "uploadDate": "2025-11-14",
+  "duration": 3605,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "Intro"
+    },
+    {
+      "start": 26,
+      "end": 81,
+      "title": "The first step to answering a question is studying previous answers"
+    },
+    {
+      "start": 81,
+      "end": 100,
+      "title": "The Question of Theodicy is not a new question"
+    },
+    {
+      "start": 100,
+      "end": 136,
+      "title": "Caveats for surveying previous views"
+    },
+    {
+      "start": 136,
+      "end": 166,
+      "title": "potential negatives when researching past answers"
+    },
+    {
+      "start": 166,
+      "end": 311,
+      "title": "Confirmation Bias"
+    },
+    {
+      "start": 311,
+      "end": 330,
+      "title": "the least biased person is the one who understands his or her own biases"
+    },
+    {
+      "start": 330,
+      "end": 493,
+      "title": "Sectarian Bias"
+    },
+    {
+      "start": 493,
+      "end": 643,
+      "title": "The formation of Mu'tazilism"
+    },
+    {
+      "start": 643,
+      "end": 874,
+      "title": "The Mu'tazili perspective"
+    },
+    {
+      "start": 874,
+      "end": 951,
+      "title": "The Mu'tazila claimed Humans are the source of Evil"
+    },
+    {
+      "start": 951,
+      "end": 1142,
+      "title": "The Sunni Problematization of the Mu'tazili Position"
+    },
+    {
+      "start": 1142,
+      "end": 1187,
+      "title": "The 3 Credal Schools of Sunnism"
+    },
+    {
+      "start": 1187,
+      "end": 1283,
+      "title": "The Formation of the Ash'ari School"
+    },
+    {
+      "start": 1283,
+      "end": 1693,
+      "title": "The Ash'ari Perspective"
+    },
+    {
+      "start": 1693,
+      "end": 1902,
+      "title": "The Asha'ira denied that humans could understand the issue of Theodicy"
+    },
+    {
+      "start": 1902,
+      "end": 2071,
+      "title": "Ibn Taymiyyah's Impact on the Athari School"
+    },
+    {
+      "start": 2071,
+      "end": 2139,
+      "title": "Sunnis do not affirm unconditional freewill"
+    },
+    {
+      "start": 2139,
+      "end": 2412,
+      "title": "The Athari Perspective (of Ibn Taymiyyah)"
+    },
+    {
+      "start": 2412,
+      "end": 2633,
+      "title": "Ibn Taymiyyah denied the existence of Pure Evil"
+    },
+    {
+      "start": 2633,
+      "end": 2739,
+      "title": "Simplistic Overview of the Positions on Qadr"
+    },
+    {
+      "start": 2739,
+      "end": 2850,
+      "title": "Ibn Sina's Theology"
+    },
+    {
+      "start": 2850,
+      "end": 3010,
+      "title": "Ibn Sina on Theodicy"
+    },
+    {
+      "start": 3010,
+      "end": 3232,
+      "title": "Question 1: Did the Sahabah ever ask these questions to the Prophet ﷺ?"
+    },
+    {
+      "start": 3232,
+      "end": 3266,
+      "title": "Question 2: Why didn't you include the Maturidis?"
+    },
+    {
+      "start": 3266,
+      "end": 3393,
+      "title": "Question 3: What is the non-evil referring to regarding Iblees?"
+    },
+    {
+      "start": 3393,
+      "end": 3404,
+      "title": "Question 4: Maturidis?"
+    },
+    {
+      "start": 3404,
+      "end": 3539,
+      "title": "Question 5: How do I answer my coworker on why Allah is allowing suffering in Gaza?"
+    },
+    {
+      "start": 3539,
+      "end": 3605,
+      "title": "Outro"
+    }
+  ]
 }

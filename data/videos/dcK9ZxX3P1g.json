@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-09-02",
   "duration": 3677,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 40,
+      "title": "Highlights"
+    },
+    {
+      "start": 40,
+      "end": 200,
+      "title": "The Art of Clarification"
+    },
+    {
+      "start": 200,
+      "end": 440,
+      "title": "Prophet's Example of Clarification"
+    },
+    {
+      "start": 440,
+      "end": 732,
+      "title": "The Story of Hatib ibn Abi Balta'a"
+    },
+    {
+      "start": 732,
+      "end": 1042,
+      "title": "Context vs Half Truths"
+    },
+    {
+      "start": 1042,
+      "end": 1222,
+      "title": "Understanding the Other Side"
+    },
+    {
+      "start": 1222,
+      "end": 1598,
+      "title": "Sunni Shia Context Example"
+    },
+    {
+      "start": 1598,
+      "end": 1660,
+      "title": "Summary & Conclusion"
+    },
+    {
+      "start": 1660,
+      "end": 3677,
+      "title": "Q&A"
+    }
+  ]
 }

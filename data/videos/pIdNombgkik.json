@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 758,
-  "chapters": []
+  "uploadDate": "2025-10-29",
+  "duration": 757,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "Empathy for new Muslims"
+    },
+    {
+      "start": 97,
+      "end": 244,
+      "title": "First level: Seek guidance"
+    },
+    {
+      "start": 244,
+      "end": 394,
+      "title": "Second level: Research"
+    },
+    {
+      "start": 394,
+      "end": 603,
+      "title": "Third level: Open mindset"
+    },
+    {
+      "start": 603,
+      "end": 757,
+      "title": "Focus on Islam, not people"
+    }
+  ]
 }

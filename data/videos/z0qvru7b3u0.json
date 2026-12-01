@@ -6,7 +6,103 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-12-04",
   "duration": 2662,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 20,
+      "title": "Intro"
+    },
+    {
+      "start": 20,
+      "end": 73,
+      "title": "The Paradigm of Ibn Taymiyyah"
+    },
+    {
+      "start": 73,
+      "end": 227,
+      "title": "Point #1: Assessment Theodicy"
+    },
+    {
+      "start": 227,
+      "end": 312,
+      "title": "Point #2: Divine Reward Theodicy"
+    },
+    {
+      "start": 312,
+      "end": 409,
+      "title": "Why do we say \"Inna Lillahi Wa Inna Ilaihi Raji'oon\"?"
+    },
+    {
+      "start": 409,
+      "end": 529,
+      "title": "The Hadith of the woman with Epilepsy"
+    },
+    {
+      "start": 529,
+      "end": 608,
+      "title": "The Hadith of the Blind Man"
+    },
+    {
+      "start": 608,
+      "end": 819,
+      "title": "The Patient Person on the Day of Judgement"
+    },
+    {
+      "start": 819,
+      "end": 939,
+      "title": "Point #3: The Greater Good Theodicy"
+    },
+    {
+      "start": 939,
+      "end": 1099,
+      "title": "Khidr AS and Musa AS"
+    },
+    {
+      "start": 1099,
+      "end": 1166,
+      "title": "Umar RA's reaction to the Treaty of Hudaibiyah"
+    },
+    {
+      "start": 1166,
+      "end": 1357,
+      "title": "The Slander of Aisha RA"
+    },
+    {
+      "start": 1357,
+      "end": 1615,
+      "title": "Point #4 Redemptive Discipline Theology"
+    },
+    {
+      "start": 1615,
+      "end": 1733,
+      "title": "Getting Divorced may have taught you lessons for your next marriage"
+    },
+    {
+      "start": 1733,
+      "end": 1975,
+      "title": "Point #5 Necessity of Opposites Theodicy"
+    },
+    {
+      "start": 1975,
+      "end": 2189,
+      "title": "Point #6 Divine Names Aspect of Theodicy"
+    },
+    {
+      "start": 2189,
+      "end": 2421,
+      "title": "Allah custom-made a test specifically for you"
+    },
+    {
+      "start": 2421,
+      "end": 2520,
+      "title": "Every Human has Tests"
+    },
+    {
+      "start": 2520,
+      "end": 2662,
+      "title": "Iman may not solve your problems, but lets you navigate through them"
+    }
+  ]
 }

@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-08-27",
   "duration": 4076,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 44,
+      "title": "Highlights"
+    },
+    {
+      "start": 44,
+      "end": 263,
+      "title": "Recap & Psychology of Sectarianism"
+    },
+    {
+      "start": 263,
+      "end": 549,
+      "title": "Hadith of 73 Sects"
+    },
+    {
+      "start": 549,
+      "end": 816,
+      "title": "Four Schools of Interpretation"
+    },
+    {
+      "start": 816,
+      "end": 1010,
+      "title": "Sectarian Preachers"
+    },
+    {
+      "start": 1010,
+      "end": 1391,
+      "title": "Scholarly Sunnism"
+    },
+    {
+      "start": 1391,
+      "end": 1987,
+      "title": "Defining a Sect"
+    },
+    {
+      "start": 1987,
+      "end": 2217,
+      "title": "Minority Sunnism"
+    },
+    {
+      "start": 2217,
+      "end": 2333,
+      "title": "Non-Sunni Interpretations"
+    },
+    {
+      "start": 2333,
+      "end": 2393,
+      "title": "Modern Thinkers"
+    },
+    {
+      "start": 2393,
+      "end": 2698,
+      "title": "Quran on Unity"
+    },
+    {
+      "start": 2698,
+      "end": 3407,
+      "title": "Quranic Salvation"
+    },
+    {
+      "start": 3407,
+      "end": 3613,
+      "title": "Finality of Prophethood"
+    },
+    {
+      "start": 3613,
+      "end": 3814,
+      "title": "Allah's Mercy & Forgiveness"
+    },
+    {
+      "start": 3814,
+      "end": 4076,
+      "title": "Q&A"
+    }
+  ]
 }

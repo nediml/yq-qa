@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-08-20",
   "duration": 3272,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 52,
+      "title": "Highlights"
+    },
+    {
+      "start": 52,
+      "end": 235,
+      "title": "Introduction"
+    },
+    {
+      "start": 235,
+      "end": 433,
+      "title": "The Religious Paradox"
+    },
+    {
+      "start": 433,
+      "end": 744,
+      "title": "Christian Sectarianism"
+    },
+    {
+      "start": 744,
+      "end": 1007,
+      "title": "5 Psychological & Sociological Factors"
+    },
+    {
+      "start": 1007,
+      "end": 1505,
+      "title": "Factor#1 Paradox of Sacred Values"
+    },
+    {
+      "start": 1505,
+      "end": 2237,
+      "title": "Factor#2 Narcissism of Small Differences"
+    },
+    {
+      "start": 2237,
+      "end": 2820,
+      "title": "Factor#4 Cognitive Dissonance Amplification"
+    },
+    {
+      "start": 2820,
+      "end": 3145,
+      "title": "Factor#5 Competition For Authority & Legitimacy"
+    },
+    {
+      "start": 3145,
+      "end": 3272,
+      "title": "Conclusion"
+    }
+  ]
 }

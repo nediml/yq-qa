@@ -6,7 +6,78 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-08-13",
   "duration": 2750,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 41,
+      "title": "Highlights"
+    },
+    {
+      "start": 41,
+      "end": 161,
+      "title": "Intro"
+    },
+    {
+      "start": 161,
+      "end": 326,
+      "title": "What is Historiography"
+    },
+    {
+      "start": 326,
+      "end": 701,
+      "title": "Paper & Islamic History"
+    },
+    {
+      "start": 701,
+      "end": 771,
+      "title": "Printing Press in Europe"
+    },
+    {
+      "start": 771,
+      "end": 944,
+      "title": "Ottoman Ban on Printing Press"
+    },
+    {
+      "start": 944,
+      "end": 1092,
+      "title": "Decline of the Muslim Ummah"
+    },
+    {
+      "start": 1092,
+      "end": 1192,
+      "title": "Political Ban on Printing Press"
+    },
+    {
+      "start": 1192,
+      "end": 1418,
+      "title": "Conquest of Constantinople(Istanbul)"
+    },
+    {
+      "start": 1418,
+      "end": 1814,
+      "title": "Revisiting the Ban"
+    },
+    {
+      "start": 1814,
+      "end": 1920,
+      "title": "Conservatism and Stagnation"
+    },
+    {
+      "start": 1920,
+      "end": 2144,
+      "title": "The First Printed Magazine"
+    },
+    {
+      "start": 2144,
+      "end": 2567,
+      "title": "Islam & Modern Ideas"
+    },
+    {
+      "start": 2567,
+      "end": 2750,
+      "title": "Conclusion"
+    }
+  ]
 }

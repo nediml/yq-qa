@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-09-24",
   "duration": 3574,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 43,
+      "title": "Highlights"
+    },
+    {
+      "start": 43,
+      "end": 125,
+      "title": "Sectarianism Series Recap"
+    },
+    {
+      "start": 125,
+      "end": 235,
+      "title": "Guidelines for Navigating Differences"
+    },
+    {
+      "start": 235,
+      "end": 447,
+      "title": "Rule 1: Sincerity"
+    },
+    {
+      "start": 447,
+      "end": 1023,
+      "title": "Rule 2: The Ummah Is Greater Than Any Strand"
+    },
+    {
+      "start": 1023,
+      "end": 1636,
+      "title": "Rule 3: Following Authorities"
+    },
+    {
+      "start": 1636,
+      "end": 2461,
+      "title": "Rule 4: Implications Are Not the Doctrine"
+    },
+    {
+      "start": 2461,
+      "end": 3125,
+      "title": "Rule 5: Personal Disagreement Does Not Determine Public Policy"
+    },
+    {
+      "start": 3125,
+      "end": 3574,
+      "title": "Q&A"
+    }
+  ]
 }
