@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctXRZ_-Fstu4z7fH_kYGUxcb"
   ],
-  "uploadDate": null,
-  "duration": 1550,
-  "chapters": []
+  "uploadDate": "2019-06-28",
+  "duration": 1549,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 29,
+      "title": "Introduction to Bukhara"
+    },
+    {
+      "start": 29,
+      "end": 96,
+      "title": "The Silk Road history"
+    },
+    {
+      "start": 96,
+      "end": 212,
+      "title": "Early Islamic history"
+    },
+    {
+      "start": 212,
+      "end": 402,
+      "title": "Tour of ancient markets"
+    },
+    {
+      "start": 402,
+      "end": 698,
+      "title": "Kalon minaret and Genghis"
+    },
+    {
+      "start": 698,
+      "end": 829,
+      "title": "Madrasah history"
+    },
+    {
+      "start": 829,
+      "end": 1214,
+      "title": "Acoustical engineering"
+    },
+    {
+      "start": 1214,
+      "end": 1549,
+      "title": "Conclusion and departure"
+    }
+  ]
 }

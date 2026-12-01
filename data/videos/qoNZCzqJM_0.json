@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctXRZ_-Fstu4z7fH_kYGUxcb"
   ],
-  "uploadDate": null,
-  "duration": 677,
-  "chapters": []
+  "uploadDate": "2019-06-25",
+  "duration": 676,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 19,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 19,
+      "end": 72,
+      "title": "Visiting The Mausoleum of Imam Al-Bukhari"
+    },
+    {
+      "start": 72,
+      "end": 153,
+      "title": "The Grave of Imam Al-Bukhari"
+    },
+    {
+      "start": 153,
+      "end": 676,
+      "title": "The Legacy of Imam Al-Bukhari"
+    }
+  ]
 }

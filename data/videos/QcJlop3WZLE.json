@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctUHt1EfY1kiKeLJehUDc0iL"
   ],
-  "uploadDate": null,
+  "uploadDate": "2019-05-06",
   "duration": 819,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 34,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 34,
+      "end": 136,
+      "title": "The story of Adam"
+    },
+    {
+      "start": 136,
+      "end": 243,
+      "title": "Repentance of Adam"
+    },
+    {
+      "start": 243,
+      "end": 364,
+      "title": "The essence of dua"
+    },
+    {
+      "start": 364,
+      "end": 521,
+      "title": "Analyzing Adam's dua"
+    },
+    {
+      "start": 521,
+      "end": 673,
+      "title": "Humility and sincerity"
+    },
+    {
+      "start": 673,
+      "end": 768,
+      "title": "Seeking forgiveness and mercy"
+    },
+    {
+      "start": 768,
+      "end": 819,
+      "title": "Conclusion and series goals"
+    }
+  ]
 }
