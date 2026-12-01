@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 790,
-  "chapters": []
+  "uploadDate": "2025-02-23",
+  "duration": 789,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "What is Jahilaya?"
+    },
+    {
+      "start": 38,
+      "end": 49,
+      "title": "Hukm Al-Jahiliyyah (Lack of Ethics)"
+    },
+    {
+      "start": 49,
+      "end": 100,
+      "title": "Zann Al-Jahiliyyah (Misconceptions of God)"
+    },
+    {
+      "start": 100,
+      "end": 277,
+      "title": "Hamiyyat Al-Jahiliyyah (Division of Society)"
+    },
+    {
+      "start": 277,
+      "end": 367,
+      "title": "Tabarruj Al-Jahiliyyah"
+    },
+    {
+      "start": 367,
+      "end": 403,
+      "title": "The Destruction of Family"
+    },
+    {
+      "start": 403,
+      "end": 720,
+      "title": "Sexual Immorality"
+    },
+    {
+      "start": 720,
+      "end": 789,
+      "title": "I Love Lucy Show"
+    }
+  ]
 }

@@ -6,7 +6,123 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 3086,
-  "chapters": []
+  "uploadDate": "2025-09-25",
+  "duration": 3085,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 16,
+      "title": "Intro"
+    },
+    {
+      "start": 16,
+      "end": 78,
+      "title": "Revitalizing Islamic Theology"
+    },
+    {
+      "start": 78,
+      "end": 101,
+      "title": "What does it theologically mean"
+    },
+    {
+      "start": 101,
+      "end": 150,
+      "title": "What does it mean to be religious in a world that doesn't care about religion"
+    },
+    {
+      "start": 150,
+      "end": 186,
+      "title": "On Heidigger's Dasein"
+    },
+    {
+      "start": 186,
+      "end": 228,
+      "title": "Why we need religion"
+    },
+    {
+      "start": 228,
+      "end": 276,
+      "title": "How do we know Islam is the religion?"
+    },
+    {
+      "start": 276,
+      "end": 384,
+      "title": "How can we begin with the answer already in mind? The Fitra"
+    },
+    {
+      "start": 384,
+      "end": 420,
+      "title": "On the Proofs of Islam"
+    },
+    {
+      "start": 420,
+      "end": 539,
+      "title": "Unreasonable Levels of Skepticism"
+    },
+    {
+      "start": 539,
+      "end": 598,
+      "title": "The Seerah"
+    },
+    {
+      "start": 598,
+      "end": 773,
+      "title": "1: The Akhlaq of the Prophet ﷺ"
+    },
+    {
+      "start": 773,
+      "end": 848,
+      "title": "2: He Lived Up To What He Preached"
+    },
+    {
+      "start": 848,
+      "end": 1061,
+      "title": "3: He was unlettered yet changed the course of history"
+    },
+    {
+      "start": 1061,
+      "end": 1593,
+      "title": "4: The Miracle of the Quran"
+    },
+    {
+      "start": 1593,
+      "end": 2000,
+      "title": "5: The Prophet ﷺ's refusal of power and wealth"
+    },
+    {
+      "start": 2000,
+      "end": 2064,
+      "title": "6: The Miracles and Prophecies of the Prophet ﷺ"
+    },
+    {
+      "start": 2064,
+      "end": 2144,
+      "title": "7: The Testimonies of his Enemies"
+    },
+    {
+      "start": 2144,
+      "end": 2331,
+      "title": "8: The Universal Ethics of Islam"
+    },
+    {
+      "start": 2331,
+      "end": 2488,
+      "title": "9: His Strong Relationship with Allah"
+    },
+    {
+      "start": 2488,
+      "end": 2861,
+      "title": "10: The Unparalleled Legacy He Left and the Awe He Inspired"
+    },
+    {
+      "start": 2861,
+      "end": 3013,
+      "title": "The Anti-Seerah concocted by the Enemies of Islam"
+    },
+    {
+      "start": 3013,
+      "end": 3085,
+      "title": "Ibn Hazm on How the Seerah suffices as a proof of Prophethood"
+    }
+  ]
 }

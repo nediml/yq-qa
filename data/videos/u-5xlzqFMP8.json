@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 3629,
-  "chapters": []
+  "uploadDate": "2025-07-04",
+  "duration": 3628,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "The role of religion"
+    },
+    {
+      "start": 69,
+      "end": 226,
+      "title": "Systems of community"
+    },
+    {
+      "start": 226,
+      "end": 423,
+      "title": "Founding myths compared"
+    },
+    {
+      "start": 423,
+      "end": 667,
+      "title": "Sacrifice and reward"
+    },
+    {
+      "start": 667,
+      "end": 941,
+      "title": "Membership barriers"
+    },
+    {
+      "start": 941,
+      "end": 1112,
+      "title": "Treatment of outsiders"
+    },
+    {
+      "start": 1112,
+      "end": 1473,
+      "title": "What truly unites us"
+    },
+    {
+      "start": 1473,
+      "end": 1826,
+      "title": "Sanctity in rituals"
+    },
+    {
+      "start": 1826,
+      "end": 2081,
+      "title": "Defining religion"
+    },
+    {
+      "start": 2081,
+      "end": 2736,
+      "title": "Secularism as a faith"
+    },
+    {
+      "start": 2736,
+      "end": 3628,
+      "title": "Conclusion and Q&A"
+    }
+  ]
 }

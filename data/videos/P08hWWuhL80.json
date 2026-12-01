@@ -6,7 +6,48 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-02-12",
   "duration": 896,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 222,
+      "title": "Religion and Shared Morality"
+    },
+    {
+      "start": 222,
+      "end": 266,
+      "title": "An Overview of Ethical Paradigms"
+    },
+    {
+      "start": 266,
+      "end": 404,
+      "title": "Natural Law Theory"
+    },
+    {
+      "start": 404,
+      "end": 434,
+      "title": "Virtue Ethics"
+    },
+    {
+      "start": 434,
+      "end": 524,
+      "title": "Consequentialism/Utilitarianism"
+    },
+    {
+      "start": 524,
+      "end": 615,
+      "title": "Social Contract Ethics"
+    },
+    {
+      "start": 615,
+      "end": 655,
+      "title": "Without Religion you have Moral Relativism"
+    },
+    {
+      "start": 655,
+      "end": 896,
+      "title": "Evidence from the Quran"
+    }
+  ]
 }

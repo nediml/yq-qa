@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 1577,
-  "chapters": []
+  "uploadDate": "2025-01-24",
+  "duration": 1576,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 210,
+      "title": "Introduction and challenges"
+    },
+    {
+      "start": 210,
+      "end": 326,
+      "title": "Overview of topics"
+    },
+    {
+      "start": 326,
+      "end": 586,
+      "title": "Edward Gibbon's perspective"
+    },
+    {
+      "start": 586,
+      "end": 680,
+      "title": "Max Weber and secularism"
+    },
+    {
+      "start": 680,
+      "end": 922,
+      "title": "Nietzsche and the void"
+    },
+    {
+      "start": 922,
+      "end": 1236,
+      "title": "Charles Taylor on secular age"
+    },
+    {
+      "start": 1236,
+      "end": 1576,
+      "title": "Modern critiques and conclusion"
+    }
+  ]
 }

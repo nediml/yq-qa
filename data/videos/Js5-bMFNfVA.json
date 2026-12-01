@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-06-12",
   "duration": 3392,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 255,
+      "title": "A New Way to teach Islam"
+    },
+    {
+      "start": 255,
+      "end": 447,
+      "title": "Asking Any Question"
+    },
+    {
+      "start": 447,
+      "end": 598,
+      "title": "Introduction"
+    },
+    {
+      "start": 598,
+      "end": 736,
+      "title": "The Most Important Questions of Existence"
+    },
+    {
+      "start": 736,
+      "end": 1700,
+      "title": "Question 1: WHO created me?"
+    },
+    {
+      "start": 1700,
+      "end": 2700,
+      "title": "Question 2-3: WHY am I here? WHAT is the Purpose and Meaning of Life?"
+    },
+    {
+      "start": 2700,
+      "end": 3392,
+      "title": "Question 4: WHERE are we going?"
+    }
+  ]
 }

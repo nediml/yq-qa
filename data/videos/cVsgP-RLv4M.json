@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
-  "duration": 648,
-  "chapters": []
+  "uploadDate": "2024-03-11",
+  "duration": 647,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 164,
+      "title": "Introduction to Quranic wisdom"
+    },
+    {
+      "start": 164,
+      "end": 245,
+      "title": "Defining the concept of hikmah"
+    },
+    {
+      "start": 245,
+      "end": 354,
+      "title": "Sources of wisdom"
+    },
+    {
+      "start": 354,
+      "end": 431,
+      "title": "Applying Islamic teachings"
+    },
+    {
+      "start": 431,
+      "end": 527,
+      "title": "Seeking wisdom from all sources"
+    },
+    {
+      "start": 527,
+      "end": 647,
+      "title": "Conclusion and series outlook"
+    }
+  ]
 }

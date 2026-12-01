@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-03-12",
   "duration": 720,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "Context of Surah Ali Imran"
+    },
+    {
+      "start": 121,
+      "end": 201,
+      "title": "Tragedy is part of life"
+    },
+    {
+      "start": 201,
+      "end": 298,
+      "title": "Dunya is not the final test"
+    },
+    {
+      "start": 298,
+      "end": 437,
+      "title": "The difference of hope"
+    },
+    {
+      "start": 437,
+      "end": 523,
+      "title": "Empathy and consolation"
+    },
+    {
+      "start": 523,
+      "end": 720,
+      "title": "Call to action and resilience"
+    }
+  ]
 }

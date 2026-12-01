@@ -6,7 +6,18 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 4043,
-  "chapters": []
+  "uploadDate": "2025-06-20",
+  "duration": 4042,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 1000,
+      "title": "Which Scholar to Follow?"
+    },
+    {
+      "start": 1000,
+      "end": 4042,
+      "title": "Four Reasons Society Needs Religion"
+    }
+  ]
 }

@@ -6,7 +6,88 @@
   "playlists": [
     "PLYZxc42QNctUsASWm-V3MH4gmVvK1WeaK"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-04-18",
   "duration": 4395,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "Introduction to Ramadan"
+    },
+    {
+      "start": 92,
+      "end": 269,
+      "title": "Sin and heart corruption"
+    },
+    {
+      "start": 269,
+      "end": 396,
+      "title": "Types of sins and severity"
+    },
+    {
+      "start": 396,
+      "end": 694,
+      "title": "Sins as a curse"
+    },
+    {
+      "start": 694,
+      "end": 930,
+      "title": "Sins ruin reasoning"
+    },
+    {
+      "start": 930,
+      "end": 1205,
+      "title": "Sealing of the heart"
+    },
+    {
+      "start": 1205,
+      "end": 1498,
+      "title": "Power of repentance"
+    },
+    {
+      "start": 1498,
+      "end": 1767,
+      "title": "Steadfastness during trials"
+    },
+    {
+      "start": 1767,
+      "end": 1941,
+      "title": "Shaytan's deceit at death"
+    },
+    {
+      "start": 1941,
+      "end": 2235,
+      "title": "Monitoring the heart"
+    },
+    {
+      "start": 2235,
+      "end": 2819,
+      "title": "Major sins invoking a curse"
+    },
+    {
+      "start": 2819,
+      "end": 3083,
+      "title": "Hope and mercy"
+    },
+    {
+      "start": 3083,
+      "end": 3386,
+      "title": "Proper approach to sinners"
+    },
+    {
+      "start": 3386,
+      "end": 3634,
+      "title": "Importance of prayer"
+    },
+    {
+      "start": 3634,
+      "end": 3848,
+      "title": "Ancestral sins and consequences"
+    },
+    {
+      "start": 3848,
+      "end": 4395,
+      "title": "Final reminder and Dua"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 1833,
-  "chapters": []
+  "uploadDate": "2025-02-26",
+  "duration": 1832,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 52,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 52,
+      "end": 112,
+      "title": "Anthropological Overview of the Benefits of Religion"
+    },
+    {
+      "start": 112,
+      "end": 264,
+      "title": "The 3 Community Systems"
+    },
+    {
+      "start": 264,
+      "end": 420,
+      "title": "Founding Myth of Community Systems"
+    },
+    {
+      "start": 420,
+      "end": 665,
+      "title": "Sacrificing for the Community"
+    },
+    {
+      "start": 665,
+      "end": 936,
+      "title": "On Joining a Community"
+    },
+    {
+      "start": 936,
+      "end": 1145,
+      "title": "Superiority Complexes"
+    },
+    {
+      "start": 1145,
+      "end": 1472,
+      "title": "What Unites a Comunity"
+    },
+    {
+      "start": 1472,
+      "end": 1832,
+      "title": "How Religion Defines Life’s Milestones"
+    }
+  ]
 }

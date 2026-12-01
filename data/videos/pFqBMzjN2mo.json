@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 2948,
-  "chapters": []
+  "uploadDate": "2025-07-17",
+  "duration": 2947,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 361,
+      "title": "Religion as identity"
+    },
+    {
+      "start": 361,
+      "end": 776,
+      "title": "Functions of conscience"
+    },
+    {
+      "start": 776,
+      "end": 1231,
+      "title": "Western views on conscience"
+    },
+    {
+      "start": 1231,
+      "end": 2087,
+      "title": "The Fitra in Islam"
+    },
+    {
+      "start": 2087,
+      "end": 2428,
+      "title": "Benefits of religion"
+    },
+    {
+      "start": 2428,
+      "end": 2947,
+      "title": "Q&A on conscience"
+    }
+  ]
 }

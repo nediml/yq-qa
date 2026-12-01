@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
-  "duration": 1042,
-  "chapters": []
+  "uploadDate": "2025-02-16",
+  "duration": 1041,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 82,
+      "title": "Alcohol"
+    },
+    {
+      "start": 82,
+      "end": 156,
+      "title": "Murder"
+    },
+    {
+      "start": 156,
+      "end": 218,
+      "title": "Social Justice, Ethics, Virtue"
+    },
+    {
+      "start": 218,
+      "end": 251,
+      "title": "Eating Dead Meat"
+    },
+    {
+      "start": 251,
+      "end": 279,
+      "title": "Allah Sent Prophet Muhammad (PBUH)"
+    },
+    {
+      "start": 279,
+      "end": 302,
+      "title": "Moral Relativism"
+    },
+    {
+      "start": 302,
+      "end": 342,
+      "title": "Hook Up Culture, Zina"
+    },
+    {
+      "start": 342,
+      "end": 502,
+      "title": "Cannibalism"
+    },
+    {
+      "start": 502,
+      "end": 635,
+      "title": "What is An-Nabi Al-Ummi?"
+    },
+    {
+      "start": 635,
+      "end": 960,
+      "title": "Surat Al-A'raf 157"
+    },
+    {
+      "start": 960,
+      "end": 1041,
+      "title": "The Law of the Jungle"
+    }
+  ]
 }

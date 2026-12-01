@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctW1BzW9f7vIhjj0ZFaZUcVb"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-02-19",
   "duration": 972,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 130,
+      "title": "Assessing your teachers"
+    },
+    {
+      "start": 130,
+      "end": 225,
+      "title": "Respecting different views"
+    },
+    {
+      "start": 225,
+      "end": 327,
+      "title": "Mainstream interpretations"
+    },
+    {
+      "start": 327,
+      "end": 437,
+      "title": "Man-made elements in faith"
+    },
+    {
+      "start": 437,
+      "end": 558,
+      "title": "Tolerance vs violence"
+    },
+    {
+      "start": 558,
+      "end": 776,
+      "title": "Gender segregation issues"
+    },
+    {
+      "start": 776,
+      "end": 972,
+      "title": "Call for communal respect"
+    }
+  ]
 }
