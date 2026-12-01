@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 776,
-  "chapters": []
+  "uploadDate": "2022-01-23",
+  "duration": 775,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 150,
+      "title": "Introduction"
+    },
+    {
+      "start": 150,
+      "end": 250,
+      "title": "Surah alImran"
+    },
+    {
+      "start": 250,
+      "end": 347,
+      "title": "Surah alMaidah"
+    },
+    {
+      "start": 347,
+      "end": 466,
+      "title": "Surah alAzab"
+    },
+    {
+      "start": 466,
+      "end": 775,
+      "title": "Tribalism"
+    }
+  ]
 }

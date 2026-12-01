@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-11-19",
   "duration": 1942,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 144,
+      "title": "Introduction"
+    },
+    {
+      "start": 144,
+      "end": 306,
+      "title": "Trials and wisdom"
+    },
+    {
+      "start": 306,
+      "end": 426,
+      "title": "Shifts in Muslim movements"
+    },
+    {
+      "start": 426,
+      "end": 562,
+      "title": "Prioritizing identity"
+    },
+    {
+      "start": 562,
+      "end": 715,
+      "title": "Pragmatism and nation-states"
+    },
+    {
+      "start": 715,
+      "end": 883,
+      "title": "Goals for minorities"
+    },
+    {
+      "start": 883,
+      "end": 1046,
+      "title": "Compromise in politics"
+    },
+    {
+      "start": 1046,
+      "end": 1178,
+      "title": "Idealists vs pragmatists"
+    },
+    {
+      "start": 1178,
+      "end": 1306,
+      "title": "Spiritual revival"
+    },
+    {
+      "start": 1306,
+      "end": 1467,
+      "title": "The ultimate goal"
+    },
+    {
+      "start": 1467,
+      "end": 1670,
+      "title": "Tradition and modernity"
+    },
+    {
+      "start": 1670,
+      "end": 1746,
+      "title": "Islamic moderation"
+    },
+    {
+      "start": 1746,
+      "end": 1942,
+      "title": "Submission and freedom"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2106,
-  "chapters": []
+  "uploadDate": "2022-02-12",
+  "duration": 2105,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 82,
+      "title": "Introduction to parenting"
+    },
+    {
+      "start": 82,
+      "end": 379,
+      "title": "Raising children as an art"
+    },
+    {
+      "start": 379,
+      "end": 765,
+      "title": "Treating teenagers as adults"
+    },
+    {
+      "start": 765,
+      "end": 1152,
+      "title": "Effective communication"
+    },
+    {
+      "start": 1152,
+      "end": 1531,
+      "title": "Guidance and mentorship"
+    },
+    {
+      "start": 1531,
+      "end": 1819,
+      "title": "Supporting mental health"
+    },
+    {
+      "start": 1819,
+      "end": 2105,
+      "title": "A message to the youth"
+    }
+  ]
 }

@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-11",
   "duration": 4583,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 146,
+      "title": "Introduction"
+    },
+    {
+      "start": 146,
+      "end": 435,
+      "title": "Early life and upbringing"
+    },
+    {
+      "start": 435,
+      "end": 634,
+      "title": "First exposure to Islam"
+    },
+    {
+      "start": 634,
+      "end": 880,
+      "title": "Military service and struggles"
+    },
+    {
+      "start": 880,
+      "end": 1059,
+      "title": "Conversion to Islam"
+    },
+    {
+      "start": 1059,
+      "end": 1581,
+      "title": "Seeking truth and searching"
+    },
+    {
+      "start": 1581,
+      "end": 1841,
+      "title": "Educational path and mentors"
+    },
+    {
+      "start": 1841,
+      "end": 2223,
+      "title": "Hajj and experiences abroad"
+    },
+    {
+      "start": 2223,
+      "end": 2602,
+      "title": "Return to the United States"
+    },
+    {
+      "start": 2602,
+      "end": 3081,
+      "title": "Studying in Syria"
+    },
+    {
+      "start": 3081,
+      "end": 3446,
+      "title": "Non-sectarian perspective"
+    },
+    {
+      "start": 3446,
+      "end": 4583,
+      "title": "Challenges and looking forward"
+    }
+  ]
 }

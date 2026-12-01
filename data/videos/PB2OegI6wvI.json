@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1057,
-  "chapters": []
+  "uploadDate": "2013-09-23",
+  "duration": 1056,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "The case of Steve Titus"
+    },
+    {
+      "start": 97,
+      "end": 181,
+      "title": "Exoneration and tragedy"
+    },
+    {
+      "start": 181,
+      "end": 303,
+      "title": "The study of false memories"
+    },
+    {
+      "start": 303,
+      "end": 494,
+      "title": "Experiments on memory"
+    },
+    {
+      "start": 494,
+      "end": 612,
+      "title": "Contamination and false memories"
+    },
+    {
+      "start": 612,
+      "end": 742,
+      "title": "Planting memories"
+    },
+    {
+      "start": 742,
+      "end": 851,
+      "title": "Backlash and legal issues"
+    },
+    {
+      "start": 851,
+      "end": 970,
+      "title": "Consequences and ethics"
+    },
+    {
+      "start": 970,
+      "end": 1056,
+      "title": "The fragility of memory"
+    }
+  ]
 }

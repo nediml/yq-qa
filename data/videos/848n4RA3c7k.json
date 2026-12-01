@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-07",
   "duration": 849,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "The link between iman and tawakkul"
+    },
+    {
+      "start": 158,
+      "end": 334,
+      "title": "Knowing Allah through His attributes"
+    },
+    {
+      "start": 334,
+      "end": 470,
+      "title": "The theological necessity of trust"
+    },
+    {
+      "start": 470,
+      "end": 640,
+      "title": "The methodology of tawakkul"
+    },
+    {
+      "start": 640,
+      "end": 849,
+      "title": "Effort and divine love"
+    }
+  ]
 }
