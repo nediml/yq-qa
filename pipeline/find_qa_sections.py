@@ -4,7 +4,7 @@
   find_qa_sections.py --chapters    # only those with a Q&A chapter (the reliable ones)
   find_qa_sections.py --ids         # ids only
 
-A lecture is a candidate when a chapter title says Q&A / questions, or when a cue
+A lecture is a candidate when a late chapter says Q&A / questions, or when a cue
 ("open the floor for Q&A", "first question"…) appears in its last 60%. Cues also
 occur inside lectures ("the first question in the grave"), so every row needs a
 human look: write the second the Q&A starts into qa_sections.yaml, or `none`.
@@ -16,25 +16,34 @@ from common import ROOT, TRANSCRIPTS, load_yaml, mmss, qa_sections, read_json, v
 
 MIN_DURATION = 900   # shorter videos are clips, not lectures with a Q&A
 MIN_TAIL = 180       # a Q&A shorter than this is not worth a job
-CHAPTER = re.compile(r"(?i)\bq ?(&|and) ?a\b|\bquestions?\b")
+QA_CHAPTER = re.compile(r"(?i)\bq ?(&|and) ?a\b|questions? (and|&) answers?")
+Q_CHAPTER = re.compile(r"(?i)\bquestions?\b|\bq\d")  # "Question 3: Who grants…" can structure a lecture
 CUE = re.compile(
     r"(?i)\b(q ?(&|and) ?a( session)?|question[- ]and[- ]answer|take (some|a few) questions"
-    r"|first question|any questions|online questions|questions from online"
-    r"|open (it|the floor) (up )?(for|to) (some )?(q|questions)|questions? from the (audience|floor))\b")
+    r"|any (quick )?questions|online questions|questions from online"
+    r"|open (it|the floor) (up )?(for|to) (some |a few )?(q|questions)|questions? from the (audience|floor))\b")
+WEAK_CUE = re.compile(r"(?i)\bfirst question\b")  # often a teaching device; used only without a CUE
 
 
 def candidate(v: dict) -> dict | None:
     dur = v.get("duration") or 0
     if dur < MIN_DURATION:
         return None
-    if ch := next((c for c in v.get("chapters") or [] if CHAPTER.search(c["title"])), None):
+    # Early "question" chapters are lecture topics ("Question 2: Why am I here?"); a closing
+    # Q&A sits late. "Q&A" chapters count after 30% of the video, other "question" ones after 50%.
+    if ch := next((c for c in v.get("chapters") or []
+                   if (QA_CHAPTER.search(c["title"]) and c["start"] > 0.3 * dur)
+                   or (Q_CHAPTER.search(c["title"]) and c["start"] > 0.5 * dur)), None):
         start, how = ch["start"], f"chapter: {ch['title']}"
     else:
         segs = read_json(TRANSCRIPTS / f"{v['id']}.json")["segments"]
-        hit = next((s for s in segs if s["start"] > 0.4 * dur and CUE.search(s["text"])), None)
-        if not hit:
+        tail = [s for s in segs if s["start"] > 0.4 * dur]
+        cue = next((s for s in tail if CUE.search(s["text"])), None) and CUE
+        cue = cue or (next((s for s in tail if WEAK_CUE.search(s["text"])), None) and WEAK_CUE)
+        if not cue:
             return None
-        start, how = hit["start"], f"cue: {CUE.search(hit['text']).group(0)}"
+        hit = next(s for s in tail if cue.search(s["text"]))
+        start, how = hit["start"], f"cue: {cue.search(hit['text']).group(0)}"
     if dur - start < MIN_TAIL:
         return None
     return {"id": v["id"], "start": int(start), "duration": dur, "how": how, "title": v["title"]}
