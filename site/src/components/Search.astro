@@ -2,12 +2,13 @@
 // Full-text search over every transcript and Q&A answer, built on Pagefind's JS API.
 // Results are grouped by video, each with its best-matching timestamped passages.
 // "Q&A" is a pseudo-playlist: every edited answer page carries that playlist filter.
-// scope="Q&A" pins the search to it and drops the playlist picker.
-import { url, allPlaylists, aliases } from '../lib/data';
+// scope="Q&A" pins the search to it and drops the playlist picker. The channel's own
+// Q&A playlists aren't offered: their videos end up in "Q&A" as they are edited.
+import { url, allPlaylists, aliases, qaPlaylistIds } from '../lib/data';
 interface Props { autofocus?: boolean; scope?: string }
 const { autofocus = false, scope } = Astro.props;
 const QA = 'Q&A';
-const playlistNames = [QA, ...new Set(allPlaylists.filter((p) => p.videos.length).map((p) => p.title))];
+const playlistNames = [QA, ...new Set(allPlaylists.filter((p) => p.videos.length && !qaPlaylistIds.has(p.id)).map((p) => p.title))];
 ---
 <div class="search" id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined} data-scope={scope}>
   <form class="search-bar" role="search" action={url('/search/')}>

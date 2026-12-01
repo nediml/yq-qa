@@ -110,6 +110,10 @@ export const extraPlaylists: Playlist[] = channelFile.extra.map((p) => ({
   id: p.id, title: p.title, channel: p.channel, kind: 'extra', videos: resolve(p.videos),
 }));
 export const allPlaylists = [...channelPlaylists, otherUploads, ...extraPlaylists];
+// sources.yaml qa_playlists: their videos are edited into Q&A answers (dedupe.py, EDITING.md).
+export const qaPlaylistIds = new Set<string>(
+  YAML.parse(fs.readFileSync(path.join(ROOT, 'sources.yaml'), 'utf8')).qa_playlists ?? [],
+);
 
 const memberOf = new Map<string, Playlist[]>();
 for (const p of allPlaylists) for (const v of p.videos) memberOf.set(v.id, [...(memberOf.get(v.id) ?? []), p]);
