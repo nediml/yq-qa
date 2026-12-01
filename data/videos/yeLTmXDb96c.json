@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 2356,
-  "chapters": []
+  "uploadDate": "2021-09-29",
+  "duration": 2355,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 189,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 189,
+      "end": 356,
+      "title": "Defining scope and boundaries"
+    },
+    {
+      "start": 356,
+      "end": 552,
+      "title": "Theoretical Sharia perspective"
+    },
+    {
+      "start": 552,
+      "end": 736,
+      "title": "Historical and legal precedents"
+    },
+    {
+      "start": 736,
+      "end": 965,
+      "title": "Case studies of legal changes"
+    },
+    {
+      "start": 965,
+      "end": 1158,
+      "title": "Modern challenges to tradition"
+    },
+    {
+      "start": 1158,
+      "end": 1541,
+      "title": "Regulating social institutions"
+    },
+    {
+      "start": 1541,
+      "end": 1871,
+      "title": "Justice, policy, and economy"
+    },
+    {
+      "start": 1871,
+      "end": 2355,
+      "title": "Conclusion and final guidance"
+    }
+  ]
 }

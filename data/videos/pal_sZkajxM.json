@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1056,
-  "chapters": []
+  "uploadDate": "2021-12-15",
+  "duration": 1055,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Introduction"
+    },
+    {
+      "start": 120,
+      "end": 160,
+      "title": "Disclaimer"
+    },
+    {
+      "start": 160,
+      "end": 310,
+      "title": "Generic Advice"
+    },
+    {
+      "start": 310,
+      "end": 500,
+      "title": "Consequences of Being HardMinded"
+    },
+    {
+      "start": 500,
+      "end": 650,
+      "title": "Accommodating Diverse Opinions"
+    },
+    {
+      "start": 650,
+      "end": 1055,
+      "title": "Utopia"
+    }
+  ]
 }

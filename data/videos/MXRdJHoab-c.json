@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1846,
-  "chapters": []
+  "uploadDate": "2021-12-15",
+  "duration": 1845,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 126,
+      "title": "Addressing faith doubts"
+    },
+    {
+      "start": 126,
+      "end": 416,
+      "title": "Sincerity in the struggle"
+    },
+    {
+      "start": 416,
+      "end": 605,
+      "title": "Foundations of certainty"
+    },
+    {
+      "start": 605,
+      "end": 960,
+      "title": "Critiquing hadith traditions"
+    },
+    {
+      "start": 960,
+      "end": 1343,
+      "title": "Contextualizing narrations"
+    },
+    {
+      "start": 1343,
+      "end": 1845,
+      "title": "Maintaining faith holistically"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1511,
-  "chapters": []
+  "uploadDate": "2021-11-17",
+  "duration": 1510,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 80,
+      "title": "Intro"
+    },
+    {
+      "start": 80,
+      "end": 795,
+      "title": "Is Bitcoin halal"
+    },
+    {
+      "start": 795,
+      "end": 871,
+      "title": "Example of Bitcoin"
+    },
+    {
+      "start": 871,
+      "end": 1119,
+      "title": "Example of Fake Currency"
+    },
+    {
+      "start": 1119,
+      "end": 1245,
+      "title": "Is Bitcoin Haram"
+    },
+    {
+      "start": 1245,
+      "end": 1510,
+      "title": "Advice"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1135,
-  "chapters": []
+  "uploadDate": "2021-09-08",
+  "duration": 1134,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Question from Indonesia"
+    },
+    {
+      "start": 63,
+      "end": 140,
+      "title": "The issue with triviality"
+    },
+    {
+      "start": 140,
+      "end": 244,
+      "title": "Fanaticism in prayer"
+    },
+    {
+      "start": 244,
+      "end": 392,
+      "title": "Respecting schools of law"
+    },
+    {
+      "start": 392,
+      "end": 504,
+      "title": "Trivial differences"
+    },
+    {
+      "start": 504,
+      "end": 633,
+      "title": "Difference of opinion as mercy"
+    },
+    {
+      "start": 633,
+      "end": 732,
+      "title": "When to study advanced fiqh"
+    },
+    {
+      "start": 732,
+      "end": 948,
+      "title": "Prayer differences by gender"
+    },
+    {
+      "start": 948,
+      "end": 1134,
+      "title": "Advice on conforming"
+    }
+  ]
 }

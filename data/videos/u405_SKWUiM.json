@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1076,
-  "chapters": []
+  "uploadDate": "2021-12-29",
+  "duration": 1075,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "The debate on khutbah language"
+    },
+    {
+      "start": 97,
+      "end": 228,
+      "title": "Arguments for Arabic khutbah"
+    },
+    {
+      "start": 228,
+      "end": 379,
+      "title": "Diverse views in schools of law"
+    },
+    {
+      "start": 379,
+      "end": 567,
+      "title": "Contextualizing religious practices"
+    },
+    {
+      "start": 567,
+      "end": 855,
+      "title": "Analyzing practical contradictions"
+    },
+    {
+      "start": 855,
+      "end": 1075,
+      "title": "Conclusion on local language use"
+    }
+  ]
 }

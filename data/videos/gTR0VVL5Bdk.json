@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 666,
-  "chapters": []
+  "uploadDate": "2022-01-12",
+  "duration": 665,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 73,
+      "title": "The flood relief dilemma"
+    },
+    {
+      "start": 73,
+      "end": 145,
+      "title": "Importance of civil peace"
+    },
+    {
+      "start": 145,
+      "end": 300,
+      "title": "Humanitarian cooperation"
+    },
+    {
+      "start": 300,
+      "end": 441,
+      "title": "Limits to cooperation"
+    },
+    {
+      "start": 441,
+      "end": 665,
+      "title": "Upholding Islamic values"
+    }
+  ]
 }

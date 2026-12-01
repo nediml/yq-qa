@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 497,
-  "chapters": []
+  "uploadDate": "2021-10-20",
+  "duration": 496,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Intro"
+    },
+    {
+      "start": 69,
+      "end": 140,
+      "title": "Can one enter Makkah without Ihram"
+    },
+    {
+      "start": 140,
+      "end": 202,
+      "title": "Why would you enter Makkah without Ihram"
+    },
+    {
+      "start": 202,
+      "end": 284,
+      "title": "How to enter Makkah without Ihram"
+    },
+    {
+      "start": 284,
+      "end": 345,
+      "title": "The reality of Ihram"
+    },
+    {
+      "start": 345,
+      "end": 496,
+      "title": "hajja"
+    }
+  ]
 }

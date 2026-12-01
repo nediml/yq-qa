@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 945,
-  "chapters": []
+  "uploadDate": "2021-09-15",
+  "duration": 944,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 58,
+      "title": "Intro"
+    },
+    {
+      "start": 58,
+      "end": 169,
+      "title": "Summary"
+    },
+    {
+      "start": 169,
+      "end": 308,
+      "title": "Do not pray until you get to the tribe"
+    },
+    {
+      "start": 308,
+      "end": 530,
+      "title": "Should a woman travel alone"
+    },
+    {
+      "start": 530,
+      "end": 658,
+      "title": "Should a woman travel if there is safety"
+    },
+    {
+      "start": 658,
+      "end": 944,
+      "title": "Should a woman travel for a legitimate reason"
+    }
+  ]
 }

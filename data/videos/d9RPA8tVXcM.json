@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1564,
-  "chapters": []
+  "uploadDate": "2021-09-15",
+  "duration": 1563,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "The troubling hadith"
+    },
+    {
+      "start": 64,
+      "end": 129,
+      "title": "Islam in Russia"
+    },
+    {
+      "start": 129,
+      "end": 308,
+      "title": "The hadith of Thawban"
+    },
+    {
+      "start": 308,
+      "end": 494,
+      "title": "The scientific conflict"
+    },
+    {
+      "start": 494,
+      "end": 626,
+      "title": "Authenticity of hadith"
+    },
+    {
+      "start": 626,
+      "end": 759,
+      "title": "Narrating by meaning"
+    },
+    {
+      "start": 759,
+      "end": 822,
+      "title": "Bukhari versus Muslim"
+    },
+    {
+      "start": 822,
+      "end": 1016,
+      "title": "The correct narration"
+    },
+    {
+      "start": 1016,
+      "end": 1183,
+      "title": "Resemblance and genetics"
+    },
+    {
+      "start": 1183,
+      "end": 1563,
+      "title": "Scientific miracles"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1157,
-  "chapters": []
+  "uploadDate": "2021-11-17",
+  "duration": 1156,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 84,
+      "title": "Question about Jumu'ah time"
+    },
+    {
+      "start": 84,
+      "end": 193,
+      "title": "Encouragement for school prayer"
+    },
+    {
+      "start": 193,
+      "end": 528,
+      "title": "Rethinking rules for minorities"
+    },
+    {
+      "start": 528,
+      "end": 840,
+      "title": "Views on Jumu'ah timing"
+    },
+    {
+      "start": 840,
+      "end": 961,
+      "title": "Opinions on ending Jumu'ah"
+    },
+    {
+      "start": 961,
+      "end": 1156,
+      "title": "Choosing a madhhab for need"
+    }
+  ]
 }

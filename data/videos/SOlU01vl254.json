@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 3038,
-  "chapters": []
+  "uploadDate": "2021-08-25",
+  "duration": 3037,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 149,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 149,
+      "end": 662,
+      "title": "Scholarship and politics"
+    },
+    {
+      "start": 662,
+      "end": 1088,
+      "title": "Nuance in political views"
+    },
+    {
+      "start": 1088,
+      "end": 1339,
+      "title": "Bias and information sources"
+    },
+    {
+      "start": 1339,
+      "end": 2559,
+      "title": "Critical analysis of narratives"
+    },
+    {
+      "start": 2559,
+      "end": 3037,
+      "title": "Governance and conclusion"
+    }
+  ]
 }

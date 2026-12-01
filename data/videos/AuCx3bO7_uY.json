@@ -6,7 +6,73 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-11-03",
   "duration": 2627,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 85,
+      "title": "Introduction and disclaimer"
+    },
+    {
+      "start": 85,
+      "end": 183,
+      "title": "The high school question"
+    },
+    {
+      "start": 183,
+      "end": 324,
+      "title": "Navigating sensitive topics"
+    },
+    {
+      "start": 324,
+      "end": 439,
+      "title": "Extremes in reactions"
+    },
+    {
+      "start": 439,
+      "end": 614,
+      "title": "Prophetic interaction model"
+    },
+    {
+      "start": 614,
+      "end": 833,
+      "title": "Origin of modern trends"
+    },
+    {
+      "start": 833,
+      "end": 1084,
+      "title": "History of the LGBTQ movement"
+    },
+    {
+      "start": 1084,
+      "end": 1274,
+      "title": "Heteronormativity vs faith"
+    },
+    {
+      "start": 1274,
+      "end": 1533,
+      "title": "Islamic perspective on gender"
+    },
+    {
+      "start": 1533,
+      "end": 1872,
+      "title": "Understanding intersex"
+    },
+    {
+      "start": 1872,
+      "end": 2110,
+      "title": "The plus category explained"
+    },
+    {
+      "start": 2110,
+      "end": 2274,
+      "title": "Transgender issues in Islam"
+    },
+    {
+      "start": 2274,
+      "end": 2627,
+      "title": "Final advice and conclusion"
+    }
+  ]
 }

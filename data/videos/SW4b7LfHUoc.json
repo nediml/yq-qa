@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctU5eNYDR02fdqWl900PQCH3"
   ],
-  "uploadDate": null,
-  "duration": 1416,
-  "chapters": []
+  "uploadDate": "2021-09-01",
+  "duration": 1415,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 73,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 73,
+      "end": 79,
+      "title": "LIKE"
+    },
+    {
+      "start": 79,
+      "end": 1392,
+      "title": "SHARE"
+    },
+    {
+      "start": 1392,
+      "end": 1415,
+      "title": "SHAYKH DR YASIR QADHI OFFICIAL YOUTUBE CHANNEL"
+    }
+  ]
 }
