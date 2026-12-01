@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
-  "duration": 1112,
-  "chapters": []
+  "uploadDate": "2020-06-08",
+  "duration": 1111,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 205,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 205,
+      "end": 243,
+      "title": "Physical Characteristic"
+    },
+    {
+      "start": 243,
+      "end": 359,
+      "title": "Spiritual Characteristics"
+    },
+    {
+      "start": 359,
+      "end": 1111,
+      "title": "Location"
+    }
+  ]
 }

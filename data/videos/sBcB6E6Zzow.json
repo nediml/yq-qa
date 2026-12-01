@@ -6,7 +6,23 @@
   "playlists": [
     "PLYZxc42QNctUqwzin_QVmpLzCFr5K6kwN"
   ],
-  "uploadDate": null,
-  "duration": 401,
-  "chapters": []
+  "uploadDate": "2021-11-22",
+  "duration": 400,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 13,
+      "title": "Introduction"
+    },
+    {
+      "start": 13,
+      "end": 213,
+      "title": "A minor's journey to Islam"
+    },
+    {
+      "start": 213,
+      "end": 400,
+      "title": "Sacrifices for faith"
+    }
+  ]
 }
