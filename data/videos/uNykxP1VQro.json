@@ -6,7 +6,108 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 3876,
-  "chapters": []
+  "uploadDate": "2018-05-09",
+  "duration": 3875,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "Introduction to Hudhayfah"
+    },
+    {
+      "start": 27,
+      "end": 216,
+      "title": "The Night Mission of Trench"
+    },
+    {
+      "start": 216,
+      "end": 421,
+      "title": "Turning Point at Khandaq"
+    },
+    {
+      "start": 421,
+      "end": 668,
+      "title": "Returning to the Prophet"
+    },
+    {
+      "start": 668,
+      "end": 901,
+      "title": "Hudhayfah's Early Life"
+    },
+    {
+      "start": 901,
+      "end": 1090,
+      "title": "Context of Political Loyalty"
+    },
+    {
+      "start": 1090,
+      "end": 1344,
+      "title": "Death of Al-Yaman"
+    },
+    {
+      "start": 1344,
+      "end": 1475,
+      "title": "Keeper of Secrets"
+    },
+    {
+      "start": 1475,
+      "end": 1703,
+      "title": "Protecting the Community"
+    },
+    {
+      "start": 1703,
+      "end": 1917,
+      "title": "Umar and the Hypocrites"
+    },
+    {
+      "start": 1917,
+      "end": 2157,
+      "title": "Conquests in Persia"
+    },
+    {
+      "start": 2157,
+      "end": 2408,
+      "title": "Governor of Madain"
+    },
+    {
+      "start": 2408,
+      "end": 2533,
+      "title": "Death and Burial"
+    },
+    {
+      "start": 2533,
+      "end": 2721,
+      "title": "Narrator of Trials"
+    },
+    {
+      "start": 2721,
+      "end": 2932,
+      "title": "Hadith on Future Evil"
+    },
+    {
+      "start": 2932,
+      "end": 3159,
+      "title": "Sticking to the Jama'ah"
+    },
+    {
+      "start": 3159,
+      "end": 3324,
+      "title": "Predictions of Future"
+    },
+    {
+      "start": 3324,
+      "end": 3512,
+      "title": "Warnings Against Injustice"
+    },
+    {
+      "start": 3512,
+      "end": 3661,
+      "title": "The Dajjal and Hearts"
+    },
+    {
+      "start": 3661,
+      "end": 3875,
+      "title": "Conclusion"
+    }
+  ]
 }

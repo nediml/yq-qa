@@ -6,7 +6,33 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
+  "uploadDate": "2018-10-24",
   "duration": 5186,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 1729,
+      "title": "Introduction of Tufayl"
+    },
+    {
+      "start": 1729,
+      "end": 2082,
+      "title": "Tufayl and the tribe of Dos"
+    },
+    {
+      "start": 2082,
+      "end": 2809,
+      "title": "Introduction of Abu Hurairah"
+    },
+    {
+      "start": 2809,
+      "end": 3323,
+      "title": "Abu Hurairah's name and life"
+    },
+    {
+      "start": 3323,
+      "end": 5186,
+      "title": "The People of the Suffah"
+    }
+  ]
 }

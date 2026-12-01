@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4673,
-  "chapters": []
+  "uploadDate": "2018-05-15",
+  "duration": 4672,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 188,
+      "title": "The sad history era"
+    },
+    {
+      "start": 188,
+      "end": 339,
+      "title": "Tensions and political split"
+    },
+    {
+      "start": 339,
+      "end": 634,
+      "title": "Delegation to Damascus"
+    },
+    {
+      "start": 634,
+      "end": 943,
+      "title": "Renouncing allegiance"
+    },
+    {
+      "start": 943,
+      "end": 1251,
+      "title": "Medina revolts"
+    },
+    {
+      "start": 1251,
+      "end": 1598,
+      "title": "The massacre of Al-Harra"
+    },
+    {
+      "start": 1598,
+      "end": 2045,
+      "title": "The battle ensues"
+    },
+    {
+      "start": 2045,
+      "end": 2963,
+      "title": "Aftermath and executions"
+    },
+    {
+      "start": 2963,
+      "end": 3354,
+      "title": "Siege of Mecca"
+    },
+    {
+      "start": 3354,
+      "end": 3587,
+      "title": "Rebuilding the Kaaba"
+    },
+    {
+      "start": 3587,
+      "end": 4672,
+      "title": "Death of Yazeed"
+    }
+  ]
 }

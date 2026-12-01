@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4012,
-  "chapters": []
+  "uploadDate": "2018-11-29",
+  "duration": 4011,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 146,
+      "title": "Introduction to Mut'im"
+    },
+    {
+      "start": 146,
+      "end": 353,
+      "title": "Virtue among unbelievers"
+    },
+    {
+      "start": 353,
+      "end": 414,
+      "title": "Poetry praising Mut'im"
+    },
+    {
+      "start": 414,
+      "end": 637,
+      "title": "The role of the Banu Nawfal"
+    },
+    {
+      "start": 637,
+      "end": 1004,
+      "title": "Ending the social boycott"
+    },
+    {
+      "start": 1004,
+      "end": 1235,
+      "title": "Respect for non-Muslims"
+    },
+    {
+      "start": 1235,
+      "end": 1383,
+      "title": "Secret aid to the Muslims"
+    },
+    {
+      "start": 1383,
+      "end": 1968,
+      "title": "Protection during Ta'if"
+    },
+    {
+      "start": 1968,
+      "end": 2066,
+      "title": "Mut'im's virtuous actions"
+    },
+    {
+      "start": 2066,
+      "end": 2348,
+      "title": "Death and familial impact"
+    },
+    {
+      "start": 2348,
+      "end": 2515,
+      "title": "Jubayr's conversion"
+    },
+    {
+      "start": 2515,
+      "end": 2769,
+      "title": "Washi's story and forgiveness"
+    },
+    {
+      "start": 2769,
+      "end": 2960,
+      "title": "Jubayr's later life"
+    },
+    {
+      "start": 2960,
+      "end": 3108,
+      "title": "Umar honors Jubayr"
+    },
+    {
+      "start": 3108,
+      "end": 4011,
+      "title": "Hadith narrated by Jubayr"
+    }
+  ]
 }

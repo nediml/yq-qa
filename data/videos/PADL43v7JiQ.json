@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 5551,
-  "chapters": []
+  "uploadDate": "2018-11-04",
+  "duration": 5550,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 107,
+      "title": "Introduction to Abu Huraira"
+    },
+    {
+      "start": 107,
+      "end": 208,
+      "title": "Time with the Prophet"
+    },
+    {
+      "start": 208,
+      "end": 482,
+      "title": "Dedication to Hadith"
+    },
+    {
+      "start": 482,
+      "end": 698,
+      "title": "Responsibilities and Trust"
+    },
+    {
+      "start": 698,
+      "end": 1076,
+      "title": "Role in Hajj and Jihad"
+    },
+    {
+      "start": 1076,
+      "end": 1417,
+      "title": "Early Criticism and Defense"
+    },
+    {
+      "start": 1417,
+      "end": 1693,
+      "title": "Verification by Sahaba"
+    },
+    {
+      "start": 1693,
+      "end": 2116,
+      "title": "Reasons for Abundant Narrations"
+    },
+    {
+      "start": 2116,
+      "end": 2392,
+      "title": "Statistical Analysis"
+    },
+    {
+      "start": 2392,
+      "end": 2701,
+      "title": "Life After the Prophet"
+    },
+    {
+      "start": 2701,
+      "end": 3069,
+      "title": "Family and Mother's Islam"
+    },
+    {
+      "start": 3069,
+      "end": 3384,
+      "title": "Later Life and Legacy"
+    },
+    {
+      "start": 3384,
+      "end": 3760,
+      "title": "Modern Attacks and Refutations"
+    },
+    {
+      "start": 3760,
+      "end": 4621,
+      "title": "Tirmidhi's Documentation"
+    },
+    {
+      "start": 4621,
+      "end": 5550,
+      "title": "Q&A on Hadith Sciences"
+    }
+  ]
 }

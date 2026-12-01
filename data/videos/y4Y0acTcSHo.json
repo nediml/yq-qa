@@ -6,7 +6,38 @@
   "playlists": [
     "PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8"
   ],
-  "uploadDate": null,
-  "duration": 4435,
-  "chapters": []
+  "uploadDate": "2018-11-23",
+  "duration": 4434,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 159,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 159,
+      "end": 1093,
+      "title": "Suhail Ibn Amer"
+    },
+    {
+      "start": 1093,
+      "end": 1597,
+      "title": "The Battle of Badr"
+    },
+    {
+      "start": 1597,
+      "end": 2451,
+      "title": "The Treaty of Hudaibiya"
+    },
+    {
+      "start": 2451,
+      "end": 4095,
+      "title": "Abu Basir"
+    },
+    {
+      "start": 4095,
+      "end": 4434,
+      "title": "The Door of Jannah"
+    }
+  ]
 }
