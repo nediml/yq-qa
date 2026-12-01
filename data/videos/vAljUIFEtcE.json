@@ -6,7 +6,63 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
-  "duration": 3591,
-  "chapters": []
+  "uploadDate": "2022-02-17",
+  "duration": 3590,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 263,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 263,
+      "end": 954,
+      "title": "Understanding evolution"
+    },
+    {
+      "start": 954,
+      "end": 1222,
+      "title": "Role of theologians"
+    },
+    {
+      "start": 1222,
+      "end": 1305,
+      "title": "Adam in the Quran"
+    },
+    {
+      "start": 1305,
+      "end": 1735,
+      "title": "Literal vs symbolic"
+    },
+    {
+      "start": 1735,
+      "end": 1824,
+      "title": "Preservation of the Quran"
+    },
+    {
+      "start": 1824,
+      "end": 2032,
+      "title": "Science and the Quran"
+    },
+    {
+      "start": 2032,
+      "end": 2357,
+      "title": "Timeline of humanity"
+    },
+    {
+      "start": 2357,
+      "end": 2621,
+      "title": "Other life forms"
+    },
+    {
+      "start": 2621,
+      "end": 2884,
+      "title": "Evolution of species"
+    },
+    {
+      "start": 2884,
+      "end": 3590,
+      "title": "Special creation of Adam"
+    }
+  ]
 }

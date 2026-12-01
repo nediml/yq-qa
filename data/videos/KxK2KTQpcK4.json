@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-10-11",
   "duration": 3490,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 378,
+      "title": "Introduction and methodology"
+    },
+    {
+      "start": 378,
+      "end": 864,
+      "title": "The story of Sheth"
+    },
+    {
+      "start": 864,
+      "end": 1302,
+      "title": "Legacy and folkloric tales"
+    },
+    {
+      "start": 1302,
+      "end": 1801,
+      "title": "Sheth in other traditions"
+    },
+    {
+      "start": 1801,
+      "end": 2322,
+      "title": "Introduction to Idris"
+    },
+    {
+      "start": 2322,
+      "end": 2833,
+      "title": "Identifying Idris"
+    },
+    {
+      "start": 2833,
+      "end": 3490,
+      "title": "Idris and ancient sciences"
+    }
+  ]
 }

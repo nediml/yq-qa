@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-09-10",
   "duration": 2932,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 84,
+      "title": "Introduction to Adam"
+    },
+    {
+      "start": 84,
+      "end": 288,
+      "title": "Physical features of Adam"
+    },
+    {
+      "start": 288,
+      "end": 633,
+      "title": "Clash between text and facts"
+    },
+    {
+      "start": 633,
+      "end": 905,
+      "title": "Methodology of criticism"
+    },
+    {
+      "start": 905,
+      "end": 1233,
+      "title": "Matin criticism explained"
+    },
+    {
+      "start": 1233,
+      "end": 1506,
+      "title": "Reconciling the hadith"
+    },
+    {
+      "start": 1506,
+      "end": 1636,
+      "title": "Examining interpretations"
+    },
+    {
+      "start": 1636,
+      "end": 1913,
+      "title": "The israelite influence"
+    },
+    {
+      "start": 1913,
+      "end": 2458,
+      "title": "Rethinking the height hadith"
+    },
+    {
+      "start": 2458,
+      "end": 2569,
+      "title": "Adam's appearance"
+    },
+    {
+      "start": 2569,
+      "end": 2786,
+      "title": "Adam's beauty"
+    },
+    {
+      "start": 2786,
+      "end": 2932,
+      "title": "Upcoming topic: Adam's image"
+    }
+  ]
 }

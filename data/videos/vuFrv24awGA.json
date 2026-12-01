@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-02-11",
   "duration": 2855,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "Introduction"
+    },
+    {
+      "start": 83,
+      "end": 396,
+      "title": "Adam and Musa debate"
+    },
+    {
+      "start": 396,
+      "end": 755,
+      "title": "Theological implications"
+    },
+    {
+      "start": 755,
+      "end": 1010,
+      "title": "Authenticity and context"
+    },
+    {
+      "start": 1010,
+      "end": 1346,
+      "title": "Understanding Qadar"
+    },
+    {
+      "start": 1346,
+      "end": 1652,
+      "title": "Scholarly analysis"
+    },
+    {
+      "start": 1652,
+      "end": 1876,
+      "title": "Adam gifting life"
+    },
+    {
+      "start": 1876,
+      "end": 2263,
+      "title": "Biblical comparisons"
+    },
+    {
+      "start": 2263,
+      "end": 2781,
+      "title": "Legends of Adam's death"
+    },
+    {
+      "start": 2781,
+      "end": 2855,
+      "title": "Conclusion"
+    }
+  ]
 }

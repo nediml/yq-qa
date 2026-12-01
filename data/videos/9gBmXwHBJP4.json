@@ -6,7 +6,128 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-11-18",
   "duration": 3104,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction to temptation"
+    },
+    {
+      "start": 63,
+      "end": 171,
+      "title": "The Quranic temptation"
+    },
+    {
+      "start": 171,
+      "end": 289,
+      "title": "Iblis's oaths and deceit"
+    },
+    {
+      "start": 289,
+      "end": 352,
+      "title": "The purpose of Iblis"
+    },
+    {
+      "start": 352,
+      "end": 524,
+      "title": "How Iblis whispered"
+    },
+    {
+      "start": 524,
+      "end": 628,
+      "title": "The snake narrative"
+    },
+    {
+      "start": 628,
+      "end": 809,
+      "title": "Disobedience of Allah"
+    },
+    {
+      "start": 809,
+      "end": 923,
+      "title": "Direct temptation"
+    },
+    {
+      "start": 923,
+      "end": 1079,
+      "title": "Promises of Iblis"
+    },
+    {
+      "start": 1079,
+      "end": 1134,
+      "title": "The act of disobedience"
+    },
+    {
+      "start": 1134,
+      "end": 1307,
+      "title": "Prophets and sin"
+    },
+    {
+      "start": 1307,
+      "end": 1416,
+      "title": "Scholarly interpretations"
+    },
+    {
+      "start": 1416,
+      "end": 1555,
+      "title": "Debating prophetic sin"
+    },
+    {
+      "start": 1555,
+      "end": 1748,
+      "title": "Prophetic infallibility"
+    },
+    {
+      "start": 1748,
+      "end": 1827,
+      "title": "Sins of other prophets"
+    },
+    {
+      "start": 1827,
+      "end": 1912,
+      "title": "Interpretations of disobedience"
+    },
+    {
+      "start": 1912,
+      "end": 2043,
+      "title": "Humanity of prophets"
+    },
+    {
+      "start": 2043,
+      "end": 2163,
+      "title": "Explicit disobedience in Quran"
+    },
+    {
+      "start": 2163,
+      "end": 2343,
+      "title": "Fallibility and piety"
+    },
+    {
+      "start": 2343,
+      "end": 2423,
+      "title": "Musa and Adam's debate"
+    },
+    {
+      "start": 2423,
+      "end": 2548,
+      "title": "The tree's identity"
+    },
+    {
+      "start": 2548,
+      "end": 2724,
+      "title": "Knowledge and temptation"
+    },
+    {
+      "start": 2724,
+      "end": 3017,
+      "title": "Quranic vs biblical views"
+    },
+    {
+      "start": 3017,
+      "end": 3104,
+      "title": "Role of Eve"
+    }
+  ]
 }

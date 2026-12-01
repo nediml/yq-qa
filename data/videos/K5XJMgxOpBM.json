@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
-  "duration": 2984,
-  "chapters": []
+  "uploadDate": "2022-11-02",
+  "duration": 2983,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 136,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 136,
+      "end": 324,
+      "title": "Quranic references to Nuh"
+    },
+    {
+      "start": 324,
+      "end": 552,
+      "title": "Nuh's message and the ark"
+    },
+    {
+      "start": 552,
+      "end": 870,
+      "title": "Elite opposition and status"
+    },
+    {
+      "start": 870,
+      "end": 1126,
+      "title": "Noah's defense and persistence"
+    },
+    {
+      "start": 1126,
+      "end": 1512,
+      "title": "The flood and the divine sign"
+    },
+    {
+      "start": 1512,
+      "end": 1786,
+      "title": "Surah-specific insights"
+    },
+    {
+      "start": 1786,
+      "end": 1852,
+      "title": "Duration of Nuh's mission"
+    },
+    {
+      "start": 1852,
+      "end": 2116,
+      "title": "Construction of the ark"
+    },
+    {
+      "start": 2116,
+      "end": 2476,
+      "title": "Surah Nuh analysis"
+    },
+    {
+      "start": 2476,
+      "end": 2796,
+      "title": "Sunnah and theological points"
+    },
+    {
+      "start": 2796,
+      "end": 2983,
+      "title": "Genealogy and conclusion"
+    }
+  ]
 }

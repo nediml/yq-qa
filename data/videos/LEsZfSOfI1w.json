@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-12-23",
   "duration": 3171,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "Introduction"
+    },
+    {
+      "start": 65,
+      "end": 698,
+      "title": "Time spent in Paradise"
+    },
+    {
+      "start": 698,
+      "end": 826,
+      "title": "Significance of the details"
+    },
+    {
+      "start": 826,
+      "end": 1113,
+      "title": "Chronology of the expulsion"
+    },
+    {
+      "start": 1113,
+      "end": 1220,
+      "title": "Repentance and forgiveness"
+    },
+    {
+      "start": 1220,
+      "end": 1438,
+      "title": "The loss of blessings"
+    },
+    {
+      "start": 1438,
+      "end": 1835,
+      "title": "The prayer of repentance"
+    },
+    {
+      "start": 1835,
+      "end": 2598,
+      "title": "Critical analysis of traditions"
+    },
+    {
+      "start": 2598,
+      "end": 2820,
+      "title": "Islamic vs Christian theology"
+    },
+    {
+      "start": 2820,
+      "end": 3171,
+      "title": "Location of the descent"
+    }
+  ]
 }

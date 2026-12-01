@@ -6,7 +6,58 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-01-20",
   "duration": 2455,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 82,
+      "title": "Introduction to Al-Araf"
+    },
+    {
+      "start": 82,
+      "end": 261,
+      "title": "Shaytan's temptation"
+    },
+    {
+      "start": 261,
+      "end": 406,
+      "title": "The blessing of clothing"
+    },
+    {
+      "start": 406,
+      "end": 517,
+      "title": "Haya as a defining trait"
+    },
+    {
+      "start": 517,
+      "end": 730,
+      "title": "The consequence of sin"
+    },
+    {
+      "start": 730,
+      "end": 1055,
+      "title": "True purpose of clothing"
+    },
+    {
+      "start": 1055,
+      "end": 1334,
+      "title": "Pagan practices and modesty"
+    },
+    {
+      "start": 1334,
+      "end": 1662,
+      "title": "Dangers of modern indecency"
+    },
+    {
+      "start": 1662,
+      "end": 2053,
+      "title": "Resisting Shaytan's tactics"
+    },
+    {
+      "start": 2053,
+      "end": 2455,
+      "title": "Marriages of Adam's children"
+    }
+  ]
 }

@@ -6,7 +6,78 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
-  "duration": 3060,
-  "chapters": []
+  "uploadDate": "2022-01-27",
+  "duration": 3059,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 55,
+      "title": "Introduction to the story"
+    },
+    {
+      "start": 55,
+      "end": 168,
+      "title": "The sacrificial offering"
+    },
+    {
+      "start": 168,
+      "end": 229,
+      "title": "Burial and the value of life"
+    },
+    {
+      "start": 229,
+      "end": 359,
+      "title": "Authenticity and sources"
+    },
+    {
+      "start": 359,
+      "end": 562,
+      "title": "Motivations for murder"
+    },
+    {
+      "start": 562,
+      "end": 754,
+      "title": "Consequences and lessons"
+    },
+    {
+      "start": 754,
+      "end": 952,
+      "title": "Piety and taqwa"
+    },
+    {
+      "start": 952,
+      "end": 1123,
+      "title": "Lessons in behavior"
+    },
+    {
+      "start": 1123,
+      "end": 1321,
+      "title": "Dealing with the soul"
+    },
+    {
+      "start": 1321,
+      "end": 1553,
+      "title": "Guilt and jealousy"
+    },
+    {
+      "start": 1553,
+      "end": 1750,
+      "title": "The sanctity of life"
+    },
+    {
+      "start": 1750,
+      "end": 2024,
+      "title": "Alleged incident of Adam"
+    },
+    {
+      "start": 2024,
+      "end": 2230,
+      "title": "Scholarly views on the story"
+    },
+    {
+      "start": 2230,
+      "end": 3059,
+      "title": "Concluding thoughts"
+    }
+  ]
 }

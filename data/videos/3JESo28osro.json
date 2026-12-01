@@ -6,7 +6,43 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
-  "duration": 3248,
-  "chapters": []
+  "uploadDate": "2021-12-16",
+  "duration": 3247,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 87,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 87,
+      "end": 325,
+      "title": "Quranic view of the event"
+    },
+    {
+      "start": 325,
+      "end": 794,
+      "title": "Biblical narrative contrast"
+    },
+    {
+      "start": 794,
+      "end": 1290,
+      "title": "Christian theological view"
+    },
+    {
+      "start": 1290,
+      "end": 1712,
+      "title": "Early Muslim scholars"
+    },
+    {
+      "start": 1712,
+      "end": 2207,
+      "title": "Hadith analysis"
+    },
+    {
+      "start": 2207,
+      "end": 3247,
+      "title": "Hadith criticism"
+    }
+  ]
 }

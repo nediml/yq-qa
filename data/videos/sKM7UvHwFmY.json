@@ -6,7 +6,68 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
-  "duration": 2816,
-  "chapters": []
+  "uploadDate": "2022-01-13",
+  "duration": 2815,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 95,
+      "title": "Introduction to the Covenant"
+    },
+    {
+      "start": 95,
+      "end": 358,
+      "title": "Understanding the Mithak"
+    },
+    {
+      "start": 358,
+      "end": 537,
+      "title": "The Majority Interpretation"
+    },
+    {
+      "start": 537,
+      "end": 742,
+      "title": "Narration from Ibn Abbas"
+    },
+    {
+      "start": 742,
+      "end": 935,
+      "title": "Hadith on Progeny and Destiny"
+    },
+    {
+      "start": 935,
+      "end": 1236,
+      "title": "The Scene of the Covenant"
+    },
+    {
+      "start": 1236,
+      "end": 1411,
+      "title": "Metaphorical Interpretations"
+    },
+    {
+      "start": 1411,
+      "end": 1618,
+      "title": "Zamakshari and Ibn Tamiya"
+    },
+    {
+      "start": 1618,
+      "end": 1950,
+      "title": "Wisdom Behind the Covenant"
+    },
+    {
+      "start": 1950,
+      "end": 2243,
+      "title": "Link to the Fitrah"
+    },
+    {
+      "start": 2243,
+      "end": 2481,
+      "title": "Conclusion on the Mithak"
+    },
+    {
+      "start": 2481,
+      "end": 2815,
+      "title": "Predestination and Adam"
+    }
+  ]
 }

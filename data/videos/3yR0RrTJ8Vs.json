@@ -6,7 +6,83 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-12-11",
   "duration": 2944,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 91,
+      "end": 220,
+      "title": "Parallels to modern times"
+    },
+    {
+      "start": 220,
+      "end": 402,
+      "title": "Core message of Prophet Noah"
+    },
+    {
+      "start": 402,
+      "end": 552,
+      "title": "Establishing the religion"
+    },
+    {
+      "start": 552,
+      "end": 718,
+      "title": "Nature of Noah's people"
+    },
+    {
+      "start": 718,
+      "end": 992,
+      "title": "Signs of Allah in creation"
+    },
+    {
+      "start": 992,
+      "end": 1244,
+      "title": "Dawah methodologies"
+    },
+    {
+      "start": 1244,
+      "end": 1473,
+      "title": "Enticement and warning"
+    },
+    {
+      "start": 1473,
+      "end": 1699,
+      "title": "Elite objections"
+    },
+    {
+      "start": 1699,
+      "end": 1987,
+      "title": "Accusations of madness"
+    },
+    {
+      "start": 1987,
+      "end": 2235,
+      "title": "Defense of the prophecy"
+    },
+    {
+      "start": 2235,
+      "end": 2487,
+      "title": "Noah's response to demands"
+    },
+    {
+      "start": 2487,
+      "end": 2653,
+      "title": "Threats of violence"
+    },
+    {
+      "start": 2653,
+      "end": 2707,
+      "title": "Trust in Allah"
+    },
+    {
+      "start": 2707,
+      "end": 2944,
+      "title": "Building the ark"
+    }
+  ]
 }

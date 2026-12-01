@@ -6,7 +6,28 @@
   "playlists": [
     "PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ"
   ],
-  "uploadDate": null,
+  "uploadDate": "2021-10-07",
   "duration": 3500,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 557,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 557,
+      "end": 1553,
+      "title": "Linguistic Meaning"
+    },
+    {
+      "start": 1553,
+      "end": 3274,
+      "title": "The Angels Do Not Have Children"
+    },
+    {
+      "start": 3274,
+      "end": 3500,
+      "title": "The Mystery of the Existence of Evil"
+    }
+  ]
 }
