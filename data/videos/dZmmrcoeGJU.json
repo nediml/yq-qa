@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-05-11",
   "duration": 1601,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "Finding solace in the Seerah"
+    },
+    {
+      "start": 128,
+      "end": 351,
+      "title": "Activism as part of faith"
+    },
+    {
+      "start": 351,
+      "end": 427,
+      "title": "The nature of hatred and war"
+    },
+    {
+      "start": 427,
+      "end": 543,
+      "title": "Tactics for achieving victory"
+    },
+    {
+      "start": 543,
+      "end": 705,
+      "title": "Divine justice and anger"
+    },
+    {
+      "start": 705,
+      "end": 1051,
+      "title": "Ethical obligations in conflict"
+    },
+    {
+      "start": 1051,
+      "end": 1390,
+      "title": "Civic duty and positive impact"
+    },
+    {
+      "start": 1390,
+      "end": 1601,
+      "title": "Lessons in patience and faith"
+    }
+  ]
 }

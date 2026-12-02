@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1558,
-  "chapters": []
+  "uploadDate": "2024-12-31",
+  "duration": 1557,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 176,
+      "title": "Divine wisdom in creation"
+    },
+    {
+      "start": 176,
+      "end": 396,
+      "title": "Spiritual blessings of winter"
+    },
+    {
+      "start": 396,
+      "end": 640,
+      "title": "Rulings on wudu in cold"
+    },
+    {
+      "start": 640,
+      "end": 726,
+      "title": "Concessions for safety"
+    },
+    {
+      "start": 726,
+      "end": 833,
+      "title": "Wiping over socks"
+    },
+    {
+      "start": 833,
+      "end": 1084,
+      "title": "Prayer rules in winter"
+    },
+    {
+      "start": 1084,
+      "end": 1206,
+      "title": "Safety and concluding remarks"
+    },
+    {
+      "start": 1206,
+      "end": 1557,
+      "title": "Global situation and Dua"
+    }
+  ]
 }

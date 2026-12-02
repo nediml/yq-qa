@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 3144,
-  "chapters": []
+  "uploadDate": "2024-10-07",
+  "duration": 3143,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 226,
+      "title": "Historical freedom fighters"
+    },
+    {
+      "start": 226,
+      "end": 367,
+      "title": "Misrepresented scholars"
+    },
+    {
+      "start": 367,
+      "end": 603,
+      "title": "Reflections on partition"
+    },
+    {
+      "start": 603,
+      "end": 704,
+      "title": "Activism and pragmatism"
+    },
+    {
+      "start": 704,
+      "end": 946,
+      "title": "Intellectual inquiry"
+    },
+    {
+      "start": 946,
+      "end": 1294,
+      "title": "Public voices and media"
+    },
+    {
+      "start": 1294,
+      "end": 1411,
+      "title": "Travel and exploration"
+    },
+    {
+      "start": 1411,
+      "end": 1834,
+      "title": "Lessons from Gaza"
+    },
+    {
+      "start": 1834,
+      "end": 2302,
+      "title": "Strategy for the future"
+    },
+    {
+      "start": 2302,
+      "end": 3143,
+      "title": "Empowerment and conclusion"
+    }
+  ]
 }

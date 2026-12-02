@@ -6,7 +6,73 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2020,
-  "chapters": []
+  "uploadDate": "2024-08-24",
+  "duration": 2019,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 58,
+      "title": "Intro"
+    },
+    {
+      "start": 58,
+      "end": 403,
+      "title": "We complain"
+    },
+    {
+      "start": 403,
+      "end": 682,
+      "title": "Torture"
+    },
+    {
+      "start": 682,
+      "end": 1006,
+      "title": "Allahs Help"
+    },
+    {
+      "start": 1006,
+      "end": 1103,
+      "title": "Humanity"
+    },
+    {
+      "start": 1103,
+      "end": 1167,
+      "title": "Tyranny"
+    },
+    {
+      "start": 1167,
+      "end": 1212,
+      "title": "You will be tested"
+    },
+    {
+      "start": 1212,
+      "end": 1304,
+      "title": "You need to demonstrate"
+    },
+    {
+      "start": 1304,
+      "end": 1493,
+      "title": "A Muslim must always be concerned"
+    },
+    {
+      "start": 1493,
+      "end": 1560,
+      "title": "If only you had help"
+    },
+    {
+      "start": 1560,
+      "end": 1654,
+      "title": "Dua"
+    },
+    {
+      "start": 1654,
+      "end": 1770,
+      "title": "Responsibility"
+    },
+    {
+      "start": 1770,
+      "end": 2019,
+      "title": "Bravery"
+    }
+  ]
 }

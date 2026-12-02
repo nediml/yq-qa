@@ -6,7 +6,33 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1882,
-  "chapters": []
+  "uploadDate": "2024-07-19",
+  "duration": 1881,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 346,
+      "title": "The year of sadness"
+    },
+    {
+      "start": 346,
+      "end": 517,
+      "title": "Complaining to Allah"
+    },
+    {
+      "start": 517,
+      "end": 1257,
+      "title": "Dua of the Prophet"
+    },
+    {
+      "start": 1257,
+      "end": 1377,
+      "title": "Strategy and spirituality"
+    },
+    {
+      "start": 1377,
+      "end": 1881,
+      "title": "Current Muslim affairs"
+    }
+  ]
 }

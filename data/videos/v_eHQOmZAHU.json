@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1865,
-  "chapters": []
+  "uploadDate": "2024-07-12",
+  "duration": 1864,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to soul purity"
+    },
+    {
+      "start": 90,
+      "end": 282,
+      "title": "The importance of Tazkiyah"
+    },
+    {
+      "start": 282,
+      "end": 438,
+      "title": "Defining Tazkiyah"
+    },
+    {
+      "start": 438,
+      "end": 720,
+      "title": "Cleansing the spiritual heart"
+    },
+    {
+      "start": 720,
+      "end": 969,
+      "title": "Nurturing the soul"
+    },
+    {
+      "start": 969,
+      "end": 1066,
+      "title": "Managing desires and balance"
+    },
+    {
+      "start": 1066,
+      "end": 1295,
+      "title": "Categories of the soul"
+    },
+    {
+      "start": 1295,
+      "end": 1470,
+      "title": "Seeking Allah's help"
+    },
+    {
+      "start": 1470,
+      "end": 1864,
+      "title": "Balanced approach to Tazkiyah"
+    }
+  ]
 }

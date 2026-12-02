@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2212,
-  "chapters": []
+  "uploadDate": "2024-06-08",
+  "duration": 2211,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 74,
+      "end": 245,
+      "title": "The Blessing of Islam"
+    },
+    {
+      "start": 245,
+      "end": 478,
+      "title": "Our Purpose"
+    },
+    {
+      "start": 478,
+      "end": 807,
+      "title": "The Synergy of This World"
+    },
+    {
+      "start": 807,
+      "end": 978,
+      "title": "The Quran"
+    },
+    {
+      "start": 978,
+      "end": 1282,
+      "title": "Wisdom & Trust in Allah"
+    },
+    {
+      "start": 1282,
+      "end": 1456,
+      "title": "Take Advantage of Your Youth"
+    },
+    {
+      "start": 1456,
+      "end": 1737,
+      "title": "You Will Make Mistakes"
+    },
+    {
+      "start": 1737,
+      "end": 2211,
+      "title": "Why Does Allah Allow Pain?"
+    }
+  ]
 }

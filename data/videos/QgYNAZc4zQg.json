@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1947,
-  "chapters": []
+  "uploadDate": "2024-09-14",
+  "duration": 1946,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Introduction to gender wars"
+    },
+    {
+      "start": 69,
+      "end": 243,
+      "title": "Cultural shifts and conflicts"
+    },
+    {
+      "start": 243,
+      "end": 460,
+      "title": "Moving beyond emotionalism"
+    },
+    {
+      "start": 460,
+      "end": 607,
+      "title": "Islamic approach to gender"
+    },
+    {
+      "start": 607,
+      "end": 832,
+      "title": "Understanding gender roles"
+    },
+    {
+      "start": 832,
+      "end": 1030,
+      "title": "Nobility in domestic life"
+    },
+    {
+      "start": 1030,
+      "end": 1307,
+      "title": "Flexibility in marital roles"
+    },
+    {
+      "start": 1307,
+      "end": 1513,
+      "title": "Advice for marriage and youth"
+    },
+    {
+      "start": 1513,
+      "end": 1946,
+      "title": "Conclusion and final message"
+    }
+  ]
 }

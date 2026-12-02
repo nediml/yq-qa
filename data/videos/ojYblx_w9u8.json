@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1993,
-  "chapters": []
+  "uploadDate": "2024-08-03",
+  "duration": 1992,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "Defining true shukur"
+    },
+    {
+      "start": 88,
+      "end": 299,
+      "title": "The tragedy of Abdullah"
+    },
+    {
+      "start": 299,
+      "end": 393,
+      "title": "Revelation of Al-Kawthar"
+    },
+    {
+      "start": 393,
+      "end": 702,
+      "title": "The gift of Al-Kawthar"
+    },
+    {
+      "start": 702,
+      "end": 1181,
+      "title": "Gratitude through actions"
+    },
+    {
+      "start": 1181,
+      "end": 1502,
+      "title": "The fate of the enemies"
+    },
+    {
+      "start": 1502,
+      "end": 1992,
+      "title": "The simplicity of Islam"
+    }
+  ]
 }
