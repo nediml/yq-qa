@@ -29,10 +29,10 @@ const anchor = (start: number) => Math.floor(paras?.find((p) => p.start >= start
 const minutes = (a: number, b: number | undefined) => (b && b > a ? `${Math.max(1, Math.round((b - a) / 60))} min` : '');
 const dup = duplicateOf(v.id);
 const extraTerms = glossaryTerms(v.title);
-// Tabs (phones/tablets): questions first in a Q&A session, then chapters, then the transcript.
+// Tabs (phones/tablets): chapters first (the default when there are any), then questions, then the transcript.
 const tabs = [
-  ...(qs.length ? [{ id: 'questions', label: 'Questions', n: qs.length }] : []),
   ...(ch ? [{ id: 'chapters', label: 'Chapters', n: ch.marks.length }] : []),
+  ...(qs.length ? [{ id: 'questions', label: 'Questions', n: qs.length }] : []),
   { id: 'transcript', label: 'Transcript', n: 0 },
 ];
 ---
@@ -204,7 +204,10 @@ const tabs = [
           if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); select(n.dataset.tab); }
         });
       });
-      select(/^#t-\d+$/.test(location.hash) || !tabs.length ? 'transcript' : tabs[0].dataset.tab);
+      // Opening tab: a #t- link opens the transcript, #chapters/#questions/#transcript that tab,
+      // otherwise the first tab (Chapters when the video has them).
+      const want = location.hash.slice(1), has = (t) => tabs.some((b) => b.dataset.tab === t);
+      select(/^t-\d+$/.test(want) ? 'transcript' : has(want) ? want : tabs.length ? tabs[0].dataset.tab : 'transcript');
       document.querySelector('.watch').classList.add('ready');
 
       // "Continue watching" on the home page: remember this video and how far it got.
