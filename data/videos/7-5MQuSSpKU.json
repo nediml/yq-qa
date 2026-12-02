@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1349,
-  "chapters": []
+  "uploadDate": "2020-11-28",
+  "duration": 1348,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 332,
+      "title": "The history of wudu"
+    },
+    {
+      "start": 332,
+      "end": 442,
+      "title": "The spiritual significance"
+    },
+    {
+      "start": 442,
+      "end": 580,
+      "title": "Benefits and virtues"
+    },
+    {
+      "start": 580,
+      "end": 717,
+      "title": "The reward of consistency"
+    },
+    {
+      "start": 717,
+      "end": 946,
+      "title": "The sign of the believers"
+    },
+    {
+      "start": 946,
+      "end": 1131,
+      "title": "Knowledge and rituals"
+    },
+    {
+      "start": 1131,
+      "end": 1348,
+      "title": "Outer and inner purity"
+    }
+  ]
 }
