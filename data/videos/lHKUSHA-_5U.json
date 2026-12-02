@@ -4,7 +4,58 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2016-11-06",
   "duration": 3613,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 7,
+      "title": "Introduction"
+    },
+    {
+      "start": 7,
+      "end": 811,
+      "title": "Jeh Johnson's address"
+    },
+    {
+      "start": 811,
+      "end": 949,
+      "title": "Conference welcome"
+    },
+    {
+      "start": 949,
+      "end": 1260,
+      "title": "Honoring the Khan family"
+    },
+    {
+      "start": 1260,
+      "end": 1541,
+      "title": "ISNA award presentation"
+    },
+    {
+      "start": 1541,
+      "end": 2344,
+      "title": "Azeez speech on challenges"
+    },
+    {
+      "start": 2344,
+      "end": 2802,
+      "title": "Yasir Qadhi on political climate"
+    },
+    {
+      "start": 2802,
+      "end": 3106,
+      "title": "Critique of US policies"
+    },
+    {
+      "start": 3106,
+      "end": 3589,
+      "title": "Jihad and community action"
+    },
+    {
+      "start": 3589,
+      "end": 3613,
+      "title": "Event conclusion"
+    }
+  ]
 }

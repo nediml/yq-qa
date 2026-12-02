@@ -4,7 +4,158 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 4992,
-  "chapters": []
+  "uploadDate": "2017-02-01",
+  "duration": 4991,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 154,
+      "title": "Welcome and introductions"
+    },
+    {
+      "start": 154,
+      "end": 308,
+      "title": "The speaker's backstory"
+    },
+    {
+      "start": 308,
+      "end": 409,
+      "title": "Interfaith dialogue origins"
+    },
+    {
+      "start": 409,
+      "end": 573,
+      "title": "Defending against bigotry"
+    },
+    {
+      "start": 573,
+      "end": 727,
+      "title": "Goal of the discussion"
+    },
+    {
+      "start": 727,
+      "end": 910,
+      "title": "Understanding the Trinity"
+    },
+    {
+      "start": 910,
+      "end": 1190,
+      "title": "Personhood and divinity"
+    },
+    {
+      "start": 1190,
+      "end": 1262,
+      "title": "Eternal relationships"
+    },
+    {
+      "start": 1262,
+      "end": 1400,
+      "title": "The meaning of sacrifice"
+    },
+    {
+      "start": 1400,
+      "end": 1590,
+      "title": "Justice and forgiveness"
+    },
+    {
+      "start": 1590,
+      "end": 1820,
+      "title": "Shared respect for hadith"
+    },
+    {
+      "start": 1820,
+      "end": 2025,
+      "title": "Original sin and federalism"
+    },
+    {
+      "start": 2025,
+      "end": 2241,
+      "title": "Law versus grace"
+    },
+    {
+      "start": 2241,
+      "end": 2413,
+      "title": "Building bridges"
+    },
+    {
+      "start": 2413,
+      "end": 2602,
+      "title": "Catholicism vs Protestantism"
+    },
+    {
+      "start": 2602,
+      "end": 2724,
+      "title": "Reformed Baptist beliefs"
+    },
+    {
+      "start": 2724,
+      "end": 2835,
+      "title": "Theological terminology"
+    },
+    {
+      "start": 2835,
+      "end": 3028,
+      "title": "Passion for dialogue"
+    },
+    {
+      "start": 3028,
+      "end": 3152,
+      "title": "Loving the neighbor"
+    },
+    {
+      "start": 3152,
+      "end": 3324,
+      "title": "Gifts and gratitude"
+    },
+    {
+      "start": 3324,
+      "end": 3554,
+      "title": "LGBTQ issues and theology"
+    },
+    {
+      "start": 3554,
+      "end": 3712,
+      "title": "Politics and faith"
+    },
+    {
+      "start": 3712,
+      "end": 3840,
+      "title": "Political disillusionment"
+    },
+    {
+      "start": 3840,
+      "end": 3981,
+      "title": "Hijab and public perception"
+    },
+    {
+      "start": 3981,
+      "end": 4114,
+      "title": "Theological justification"
+    },
+    {
+      "start": 4114,
+      "end": 4330,
+      "title": "Religious liberty in America"
+    },
+    {
+      "start": 4330,
+      "end": 4515,
+      "title": "Distinctions in faith"
+    },
+    {
+      "start": 4515,
+      "end": 4665,
+      "title": "Authenticity of the Bible"
+    },
+    {
+      "start": 4665,
+      "end": 4820,
+      "title": "Translating holy texts"
+    },
+    {
+      "start": 4820,
+      "end": 4991,
+      "title": "Closing and bow ties"
+    }
+  ]
 }

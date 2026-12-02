@@ -4,7 +4,63 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2015-05-24",
   "duration": 5572,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 685,
+      "title": "Introduction"
+    },
+    {
+      "start": 685,
+      "end": 1151,
+      "title": "Quran's superiority"
+    },
+    {
+      "start": 1151,
+      "end": 1377,
+      "title": "The challenge of the Quran"
+    },
+    {
+      "start": 1377,
+      "end": 1993,
+      "title": "Literary excellence"
+    },
+    {
+      "start": 1993,
+      "end": 2183,
+      "title": "Predictions and preservation"
+    },
+    {
+      "start": 2183,
+      "end": 2639,
+      "title": "Historical and hidden truths"
+    },
+    {
+      "start": 2639,
+      "end": 2773,
+      "title": "Perfect theology and law"
+    },
+    {
+      "start": 2773,
+      "end": 2996,
+      "title": "Scientific correspondence"
+    },
+    {
+      "start": 2996,
+      "end": 3285,
+      "title": "Impact on listeners"
+    },
+    {
+      "start": 3285,
+      "end": 3731,
+      "title": "Ease of memorization"
+    },
+    {
+      "start": 3731,
+      "end": 5572,
+      "title": "Q&A session"
+    }
+  ]
 }

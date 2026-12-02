@@ -4,7 +4,53 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 2191,
-  "chapters": []
+  "uploadDate": "2016-04-06",
+  "duration": 2190,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 115,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 115,
+      "end": 588,
+      "title": "Chief Rabbi of Medina"
+    },
+    {
+      "start": 588,
+      "end": 665,
+      "title": "Which Muslim Is the Best Muslim"
+    },
+    {
+      "start": 665,
+      "end": 728,
+      "title": "Being a Good Muslim Is Not a Private Matter"
+    },
+    {
+      "start": 728,
+      "end": 1176,
+      "title": "The Second Commandment of Allah Revealed in the Quran"
+    },
+    {
+      "start": 1176,
+      "end": 1243,
+      "title": "Social Activism"
+    },
+    {
+      "start": 1243,
+      "end": 1494,
+      "title": "How Can You Be Good to Strangers and Nasty to Your Own Family"
+    },
+    {
+      "start": 1494,
+      "end": 1995,
+      "title": "The Hadith of Salah"
+    },
+    {
+      "start": 1995,
+      "end": 2190,
+      "title": "The Hadith of Salaam"
+    }
+  ]
 }

@@ -4,7 +4,63 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 4350,
-  "chapters": []
+  "uploadDate": "2015-11-26",
+  "duration": 4349,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 166,
+      "title": "Omar's early actions"
+    },
+    {
+      "start": 166,
+      "end": 435,
+      "title": "Role in battles"
+    },
+    {
+      "start": 435,
+      "end": 770,
+      "title": "Key life events"
+    },
+    {
+      "start": 770,
+      "end": 1003,
+      "title": "Conquest of Mecca"
+    },
+    {
+      "start": 1003,
+      "end": 1449,
+      "title": "Abbas and Abu Sufyan"
+    },
+    {
+      "start": 1449,
+      "end": 1655,
+      "title": "Battles and incidents"
+    },
+    {
+      "start": 1655,
+      "end": 1930,
+      "title": "Final sickness"
+    },
+    {
+      "start": 1930,
+      "end": 2912,
+      "title": "Quranic revelations"
+    },
+    {
+      "start": 2912,
+      "end": 3133,
+      "title": "Knowledge and Hadith"
+    },
+    {
+      "start": 3133,
+      "end": 3449,
+      "title": "Rulings and lifestyle"
+    },
+    {
+      "start": 3449,
+      "end": 4349,
+      "title": "Family and final points"
+    }
+  ]
 }

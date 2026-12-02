@@ -4,7 +4,68 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2015-11-16",
   "duration": 4272,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 71,
+      "title": "Introduction to sahabah"
+    },
+    {
+      "start": 71,
+      "end": 302,
+      "title": "Defining a companion"
+    },
+    {
+      "start": 302,
+      "end": 509,
+      "title": "Scholarly definition"
+    },
+    {
+      "start": 509,
+      "end": 696,
+      "title": "Categories of companions"
+    },
+    {
+      "start": 696,
+      "end": 1235,
+      "title": "Chronological classification"
+    },
+    {
+      "start": 1235,
+      "end": 1434,
+      "title": "The last categories"
+    },
+    {
+      "start": 1434,
+      "end": 1711,
+      "title": "Number of companions"
+    },
+    {
+      "start": 1711,
+      "end": 1872,
+      "title": "Companions who narrated Hadith"
+    },
+    {
+      "start": 1872,
+      "end": 2800,
+      "title": "Quranic evidence for sahabah"
+    },
+    {
+      "start": 2800,
+      "end": 3345,
+      "title": "Hadith evidence for sahabah"
+    },
+    {
+      "start": 3345,
+      "end": 3544,
+      "title": "Consensus and logic"
+    },
+    {
+      "start": 3544,
+      "end": 4272,
+      "title": "Conclusion on theology"
+    }
+  ]
 }

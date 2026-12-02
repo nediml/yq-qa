@@ -4,7 +4,38 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 802,
-  "chapters": []
+  "uploadDate": "2014-12-23",
+  "duration": 801,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 115,
+      "title": "Contextualizing slavery"
+    },
+    {
+      "start": 115,
+      "end": 239,
+      "title": "Laws and treatment"
+    },
+    {
+      "start": 239,
+      "end": 385,
+      "title": "Rights and liberation"
+    },
+    {
+      "start": 385,
+      "end": 420,
+      "title": "Modern relevance"
+    },
+    {
+      "start": 420,
+      "end": 639,
+      "title": "Conjugal relations"
+    },
+    {
+      "start": 639,
+      "end": 801,
+      "title": "Abolition and legacy"
+    }
+  ]
 }

@@ -4,7 +4,63 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2016-05-13",
   "duration": 5560,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 222,
+      "title": "Introduction to the session"
+    },
+    {
+      "start": 222,
+      "end": 461,
+      "title": "Methodological unity in Islam"
+    },
+    {
+      "start": 461,
+      "end": 696,
+      "title": "Historical roots of division"
+    },
+    {
+      "start": 696,
+      "end": 1075,
+      "title": "Modern sectarian relevance"
+    },
+    {
+      "start": 1075,
+      "end": 1344,
+      "title": "Cooperation beyond schools"
+    },
+    {
+      "start": 1344,
+      "end": 2149,
+      "title": "Q&A: Theological concerns"
+    },
+    {
+      "start": 2149,
+      "end": 2325,
+      "title": "Defining sectarian terms"
+    },
+    {
+      "start": 2325,
+      "end": 2785,
+      "title": "Unity and the status of salaf"
+    },
+    {
+      "start": 2785,
+      "end": 3325,
+      "title": "Speaking for Islam"
+    },
+    {
+      "start": 3325,
+      "end": 4849,
+      "title": "Social activism vs theology"
+    },
+    {
+      "start": 4849,
+      "end": 5560,
+      "title": "Concluding thoughts"
+    }
+  ]
 }

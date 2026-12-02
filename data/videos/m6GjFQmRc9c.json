@@ -4,7 +4,58 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 2105,
-  "chapters": []
+  "uploadDate": "2015-11-22",
+  "duration": 2104,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 161,
+      "title": "Prophetic warnings of trials"
+    },
+    {
+      "start": 161,
+      "end": 354,
+      "title": "Rising islamophobia in America"
+    },
+    {
+      "start": 354,
+      "end": 519,
+      "title": "Radicalization misconceptions"
+    },
+    {
+      "start": 519,
+      "end": 718,
+      "title": "A two-pronged response"
+    },
+    {
+      "start": 718,
+      "end": 941,
+      "title": "Meaning of fitna"
+    },
+    {
+      "start": 941,
+      "end": 1170,
+      "title": "Testing the believers"
+    },
+    {
+      "start": 1170,
+      "end": 1403,
+      "title": "Practical steps for Muslims"
+    },
+    {
+      "start": 1403,
+      "end": 1610,
+      "title": "Spiritual protection"
+    },
+    {
+      "start": 1610,
+      "end": 1865,
+      "title": "Activism and good conduct"
+    },
+    {
+      "start": 1865,
+      "end": 2104,
+      "title": "Trials of prosperity"
+    }
+  ]
 }

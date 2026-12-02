@@ -4,7 +4,88 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2017-01-29",
   "duration": 6984,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 310,
+      "title": "Introduction and purpose"
+    },
+    {
+      "start": 310,
+      "end": 547,
+      "title": "Building bridges through dialogue"
+    },
+    {
+      "start": 547,
+      "end": 757,
+      "title": "Understanding mainstream Islam"
+    },
+    {
+      "start": 757,
+      "end": 987,
+      "title": "The core tenets of Islam"
+    },
+    {
+      "start": 987,
+      "end": 1341,
+      "title": "Rituals and community life"
+    },
+    {
+      "start": 1341,
+      "end": 1690,
+      "title": "The Quran and scripture"
+    },
+    {
+      "start": 1690,
+      "end": 2028,
+      "title": "Sources of Islamic law"
+    },
+    {
+      "start": 2028,
+      "end": 2652,
+      "title": "The role of Jesus Christ"
+    },
+    {
+      "start": 2652,
+      "end": 3108,
+      "title": "The concept of shirk"
+    },
+    {
+      "start": 3108,
+      "end": 3419,
+      "title": "Muslim life in America"
+    },
+    {
+      "start": 3419,
+      "end": 4221,
+      "title": "Addressing terrorism and radicalism"
+    },
+    {
+      "start": 4221,
+      "end": 4646,
+      "title": "Intersection of moral worldviews"
+    },
+    {
+      "start": 4646,
+      "end": 5543,
+      "title": "Salvation and judgment"
+    },
+    {
+      "start": 5543,
+      "end": 5794,
+      "title": "Predestination perspectives"
+    },
+    {
+      "start": 5794,
+      "end": 6411,
+      "title": "Interpreting controversial texts"
+    },
+    {
+      "start": 6411,
+      "end": 6984,
+      "title": "Closing thoughts and gift exchange"
+    }
+  ]
 }

@@ -4,7 +4,43 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2016-11-10",
   "duration": 2889,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 108,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 108,
+      "end": 1017,
+      "title": "Seven Points of Reflection on the Victory of Donald Trump"
+    },
+    {
+      "start": 1017,
+      "end": 1101,
+      "title": "The Hypocrisy"
+    },
+    {
+      "start": 1101,
+      "end": 1394,
+      "title": "Hypocrisy of Democracy"
+    },
+    {
+      "start": 1394,
+      "end": 1421,
+      "title": "Hypocrisy"
+    },
+    {
+      "start": 1421,
+      "end": 2279,
+      "title": "Five Fear"
+    },
+    {
+      "start": 2279,
+      "end": 2889,
+      "title": "Hope Optimism"
+    }
+  ]
 }
