@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1901,
-  "chapters": []
+  "uploadDate": "2013-04-09",
+  "duration": 1900,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 205,
+      "title": "Musa's quest for knowledge"
+    },
+    {
+      "start": 205,
+      "end": 371,
+      "title": "The damaged ship"
+    },
+    {
+      "start": 371,
+      "end": 506,
+      "title": "The innocent child"
+    },
+    {
+      "start": 506,
+      "end": 645,
+      "title": "The stingy village"
+    },
+    {
+      "start": 645,
+      "end": 905,
+      "title": "Lessons on divine wisdom"
+    },
+    {
+      "start": 905,
+      "end": 1269,
+      "title": "Orphans and hidden treasures"
+    },
+    {
+      "start": 1269,
+      "end": 1451,
+      "title": "True righteousness and faith"
+    },
+    {
+      "start": 1451,
+      "end": 1900,
+      "title": "Trials as blessings"
+    }
+  ]
 }

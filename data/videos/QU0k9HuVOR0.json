@@ -6,7 +6,68 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2419,
-  "chapters": []
+  "uploadDate": "2012-11-12",
+  "duration": 2418,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 387,
+      "title": "Intro"
+    },
+    {
+      "start": 387,
+      "end": 617,
+      "title": "Symptoms of a Hard Heart"
+    },
+    {
+      "start": 617,
+      "end": 845,
+      "title": "Turning away from Allah"
+    },
+    {
+      "start": 845,
+      "end": 1092,
+      "title": "Sins"
+    },
+    {
+      "start": 1092,
+      "end": 1217,
+      "title": "Cures"
+    },
+    {
+      "start": 1217,
+      "end": 1327,
+      "title": "Increase your vicar of Allah"
+    },
+    {
+      "start": 1327,
+      "end": 1607,
+      "title": "Be around righteous people"
+    },
+    {
+      "start": 1607,
+      "end": 1702,
+      "title": "Make the heart soft"
+    },
+    {
+      "start": 1702,
+      "end": 1782,
+      "title": "Find a family"
+    },
+    {
+      "start": 1782,
+      "end": 1857,
+      "title": "Death"
+    },
+    {
+      "start": 1857,
+      "end": 1977,
+      "title": "Quran"
+    },
+    {
+      "start": 1977,
+      "end": 2418,
+      "title": "Announcements"
+    }
+  ]
 }

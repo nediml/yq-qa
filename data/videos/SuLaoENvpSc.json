@@ -6,7 +6,73 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2510,
-  "chapters": []
+  "uploadDate": "2013-08-24",
+  "duration": 2509,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 703,
+      "title": "Introduction"
+    },
+    {
+      "start": 703,
+      "end": 925,
+      "title": "Syria"
+    },
+    {
+      "start": 925,
+      "end": 993,
+      "title": "Chemical Weapons"
+    },
+    {
+      "start": 993,
+      "end": 1113,
+      "title": "Images from Syria"
+    },
+    {
+      "start": 1113,
+      "end": 1263,
+      "title": "The Quran"
+    },
+    {
+      "start": 1263,
+      "end": 1418,
+      "title": "What will we say"
+    },
+    {
+      "start": 1418,
+      "end": 1663,
+      "title": "The fate of those who have killed"
+    },
+    {
+      "start": 1663,
+      "end": 1888,
+      "title": "What should be our response"
+    },
+    {
+      "start": 1888,
+      "end": 1965,
+      "title": "Do you trust in Allah"
+    },
+    {
+      "start": 1965,
+      "end": 2030,
+      "title": "Analyze your situation"
+    },
+    {
+      "start": 2030,
+      "end": 2128,
+      "title": "What should we do"
+    },
+    {
+      "start": 2128,
+      "end": 2313,
+      "title": "Final point"
+    },
+    {
+      "start": 2313,
+      "end": 2509,
+      "title": "Hadith"
+    }
+  ]
 }

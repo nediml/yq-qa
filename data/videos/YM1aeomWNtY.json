@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2072,
-  "chapters": []
+  "uploadDate": "2013-01-30",
+  "duration": 2071,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction"
+    },
+    {
+      "start": 64,
+      "end": 488,
+      "title": "The Spiritual Heart"
+    },
+    {
+      "start": 488,
+      "end": 792,
+      "title": "Symptoms"
+    },
+    {
+      "start": 792,
+      "end": 1592,
+      "title": "Causes"
+    },
+    {
+      "start": 1592,
+      "end": 1706,
+      "title": "Softening the Heart"
+    },
+    {
+      "start": 1706,
+      "end": 1802,
+      "title": "The Quran"
+    },
+    {
+      "start": 1802,
+      "end": 2071,
+      "title": "How to soften the heart"
+    }
+  ]
 }

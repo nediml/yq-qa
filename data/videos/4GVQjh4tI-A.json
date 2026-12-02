@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2091,
-  "chapters": []
+  "uploadDate": "2012-11-19",
+  "duration": 2090,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 179,
+      "title": "Context of Surah ad-Duha"
+    },
+    {
+      "start": 179,
+      "end": 370,
+      "title": "Three divine favors"
+    },
+    {
+      "start": 370,
+      "end": 504,
+      "title": "Rhetorical questions"
+    },
+    {
+      "start": 504,
+      "end": 721,
+      "title": "Blessings for the Ummah"
+    },
+    {
+      "start": 721,
+      "end": 1053,
+      "title": "Ease alongside hardship"
+    },
+    {
+      "start": 1053,
+      "end": 1375,
+      "title": "Proactivity and prayer"
+    },
+    {
+      "start": 1375,
+      "end": 1648,
+      "title": "Seeking Allah's pleasure"
+    },
+    {
+      "start": 1648,
+      "end": 2090,
+      "title": "Reflection and optimism"
+    }
+  ]
 }
