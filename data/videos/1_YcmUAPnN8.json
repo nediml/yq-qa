@@ -6,7 +6,73 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2099,
-  "chapters": []
+  "uploadDate": "2021-10-16",
+  "duration": 2098,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 84,
+      "title": "Divine creation and prophets"
+    },
+    {
+      "start": 84,
+      "end": 178,
+      "title": "Warnings against injustice"
+    },
+    {
+      "start": 178,
+      "end": 303,
+      "title": "The nature of tyranny"
+    },
+    {
+      "start": 303,
+      "end": 448,
+      "title": "Pharaonic methodology today"
+    },
+    {
+      "start": 448,
+      "end": 631,
+      "title": "Stages of genocide studies"
+    },
+    {
+      "start": 631,
+      "end": 788,
+      "title": "Discrimination and fear"
+    },
+    {
+      "start": 788,
+      "end": 920,
+      "title": "Polarization and persecution"
+    },
+    {
+      "start": 920,
+      "end": 1089,
+      "title": "Genocide and denial"
+    },
+    {
+      "start": 1089,
+      "end": 1260,
+      "title": "Call to action for Muslims"
+    },
+    {
+      "start": 1260,
+      "end": 1416,
+      "title": "The RSS and BJP ideology"
+    },
+    {
+      "start": 1416,
+      "end": 1581,
+      "title": "Influence in America"
+    },
+    {
+      "start": 1581,
+      "end": 1720,
+      "title": "Duty to respond"
+    },
+    {
+      "start": 1720,
+      "end": 2098,
+      "title": "Spiritual and physical plan"
+    }
+  ]
 }
