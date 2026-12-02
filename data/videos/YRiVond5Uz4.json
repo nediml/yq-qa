@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1983,
-  "chapters": []
+  "uploadDate": "2020-03-21",
+  "duration": 1982,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Introduction to the sermon"
+    },
+    {
+      "start": 96,
+      "end": 245,
+      "title": "The global tragedy"
+    },
+    {
+      "start": 245,
+      "end": 385,
+      "title": "Causes of the calamities"
+    },
+    {
+      "start": 385,
+      "end": 522,
+      "title": "Spreading of immorality"
+    },
+    {
+      "start": 522,
+      "end": 717,
+      "title": "Arrogance and abandoning faith"
+    },
+    {
+      "start": 717,
+      "end": 833,
+      "title": "Selfishness and global injustice"
+    },
+    {
+      "start": 833,
+      "end": 1066,
+      "title": "Individual vs collective punishment"
+    },
+    {
+      "start": 1066,
+      "end": 1270,
+      "title": "The purpose of trials"
+    },
+    {
+      "start": 1270,
+      "end": 1585,
+      "title": "Prophetic prayer for protection"
+    },
+    {
+      "start": 1585,
+      "end": 1982,
+      "title": "Actionable advice and conclusion"
+    }
+  ]
 }
