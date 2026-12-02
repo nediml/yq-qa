@@ -1,8 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
 import { url } from '../lib/data';
 ---
 <Base title="Not found">
-  <h1>Page not found</h1>
-  <p class="lede">That question may have moved. Try <a href={url("/search/")}>searching</a> or browse <a href={url("/category/")}>topics</a>.</p>
+  <div class="empty" style="margin-top:24px">
+    <div class="empty-icon"><Icon name="search" /></div>
+    <h1 style="font-size:1.4rem">Page not found</h1>
+    <p>That page may have moved. Search for it, or browse the playlists and Q&amp;A topics.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">
+      <a class="btn primary" href={url('/search/')}><Icon name="search" />Search</a>
+      <a class="btn" href={url('/playlists/')}>Playlists</a>
+      <a class="btn" href={url('/category/')}>Q&amp;A topics</a>
+    </div>
+  </div>
 </Base>

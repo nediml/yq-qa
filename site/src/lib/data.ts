@@ -271,3 +271,9 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const url = (p: string) => BASE + p;
 
 export const pageUrl = (base: string, n: number) => url(n <= 1 ? base : `${base}page/${n}/`);
+
+// ---------- presentation helpers ----------
+export const thumb = (id: string, size: 'mq' | 'hq' = 'mq') => `https://i.ytimg.com/vi/${id}/${size}default.jpg`;
+// A stable hue per topic for its monogram tile.
+export const hueOf = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+export const readMinutes = (words: number) => Math.max(1, Math.round(words / 220));

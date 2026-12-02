@@ -1,7 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
-import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms } from '../../lib/data';
+import QuestionList from '../../components/QuestionList.astro';
+import Icon from '../../components/Icon.astro';
+import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, readMinutes, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms } from '../../lib/data';
 
 export function getStaticPaths() {
   return questions.map((q) => ({ params: { slug: q.slug }, props: { q } }));
@@ -16,8 +18,8 @@ const next = siblings[pos + 1];
 const rel = related(q);
 const savePayload = JSON.stringify({ slug: q.slug, question: q.question, category: c.name });
 ---
-<Base title={q.question} description={q.excerpt}>
-  <article class="narrow" data-pagefind-body>
+<Base title={q.question} description={q.excerpt} section="topics">
+  <article class="article" data-pagefind-body>
     <nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore>
       <a href={url("/")}>Home</a><span aria-hidden="true">›</span>
       <a href={url(`/category/${c.slug}/`)}>{c.name}</a><span aria-hidden="true">›</span>
@@ -25,26 +27,23 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
     </nav>
 
     <div class="q-head" data-pagefind-ignore>
-      <a class="chip" href={url(`/category/${c.slug}/${s.slug}/`)}>{s.name}</a>
-      <a class="chip plain" href={url(`/video/${q.videoId}/`)} title={q.video.title}>
-        {playlistsOf(q.video)[0]?.title ?? q.video.channel} · {formatDate(q.video.uploadDate)}
+      <a class="chip primary" href={url(`/category/${c.slug}/${s.slug}/`)}>{s.name}</a>
+      <a class="chip source" href={url(`/video/${q.videoId}/#t-${Math.floor(q.start)}`)} title={q.video.title}>
+        ▶ {playlistsOf(q.video)[0]?.title ?? q.video.channel}
       </a>
     </div>
 
     <h1 class="q-title" data-pagefind-meta="title">{q.question}</h1>
-    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span><span data-pagefind-filter="type">Q&amp;A answer</span><span data-pagefind-filter="playlist">Q&amp;A</span>{playlistsOf(q.video).map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}{q.video.uploadDate && <span data-pagefind-meta="date">{formatDate(q.video.uploadDate)}</span>}</span>
+    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span><span data-pagefind-filter="type">Q&amp;A answer</span><span data-pagefind-filter="playlist">Q&amp;A</span>{playlistsOf(q.video).map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}{q.video.uploadDate && <span data-pagefind-meta="date">{formatDate(q.video.uploadDate)}</span>}<span data-pagefind-meta="vid">{q.videoId}</span></span>
 
     <div class="byline" data-pagefind-ignore>
-      <span>Answered by <a href={url("/about/")}>{SCHOLAR}</a></span>
+      <div class="who">
+        <img src={url('/yq.jpg')} alt="" width="40" height="40" />
+        <div><b><a href={url('/about/')}>{SCHOLAR}</a></b><span>{[formatDate(q.video.uploadDate), `${readMinutes(q.words)} min read`, `at ${mmss(q.start)}`].filter(Boolean).join(' · ')}</span></div>
+      </div>
       <span class="actions">
-        <button class="btn" type="button" id="share">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg>
-          <span>Share</span>
-        </button>
-        <button class="btn" type="button" id="save" aria-pressed="false" data-q={savePayload}>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
-          <span>Save</span>
-        </button>
+        <button class="btn tonal" type="button" id="share"><Icon name="share" /><span>Share</span></button>
+        <button class="btn tonal" type="button" id="save" aria-pressed="false" data-q={savePayload}><Icon name="saved" /><span>Save</span></button>
       </span>
     </div>
 
@@ -57,44 +56,33 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       ))}
     </div>
 
-    <h2 class="section-label" data-pagefind-ignore>Transcript</h2>
+    {q.asked && <p class="asked"><b data-pagefind-ignore>The question as asked</b> {q.asked}</p>}
 
-    {q.asked && <p class="asked"><b data-pagefind-ignore>The question as asked:</b> {q.asked}</p>}
-
+    <p class="answer-label" data-pagefind-ignore>The answer</p>
     <div class="answer" set:html={q.html} />
     {glossaryTerms(q.question + ' ' + q.answer).length > 0 && <span class="sr-only">{glossaryTerms(q.question + ' ' + q.answer).join(' ')}</span>}
 
     <p class="note" data-pagefind-ignore>
-      This is an edited transcript of the video, lightly cleaned up for reading. The video is the source; if the text and
+      An edited transcript of the video, lightly cleaned up for reading. The video is the source; if the text and
       the video differ, the video is correct.
     </p>
 
     <div data-pagefind-ignore>
       <div class="tags">
-        {q.tags.map((t) => <a class="chip plain" href={url(`/tag/${slugify(t)}/`)}>#{t}</a>)}
+        {q.tags.map((t) => <a class="chip" href={url(`/tag/${slugify(t)}/`)}>#{t}</a>)}
       </div>
 
       {(prev || next) && (
-        <nav class="prevnext" aria-label="More from this video">
+        <nav class="prevnext" aria-label="More from this session">
           {prev && <a class="card" href={url(`/q/${prev.slug}/`)} rel="prev"><small>‹ Previous in this session · {mmss(prev.start)}</small>{prev.question}</a>}
           {next && <a class="card next" href={url(`/q/${next.slug}/`)} rel="next"><small>Next in this session · {mmss(next.start)} ›</small>{next.question}</a>}
         </nav>
       )}
 
       {rel.length > 0 && (
-        <section>
-          <h2>Related questions</h2>
-          <ul class="q-list">
-            {rel.map((r) => (
-              <li class="q-item card">
-                <div class="meta">
-                  <span class="chip">{sub(r.category, r.subcategory).name}</span>
-                  <span class="chip plain">▶ {mmss(r.start)}</span>
-                </div>
-                <h3><a href={url(`/q/${r.slug}/`)}>{r.question}</a></h3>
-              </li>
-            ))}
-          </ul>
+        <section class="section">
+          <div class="section-head"><h2>Related questions</h2></div>
+          <QuestionList items={rel} excerpt={false} showSub />
         </section>
       )}
     </div>
@@ -119,6 +107,7 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
         if (i >= 0) list.splice(i, 1); else list.unshift({ ...item, savedAt: Date.now() });
         write(list);
         sync();
+        window.yqToast(i >= 0 ? 'Removed from Saved' : 'Saved. Find it under Saved.');
       });
       sync();
 
@@ -126,11 +115,7 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       share.addEventListener('click', async () => {
         const data = { title: document.title, url: location.href };
         if (navigator.share) { try { await navigator.share(data); } catch {} return; }
-        try {
-          await navigator.clipboard.writeText(location.href);
-          share.querySelector('span').textContent = 'Link copied';
-          setTimeout(() => (share.querySelector('span').textContent = 'Share'), 1800);
-        } catch {}
+        try { await navigator.clipboard.writeText(location.href); window.yqToast('Link copied'); } catch {}
       });
     })();
   </script>

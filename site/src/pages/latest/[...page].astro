@@ -13,9 +13,12 @@ export function getStaticPaths() {
 }
 const { items, current, total } = Astro.props;
 ---
-<Base title={current > 1 ? `All questions — page ${current}` : 'All questions'}>
-  <h1>All questions</h1>
-  <p class="lede">{questions.length} questions, newest sessions first.</p>
+<Base title={current > 1 ? `Latest answers — page ${current}` : 'Latest answers'} section="latest">
+  <header class="page-head">
+    <span class="eyebrow">Q&amp;A</span>
+    <h1>Latest answers</h1>
+    <p class="lede">{questions.length.toLocaleString('en-US')} questions, newest sessions first{current > 1 && ` · page ${current} of ${total}`}.</p>
+  </header>
   <QuestionList items={items} />
   <Pager base="/latest/" current={current} total={total} />
 </Base>

@@ -4,7 +4,7 @@
 import Base from '../../../layouts/Base.astro';
 import QuestionList from '../../../components/QuestionList.astro';
 import Pager from '../../../components/Pager.astro';
-import { categories, inCategory, pages, type Category, type Sub, type Question, url } from '../../../lib/data';
+import { categories, inCategory, pages, hueOf, type Category, type Sub, type Question, url } from '../../../lib/data';
 
 export function getStaticPaths() {
   const out: { params: { cat: string; rest: string | undefined }; props: object }[] = [];
@@ -31,24 +31,28 @@ const title = s ? `${s.name} — ${c.name}` : c.name;
 ---
 <Base title={current > 1 ? `${title} — page ${current}` : title} section="topics">
   <nav class="crumbs" aria-label="Breadcrumb">
-    <a href={url("/")}>Home</a><span aria-hidden="true">›</span>
-    <a href={url("/category/")}>Topics</a>
+    <a href={url('/')}>Home</a><span aria-hidden="true">›</span>
+    <a href={url('/category/')}>Q&amp;A topics</a>
     {s && <><span aria-hidden="true">›</span><a href={url(`/category/${c.slug}/`)}>{c.name}</a></>}
   </nav>
-  <h1>{s ? s.name : c.name}</h1>
-  <p class="lede">{count} {count === 1 ? 'question' : 'questions'}{!s && ` · ${c.description}`}</p>
+  <header class="page-head with-mono">
+    <span class="mono" style={`--h:${hueOf(c.slug)}`}>{c.name[0]}</span>
+    <div style="display:grid;gap:6px">
+      <h1>{s ? s.name : c.name}</h1>
+      <p class="lede">{count} {count === 1 ? 'question' : 'questions'}{!s && ` · ${c.description}`}{current > 1 && ` · page ${current} of ${total}`}</p>
+    </div>
+  </header>
 
-  <div class="sub-list">
-    <a class="chip plain" href={url(`/category/${c.slug}/`)} aria-current={!s ? 'page' : undefined}>All · {inCategory(c.slug).length}</a>
+  <nav class="chipbar wrap" aria-label="Sub-topics">
+    <a class="chip" href={url(`/category/${c.slug}/`)} aria-current={!s ? 'page' : undefined}>All <span class="n">{inCategory(c.slug).length}</span></a>
     {c.subs.map((x) => {
       const n = inCategory(c.slug, x.slug).length;
       return n > 0 || x.slug === s?.slug ? (
-        <a class="chip plain" href={url(`/category/${c.slug}/${x.slug}/`)} aria-current={x.slug === s?.slug ? 'page' : undefined}>{x.name} · {n}</a>
+        <a class="chip" href={url(`/category/${c.slug}/${x.slug}/`)} aria-current={x.slug === s?.slug ? 'page' : undefined}>{x.name} <span class="n">{n}</span></a>
       ) : null;
     })}
-  </div>
+  </nav>
 
-  <h2 class="muted" style="font-size:0.95rem;font-weight:500;margin-top:24px">Newest first</h2>
   <QuestionList items={items} showSub={!s} />
   <Pager base={base} current={current} total={total} />
 </Base>

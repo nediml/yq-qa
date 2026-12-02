@@ -15,7 +15,7 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
 <div class="search" id="search" data-base={url('/')} data-autofocus={autofocus ? '1' : undefined} data-scope={scope}>
   <form class="search-bar" role="search" action={url('/search/')}>
     <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input type="search" name="q" placeholder={scope === QA ? 'Search the Q&A answers…' : scope ? 'Search this playlist…' : 'Search every lecture, khutbah and Q&A…'} autocomplete="off" aria-label={scope === QA ? 'Search Q&A answers' : scope ? `Search ${scope}` : 'Search transcripts'} />
+    <input type="search" name="q" placeholder={scope === QA ? 'Search the Q&A answers…' : scope ? 'Search this playlist…' : 'Search lectures, khutbahs, Q&A…'} autocomplete="off" aria-label={scope === QA ? 'Search Q&A answers' : scope ? `Search ${scope}` : 'Search transcripts'} />
     {scope
       ? <input type="hidden" name="playlist" value={scope} />
       : <div class="search-filters" hidden>
@@ -25,10 +25,10 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
           </select>
         </div>}
   </form>
-  <p class="search-hint muted">{scope ? '' : 'Searches every word spoken. '}Put a phrase in quotes for an exact match, e.g. <code>"ibn taymiyyah"</code>.</p>
-  <p class="search-status muted" aria-live="polite"></p>
+  <p class="search-hint">{scope ? '' : 'Searches every word spoken. '}Put a phrase in quotes for an exact match, e.g. <code>"ibn taymiyyah"</code>.</p>
+  <p class="search-status" aria-live="polite"></p>
   <ol class="results"></ol>
-  <button class="btn more" type="button" hidden>Show more results</button>
+  <button class="btn tonal more" type="button" hidden>Show more results</button>
   <noscript><p class="search-fallback">Search needs JavaScript. Browse the <a href={url('/#playlists')}>playlists</a> instead.</p></noscript>
 </div>
 
@@ -87,13 +87,17 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
         .sort((a, b) => b.locations.length - a.locations.length)
         .slice(0, 3)
         .sort((a, b) => tOf(a.url) - tOf(b.url));
+      // Thumbnail: the page's video (meta "vid", or the id in a /video/<id>/ URL).
+      const vid = d.meta.vid || (d.url.match(/\/video\/([\w-]{11})\//) || [])[1];
+      if (!vid) li.style.gridTemplateColumns = '1fr';
       li.innerHTML =
-        `<a class="r-title" href="${esc(d.url)}">${esc(d.meta.title)}</a>` +
-        (meta ? `<div class="r-meta muted">${meta}</div>` : '') +
+        (vid ? `<a class="thumb" href="${esc(d.url)}" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/${esc(vid)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"></a>` : '') +
+        `<div class="r-body"><a class="r-title" href="${esc(d.url)}">${esc(d.meta.title)}</a>` +
+        (meta ? `<div class="r-meta">${meta}</div>` : '') +
         (hits.length
           ? `<ul class="r-hits">${hits.map((s) =>
               `<li><a href="${esc(s.url)}"><span class="r-ts">▶ ${clock(tOf(s.url))}</span><span class="r-ex">${s.excerpt}</span></a></li>`).join('')}</ul>`
-          : `<p class="r-ex">${d.excerpt}</p>`);
+          : `<p class="r-ex">${d.excerpt}</p>`) + '</div>';
       return li;
     }
 
@@ -115,6 +119,7 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       }
       history.replaceState(null, '', u);
       const my = ++seq;
+      document.body.classList.toggle('is-searching', !!q);
       if (!q) { list.replaceChildren(); status.textContent = ''; more.hidden = true; return; }
       const filters = {};
       if (selP.value) filters.playlist = selP.value;

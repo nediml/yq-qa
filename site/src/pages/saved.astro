@@ -1,14 +1,21 @@
 ---
 import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
 import { url } from '../lib/data';
 ---
 <Base title="Saved questions" section="saved">
-  <h1>Saved questions</h1>
-  <p class="lede">Saved in this browser only. Nothing leaves your device.</p>
-  <ul class="q-list" id="saved-list" data-base={url('/')}></ul>
-  <p class="empty-note" id="saved-empty" hidden>
-    Nothing saved yet. Use the <b>Save</b> button on any question to keep it here.
-  </p>
+  <header class="page-head">
+    <span class="eyebrow">Your list</span>
+    <h1>Saved questions</h1>
+    <p class="lede">Kept in this browser only. Nothing leaves your device.</p>
+  </header>
+  <ul class="qlist" id="saved-list" data-base={url('/')} hidden></ul>
+  <div class="empty" id="saved-empty" hidden>
+    <div class="empty-icon"><Icon name="saved" /></div>
+    <h2>Nothing saved yet</h2>
+    <p>Tap <b>Save</b> on any answer to keep it here for later.</p>
+    <a class="btn primary" href={url('/category/')}>Browse Q&amp;A topics</a>
+  </div>
 
   <script is:inline>
     (() => {
@@ -20,26 +27,31 @@ import { url } from '../lib/data';
       const render = () => {
         const items = read();
         empty.hidden = items.length > 0;
+        list.hidden = items.length === 0;
         list.replaceChildren(...items.map((it) => {
           const li = document.createElement('li');
-          li.className = 'q-item card';
-          const meta = document.createElement('div');
-          meta.className = 'meta';
-          const chip = document.createElement('span');
-          chip.className = 'chip';
-          chip.textContent = it.category;
-          const rm = document.createElement('button');
-          rm.className = 'chip plain';
-          rm.style.border = '0'; rm.style.cursor = 'pointer';
-          rm.textContent = 'Remove';
-          rm.addEventListener('click', () => { write(read().filter((x) => x.slug !== it.slug)); render(); });
-          meta.append(chip, rm);
+          li.className = 'qrow';
           const h = document.createElement('h3');
           const a = document.createElement('a');
           a.href = `${list.dataset.base}q/${it.slug}/`;
           a.textContent = it.question;
           h.append(a);
-          li.append(meta, h);
+          const meta = document.createElement('div');
+          meta.className = 'meta';
+          const chip = document.createElement('span');
+          chip.className = 'chip primary';
+          chip.textContent = it.category;
+          const rm = document.createElement('button');
+          rm.className = 'chip';
+          rm.type = 'button';
+          rm.textContent = 'Remove';
+          rm.addEventListener('click', () => {
+            write(read().filter((x) => x.slug !== it.slug));
+            render();
+            window.yqToast && window.yqToast('Removed from Saved');
+          });
+          meta.append(chip, rm);
+          li.append(h, meta);
           return li;
         }));
       };

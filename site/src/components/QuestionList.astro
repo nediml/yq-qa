@@ -1,23 +1,26 @@
 ---
-import { category, sub, mmss, type Question, url } from '../lib/data';
+// Questions as a list group: the whole row opens the answer; chips link to the topic and video.
+import Icon from './Icon.astro';
+import { category, sub, mmss, readMinutes, type Question, url } from '../lib/data';
 
-interface Props { items: Question[]; showSub?: boolean }
-const { items, showSub = false } = Astro.props;
+interface Props { items: Question[]; showSub?: boolean; excerpt?: boolean }
+const { items, showSub = false, excerpt = true } = Astro.props;
 ---
 {items.length === 0 ? (
-  <p class="empty-note">No questions here yet.</p>
+  <div class="empty"><div class="empty-icon"><Icon name="qa" /></div><h2>No questions here yet</h2><p>New answers are added as the Q&amp;A sessions are written up.</p></div>
 ) : (
-  <ul class="q-list">
+  <ul class="qlist">
     {items.map((q) => (
-      <li class="q-item card">
+      <li class="qrow">
+        <h3><a href={url(`/q/${q.slug}/`)}>{q.question}</a></h3>
+        {excerpt && <p class="clamp-2">{q.excerpt}</p>}
         <div class="meta">
-          <a class="chip" href={url(`/category/${q.category}/${showSub ? q.subcategory + '/' : ''}`)}>
+          <a class="chip primary" href={url(`/category/${q.category}/${showSub ? q.subcategory + '/' : ''}`)}>
             {showSub ? sub(q.category, q.subcategory).name : category(q.category).name}
           </a>
-          <a class="chip plain" href={url(`/video/${q.videoId}/`)} title={q.video.title}>▶ {mmss(q.start)}</a>
+          <a class="chip" href={url(`/video/${q.videoId}/#t-${Math.floor(q.start)}`)} title={q.video.title}>▶ {mmss(q.start)}</a>
+          <span>{readMinutes(q.words)} min read</span>
         </div>
-        <h3><a href={url(`/q/${q.slug}/`)}>{q.question}</a></h3>
-        <p>{q.excerpt}</p>
       </li>
     ))}
   </ul>

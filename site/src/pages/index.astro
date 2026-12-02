@@ -1,53 +1,94 @@
 ---
 import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
+import PlaylistCard from '../components/PlaylistCard.astro';
+import Icon from '../components/Icon.astro';
 import {
-  url, channelPlaylists, otherUploads, extraPlaylists, hasTranscript, hours, latest, byLatest, SCHOLAR,
-  type Playlist,
+  url, channelPlaylists, otherUploads, extraPlaylists, hasTranscript, hours, byLatest, questions, categories, inCategory,
+  category, mmss, hueOf, SCHOLAR,
 } from '../lib/data';
 
 // The Q&A playlist leads; the rest go by their newest video, newest first.
 const FIRST = 'PLYZxc42QNctU5eNYDR02fdqWl900PQCH3'; // Q&A With Shaykh YQ
 const shown = [...channelPlaylists, otherUploads, ...extraPlaylists].filter((p) => p.videos.length);
-const ordered = [
-  ...shown.filter((p) => p.id === FIRST),
-  ...shown.filter((p) => p.id !== FIRST).sort(byLatest),
-];
+const ordered = [...shown.filter((p) => p.id === FIRST), ...shown.filter((p) => p.id !== FIRST).sort(byLatest)];
 
 const indexVideos = [...new Map([...channelPlaylists, otherUploads].flatMap((p) => p.videos).map((v) => [v.id, v])).values()];
 const done = indexVideos.filter((v) => hasTranscript(v.id));
 const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
-const monthYear = (d: string) =>
-  d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
-const card = (p: Playlist) => {
-  const t = p.videos.filter((v) => hasTranscript(v.id)).length;
-  return {
-    p, t, pct: Math.round((100 * t) / p.videos.length), h: Math.round(hours(p.videos) * 10) / 10,
-    last: monthYear(latest(p).date),
-  };
-};
+const newest = questions.slice(0, 12);
+const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCategory(a.slug).length).slice(0, 6);
 ---
-<Base>
-  <h1 class="sr-only">Yasir Qadhi Index: every talk by {SCHOLAR}, searchable</h1>
-  <div class="stats home-stats">
-    <span><b>{fmt(indexVideos.length)}</b> videos</span>
-    <span><b>{fmt(hours(indexVideos))}</b> hours</span>
-    <span><b>{fmt(done.length)}</b> transcribed so far</span>
-  </div>
-  <Search />
+<Base section="home">
+  <section class="hero">
+    <span class="eyebrow">Unofficial index</span>
+    <h1>Every talk by {SCHOLAR}, <span>searchable to the second.</span></h1>
+    <Search />
+    <ul class="kpis hide-when-searching">
+      <li><b>{fmt(indexVideos.length)}</b> videos</li>
+      <li><b>{fmt(hours(indexVideos))}</b> hours</li>
+      <li><b>{fmt(done.length)}</b> transcribed</li>
+      <li><b>{fmt(questions.length)}</b> answers</li>
+    </ul>
+  </section>
 
-  <h2 id="playlists">Playlists</h2>
-  <div class="pl-grid">
-    {ordered.map(card).map(({ p, t, pct, h, last }) => (
-      <a class="pl-card card" href={url(`/playlist/${p.id}/`)}>
-        <strong>{p.title}</strong>
-        <span class="muted">
-          {p.videos.length} {p.videos.length === 1 ? 'video' : 'videos'} · {h} h{last && ` · latest ${last}`}
-          {p.kind === 'extra' && ` · ${p.channel}`}
-        </span>
-        <span class="progress" title={`${t} of ${p.videos.length} transcribed`}><span style={`width:${pct}%`}></span></span>
-        <span class="muted small">{t === p.videos.length ? 'All transcribed' : t ? `${t} of ${p.videos.length} transcribed` : 'Transcripts coming'}</span>
-      </a>
-    ))}
+  <div class="hide-when-searching">
+    <section class="section" id="continue" hidden>
+      <div class="section-head"><h2>Continue watching</h2></div>
+      <div class="shelf videos" id="continue-shelf"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Latest answers</h2><a href={url('/latest/')}>See all ›</a></div>
+      <div class="shelf">
+        {newest.map((q) => (
+          <a class="card qcard" href={url(`/q/${q.slug}/`)}>
+            <div class="meta"><span class="chip primary">{category(q.category).name}</span><span class="chip">▶ {mmss(q.start)}</span></div>
+            <h3 class="clamp-3">{q.question}</h3>
+            <p class="clamp-3">{q.excerpt}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Playlists</h2><a href={url('/playlists/')}>All {ordered.length} ›</a></div>
+      <div class="grid-cards">
+        {ordered.slice(0, 8).map((p) => <PlaylistCard p={p} />)}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Q&amp;A by topic</h2><a href={url('/category/')}>All topics ›</a></div>
+      <div class="topics">
+        {topics.map((c) => (
+          <a class="card topic" href={url(`/category/${c.slug}/`)}>
+            <span class="mono" style={`--h:${hueOf(c.slug)}`}>{c.name[0]}</span>
+            <span class="name">{c.name}<span class="n">{inCategory(c.slug).length}</span></span>
+            <p class="clamp-2">{c.description}</p>
+          </a>
+        ))}
+      </div>
+    </section>
   </div>
+
+  <script is:inline define:vars={{ base: url('/') }}>
+    // "Continue watching": videos opened in this browser, with how far they got (video page writes it).
+    (() => {
+      let items = [];
+      try { items = JSON.parse(localStorage.getItem('yqqa.recent') || '[]'); } catch {}
+      if (!items.length) return;
+      const shelf = document.getElementById('continue-shelf');
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+      const clock = (t) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = Math.floor(t % 60), p = (x) => String(x).padStart(2, '0'); return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`; };
+      shelf.innerHTML = items.slice(0, 10).map((v) => {
+        const t = Math.floor(v.t || 0), pct = v.dur ? Math.min(100, Math.round((100 * t) / v.dur)) : 0;
+        return `<a class="vcard" href="${base}video/${esc(v.id)}/${t > 5 ? '#t-' + t : ''}">
+          <div class="thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+          ${v.dur ? `<span class="dur">${clock(v.dur)}</span>` : ''}${pct ? `<span class="resume"><span style="width:${pct}%"></span></span>` : ''}</div>
+          <div class="body"><h3 class="clamp-2">${esc(v.title)}</h3><div class="meta">${t > 5 ? 'Resume at ' + clock(t) : 'Opened recently'}</div></div></a>`;
+      }).join('');
+      document.getElementById('continue').hidden = false;
+    })();
+  </script>
 </Base>

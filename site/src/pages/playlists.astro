@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import PlaylistCard from '../components/PlaylistCard.astro';
+import Icon from '../components/Icon.astro';
+import { channelPlaylists, otherUploads, extraPlaylists, byLatest } from '../lib/data';
+
+const FIRST = 'PLYZxc42QNctU5eNYDR02fdqWl900PQCH3';
+const shown = [...channelPlaylists, otherUploads, ...extraPlaylists].filter((p) => p.videos.length);
+const ordered = [...shown.filter((p) => p.id === FIRST), ...shown.filter((p) => p.id !== FIRST).sort(byLatest)];
+---
+<Base title="Playlists" section="playlists">
+  <header class="page-head">
+    <span class="eyebrow">Library</span>
+    <h1>Playlists</h1>
+    <p class="lede">Every playlist on his channel, in the channel's own order, plus “Other uploads” for videos in no playlist. Each video gets a full transcript once it's transcribed.</p>
+  </header>
+
+  <div class="toolbar">
+    <label class="filter-field"><Icon name="filter" /><input id="pl-filter" type="search" placeholder="Filter playlists" aria-label="Filter playlists" autocomplete="off" /></label>
+    <div class="chipbar" role="group" aria-label="Sort playlists">
+      <button class="chip" type="button" data-sort="latest" aria-pressed="true">Latest</button>
+      <button class="chip" type="button" data-sort="title" aria-pressed="false">A–Z</button>
+      <button class="chip" type="button" data-sort="hours" aria-pressed="false">Longest</button>
+      <button class="chip" type="button" data-sort="count" aria-pressed="false">Most videos</button>
+    </div>
+  </div>
+  <p class="muted small" id="pl-count" aria-live="polite" style="margin:-8px 0 16px">{ordered.length} playlists</p>
+  <div class="grid-cards" id="pl-grid">
+    {ordered.map((p) => <PlaylistCard p={p} />)}
+  </div>
+  <div class="empty" id="pl-none" hidden><div class="empty-icon"><Icon name="search" /></div><h2>No playlist matches</h2><p>Try fewer letters, or search inside the transcripts instead.</p></div>
+
+  <script is:inline>
+    // Filter-as-you-type and sort chips, all in the page.
+    (() => {
+      const grid = document.getElementById('pl-grid');
+      const cards = [...grid.children];
+      const original = cards.slice();
+      const input = document.getElementById('pl-filter');
+      const count = document.getElementById('pl-count');
+      const none = document.getElementById('pl-none');
+      const sorters = {
+        latest: () => original,
+        title: () => cards.slice().sort((a, b) => a.dataset.title.localeCompare(b.dataset.title)),
+        hours: () => cards.slice().sort((a, b) => b.dataset.hours - a.dataset.hours),
+        count: () => cards.slice().sort((a, b) => b.dataset.count - a.dataset.count),
+      };
+      const filter = () => {
+        const q = input.value.trim().toLowerCase();
+        let n = 0;
+        for (const c of cards) { const on = !q || c.dataset.title.includes(q); c.hidden = !on; n += on; }
+        count.textContent = `${n} ${n === 1 ? 'playlist' : 'playlists'}`;
+        none.hidden = n > 0;
+      };
+      input.addEventListener('input', filter);
+      for (const b of document.querySelectorAll('[data-sort]')) {
+        b.addEventListener('click', () => {
+          document.querySelectorAll('[data-sort]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+          grid.append(...sorters[b.dataset.sort]());
+        });
+      }
+    })();
+  </script>
+</Base>

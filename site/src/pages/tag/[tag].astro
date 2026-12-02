@@ -8,9 +8,12 @@ export function getStaticPaths() {
 }
 const { t } = Astro.props as { t: ReturnType<typeof tags.get> & {} };
 ---
-<Base title={`#${t.name}`}>
-  <nav class="crumbs" aria-label="Breadcrumb"><a href={url("/")}>Home</a></nav>
-  <h1>#{t.name}</h1>
-  <p class="lede">{t.items.length} {t.items.length === 1 ? 'question' : 'questions'} tagged “{t.name}”.</p>
+<Base title={`#${t.name}`} section="topics">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href={url('/')}>Home</a><span aria-hidden="true">›</span><a href={url('/category/')}>Q&amp;A topics</a></nav>
+  <header class="page-head">
+    <span class="eyebrow">Tag</span>
+    <h1>#{t.name}</h1>
+    <p class="lede">{t.items.length} {t.items.length === 1 ? 'question' : 'questions'} tagged “{t.name}”.</p>
+  </header>
   <QuestionList items={t.items} showSub />
 </Base>

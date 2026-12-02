@@ -1,0 +1,38 @@
+---
+// A video as a thumbnail card (shelves, grids) or a row (playlist pages).
+import { url, thumb, mmss, formatDate, hasTranscript, inVideo, type Video } from '../lib/data';
+interface Props { v: Video; n?: number; row?: boolean; note?: string }
+const { v, n, row = false, note } = Astro.props;
+const nq = inVideo(v.id).length;
+const ready = hasTranscript(v.id);
+---
+{row ? (
+  <li>
+    <a class:list={['vrow', { wait: !ready }]} href={url(`/video/${v.id}/`)}>
+      {n !== undefined && <span class="n">{n}</span>}
+      <div class="thumb">
+        <img src={thumb(v.id)} alt="" loading="lazy" decoding="async" width="320" height="180" />
+        {v.duration > 0 && <span class="dur">{mmss(v.duration)}</span>}
+      </div>
+      <div>
+        <h3 class="clamp-2">{v.title}</h3>
+        <div class="meta">
+          {v.uploadDate && <span>{formatDate(v.uploadDate)}</span>}
+          {ready ? <span class="badge ok">Transcript</span> : <span class="badge">Transcript coming</span>}
+          {nq > 0 && <span class="badge q">{nq} {nq === 1 ? 'answer' : 'answers'}</span>}
+        </div>
+      </div>
+    </a>
+  </li>
+) : (
+  <a class="vcard" href={url(`/video/${v.id}/`)}>
+    <div class="thumb">
+      <img src={thumb(v.id)} alt="" loading="lazy" decoding="async" width="320" height="180" />
+      {v.duration > 0 && <span class="dur">{mmss(v.duration)}</span>}
+    </div>
+    <div class="body">
+      <h3 class="clamp-2">{v.title}</h3>
+      <div class="meta">{note ?? formatDate(v.uploadDate)}{nq > 0 && <span class="badge q">{nq} {nq === 1 ? 'answer' : 'answers'}</span>}</div>
+    </div>
+  </a>
+)}

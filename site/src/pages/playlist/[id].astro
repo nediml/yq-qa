@@ -1,43 +1,48 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Search from '../../components/Search.astro';
-import { allPlaylists, inVideo, hasTranscript, hours, formatDate, mmss, url, type Playlist } from '../../lib/data';
+import VideoCard from '../../components/VideoCard.astro';
+import Icon from '../../components/Icon.astro';
+import { allPlaylists, hasTranscript, hours, inVideo, url, thumb, type Playlist } from '../../lib/data';
 
 export function getStaticPaths() {
   return allPlaylists.filter((p) => p.videos.length).map((p) => ({ params: { id: p.id }, props: { p } }));
 }
 const { p } = Astro.props as { p: Playlist };
 const done = p.videos.filter((v) => hasTranscript(v.id)).length;
+const answers = p.videos.reduce((n, v) => n + inVideo(v.id).length, 0);
+const pct = Math.round((100 * done) / p.videos.length);
 ---
 <Base title={p.title} section="playlists">
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href={url('/')}>Home</a><span aria-hidden="true">›</span><a href={url('/#playlists')}>Playlists</a>
-  </nav>
-  <h1>{p.title}</h1>
-  <p class="lede">
-    {p.videos.length} {p.videos.length === 1 ? 'video' : 'videos'} · {Math.round(hours(p.videos) * 10) / 10} hours ·
-    {done === p.videos.length ? ' all transcribed' : ` ${done} transcribed so far`}
-    {p.kind !== 'other' && <> · <a href={`https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener">YouTube playlist</a></>}
-    {p.kind === 'extra' && <> · from {p.channel}</>}
-  </p>
-  {p.kind === 'other' && <p class="muted">Uploads on his channel that aren't in any playlist, newest first.</p>}
-  <Search scope={p.title} />
-  <ol class="v-list">
-    {p.videos.map((v, i) => {
-      const nq = inVideo(v.id).length;
-      return (
-        <li class="card">
-          <span class="v-n muted">{i + 1}</span>
-          <div class="v-body">
-            <a class="v-title" href={url(`/video/${v.id}/`)}>{v.title}</a>
-            <span class="muted v-meta">
-              {[formatDate(v.uploadDate), v.duration ? mmss(v.duration) : ''].filter(Boolean).join(' · ')}
-              {hasTranscript(v.id) ? <span class="badge-ok">Transcript</span> : <span class="badge-wait">Transcript coming</span>}
-              {nq > 0 && <span class="badge-q">{nq} {nq === 1 ? 'answer' : 'answers'}</span>}
-            </span>
-          </div>
-        </li>
-      );
-    })}
-  </ol>
+  <div class="pl-layout">
+    <aside class="pl-hero">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href={url('/')}>Home</a><span aria-hidden="true">›</span><a href={url('/playlists/')}>Playlists</a>
+      </nav>
+      <a class="thumb" href={url(`/video/${p.videos[0].id}/`)} aria-label={`Play the first video: ${p.videos[0].title}`}>
+        <img src={thumb(p.videos[0].id)} alt="" width="320" height="180" />
+      </a>
+      <h1>{p.title}</h1>
+      <div class="facts">
+        <span><b>{p.videos.length}</b> {p.videos.length === 1 ? 'video' : 'videos'} · <b>{Math.round(hours(p.videos) * 10) / 10}</b> hours{p.kind === 'extra' && <> · {p.channel}</>}</span>
+        {answers > 0 && <span><b>{answers}</b> answers written up</span>}
+        <span>{done === p.videos.length ? 'All transcribed' : `${done} of ${p.videos.length} transcribed`}</span>
+        <span class="progress"><span style={`width:${pct}%`}></span></span>
+      </div>
+      {p.kind === 'other' && <p class="facts">Uploads on his channel that aren't in any playlist, newest first.</p>}
+      <div class="actions">
+        <a class="btn light" href={url(`/video/${p.videos[0].id}/`)}><Icon name="play" />Play first</a>
+        {p.kind !== 'other' && (
+          <a class="btn ghost" href={`https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
+        )}
+      </div>
+    </aside>
+
+    <section aria-label="Videos">
+      <Search scope={p.title} />
+      <ol class="vrows hide-when-searching" style="margin-top:18px">
+        {p.videos.map((v, i) => <VideoCard v={v} n={i + 1} row />)}
+      </ol>
+    </section>
+  </div>
 </Base>
