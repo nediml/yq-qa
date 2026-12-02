@@ -153,6 +153,21 @@ export const hasTranscript = (id: string) => transcribed.has(id);
 export const hours = (vs: Video[]) => vs.reduce((s, v) => s + (v.duration || 0), 0) / 3600;
 
 export interface Para { start: number; text: string; chapter?: string }
+
+// Whisper sometimes loops over silence or music ("A'a'a'a…", "hul'a-hul'a-…").
+// A run of a short unit repeated 6+ times shrinks to three repeats and an ellipsis;
+// a line that was mostly such a run is noise.
+const LOOP = /(.{1,8}?)\1{5,}(?![\p{L}\p{M}\p{N}])/gsu;
+function clean(text: string): { text: string; noise: boolean } {
+  let looped = 0;
+  const out = text.replace(LOOP, (run: string, unit: string) => {
+    if (run.length < 16 || !/\S/.test(unit)) return run;
+    looped += run.length;
+    return unit.repeat(3).trimEnd() + '…' + (/\s$/.test(run) ? ' ' : '');
+  });
+  return { text: out, noise: looped >= 0.8 * text.length };
+}
+
 // Whisper segments are a few seconds each; join them into ~30–60 s paragraphs,
 // breaking at a sentence end or a pause. Each paragraph gets a timestamp anchor.
 // A chapter (see chaptersOf) always starts a new paragraph, which carries its title.
@@ -161,9 +176,11 @@ export function transcript(id: string, marks: Mark[] = []): Para[] | null {
   const segs = JSON.parse(fs.readFileSync(path.join(TDIR, id + '.json'), 'utf8')).segments as [number, number, string][];
   const out: (Para & { end: number })[] = [];
   let mi = 0;
-  for (const [start, end, text] of segs) {
+  for (const [start, end, raw] of segs) {
     let chapter: string | undefined;
     while (mi < marks.length && start >= marks[mi].start - 0.001) chapter = marks[mi++].title;
+    const { text, noise } = clean(raw);
+    if (noise && !chapter) continue;
     const cur = out[out.length - 1];
     const len = cur ? start - cur.start : 0;
     if (!cur || chapter || len >= 60 || (len >= 30 && /[.?!]["”’']?$/.test(cur.text)) || (len >= 15 && start - cur.end >= 2.5))

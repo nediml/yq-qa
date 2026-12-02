@@ -17,6 +17,13 @@ const prev = home?.videos[pos - 1];
 const next = home?.videos[pos + 1];
 const ch = chaptersOf(v);
 const paras = transcript(v.id, ch?.marks);
+// Long chapter lists show the first few until "Show all" (see the script below).
+const CLIP = 10;
+const clip = !!ch && ch.marks.length > CLIP + 4;
+// A chapter link lands on the transcript paragraph the chapter starts (YouTube
+// chapter times fall between transcript lines), else on the chapter's own second.
+const anchor = (start: number) => Math.floor(paras?.find((p) => p.start >= start - 0.001)?.start ?? start);
+const minutes = (a: number, b: number | undefined) => (b && b > a ? `${Math.max(1, Math.round((b - a) / 60))} min` : '');
 const dup = duplicateOf(v.id);
 const extraTerms = glossaryTerms(v.title);
 ---
@@ -47,24 +54,37 @@ const extraTerms = glossaryTerms(v.title);
     </span>
 
     <div class="v-player" data-pagefind-ignore>
-      <YouTube id={v.id} start={0} title={v.title} caption={false} />
+      <div class="v-dock">
+        <YouTube id={v.id} start={0} title={v.title} caption={false} />
+        <div class="dock-bar">
+          <span class="dock-now">{v.title}</span>
+          <button class="dock-close" type="button" aria-label="Close the player" title="Close the player">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+      </div>
     </div>
 
     {dup && (
       <p class="also-on" data-pagefind-ignore>
-        This video repeats part of <a href={url(`/video/${dup.session.id}/`)}>{dup.session.title}</a>
+        This video repeats part of <a href={url(`/video/${dup.session.id}/`)}>{dup.session.title}</a>{' '}
         ({mmss(dup.from)}–{mmss(dup.to)}), where the answers are written up.
       </p>
     )}
 
     {ch && (
       <section class="chapters" data-pagefind-ignore>
-        <h2>Chapters</h2>
+        <h2>Chapters <span class="count">{ch.marks.length}</span></h2>
         <ol>
-          {ch.marks.map((c) => (
-            <li><a href={`#t-${Math.floor(c.start)}`} title="Play from here"><span class="ts">{mmss(c.start)}</span><span>{c.title}</span></a></li>
+          {ch.marks.map((c, i) => (
+            <li data-t={anchor(c.start)} class:list={{ more: clip && i >= CLIP }}>
+              <a href={`#t-${anchor(c.start)}`} title="Play from here">
+                <span class="ts">{mmss(c.start)}</span><span class="t">{c.title}</span><span class="len">{minutes(c.start, ch.marks[i + 1]?.start ?? v.duration)}</span>
+              </a>
+            </li>
           ))}
         </ol>
+        {clip && <button class="btn chap-more" type="button" hidden>Show all {ch.marks.length} chapters</button>}
         <p class="muted">
           {ch.source === 'youtube' ? 'From the video’s YouTube chapters.' : 'Made from the transcript. Each one starts where the topic begins.'}
         </p>
@@ -93,7 +113,7 @@ const extraTerms = glossaryTerms(v.title);
       <>
         <p class="note" data-pagefind-ignore>
           Made automatically from the audio, unedited. Names and Arabic terms are often misheard.
-          Click a timestamp to play from there.
+          Click a timestamp to play from there; the player stays with you as you read.
         </p>
         <div class="transcript">
           {paras.map((p) => (
@@ -122,41 +142,122 @@ const extraTerms = glossaryTerms(v.title);
   </article>
 
   <script is:inline>
-    // Timestamp links (#t-754) seek the embedded player; a shared link opens it there.
+    // Timestamp links (#t-754) play the video from there without leaving the page.
+    // Once playing, the player docks (top on phones, corner on wide screens) when
+    // scrolled away, and the chapter and paragraph being played are highlighted.
     (() => {
-      const yt = document.querySelector('.yt[data-yt]');
+      const box = document.querySelector('.v-player');
+      const yt = box && box.querySelector('.yt[data-yt]');
       if (!yt) return;
+      const root = document.documentElement;
+      const idle = yt.querySelector('button');
+      const header = document.querySelector('.site-header');
+      const hdr = () => (header ? header.offsetHeight : 0);
+      const setHdr = () => root.style.setProperty('--hdr', hdr() + 'px');
+      setHdr();
+      addEventListener('resize', setHdr);
       const clock = (t) => {
         const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60, p = (x) => String(x).padStart(2, '0');
         return h ? `${h}:${p(m)}:${p(s)}` : `${p(m)}:${p(s)}`;
       };
-      const play = (t) => {
-        const f = document.createElement('iframe');
-        f.src = `https://www.youtube-nocookie.com/embed/${yt.dataset.yt}?start=${t}&autoplay=1&rel=0`;
-        f.title = 'YouTube video player';
-        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-        f.allowFullscreen = true;
-        yt.replaceChildren(f);
-        yt.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      // "Now playing": the last chapter and transcript paragraph starting at or before t.
+      const heads = [...document.querySelectorAll('.transcript .tstamp[id^="t-"]')].map((h) => [Number(h.id.slice(2)), h]);
+      const chaps = [...document.querySelectorAll('.chapters li[data-t]')].map((li) => [Number(li.dataset.t), li]);
+      const nowLabel = box.querySelector('.dock-now');
+      const at = (list, t) => { let x = null; for (const [s, el] of list) { if (s <= t + 0.5) x = el; else break; } return x; };
+      let nowHead = null, nowChap = null;
+      const mark = (t) => {
+        const h = at(heads, t), c = at(chaps, t);
+        if (h !== nowHead) { nowHead && nowHead.classList.remove('now'); h && h.classList.add('now'); nowHead = h; }
+        if (c !== nowChap) {
+          nowChap && nowChap.classList.remove('now');
+          if (c) { c.classList.add('now'); nowLabel.textContent = c.querySelector('.t').textContent; }
+          nowChap = c;
+        }
+      };
+
+      // The player: docked while playing and scrolled out of view.
+      let frame = null, api = false, visible = true, heard = -1, heardAt = 0;
+      const send = (msg) => frame && frame.contentWindow && frame.contentWindow.postMessage(JSON.stringify({ ...msg, id: 'yq', channel: 'widget' }), '*');
+      const update = () => {
+        const docked = !!frame && !visible;
+        box.classList.toggle('docked', docked);
+        root.classList.toggle('player-docked', docked);
+      };
+      yt.addEventListener('yq:play', (e) => {
+        const f = e.detail;
+        frame = f; api = false;
+        // Ask the player to report its state; it answers once its API is up.
+        let n = 0;
+        const ask = setInterval(() => {
+          if (api || frame !== f || ++n > 60) return clearInterval(ask);
+          send({ event: 'listening' });
+        }, 250);
+        update();
+      });
+      addEventListener('message', (e) => {
+        if (!frame || e.source !== frame.contentWindow) return;
+        let d;
+        try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch { return; }
+        api = true;
+        const t = d && d.info && d.info.currentTime;
+        if (typeof t === 'number') { heard = t; heardAt = performance.now(); mark(t); }
+      });
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; update(); },
+        { rootMargin: `-${hdr()}px 0px 0px 0px`, threshold: 0.35 }).observe(box);
+      box.querySelector('.dock-close').addEventListener('click', () => {
+        yt.replaceChildren(idle);
+        frame = null; api = false;
+        update();
+      });
+
+      // Seek over postMessage when the player talks back; if it hasn't reported
+      // the new time within 1.5 s, reload it there instead.
+      let seeks = 0;
+      const seek = (t) => {
+        mark(t);
+        if (!(frame && api)) return void window.yqEmbed(yt, t);
+        const n = ++seeks, f = frame, sent = performance.now();
+        send({ event: 'command', func: 'seekTo', args: [t, true] });
+        send({ event: 'command', func: 'playVideo', args: [] });
+        setTimeout(() => {
+          if (n === seeks && frame === f && !(heardAt > sent && Math.abs(heard - t) < 5)) window.yqEmbed(yt, t);
+        }, 1500);
       };
       document.addEventListener('click', (e) => {
         const a = e.target.closest('a[href^="#t-"]');
-        if (a) play(Number(a.hash.slice(3)));
+        if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        history.replaceState(null, '', a.hash);
+        seek(Number(a.hash.slice(3)));
+        // From the chapter or question list, bring the big player into view;
+        // in the transcript, stay where you are reading (the player docks).
+        if (!a.closest('.transcript') && !visible) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
+
+      // Long chapter lists: the first few, then "Show all".
+      const more = document.querySelector('.chap-more');
+      if (more) {
+        const list = more.previousElementSibling;
+        list.classList.add('clipped');
+        more.hidden = false;
+        more.addEventListener('click', () => { list.classList.remove('clipped'); more.remove(); });
+      }
+
       // A shared #t-754 opens the player there. If no paragraph starts exactly at that
       // second (e.g. a link with a rounded time), jump to the one containing it.
       const m = location.hash.match(/^#t-(\d+)$/);
       if (m) {
         const t = Number(m[1]);
         yt.dataset.start = String(t);
-        const btn = yt.querySelector('button');
-        let b = yt.querySelector('.badge');
-        if (btn && !b) { b = document.createElement('span'); b.className = 'badge'; btn.append(b); }
+        let b = idle && idle.querySelector('.badge');
+        if (idle && !b) { b = document.createElement('span'); b.className = 'badge'; idle.append(b); }
         if (b) b.textContent = 'Starts at ' + clock(t);
+        mark(t);
         if (!document.getElementById('t-' + t)) {
-          const heads = [...document.querySelectorAll('.tstamp[id^="t-"]')];
-          const at = heads.filter((h) => Number(h.id.slice(2)) <= t).pop();
-          if (at) at.scrollIntoView();
+          const h = at(heads, t);
+          if (h) h.scrollIntoView();
         }
       }
     })();

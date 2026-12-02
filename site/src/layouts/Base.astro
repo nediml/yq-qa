@@ -10,7 +10,7 @@ const desc = description ?? "An unofficial index of Shaykh Dr. Yasir Qadhi's You
 const nav = [
   { href: '/#playlists', label: 'Playlists', key: 'playlists' },
   { href: '/category/', label: 'Q&A', key: 'topics' },
-  { href: '/saved/', label: 'Saved', key: 'saved' },
+  { href: '/saved/', label: 'Saved', key: 'saved', icon: 'M6 3h12v18l-6-4.5L6 21z' },
   { href: '/about/', label: 'About', key: 'about', hideSm: true },
 ];
 ---
@@ -40,12 +40,15 @@ const nav = [
       <div class="wrap">
         <a class="brand" href={url("/")}>
           <img class="brand-avatar" src={url("/yq.jpg")} alt="" width="36" height="36" />
-          <span class="brand-mark">Yasir Qadhi <span>Index</span></span>
+          <span class="brand-mark"><span class="bm-long">Yasir Qadhi</span><span class="bm-short" aria-hidden="true">YQ</span> <span>Index</span></span>
           <span class="brand-sub">Unofficial · every talk, searchable</span>
         </a>
         <nav class="nav" aria-label="Main">
           {nav.map((n) => (
-            <a href={url(n.href)} class={n.hideSm ? 'hide-sm' : undefined} aria-current={section === n.key ? 'page' : undefined}>{n.label}</a>
+            <a href={url(n.href)} class:list={{ 'hide-sm': n.hideSm, 'has-icon': n.icon }} aria-current={section === n.key ? 'page' : undefined} title={n.icon ? n.label : undefined}>
+              {n.icon && <svg class="sm-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d={n.icon} /></svg>}
+              <span class="lbl">{n.label}</span>
+            </a>
           ))}
           <a href={url("/search/")} aria-label="Search" title="Search">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>

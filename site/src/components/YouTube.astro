@@ -19,14 +19,20 @@ const s = Math.floor(start);
 )}
 
 <script is:inline>
-  document.querySelectorAll('.yt[data-yt]').forEach((el) => {
-    el.querySelector('button')?.addEventListener('click', () => {
-      const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${el.dataset.yt}?start=${el.dataset.start}&autoplay=1&rel=0`;
-      f.title = 'YouTube video player';
-      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-      f.allowFullscreen = true;
-      el.replaceChildren(f);
-    });
+  // Swap the thumbnail for the player. enablejsapi lets a page seek it and follow
+  // the playing time over postMessage (see video/[id].astro); `yq:play` announces it.
+  window.yqEmbed = window.yqEmbed || ((el, t) => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${el.dataset.yt}?start=${Math.floor(t)}&autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+    f.title = 'YouTube video player';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    el.replaceChildren(f);
+    el.dispatchEvent(new CustomEvent('yq:play', { detail: f }));
+    return f;
+  });
+  document.querySelectorAll('.yt[data-yt]:not([data-bound])').forEach((el) => {
+    el.dataset.bound = '';
+    el.querySelector('button')?.addEventListener('click', () => window.yqEmbed(el, Number(el.dataset.start)));
   });
 </script>
