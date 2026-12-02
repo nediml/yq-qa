@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1687,
-  "chapters": []
+  "uploadDate": "2024-04-14",
+  "duration": 1686,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 139,
+      "title": "Introduction to the 10 ways"
+    },
+    {
+      "start": 139,
+      "end": 637,
+      "title": "Four primary factors"
+    },
+    {
+      "start": 637,
+      "end": 964,
+      "title": "Intercession and external aid"
+    },
+    {
+      "start": 964,
+      "end": 1353,
+      "title": "Divine gifts and intercession"
+    },
+    {
+      "start": 1353,
+      "end": 1686,
+      "title": "Lesser punishments and conclusion"
+    }
+  ]
 }

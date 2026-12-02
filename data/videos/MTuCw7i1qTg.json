@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3279,
-  "chapters": []
+  "uploadDate": "2024-04-22",
+  "duration": 3278,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 285,
+      "title": "The origins of Hajj"
+    },
+    {
+      "start": 285,
+      "end": 573,
+      "title": "Spiritual transformation"
+    },
+    {
+      "start": 573,
+      "end": 707,
+      "title": "Right intention for Hajj"
+    },
+    {
+      "start": 707,
+      "end": 876,
+      "title": "The blessings of the journey"
+    },
+    {
+      "start": 876,
+      "end": 1064,
+      "title": "The sanctity of Arafat"
+    },
+    {
+      "start": 1064,
+      "end": 1248,
+      "title": "Rituals and spiritual purity"
+    },
+    {
+      "start": 1248,
+      "end": 1463,
+      "title": "The promise of Paradise"
+    },
+    {
+      "start": 1463,
+      "end": 1632,
+      "title": "Preparing for the afterlife"
+    },
+    {
+      "start": 1632,
+      "end": 1820,
+      "title": "Facing challenges in Hajj"
+    },
+    {
+      "start": 1820,
+      "end": 2082,
+      "title": "Character and conflict"
+    },
+    {
+      "start": 2082,
+      "end": 2280,
+      "title": "Focusing on the essentials"
+    },
+    {
+      "start": 2280,
+      "end": 2526,
+      "title": "Final advice for pilgrims"
+    },
+    {
+      "start": 2526,
+      "end": 3278,
+      "title": "Q&A on Hajj practices"
+    }
+  ]
 }

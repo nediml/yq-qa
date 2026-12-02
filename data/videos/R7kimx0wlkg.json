@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1562,
-  "chapters": []
+  "uploadDate": "2024-05-01",
+  "duration": 1561,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "The current student protests"
+    },
+    {
+      "start": 128,
+      "end": 451,
+      "title": "History of student activism"
+    },
+    {
+      "start": 451,
+      "end": 566,
+      "title": "University endowments and BDS"
+    },
+    {
+      "start": 566,
+      "end": 1068,
+      "title": "Islamic perspective on activism"
+    },
+    {
+      "start": 1068,
+      "end": 1216,
+      "title": "Addressing diversity of opinion"
+    },
+    {
+      "start": 1216,
+      "end": 1561,
+      "title": "Advice for the youth"
+    }
+  ]
 }

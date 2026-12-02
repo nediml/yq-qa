@@ -6,7 +6,103 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-06-21",
   "duration": 4796,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 76,
+      "title": "Intro"
+    },
+    {
+      "start": 76,
+      "end": 523,
+      "title": "Summary of certain principles every student should be aware of"
+    },
+    {
+      "start": 523,
+      "end": 619,
+      "title": "What is the boundary of Islam that shouldn't be changed?"
+    },
+    {
+      "start": 619,
+      "end": 668,
+      "title": "Who gets to decide?"
+    },
+    {
+      "start": 668,
+      "end": 684,
+      "title": "Hudud of Apostasy laws"
+    },
+    {
+      "start": 684,
+      "end": 986,
+      "title": "How to gradually roll out Shariah in the land?"
+    },
+    {
+      "start": 986,
+      "end": 1182,
+      "title": "So gradualism would not be considered Kufr?"
+    },
+    {
+      "start": 1182,
+      "end": 1563,
+      "title": "Islamist party in control's counter argument to gradually implementing Shariah"
+    },
+    {
+      "start": 1563,
+      "end": 2097,
+      "title": "The issue of Apostasy and Blasphemy"
+    },
+    {
+      "start": 2097,
+      "end": 2204,
+      "title": "Is this reforming Islam?"
+    },
+    {
+      "start": 2204,
+      "end": 2307,
+      "title": "Does Islam have specific gender roles?"
+    },
+    {
+      "start": 2307,
+      "end": 2624,
+      "title": "Main roles of man vs woman in Islam?"
+    },
+    {
+      "start": 2624,
+      "end": 2858,
+      "title": "Can women have careers?"
+    },
+    {
+      "start": 2858,
+      "end": 3079,
+      "title": "His money is his and yours and your money is your money"
+    },
+    {
+      "start": 3079,
+      "end": 3469,
+      "title": "Obedience to the Husband"
+    },
+    {
+      "start": 3469,
+      "end": 3872,
+      "title": "Divorce and delayed dowry"
+    },
+    {
+      "start": 3872,
+      "end": 4318,
+      "title": "Segregation and Interactions of Genders in the West"
+    },
+    {
+      "start": 4318,
+      "end": 4585,
+      "title": "Gender mixing at Muslim conventions and conferences"
+    },
+    {
+      "start": 4585,
+      "end": 4796,
+      "title": "Summary and Conclusion"
+    }
+  ]
 }

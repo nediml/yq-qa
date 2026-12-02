@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1673,
-  "chapters": []
+  "uploadDate": "2024-06-10",
+  "duration": 1672,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Introduction to Ja'far"
+    },
+    {
+      "start": 60,
+      "end": 184,
+      "title": "Lineage and birth"
+    },
+    {
+      "start": 184,
+      "end": 384,
+      "title": "Double lineage"
+    },
+    {
+      "start": 384,
+      "end": 560,
+      "title": "Navigating political turmoil"
+    },
+    {
+      "start": 560,
+      "end": 755,
+      "title": "Rise of the Abbasids"
+    },
+    {
+      "start": 755,
+      "end": 934,
+      "title": "Meeting with Abu Jafar"
+    },
+    {
+      "start": 934,
+      "end": 1141,
+      "title": "Scholarly reputation"
+    },
+    {
+      "start": 1141,
+      "end": 1220,
+      "title": "Legacy and death"
+    },
+    {
+      "start": 1220,
+      "end": 1534,
+      "title": "Sectarian perspectives"
+    },
+    {
+      "start": 1534,
+      "end": 1672,
+      "title": "Conclusion"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1770,
-  "chapters": []
+  "uploadDate": "2024-07-01",
+  "duration": 1769,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "Media bias and frustration"
+    },
+    {
+      "start": 128,
+      "end": 256,
+      "title": "Political disillusionment"
+    },
+    {
+      "start": 256,
+      "end": 472,
+      "title": "Reframing the narrative"
+    },
+    {
+      "start": 472,
+      "end": 665,
+      "title": "Global shifting of opinion"
+    },
+    {
+      "start": 665,
+      "end": 857,
+      "title": "International solidarity"
+    },
+    {
+      "start": 857,
+      "end": 1078,
+      "title": "The role of the believer"
+    },
+    {
+      "start": 1078,
+      "end": 1260,
+      "title": "Responsibility in America"
+    },
+    {
+      "start": 1260,
+      "end": 1448,
+      "title": "Activism and transparency"
+    },
+    {
+      "start": 1448,
+      "end": 1769,
+      "title": "Call to unity and action"
+    }
+  ]
 }

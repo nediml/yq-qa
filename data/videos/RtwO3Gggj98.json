@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-07-07",
   "duration": 1346,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 47,
+      "title": "Introduction to iddah"
+    },
+    {
+      "start": 47,
+      "end": 229,
+      "title": "Definition and wisdom"
+    },
+    {
+      "start": 229,
+      "end": 298,
+      "title": "Iddah of a widow"
+    },
+    {
+      "start": 298,
+      "end": 448,
+      "title": "Divorced women's iddah"
+    },
+    {
+      "start": 448,
+      "end": 626,
+      "title": "Specific iddah scenarios"
+    },
+    {
+      "start": 626,
+      "end": 860,
+      "title": "Ambiguities in court"
+    },
+    {
+      "start": 860,
+      "end": 1017,
+      "title": "Women's testimony"
+    },
+    {
+      "start": 1017,
+      "end": 1346,
+      "title": "Politics and Shariah"
+    }
+  ]
 }

@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1404,
-  "chapters": []
+  "uploadDate": "2024-05-27",
+  "duration": 1403,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 221,
+      "title": "Genres of prophet literature"
+    },
+    {
+      "start": 221,
+      "end": 350,
+      "title": "Unique aspects introduction"
+    },
+    {
+      "start": 350,
+      "end": 620,
+      "title": "Privileges in this world"
+    },
+    {
+      "start": 620,
+      "end": 815,
+      "title": "Unique blessings in life"
+    },
+    {
+      "start": 815,
+      "end": 1403,
+      "title": "Unique privileges in afterlife"
+    }
+  ]
 }

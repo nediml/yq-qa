@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-04-30",
   "duration": 1205,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 92,
+      "title": "Introduction to the sheikh"
+    },
+    {
+      "start": 92,
+      "end": 260,
+      "title": "Virtues of Yemeni scholars"
+    },
+    {
+      "start": 260,
+      "end": 384,
+      "title": "Early life and career"
+    },
+    {
+      "start": 384,
+      "end": 535,
+      "title": "Founding Iman University"
+    },
+    {
+      "start": 535,
+      "end": 744,
+      "title": "Scientific miracles work"
+    },
+    {
+      "start": 744,
+      "end": 974,
+      "title": "Independence and character"
+    },
+    {
+      "start": 974,
+      "end": 1205,
+      "title": "Legacy and advice"
+    }
+  ]
 }
