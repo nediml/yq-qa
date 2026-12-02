@@ -6,7 +6,113 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4766,
-  "chapters": []
+  "uploadDate": "2013-10-30",
+  "duration": 4765,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 588,
+      "title": "Intro"
+    },
+    {
+      "start": 588,
+      "end": 690,
+      "title": "Be patient"
+    },
+    {
+      "start": 690,
+      "end": 783,
+      "title": "Conditions"
+    },
+    {
+      "start": 783,
+      "end": 857,
+      "title": "One Way Street"
+    },
+    {
+      "start": 857,
+      "end": 972,
+      "title": "The Witnesses"
+    },
+    {
+      "start": 972,
+      "end": 1062,
+      "title": "Islam vs Paganism"
+    },
+    {
+      "start": 1062,
+      "end": 1350,
+      "title": "The Camp Divided"
+    },
+    {
+      "start": 1350,
+      "end": 1515,
+      "title": "Anger"
+    },
+    {
+      "start": 1515,
+      "end": 1889,
+      "title": "Abu Bakr"
+    },
+    {
+      "start": 1889,
+      "end": 2033,
+      "title": "Theres no two ways about it"
+    },
+    {
+      "start": 2033,
+      "end": 2221,
+      "title": "Omars emotions"
+    },
+    {
+      "start": 2221,
+      "end": 2338,
+      "title": "Halal"
+    },
+    {
+      "start": 2338,
+      "end": 2431,
+      "title": "Political crises"
+    },
+    {
+      "start": 2431,
+      "end": 2476,
+      "title": "Complacency with the mob"
+    },
+    {
+      "start": 2476,
+      "end": 2505,
+      "title": "OMA Salama"
+    },
+    {
+      "start": 2505,
+      "end": 2711,
+      "title": "Human Psychology"
+    },
+    {
+      "start": 2711,
+      "end": 2769,
+      "title": "Omars Fear"
+    },
+    {
+      "start": 2769,
+      "end": 2970,
+      "title": "Surah Al Fatihah"
+    },
+    {
+      "start": 2970,
+      "end": 3061,
+      "title": "Change in Sahaba Psychology"
+    },
+    {
+      "start": 3061,
+      "end": 3311,
+      "title": "Controversial Point"
+    },
+    {
+      "start": 3311,
+      "end": 4765,
+      "title": "Story of Abu Basir"
+    }
+  ]
 }

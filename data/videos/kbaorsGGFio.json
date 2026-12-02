@@ -6,7 +6,83 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4789,
-  "chapters": []
+  "uploadDate": "2013-11-18",
+  "duration": 4788,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "Introduction to a sensitive topic"
+    },
+    {
+      "start": 158,
+      "end": 378,
+      "title": "Zaynab bint Jahsh's background"
+    },
+    {
+      "start": 378,
+      "end": 637,
+      "title": "Zaynab's status among the wives"
+    },
+    {
+      "start": 637,
+      "end": 827,
+      "title": "The marriage and wedding feast"
+    },
+    {
+      "start": 827,
+      "end": 1038,
+      "title": "Quranic context of the marriage"
+    },
+    {
+      "start": 1038,
+      "end": 1255,
+      "title": "Divine marriage and hijab"
+    },
+    {
+      "start": 1255,
+      "end": 1769,
+      "title": "Hadith reports on the marriage"
+    },
+    {
+      "start": 1769,
+      "end": 2038,
+      "title": "Version A of the narrative"
+    },
+    {
+      "start": 2038,
+      "end": 2280,
+      "title": "Early historical sources"
+    },
+    {
+      "start": 2280,
+      "end": 3139,
+      "title": "Version B and later interpretations"
+    },
+    {
+      "start": 3139,
+      "end": 3535,
+      "title": "Sanitizing the narrative"
+    },
+    {
+      "start": 3535,
+      "end": 3875,
+      "title": "Analyzing the pros and cons"
+    },
+    {
+      "start": 3875,
+      "end": 4031,
+      "title": "Humanity and role modeling"
+    },
+    {
+      "start": 4031,
+      "end": 4287,
+      "title": "Zaynab's life and death"
+    },
+    {
+      "start": 4287,
+      "end": 4788,
+      "title": "Q&A and concluding remarks"
+    }
+  ]
 }

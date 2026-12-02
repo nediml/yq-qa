@@ -6,7 +6,113 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2014-04-23",
   "duration": 3831,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 66,
+      "title": "Introduction"
+    },
+    {
+      "start": 66,
+      "end": 130,
+      "title": "One Incident"
+    },
+    {
+      "start": 130,
+      "end": 178,
+      "title": "Love Poem"
+    },
+    {
+      "start": 178,
+      "end": 578,
+      "title": "Conquest of Makkah"
+    },
+    {
+      "start": 578,
+      "end": 738,
+      "title": "Who the Prophet saw"
+    },
+    {
+      "start": 738,
+      "end": 1498,
+      "title": "Who participated"
+    },
+    {
+      "start": 1498,
+      "end": 1903,
+      "title": "Brand new Muslims"
+    },
+    {
+      "start": 1903,
+      "end": 2083,
+      "title": "Good Luck Charm"
+    },
+    {
+      "start": 2083,
+      "end": 2154,
+      "title": "Footnote"
+    },
+    {
+      "start": 2154,
+      "end": 2218,
+      "title": "Quran in glove compartment"
+    },
+    {
+      "start": 2218,
+      "end": 2318,
+      "title": "Quranic necklace"
+    },
+    {
+      "start": 2318,
+      "end": 2450,
+      "title": "Other talismans"
+    },
+    {
+      "start": 2450,
+      "end": 2746,
+      "title": "Abu Bakr"
+    },
+    {
+      "start": 2746,
+      "end": 2994,
+      "title": "What happened"
+    },
+    {
+      "start": 2994,
+      "end": 3174,
+      "title": "Panic"
+    },
+    {
+      "start": 3174,
+      "end": 3234,
+      "title": "Nationalism"
+    },
+    {
+      "start": 3234,
+      "end": 3294,
+      "title": "Pride of Islam"
+    },
+    {
+      "start": 3294,
+      "end": 3474,
+      "title": "Abu Sufyan"
+    },
+    {
+      "start": 3474,
+      "end": 3534,
+      "title": "The real Abu Sufyan"
+    },
+    {
+      "start": 3534,
+      "end": 3594,
+      "title": "Laughs of the Fuuka"
+    },
+    {
+      "start": 3594,
+      "end": 3831,
+      "title": "You cannot talk properly"
+    }
+  ]
 }

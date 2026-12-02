@@ -6,7 +6,93 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4360,
-  "chapters": []
+  "uploadDate": "2013-11-03",
+  "duration": 4359,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "Introduction to Khaybar"
+    },
+    {
+      "start": 27,
+      "end": 1056,
+      "title": "History of the Jewish Tribes"
+    },
+    {
+      "start": 1056,
+      "end": 1216,
+      "title": "Marching to Khaybar"
+    },
+    {
+      "start": 1216,
+      "end": 1351,
+      "title": "Initial Attack and Ambush"
+    },
+    {
+      "start": 1351,
+      "end": 1506,
+      "title": "Conquering the Fortresses"
+    },
+    {
+      "start": 1506,
+      "end": 1745,
+      "title": "Ali and the Banner"
+    },
+    {
+      "start": 1745,
+      "end": 1826,
+      "title": "Duel with Marhab"
+    },
+    {
+      "start": 1826,
+      "end": 2235,
+      "title": "Miracles of Ali"
+    },
+    {
+      "start": 2235,
+      "end": 2400,
+      "title": "Stories of Sahaba"
+    },
+    {
+      "start": 2400,
+      "end": 2605,
+      "title": "Surrender of Khaybar"
+    },
+    {
+      "start": 2605,
+      "end": 2766,
+      "title": "Terms of Agreement"
+    },
+    {
+      "start": 2766,
+      "end": 3150,
+      "title": "Poisoning Attempt"
+    },
+    {
+      "start": 3150,
+      "end": 3307,
+      "title": "Aftermath of Poisoning"
+    },
+    {
+      "start": 3307,
+      "end": 3780,
+      "title": "Return from Abyssinia"
+    },
+    {
+      "start": 3780,
+      "end": 3839,
+      "title": "Conquering Fedak"
+    },
+    {
+      "start": 3839,
+      "end": 4041,
+      "title": "Wealth and Redistribution"
+    },
+    {
+      "start": 4041,
+      "end": 4359,
+      "title": "New Marriages"
+    }
+  ]
 }

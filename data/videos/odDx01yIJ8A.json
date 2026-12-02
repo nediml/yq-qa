@@ -6,7 +6,78 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2014-03-23",
   "duration": 3957,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 180,
+      "title": "The surrender of Abu Sufyan"
+    },
+    {
+      "start": 180,
+      "end": 363,
+      "title": "Preparation for the conquest"
+    },
+    {
+      "start": 363,
+      "end": 519,
+      "title": "Tensions during the march"
+    },
+    {
+      "start": 519,
+      "end": 723,
+      "title": "Abu Sufyan warns the Quraysh"
+    },
+    {
+      "start": 723,
+      "end": 881,
+      "title": "Panic and surrender in Makkah"
+    },
+    {
+      "start": 881,
+      "end": 1100,
+      "title": "Entering the city"
+    },
+    {
+      "start": 1100,
+      "end": 1282,
+      "title": "Cleansing the Kaaba"
+    },
+    {
+      "start": 1282,
+      "end": 1478,
+      "title": "The sermon at the Kaaba"
+    },
+    {
+      "start": 1478,
+      "end": 1777,
+      "title": "General amnesty"
+    },
+    {
+      "start": 1777,
+      "end": 1940,
+      "title": "Symbolism of the victory"
+    },
+    {
+      "start": 1940,
+      "end": 2181,
+      "title": "Establishing the new order"
+    },
+    {
+      "start": 2181,
+      "end": 2361,
+      "title": "Praying inside the Kaaba"
+    },
+    {
+      "start": 2361,
+      "end": 2690,
+      "title": "Sanctity of the Haram"
+    },
+    {
+      "start": 2690,
+      "end": 3957,
+      "title": "List of people denied amnesty"
+    }
+  ]
 }

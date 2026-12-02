@@ -6,7 +6,98 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2014-03-03",
   "duration": 4388,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 94,
+      "title": "The plot to warn Mecca"
+    },
+    {
+      "start": 94,
+      "end": 292,
+      "title": "Who was Hatib?"
+    },
+    {
+      "start": 292,
+      "end": 359,
+      "title": "The letter's journey"
+    },
+    {
+      "start": 359,
+      "end": 521,
+      "title": "Divine intervention"
+    },
+    {
+      "start": 521,
+      "end": 618,
+      "title": "Confronting Hatib"
+    },
+    {
+      "start": 618,
+      "end": 840,
+      "title": "Hatib's defense"
+    },
+    {
+      "start": 840,
+      "end": 937,
+      "title": "Forgiveness for Badr"
+    },
+    {
+      "start": 937,
+      "end": 1068,
+      "title": "Revelation on allegiance"
+    },
+    {
+      "start": 1068,
+      "end": 1171,
+      "title": "Hatib's later life"
+    },
+    {
+      "start": 1171,
+      "end": 1353,
+      "title": "Lessons from the story"
+    },
+    {
+      "start": 1353,
+      "end": 1506,
+      "title": "Penalty for treason"
+    },
+    {
+      "start": 1506,
+      "end": 1770,
+      "title": "Judging noble companions"
+    },
+    {
+      "start": 1770,
+      "end": 2368,
+      "title": "Fairness in testimony"
+    },
+    {
+      "start": 2368,
+      "end": 2486,
+      "title": "Respect for Hatib"
+    },
+    {
+      "start": 2486,
+      "end": 3564,
+      "title": "Modern controversies"
+    },
+    {
+      "start": 3564,
+      "end": 3726,
+      "title": "Interpreting Hatib's case"
+    },
+    {
+      "start": 3726,
+      "end": 3935,
+      "title": "Real-world application"
+    },
+    {
+      "start": 3935,
+      "end": 4388,
+      "title": "Navigating modern chaos"
+    }
+  ]
 }

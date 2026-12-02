@@ -6,7 +6,43 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4035,
-  "chapters": []
+  "uploadDate": "2013-11-24",
+  "duration": 4034,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 102,
+      "title": "Introduction to letters"
+    },
+    {
+      "start": 102,
+      "end": 386,
+      "title": "Letter to the Abyssinian king"
+    },
+    {
+      "start": 386,
+      "end": 1603,
+      "title": "Letter to the Roman Emperor"
+    },
+    {
+      "start": 1603,
+      "end": 2263,
+      "title": "Caesar's investigation"
+    },
+    {
+      "start": 2263,
+      "end": 2962,
+      "title": "Letter to the Persian Emperor"
+    },
+    {
+      "start": 2962,
+      "end": 3111,
+      "title": "Letters to Egypt and Oman"
+    },
+    {
+      "start": 3111,
+      "end": 4034,
+      "title": "Lessons and analysis"
+    }
+  ]
 }

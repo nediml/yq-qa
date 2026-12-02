@@ -6,7 +6,68 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4651,
-  "chapters": []
+  "uploadDate": "2014-04-02",
+  "duration": 4650,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "The Conquest of Mecca"
+    },
+    {
+      "start": 91,
+      "end": 335,
+      "title": "Bilal calls the Adhan"
+    },
+    {
+      "start": 335,
+      "end": 643,
+      "title": "Reactions of the Elite"
+    },
+    {
+      "start": 643,
+      "end": 740,
+      "title": "The Prophet's insight"
+    },
+    {
+      "start": 740,
+      "end": 1007,
+      "title": "Asking about Revelation"
+    },
+    {
+      "start": 1007,
+      "end": 1334,
+      "title": "Oath of Allegiance"
+    },
+    {
+      "start": 1334,
+      "end": 1696,
+      "title": "Hind's Conversion"
+    },
+    {
+      "start": 1696,
+      "end": 2187,
+      "title": "The Women's Oath"
+    },
+    {
+      "start": 2187,
+      "end": 2516,
+      "title": "Assuring the Ansar"
+    },
+    {
+      "start": 2516,
+      "end": 2806,
+      "title": "Foiled Assassination"
+    },
+    {
+      "start": 2806,
+      "end": 3581,
+      "title": "Conversions of Leaders"
+    },
+    {
+      "start": 3581,
+      "end": 4650,
+      "title": "Final Conversion Stories"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 3915,
-  "chapters": []
+  "uploadDate": "2014-03-11",
+  "duration": 3914,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 189,
+      "title": "Preparing for the journey"
+    },
+    {
+      "start": 189,
+      "end": 404,
+      "title": "Conversion of Al-Abbas"
+    },
+    {
+      "start": 404,
+      "end": 749,
+      "title": "Timing of Al-Abbas's faith"
+    },
+    {
+      "start": 749,
+      "end": 1125,
+      "title": "Legacy of Al-Abbas"
+    },
+    {
+      "start": 1125,
+      "end": 1596,
+      "title": "More crucial conversions"
+    },
+    {
+      "start": 1596,
+      "end": 2048,
+      "title": "A test of sincerity"
+    },
+    {
+      "start": 2048,
+      "end": 2227,
+      "title": "Cousins accept Islam"
+    },
+    {
+      "start": 2227,
+      "end": 2642,
+      "title": "Scouting and negotiations"
+    },
+    {
+      "start": 2642,
+      "end": 3055,
+      "title": "Abu Sufyan in the camp"
+    },
+    {
+      "start": 3055,
+      "end": 3530,
+      "title": "Abu Sufyan converts"
+    },
+    {
+      "start": 3530,
+      "end": 3914,
+      "title": "The march into Mecca"
+    }
+  ]
 }

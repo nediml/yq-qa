@@ -6,7 +6,88 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-09-05",
   "duration": 4521,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 209,
+      "title": "Introduction to Hudaybiyyah"
+    },
+    {
+      "start": 209,
+      "end": 341,
+      "title": "Naming and signing the treaty"
+    },
+    {
+      "start": 341,
+      "end": 516,
+      "title": "The dream and preparations"
+    },
+    {
+      "start": 516,
+      "end": 730,
+      "title": "Tribal reactions and excuses"
+    },
+    {
+      "start": 730,
+      "end": 895,
+      "title": "Armed status of the Muslims"
+    },
+    {
+      "start": 895,
+      "end": 1051,
+      "title": "Significance of sacred months"
+    },
+    {
+      "start": 1051,
+      "end": 1256,
+      "title": "The journey and message"
+    },
+    {
+      "start": 1256,
+      "end": 1594,
+      "title": "Consecration of animals"
+    },
+    {
+      "start": 1594,
+      "end": 1745,
+      "title": "Scouting for Quraysh reaction"
+    },
+    {
+      "start": 1745,
+      "end": 2270,
+      "title": "Hunting zebra in Ihram"
+    },
+    {
+      "start": 2270,
+      "end": 2516,
+      "title": "Quraysh block the path"
+    },
+    {
+      "start": 2516,
+      "end": 2793,
+      "title": "Abu Bakr's advice and change"
+    },
+    {
+      "start": 2793,
+      "end": 3208,
+      "title": "Taking an alternative route"
+    },
+    {
+      "start": 3208,
+      "end": 3517,
+      "title": "Reaching Hudaybiyyah"
+    },
+    {
+      "start": 3517,
+      "end": 3854,
+      "title": "Water miracle and negotiation"
+    },
+    {
+      "start": 3854,
+      "end": 4521,
+      "title": "Concluding remarks and Q&A"
+    }
+  ]
 }

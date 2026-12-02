@@ -6,7 +6,113 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4612,
-  "chapters": []
+  "uploadDate": "2013-12-16",
+  "duration": 4611,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 28,
+      "title": "Introduction"
+    },
+    {
+      "start": 28,
+      "end": 78,
+      "title": "Overview of Mut'ah"
+    },
+    {
+      "start": 78,
+      "end": 248,
+      "title": "Naming and logistics"
+    },
+    {
+      "start": 248,
+      "end": 313,
+      "title": "Location and geography"
+    },
+    {
+      "start": 313,
+      "end": 556,
+      "title": "Reasons for the battle"
+    },
+    {
+      "start": 556,
+      "end": 967,
+      "title": "Strategic motivations"
+    },
+    {
+      "start": 967,
+      "end": 1060,
+      "title": "Army mobilization"
+    },
+    {
+      "start": 1060,
+      "end": 1180,
+      "title": "Departure and farewell"
+    },
+    {
+      "start": 1180,
+      "end": 1342,
+      "title": "Appointing commanders"
+    },
+    {
+      "start": 1342,
+      "end": 1600,
+      "title": "Final instructions"
+    },
+    {
+      "start": 1600,
+      "end": 1794,
+      "title": "Abdullah ibn Rawahah"
+    },
+    {
+      "start": 1794,
+      "end": 2067,
+      "title": "Legacy of Ibn Rawahah"
+    },
+    {
+      "start": 2067,
+      "end": 2408,
+      "title": "Enemy forces gather"
+    },
+    {
+      "start": 2408,
+      "end": 2695,
+      "title": "Muslim deliberation"
+    },
+    {
+      "start": 2695,
+      "end": 2917,
+      "title": "Marching to battle"
+    },
+    {
+      "start": 2917,
+      "end": 3053,
+      "title": "Faith and confidence"
+    },
+    {
+      "start": 3053,
+      "end": 3214,
+      "title": "Battle begins and Zayd"
+    },
+    {
+      "start": 3214,
+      "end": 3344,
+      "title": "Bravery of Ja'far"
+    },
+    {
+      "start": 3344,
+      "end": 3601,
+      "title": "Abdullah's martyrdom"
+    },
+    {
+      "start": 3601,
+      "end": 3770,
+      "title": "Khalid takes command"
+    },
+    {
+      "start": 3770,
+      "end": 4611,
+      "title": "Prophet's grief"
+    }
+  ]
 }

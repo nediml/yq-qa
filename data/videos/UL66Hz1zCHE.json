@@ -6,7 +6,63 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2014-09-08",
   "duration": 3790,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "Introduction"
+    },
+    {
+      "start": 27,
+      "end": 92,
+      "title": "Small expeditions"
+    },
+    {
+      "start": 92,
+      "end": 155,
+      "title": "Destroying idols context"
+    },
+    {
+      "start": 155,
+      "end": 454,
+      "title": "Religious freedom policies"
+    },
+    {
+      "start": 454,
+      "end": 873,
+      "title": "Historical tolerance"
+    },
+    {
+      "start": 873,
+      "end": 1263,
+      "title": "The name of Tabuk"
+    },
+    {
+      "start": 1263,
+      "end": 1883,
+      "title": "Army of difficulty"
+    },
+    {
+      "start": 1883,
+      "end": 1990,
+      "title": "Quranic references"
+    },
+    {
+      "start": 1990,
+      "end": 2022,
+      "title": "Timing of the battle"
+    },
+    {
+      "start": 2022,
+      "end": 3009,
+      "title": "Causes and purpose"
+    },
+    {
+      "start": 3009,
+      "end": 3790,
+      "title": "Collecting funds"
+    }
+  ]
 }

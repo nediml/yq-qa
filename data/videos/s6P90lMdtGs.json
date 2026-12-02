@@ -6,7 +6,88 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4684,
-  "chapters": []
+  "uploadDate": "2014-06-02",
+  "duration": 4683,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 150,
+      "title": "Introduction and definition"
+    },
+    {
+      "start": 150,
+      "end": 260,
+      "title": "Miracles as evidence"
+    },
+    {
+      "start": 260,
+      "end": 389,
+      "title": "Arrogance and unbelief"
+    },
+    {
+      "start": 389,
+      "end": 623,
+      "title": "Wisdom behind miracles"
+    },
+    {
+      "start": 623,
+      "end": 823,
+      "title": "Documenting the miracles"
+    },
+    {
+      "start": 823,
+      "end": 1417,
+      "title": "Miracles with objects"
+    },
+    {
+      "start": 1417,
+      "end": 1831,
+      "title": "Miracles with animals"
+    },
+    {
+      "start": 1831,
+      "end": 2112,
+      "title": "Miracles with food and water"
+    },
+    {
+      "start": 2112,
+      "end": 2286,
+      "title": "Miraculous protections"
+    },
+    {
+      "start": 2286,
+      "end": 2726,
+      "title": "Knowledge of the unseen"
+    },
+    {
+      "start": 2726,
+      "end": 3156,
+      "title": "Predictions of the future"
+    },
+    {
+      "start": 3156,
+      "end": 3344,
+      "title": "Healing miracles"
+    },
+    {
+      "start": 3344,
+      "end": 3623,
+      "title": "Immediate dua responses"
+    },
+    {
+      "start": 3623,
+      "end": 4005,
+      "title": "Knowledge of past prophets"
+    },
+    {
+      "start": 4005,
+      "end": 4403,
+      "title": "Major miracles and Quran"
+    },
+    {
+      "start": 4403,
+      "end": 4683,
+      "title": "Q&A and concluding remarks"
+    }
+  ]
 }
