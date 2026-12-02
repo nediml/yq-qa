@@ -6,7 +6,63 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-01-20",
   "duration": 1789,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 204,
+      "title": "The importance of the heart"
+    },
+    {
+      "start": 204,
+      "end": 326,
+      "title": "Social media as a distraction"
+    },
+    {
+      "start": 326,
+      "end": 435,
+      "title": "Negative impacts on society"
+    },
+    {
+      "start": 435,
+      "end": 539,
+      "title": "Algorithmic manipulation"
+    },
+    {
+      "start": 539,
+      "end": 696,
+      "title": "Addiction and attention collapse"
+    },
+    {
+      "start": 696,
+      "end": 811,
+      "title": "Emotional volatility and beliefs"
+    },
+    {
+      "start": 811,
+      "end": 982,
+      "title": "Trivialization of religious knowledge"
+    },
+    {
+      "start": 982,
+      "end": 1161,
+      "title": "Spiritual emptiness and consequences"
+    },
+    {
+      "start": 1161,
+      "end": 1338,
+      "title": "Gradual spiritual decay"
+    },
+    {
+      "start": 1338,
+      "end": 1541,
+      "title": "Solutions to digital overload"
+    },
+    {
+      "start": 1541,
+      "end": 1789,
+      "title": "Conclusion and call to action"
+    }
+  ]
 }

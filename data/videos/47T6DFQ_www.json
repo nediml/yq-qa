@@ -6,7 +6,68 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1678,
-  "chapters": []
+  "uploadDate": "2026-01-31",
+  "duration": 1677,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "The importance of justice"
+    },
+    {
+      "start": 26,
+      "end": 239,
+      "title": "A lesson from Abyssinia"
+    },
+    {
+      "start": 239,
+      "end": 328,
+      "title": "Justice in Islamic tradition"
+    },
+    {
+      "start": 328,
+      "end": 520,
+      "title": "Commandments for equity"
+    },
+    {
+      "start": 520,
+      "end": 596,
+      "title": "Rewards for being just"
+    },
+    {
+      "start": 596,
+      "end": 753,
+      "title": "Implementing Islamic law"
+    },
+    {
+      "start": 753,
+      "end": 840,
+      "title": "Applying empathy in justice"
+    },
+    {
+      "start": 840,
+      "end": 947,
+      "title": "Avoiding group bias"
+    },
+    {
+      "start": 947,
+      "end": 1077,
+      "title": "Verifying before judgment"
+    },
+    {
+      "start": 1077,
+      "end": 1311,
+      "title": "Correcting past mistakes"
+    },
+    {
+      "start": 1311,
+      "end": 1418,
+      "title": "Societal blessings and justice"
+    },
+    {
+      "start": 1418,
+      "end": 1677,
+      "title": "Private sins vs public rights"
+    }
+  ]
 }

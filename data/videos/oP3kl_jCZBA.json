@@ -6,7 +6,83 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1768,
-  "chapters": []
+  "uploadDate": "2025-05-24",
+  "duration": 1767,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 15,
+      "title": "Divine tests for believers"
+    },
+    {
+      "start": 15,
+      "end": 85,
+      "title": "Prophet Ibrahim's status"
+    },
+    {
+      "start": 85,
+      "end": 151,
+      "title": "Lessons from Gaza"
+    },
+    {
+      "start": 151,
+      "end": 243,
+      "title": "Solitude in faith"
+    },
+    {
+      "start": 243,
+      "end": 341,
+      "title": "Facing abandonment"
+    },
+    {
+      "start": 341,
+      "end": 479,
+      "title": "Unreal hatred and evil"
+    },
+    {
+      "start": 479,
+      "end": 574,
+      "title": "Power of dua"
+    },
+    {
+      "start": 574,
+      "end": 652,
+      "title": "Belief in miracles"
+    },
+    {
+      "start": 652,
+      "end": 738,
+      "title": "Exile and displacement"
+    },
+    {
+      "start": 738,
+      "end": 891,
+      "title": "Sacrifice and faith"
+    },
+    {
+      "start": 891,
+      "end": 1049,
+      "title": "Active resistance"
+    },
+    {
+      "start": 1049,
+      "end": 1137,
+      "title": "Divine justice"
+    },
+    {
+      "start": 1137,
+      "end": 1334,
+      "title": "Tests bring leadership"
+    },
+    {
+      "start": 1334,
+      "end": 1577,
+      "title": "Blessed days of Dhul Hijjah"
+    },
+    {
+      "start": 1577,
+      "end": 1767,
+      "title": "Conclusion"
+    }
+  ]
 }

@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1991,
-  "chapters": []
+  "uploadDate": "2025-07-26",
+  "duration": 1990,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "Call for action"
+    },
+    {
+      "start": 65,
+      "end": 265,
+      "title": "The crisis in Gaza"
+    },
+    {
+      "start": 265,
+      "end": 424,
+      "title": "Double standards"
+    },
+    {
+      "start": 424,
+      "end": 633,
+      "title": "Responsibility of the Ummah"
+    },
+    {
+      "start": 633,
+      "end": 803,
+      "title": "Individual duty"
+    },
+    {
+      "start": 803,
+      "end": 1066,
+      "title": "Political pressure"
+    },
+    {
+      "start": 1066,
+      "end": 1280,
+      "title": "Faith and optimism"
+    },
+    {
+      "start": 1280,
+      "end": 1474,
+      "title": "Power of prayer"
+    },
+    {
+      "start": 1474,
+      "end": 1862,
+      "title": "Resilience in adversity"
+    },
+    {
+      "start": 1862,
+      "end": 1990,
+      "title": "Closing thoughts"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1560,
-  "chapters": []
+  "uploadDate": "2026-02-06",
+  "duration": 1559,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 28,
+      "title": "Introduction to hypocrisy"
+    },
+    {
+      "start": 28,
+      "end": 105,
+      "title": "Edward Said's Orientalism"
+    },
+    {
+      "start": 105,
+      "end": 219,
+      "title": "Western hypocrisy exposed"
+    },
+    {
+      "start": 219,
+      "end": 338,
+      "title": "The Epstein files revelations"
+    },
+    {
+      "start": 338,
+      "end": 434,
+      "title": "Defending Islamic dignity"
+    },
+    {
+      "start": 434,
+      "end": 644,
+      "title": "Debunking false accusations"
+    },
+    {
+      "start": 644,
+      "end": 821,
+      "title": "Exposing power structures"
+    },
+    {
+      "start": 821,
+      "end": 1011,
+      "title": "Moral failings of the West"
+    },
+    {
+      "start": 1011,
+      "end": 1161,
+      "title": "Satanic worship revealed"
+    },
+    {
+      "start": 1161,
+      "end": 1494,
+      "title": "The genocide and conclusion"
+    },
+    {
+      "start": 1494,
+      "end": 1559,
+      "title": "Final closing remarks"
+    }
+  ]
 }

@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1756,
-  "chapters": []
+  "uploadDate": "2025-05-17",
+  "duration": 1755,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "The concept of ummah"
+    },
+    {
+      "start": 63,
+      "end": 180,
+      "title": "Unity through belief"
+    },
+    {
+      "start": 180,
+      "end": 316,
+      "title": "Privileges of the ummah"
+    },
+    {
+      "start": 316,
+      "end": 459,
+      "title": "Unity and forbidden divisions"
+    },
+    {
+      "start": 459,
+      "end": 620,
+      "title": "Global and cosmic connection"
+    },
+    {
+      "start": 620,
+      "end": 773,
+      "title": "Obligations to our brothers"
+    },
+    {
+      "start": 773,
+      "end": 964,
+      "title": "Navigating political loyalties"
+    },
+    {
+      "start": 964,
+      "end": 1141,
+      "title": "Leadership and accountability"
+    },
+    {
+      "start": 1141,
+      "end": 1396,
+      "title": "Productive response to crisis"
+    },
+    {
+      "start": 1396,
+      "end": 1755,
+      "title": "Maximizing blessed days"
+    }
+  ]
 }

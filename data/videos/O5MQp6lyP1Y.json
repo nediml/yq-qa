@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1927,
-  "chapters": []
+  "uploadDate": "2025-09-06",
+  "duration": 1926,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 187,
+      "title": "The blessing of the prophet"
+    },
+    {
+      "start": 187,
+      "end": 390,
+      "title": "Roles and titles of the prophet"
+    },
+    {
+      "start": 390,
+      "end": 577,
+      "title": "Obedience as faith"
+    },
+    {
+      "start": 577,
+      "end": 851,
+      "title": "Respecting the prophet"
+    },
+    {
+      "start": 851,
+      "end": 1112,
+      "title": "Ways to demonstrate love"
+    },
+    {
+      "start": 1112,
+      "end": 1422,
+      "title": "Salutations and poetry"
+    },
+    {
+      "start": 1422,
+      "end": 1515,
+      "title": "Warning against extremism"
+    },
+    {
+      "start": 1515,
+      "end": 1825,
+      "title": "Unity in loving the prophet"
+    },
+    {
+      "start": 1825,
+      "end": 1926,
+      "title": "Importance of salawat"
+    }
+  ]
 }

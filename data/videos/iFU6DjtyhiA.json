@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2174,
-  "chapters": []
+  "uploadDate": "2025-07-05",
+  "duration": 2173,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 160,
+      "title": "The concept of freedom"
+    },
+    {
+      "start": 160,
+      "end": 353,
+      "title": "Islamic liberation"
+    },
+    {
+      "start": 353,
+      "end": 542,
+      "title": "Founding fathers' faith"
+    },
+    {
+      "start": 542,
+      "end": 680,
+      "title": "Freedom as a trust"
+    },
+    {
+      "start": 680,
+      "end": 858,
+      "title": "Right to fight tyranny"
+    },
+    {
+      "start": 858,
+      "end": 1110,
+      "title": "Extrapolating rights"
+    },
+    {
+      "start": 1110,
+      "end": 1339,
+      "title": "American hypocrisy"
+    },
+    {
+      "start": 1339,
+      "end": 1559,
+      "title": "Appreciating freedoms"
+    },
+    {
+      "start": 1559,
+      "end": 1848,
+      "title": "Moral foreign policy"
+    },
+    {
+      "start": 1848,
+      "end": 2173,
+      "title": "Lessons from Muharram"
+    }
+  ]
 }

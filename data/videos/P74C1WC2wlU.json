@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-12-24",
   "duration": 2031,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 101,
+      "title": "Responding to provocations"
+    },
+    {
+      "start": 101,
+      "end": 376,
+      "title": "Preparing for trials"
+    },
+    {
+      "start": 376,
+      "end": 560,
+      "title": "Turning to Allah in crisis"
+    },
+    {
+      "start": 560,
+      "end": 851,
+      "title": "Seeking guidance and counsel"
+    },
+    {
+      "start": 851,
+      "end": 1120,
+      "title": "Taking action with trust"
+    },
+    {
+      "start": 1120,
+      "end": 1339,
+      "title": "Humility and gratitude"
+    },
+    {
+      "start": 1339,
+      "end": 1572,
+      "title": "Community service efforts"
+    },
+    {
+      "start": 1572,
+      "end": 2031,
+      "title": "Charity and local focus"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2422,
-  "chapters": []
+  "uploadDate": "2025-06-29",
+  "duration": 2421,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 15,
+      "title": "Introduction"
+    },
+    {
+      "start": 15,
+      "end": 139,
+      "title": "Origin of the Hijri Calendar"
+    },
+    {
+      "start": 139,
+      "end": 264,
+      "title": "Significance of Muharram"
+    },
+    {
+      "start": 264,
+      "end": 329,
+      "title": "Lesson 1: Reality of Sacrifice"
+    },
+    {
+      "start": 329,
+      "end": 583,
+      "title": "Lesson 2: Persistence"
+    },
+    {
+      "start": 583,
+      "end": 729,
+      "title": "Lesson 3: Meticulous Planning"
+    },
+    {
+      "start": 729,
+      "end": 922,
+      "title": "Lesson 4: True Reliance"
+    },
+    {
+      "start": 922,
+      "end": 1124,
+      "title": "Lesson 5: Divine Help"
+    },
+    {
+      "start": 1124,
+      "end": 1480,
+      "title": "Lesson 6: Ethics and Integrity"
+    },
+    {
+      "start": 1480,
+      "end": 1748,
+      "title": "Lesson 7: Inner Spiritual Migration"
+    },
+    {
+      "start": 1748,
+      "end": 2421,
+      "title": "Modern Civic Application"
+    }
+  ]
 }

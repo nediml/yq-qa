@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1779,
-  "chapters": []
+  "uploadDate": "2025-11-11",
+  "duration": 1778,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 249,
+      "title": "The historical context"
+    },
+    {
+      "start": 249,
+      "end": 341,
+      "title": "Defining jahiliyyah"
+    },
+    {
+      "start": 341,
+      "end": 506,
+      "title": "Ignorance of Allah"
+    },
+    {
+      "start": 506,
+      "end": 707,
+      "title": "Injustice and weak laws"
+    },
+    {
+      "start": 707,
+      "end": 872,
+      "title": "Immorality and indecency"
+    },
+    {
+      "start": 872,
+      "end": 1149,
+      "title": "Racism and tribalism"
+    },
+    {
+      "start": 1149,
+      "end": 1274,
+      "title": "Summary of jahiliyyah"
+    },
+    {
+      "start": 1274,
+      "end": 1778,
+      "title": "Modern applications"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1727,
-  "chapters": []
+  "uploadDate": "2025-10-15",
+  "duration": 1726,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 130,
+      "title": "The fleeting nature of life"
+    },
+    {
+      "start": 130,
+      "end": 316,
+      "title": "Understanding true inheritance"
+    },
+    {
+      "start": 316,
+      "end": 524,
+      "title": "Maximizing spiritual ROI"
+    },
+    {
+      "start": 524,
+      "end": 901,
+      "title": "Four categories of lasting deeds"
+    },
+    {
+      "start": 901,
+      "end": 1039,
+      "title": "The importance of righteous kids"
+    },
+    {
+      "start": 1039,
+      "end": 1259,
+      "title": "Gifting rewards to the deceased"
+    },
+    {
+      "start": 1259,
+      "end": 1459,
+      "title": "Summary of spiritual investment"
+    },
+    {
+      "start": 1459,
+      "end": 1726,
+      "title": "Marital issues and communication"
+    }
+  ]
 }
