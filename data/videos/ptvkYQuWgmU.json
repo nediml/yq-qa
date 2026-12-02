@@ -6,7 +6,63 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4371,
-  "chapters": []
+  "uploadDate": "2012-08-15",
+  "duration": 4370,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 351,
+      "title": "The story of Umm Ma'bad"
+    },
+    {
+      "start": 351,
+      "end": 498,
+      "title": "Encounters on the journey"
+    },
+    {
+      "start": 498,
+      "end": 730,
+      "title": "Lessons in trust and reliance"
+    },
+    {
+      "start": 730,
+      "end": 924,
+      "title": "Divine support in the cave"
+    },
+    {
+      "start": 924,
+      "end": 1403,
+      "title": "The significance of Medina"
+    },
+    {
+      "start": 1403,
+      "end": 1846,
+      "title": "Blessings of Medina"
+    },
+    {
+      "start": 1846,
+      "end": 2075,
+      "title": "Living and dying in Medina"
+    },
+    {
+      "start": 2075,
+      "end": 2368,
+      "title": "Understanding the Haram"
+    },
+    {
+      "start": 2368,
+      "end": 2768,
+      "title": "Strategic choice of Medina"
+    },
+    {
+      "start": 2768,
+      "end": 3438,
+      "title": "Historical connections"
+    },
+    {
+      "start": 3438,
+      "end": 4370,
+      "title": "Q&A session"
+    }
+  ]
 }

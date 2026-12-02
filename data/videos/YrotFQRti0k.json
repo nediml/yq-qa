@@ -6,7 +6,88 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4388,
-  "chapters": []
+  "uploadDate": "2012-08-10",
+  "duration": 4387,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 19,
+      "title": "Audio troubleshooting"
+    },
+    {
+      "start": 19,
+      "end": 74,
+      "title": "Introduction to incidents"
+    },
+    {
+      "start": 74,
+      "end": 420,
+      "title": "Story of Firaun's daughter"
+    },
+    {
+      "start": 420,
+      "end": 683,
+      "title": "Scenes from Paradise and Hell"
+    },
+    {
+      "start": 683,
+      "end": 954,
+      "title": "Specific punishments in Hell"
+    },
+    {
+      "start": 954,
+      "end": 1037,
+      "title": "Return journey and caravans"
+    },
+    {
+      "start": 1037,
+      "end": 1188,
+      "title": "Waking up in the Haram"
+    },
+    {
+      "start": 1188,
+      "end": 1338,
+      "title": "Confrontation with Abu Jahl"
+    },
+    {
+      "start": 1338,
+      "end": 1603,
+      "title": "Public declaration and test"
+    },
+    {
+      "start": 1603,
+      "end": 1836,
+      "title": "Evidence and reaction"
+    },
+    {
+      "start": 1836,
+      "end": 1928,
+      "title": "Abu Bakr's support"
+    },
+    {
+      "start": 1928,
+      "end": 2005,
+      "title": "Quranic context of the journey"
+    },
+    {
+      "start": 2005,
+      "end": 2306,
+      "title": "Theological debate on seeing Allah"
+    },
+    {
+      "start": 2306,
+      "end": 2615,
+      "title": "The nature of the journey"
+    },
+    {
+      "start": 2615,
+      "end": 3901,
+      "title": "Benefits and wisdom of Isra"
+    },
+    {
+      "start": 3901,
+      "end": 4387,
+      "title": "Brotherhood of prophets"
+    }
+  ]
 }

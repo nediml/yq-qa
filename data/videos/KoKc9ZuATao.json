@@ -6,7 +6,128 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 3877,
-  "chapters": []
+  "uploadDate": "2012-08-20",
+  "duration": 3876,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 204,
+      "title": "Arrival in Medina"
+    },
+    {
+      "start": 204,
+      "end": 334,
+      "title": "Staying in Quba"
+    },
+    {
+      "start": 334,
+      "end": 491,
+      "title": "Building Quba Masjid"
+    },
+    {
+      "start": 491,
+      "end": 650,
+      "title": "Tafseer of Quba Masjid"
+    },
+    {
+      "start": 650,
+      "end": 858,
+      "title": "Purification and Rewards"
+    },
+    {
+      "start": 858,
+      "end": 1037,
+      "title": "First Jummah Prayer"
+    },
+    {
+      "start": 1037,
+      "end": 1166,
+      "title": "Khutbah Breakdown"
+    },
+    {
+      "start": 1166,
+      "end": 1307,
+      "title": "Content of the Khutbah"
+    },
+    {
+      "start": 1307,
+      "end": 1472,
+      "title": "Khutbah Methodology"
+    },
+    {
+      "start": 1472,
+      "end": 1613,
+      "title": "Khutbatul Hajah"
+    },
+    {
+      "start": 1613,
+      "end": 1742,
+      "title": "Spiritual Reminders"
+    },
+    {
+      "start": 1742,
+      "end": 1830,
+      "title": "Entering Medina"
+    },
+    {
+      "start": 1830,
+      "end": 2027,
+      "title": "Importance of Masjids"
+    },
+    {
+      "start": 2027,
+      "end": 2201,
+      "title": "Prophet Participates"
+    },
+    {
+      "start": 2201,
+      "end": 2320,
+      "title": "Prophecy about Ammar"
+    },
+    {
+      "start": 2320,
+      "end": 2522,
+      "title": "Historical Context"
+    },
+    {
+      "start": 2522,
+      "end": 2615,
+      "title": "Five Daily Prayers"
+    },
+    {
+      "start": 2615,
+      "end": 2813,
+      "title": "Legislating Adhan"
+    },
+    {
+      "start": 2813,
+      "end": 2973,
+      "title": "First Adhan"
+    },
+    {
+      "start": 2973,
+      "end": 3118,
+      "title": "Prophet's Residences"
+    },
+    {
+      "start": 3118,
+      "end": 3233,
+      "title": "Future Topics"
+    },
+    {
+      "start": 3233,
+      "end": 3570,
+      "title": "Q&A: Sunnah Prayers"
+    },
+    {
+      "start": 3570,
+      "end": 3641,
+      "title": "Q&A: First Masjid"
+    },
+    {
+      "start": 3641,
+      "end": 3876,
+      "title": "Q&A: Prophetic Signs"
+    }
+  ]
 }

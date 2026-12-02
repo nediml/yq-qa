@@ -6,7 +6,28 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4783,
-  "chapters": []
+  "uploadDate": "2012-08-09",
+  "duration": 4782,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 2853,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 2853,
+      "end": 4299,
+      "title": "The Status of the Salah"
+    },
+    {
+      "start": 4299,
+      "end": 4649,
+      "title": "Final Questions"
+    },
+    {
+      "start": 4649,
+      "end": 4782,
+      "title": "The Verse of the Test"
+    }
+  ]
 }

@@ -6,7 +6,103 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2012-08-17",
   "duration": 2944,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 33,
+      "title": "Introduction to Medina"
+    },
+    {
+      "start": 33,
+      "end": 126,
+      "title": "Accusations of antisemitism"
+    },
+    {
+      "start": 126,
+      "end": 238,
+      "title": "Methodology of teaching"
+    },
+    {
+      "start": 238,
+      "end": 373,
+      "title": "Origins of the Jewish tribes"
+    },
+    {
+      "start": 373,
+      "end": 442,
+      "title": "Theory of Moses sending Jews"
+    },
+    {
+      "start": 442,
+      "end": 605,
+      "title": "Exile from Jerusalem"
+    },
+    {
+      "start": 605,
+      "end": 859,
+      "title": "Destruction of the temple"
+    },
+    {
+      "start": 859,
+      "end": 1076,
+      "title": "Settling in Arabia"
+    },
+    {
+      "start": 1076,
+      "end": 1152,
+      "title": "Links to Yemen"
+    },
+    {
+      "start": 1152,
+      "end": 1374,
+      "title": "Karaite Judaism theory"
+    },
+    {
+      "start": 1374,
+      "end": 1577,
+      "title": "Tribal structure in Medina"
+    },
+    {
+      "start": 1577,
+      "end": 1685,
+      "title": "Converts to Judaism"
+    },
+    {
+      "start": 1685,
+      "end": 1804,
+      "title": "The Arab tribes of Medina"
+    },
+    {
+      "start": 1804,
+      "end": 1957,
+      "title": "Yemeni origins"
+    },
+    {
+      "start": 1957,
+      "end": 2135,
+      "title": "Coexistence and culture"
+    },
+    {
+      "start": 2135,
+      "end": 2335,
+      "title": "Arab-Jewish alliances"
+    },
+    {
+      "start": 2335,
+      "end": 2467,
+      "title": "Population of Medina"
+    },
+    {
+      "start": 2467,
+      "end": 2722,
+      "title": "Arrival of the Prophet"
+    },
+    {
+      "start": 2722,
+      "end": 2944,
+      "title": "Q&A and closing"
+    }
+  ]
 }

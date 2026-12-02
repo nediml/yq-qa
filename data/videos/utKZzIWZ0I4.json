@@ -6,7 +6,63 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2012-08-15",
   "duration": 4071,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "The public hijra of Omar"
+    },
+    {
+      "start": 175,
+      "end": 552,
+      "title": "Preparing for emigration"
+    },
+    {
+      "start": 552,
+      "end": 871,
+      "title": "Permission to migrate"
+    },
+    {
+      "start": 871,
+      "end": 1134,
+      "title": "Final preparations"
+    },
+    {
+      "start": 1134,
+      "end": 1735,
+      "title": "Quraysh plot assassination"
+    },
+    {
+      "start": 1735,
+      "end": 1907,
+      "title": "Escape from Mecca"
+    },
+    {
+      "start": 1907,
+      "end": 2200,
+      "title": "The cave of Thawr"
+    },
+    {
+      "start": 2200,
+      "end": 2688,
+      "title": "Secret logistics"
+    },
+    {
+      "start": 2688,
+      "end": 3015,
+      "title": "Miracle in the cave"
+    },
+    {
+      "start": 3015,
+      "end": 3661,
+      "title": "Suraqa and the prophecy"
+    },
+    {
+      "start": 3661,
+      "end": 4071,
+      "title": "Fulfillment of prophecy"
+    }
+  ]
 }

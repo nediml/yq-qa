@@ -6,7 +6,88 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4926,
-  "chapters": []
+  "uploadDate": "2012-08-04",
+  "duration": 4925,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 193,
+      "title": "Abu Bakr's protection"
+    },
+    {
+      "start": 193,
+      "end": 353,
+      "title": "Negotiating protection"
+    },
+    {
+      "start": 353,
+      "end": 553,
+      "title": "Prayer restriction"
+    },
+    {
+      "start": 553,
+      "end": 753,
+      "title": "Loss of protection"
+    },
+    {
+      "start": 753,
+      "end": 966,
+      "title": "Ibn Mas'ud's pledge"
+    },
+    {
+      "start": 966,
+      "end": 1249,
+      "title": "Poetry and confrontation"
+    },
+    {
+      "start": 1249,
+      "end": 1530,
+      "title": "Abu Salama's protection"
+    },
+    {
+      "start": 1530,
+      "end": 1843,
+      "title": "Second emigration"
+    },
+    {
+      "start": 1843,
+      "end": 2247,
+      "title": "Quraysh diplomats"
+    },
+    {
+      "start": 2247,
+      "end": 2603,
+      "title": "The Negus's inquiry"
+    },
+    {
+      "start": 2603,
+      "end": 3055,
+      "title": "Ja'far's speech"
+    },
+    {
+      "start": 3055,
+      "end": 3324,
+      "title": "Quranic recitation"
+    },
+    {
+      "start": 3324,
+      "end": 3841,
+      "title": "Final verdict"
+    },
+    {
+      "start": 3841,
+      "end": 4120,
+      "title": "The Negus's faith"
+    },
+    {
+      "start": 4120,
+      "end": 4426,
+      "title": "Civil war threats"
+    },
+    {
+      "start": 4426,
+      "end": 4925,
+      "title": "Negus's death"
+    }
+  ]
 }

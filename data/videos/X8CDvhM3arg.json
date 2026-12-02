@@ -6,7 +6,78 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 3981,
-  "chapters": []
+  "uploadDate": "2012-08-03",
+  "duration": 3980,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Context of Abyssinia"
+    },
+    {
+      "start": 63,
+      "end": 235,
+      "title": "The rumor of conversion"
+    },
+    {
+      "start": 235,
+      "end": 432,
+      "title": "Authentic narration"
+    },
+    {
+      "start": 432,
+      "end": 836,
+      "title": "Analysis of An-Najm"
+    },
+    {
+      "start": 836,
+      "end": 1081,
+      "title": "The disputed reports"
+    },
+    {
+      "start": 1081,
+      "end": 1373,
+      "title": "Version two of the incident"
+    },
+    {
+      "start": 1373,
+      "end": 1638,
+      "title": "Version three and criticism"
+    },
+    {
+      "start": 1638,
+      "end": 2000,
+      "title": "Scholarly evaluation"
+    },
+    {
+      "start": 2000,
+      "end": 2234,
+      "title": "Academic debate on authenticity"
+    },
+    {
+      "start": 2234,
+      "end": 2602,
+      "title": "Theological implications"
+    },
+    {
+      "start": 2602,
+      "end": 2977,
+      "title": "Ibn Taymiyyah's view"
+    },
+    {
+      "start": 2977,
+      "end": 3329,
+      "title": "Conclusion on authenticity"
+    },
+    {
+      "start": 3329,
+      "end": 3640,
+      "title": "Q&A on the incident"
+    },
+    {
+      "start": 3640,
+      "end": 3980,
+      "title": "Theological discussions"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4524,
-  "chapters": []
+  "uploadDate": "2012-08-27",
+  "duration": 4523,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 354,
+      "title": "The Treaty of Medina"
+    },
+    {
+      "start": 354,
+      "end": 823,
+      "title": "Abrogation of the Qibla"
+    },
+    {
+      "start": 823,
+      "end": 1440,
+      "title": "Relations with Jewish tribes"
+    },
+    {
+      "start": 1440,
+      "end": 2261,
+      "title": "Divine command and tests"
+    },
+    {
+      "start": 2261,
+      "end": 2727,
+      "title": "Changing the prayer direction"
+    },
+    {
+      "start": 2727,
+      "end": 3774,
+      "title": "The People of Suffah"
+    },
+    {
+      "start": 3774,
+      "end": 4232,
+      "title": "Legacy of the Suffah"
+    },
+    {
+      "start": 4232,
+      "end": 4523,
+      "title": "Closing theological Q&A"
+    }
+  ]
 }

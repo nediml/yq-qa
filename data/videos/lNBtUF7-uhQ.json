@@ -6,7 +6,78 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 5043,
-  "chapters": []
+  "uploadDate": "2012-08-08",
+  "duration": 5042,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "Introduction to the journey"
+    },
+    {
+      "start": 178,
+      "end": 302,
+      "title": "Defining Isra and Mi'raj"
+    },
+    {
+      "start": 302,
+      "end": 557,
+      "title": "Quranic references and wisdom"
+    },
+    {
+      "start": 557,
+      "end": 712,
+      "title": "The journey as a personal gift"
+    },
+    {
+      "start": 712,
+      "end": 1171,
+      "title": "Academic challenges of narration"
+    },
+    {
+      "start": 1171,
+      "end": 1377,
+      "title": "Timing and location of the event"
+    },
+    {
+      "start": 1377,
+      "end": 1530,
+      "title": "Preparation and the ride Buraq"
+    },
+    {
+      "start": 1530,
+      "end": 1916,
+      "title": "The heart washing and mounting"
+    },
+    {
+      "start": 1916,
+      "end": 2133,
+      "title": "Arrival in Jerusalem"
+    },
+    {
+      "start": 2133,
+      "end": 2555,
+      "title": "Leading the prophets in prayer"
+    },
+    {
+      "start": 2555,
+      "end": 2825,
+      "title": "The choice between milk and wine"
+    },
+    {
+      "start": 2825,
+      "end": 3561,
+      "title": "Ascension through the heavens"
+    },
+    {
+      "start": 3561,
+      "end": 4284,
+      "title": "Meeting Ibrahim and Al-Bayt Al-Ma'mur"
+    },
+    {
+      "start": 4284,
+      "end": 5042,
+      "title": "Announcements and Q&A"
+    }
+  ]
 }

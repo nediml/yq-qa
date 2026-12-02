@@ -6,7 +6,98 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 5138,
-  "chapters": []
+  "uploadDate": "2012-10-25",
+  "duration": 5137,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 147,
+      "title": "The state of Medina"
+    },
+    {
+      "start": 147,
+      "end": 268,
+      "title": "Tensions with Mecca"
+    },
+    {
+      "start": 268,
+      "end": 427,
+      "title": "Caravan targeting"
+    },
+    {
+      "start": 427,
+      "end": 732,
+      "title": "Sa'd and Abu Jahl"
+    },
+    {
+      "start": 732,
+      "end": 901,
+      "title": "Context of Badr"
+    },
+    {
+      "start": 901,
+      "end": 1294,
+      "title": "Economic impact"
+    },
+    {
+      "start": 1294,
+      "end": 1618,
+      "title": "The mobilization"
+    },
+    {
+      "start": 1618,
+      "end": 1927,
+      "title": "Army composition"
+    },
+    {
+      "start": 1927,
+      "end": 2393,
+      "title": "Prophetic leadership"
+    },
+    {
+      "start": 2393,
+      "end": 2677,
+      "title": "Promises honored"
+    },
+    {
+      "start": 2677,
+      "end": 3157,
+      "title": "Accepting companions"
+    },
+    {
+      "start": 3157,
+      "end": 3332,
+      "title": "Departure and spies"
+    },
+    {
+      "start": 3332,
+      "end": 3550,
+      "title": "The warning"
+    },
+    {
+      "start": 3550,
+      "end": 4030,
+      "title": "Atikah's dream"
+    },
+    {
+      "start": 4030,
+      "end": 4371,
+      "title": "Tensions rise"
+    },
+    {
+      "start": 4371,
+      "end": 4872,
+      "title": "Quraysh reacts"
+    },
+    {
+      "start": 4872,
+      "end": 5129,
+      "title": "Quranic context"
+    },
+    {
+      "start": 5129,
+      "end": 5137,
+      "title": "Q&A session"
+    }
+  ]
 }

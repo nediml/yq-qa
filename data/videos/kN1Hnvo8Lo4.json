@@ -6,7 +6,38 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4382,
-  "chapters": []
+  "uploadDate": "2012-08-02",
+  "duration": 4381,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 455,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 455,
+      "end": 3862,
+      "title": "The Worst Thing That You Saw Happened to the Prophet Sallallahu Alayhi Wa Seldom in Mecca"
+    },
+    {
+      "start": 3862,
+      "end": 4021,
+      "title": "Wisdoms of Why Abyssinia Was Chosen"
+    },
+    {
+      "start": 4021,
+      "end": 4149,
+      "title": "Paul"
+    },
+    {
+      "start": 4149,
+      "end": 4193,
+      "title": "The Council of Nicaea"
+    },
+    {
+      "start": 4193,
+      "end": 4381,
+      "title": "Opponent of the Nicene Creed"
+    }
+  ]
 }
