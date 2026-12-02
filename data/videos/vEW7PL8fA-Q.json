@@ -6,7 +6,63 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1995,
-  "chapters": []
+  "uploadDate": "2015-01-11",
+  "duration": 1994,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 16,
+      "title": "Intro"
+    },
+    {
+      "start": 16,
+      "end": 196,
+      "title": "All praise is due to Allah"
+    },
+    {
+      "start": 196,
+      "end": 600,
+      "title": "I love you more than anything"
+    },
+    {
+      "start": 600,
+      "end": 713,
+      "title": "The people were shocked"
+    },
+    {
+      "start": 713,
+      "end": 807,
+      "title": "Prophet Muhammad never took revenge"
+    },
+    {
+      "start": 807,
+      "end": 898,
+      "title": "You do not open up a textbook"
+    },
+    {
+      "start": 898,
+      "end": 996,
+      "title": "Is this about the freedom of speech"
+    },
+    {
+      "start": 996,
+      "end": 1408,
+      "title": "What hurts the Muslim community"
+    },
+    {
+      "start": 1408,
+      "end": 1516,
+      "title": "Anger is justified"
+    },
+    {
+      "start": 1516,
+      "end": 1705,
+      "title": "Islam vs the West"
+    },
+    {
+      "start": 1705,
+      "end": 1994,
+      "title": "Cold in Memphis"
+    }
+  ]
 }

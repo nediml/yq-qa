@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1854,
-  "chapters": []
+  "uploadDate": "2014-07-24",
+  "duration": 1853,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 103,
+      "title": "Opening and Introduction"
+    },
+    {
+      "start": 103,
+      "end": 185,
+      "title": "Focusing on Youth Issues"
+    },
+    {
+      "start": 185,
+      "end": 673,
+      "title": "Question 1: Existence of God"
+    },
+    {
+      "start": 673,
+      "end": 915,
+      "title": "Question 2: Truth of Islam"
+    },
+    {
+      "start": 915,
+      "end": 1270,
+      "title": "Question 3: Islamic Restrictions"
+    },
+    {
+      "start": 1270,
+      "end": 1500,
+      "title": "Seeking Truth and Logic"
+    },
+    {
+      "start": 1500,
+      "end": 1755,
+      "title": "Call to Sincerity and Faith"
+    },
+    {
+      "start": 1755,
+      "end": 1853,
+      "title": "Closing Dua"
+    }
+  ]
 }
