@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
 import {
-  allVideos, inVideo, sub, mmss, formatDate, ytUrl, url, playlistsOf, transcript, duplicateOf, glossaryTerms, type Video,
+  allVideos, inVideo, sub, mmss, chaptersOf, formatDate, ytUrl, url, playlistsOf, transcript, duplicateOf, glossaryTerms, type Video,
 } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -15,7 +15,8 @@ const home = pls[0];
 const pos = home ? home.videos.findIndex((x) => x.id === v.id) : -1;
 const prev = home?.videos[pos - 1];
 const next = home?.videos[pos + 1];
-const paras = transcript(v.id);
+const ch = chaptersOf(v);
+const paras = transcript(v.id, ch?.marks);
 const dup = duplicateOf(v.id);
 const extraTerms = glossaryTerms(v.title);
 ---
@@ -56,6 +57,20 @@ const extraTerms = glossaryTerms(v.title);
       </p>
     )}
 
+    {ch && (
+      <section class="chapters" data-pagefind-ignore>
+        <h2>Chapters</h2>
+        <ol>
+          {ch.marks.map((c) => (
+            <li><a href={`#t-${Math.floor(c.start)}`} title="Play from here"><span class="ts">{mmss(c.start)}</span><span>{c.title}</span></a></li>
+          ))}
+        </ol>
+        <p class="muted">
+          {ch.source === 'youtube' ? 'From the video’s YouTube chapters.' : 'Made from the transcript. Each one starts where the topic begins.'}
+        </p>
+      </section>
+    )}
+
     {qs.length > 0 && (
       <section data-pagefind-ignore>
         <h2>{qs.length} {qs.length === 1 ? 'question' : 'questions'} answered in this video</h2>
@@ -83,7 +98,9 @@ const extraTerms = glossaryTerms(v.title);
         <div class="transcript">
           {paras.map((p) => (
             <>
-              <h3 class="tstamp" id={`t-${Math.floor(p.start)}`}><a href={`#t-${Math.floor(p.start)}`}>{mmss(p.start)}</a></h3>
+              <h3 class:list={['tstamp', { chap: p.chapter }]} id={`t-${Math.floor(p.start)}`}>
+                <a href={`#t-${Math.floor(p.start)}`}>{mmss(p.start)}</a>{p.chapter && <span>{p.chapter}</span>}
+              </h3>
               <p dir="auto">{p.text}</p>
             </>
           ))}

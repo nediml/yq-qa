@@ -11,6 +11,7 @@ export const SCHOLAR = 'Shaykh Dr. Yasir Qadhi';
 export interface Sub { slug: string; name: string }
 export interface Category { slug: string; name: string; description: string; subs: Sub[] }
 export interface Chapter { start: number; end: number; title: string }
+export interface Mark { start: number; title: string }
 export interface Video {
   id: string; title: string; channel: string; channelHandle: string;
   playlists: string[]; uploadDate: string | null; duration: number; chapters: Chapter[];
@@ -151,21 +152,37 @@ const transcribed = new Set(
 export const hasTranscript = (id: string) => transcribed.has(id);
 export const hours = (vs: Video[]) => vs.reduce((s, v) => s + (v.duration || 0), 0) / 3600;
 
-export interface Para { start: number; text: string }
+export interface Para { start: number; text: string; chapter?: string }
 // Whisper segments are a few seconds each; join them into ~30–60 s paragraphs,
 // breaking at a sentence end or a pause. Each paragraph gets a timestamp anchor.
-export function transcript(id: string): Para[] | null {
+// A chapter (see chaptersOf) always starts a new paragraph, which carries its title.
+export function transcript(id: string, marks: Mark[] = []): Para[] | null {
   if (!transcribed.has(id)) return null;
   const segs = JSON.parse(fs.readFileSync(path.join(TDIR, id + '.json'), 'utf8')).segments as [number, number, string][];
   const out: (Para & { end: number })[] = [];
+  let mi = 0;
   for (const [start, end, text] of segs) {
+    let chapter: string | undefined;
+    while (mi < marks.length && start >= marks[mi].start - 0.001) chapter = marks[mi++].title;
     const cur = out[out.length - 1];
     const len = cur ? start - cur.start : 0;
-    if (!cur || len >= 60 || (len >= 30 && /[.?!]["”’']?$/.test(cur.text)) || (len >= 15 && start - cur.end >= 2.5))
-      out.push({ start, end, text });
+    if (!cur || chapter || len >= 60 || (len >= 30 && /[.?!]["”’']?$/.test(cur.text)) || (len >= 15 && start - cur.end >= 2.5))
+      out.push({ start, end, text, chapter });
     else { cur.text += ' ' + text; cur.end = end; }
   }
-  return out.map(({ start, text }) => ({ start, text }));
+  return out.map(({ start, text, chapter }) => ({ start, text, chapter }));
+}
+
+// A video's chapters: the ones made from its transcript (pipeline/chapters.py,
+// data/chapters/<id>.json), else the video's own YouTube chapters.
+const made = new Map(
+  readJsonDir<{ id: string; chapters: Mark[] }>(path.join(ROOT, 'data/chapters')).map((c) => [c.id, c.chapters]),
+);
+export function chaptersOf(v: Video): { source: 'transcript' | 'youtube'; marks: Mark[] } | null {
+  const m = made.get(v.id);
+  if (m && m.length) return { source: 'transcript', marks: m };
+  const yt = (v.chapters ?? []).map((c) => ({ start: c.start, title: /^<Untitled Chapter \d+>$/.test(c.title) ? 'Opening' : c.title }));
+  return yt.length > 1 ? { source: 'youtube', marks: yt } : null;
 }
 
 // The clip a video repeats, if pipeline/dedupe.py found one.
