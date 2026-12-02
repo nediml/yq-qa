@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4083,
-  "chapters": []
+  "uploadDate": "2024-01-26",
+  "duration": 4082,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 156,
+      "title": "Introduction to the event"
+    },
+    {
+      "start": 156,
+      "end": 660,
+      "title": "History of the site"
+    },
+    {
+      "start": 660,
+      "end": 1138,
+      "title": "Conflict and destruction"
+    },
+    {
+      "start": 1138,
+      "end": 1635,
+      "title": "Court cases and verdicts"
+    },
+    {
+      "start": 1635,
+      "end": 2087,
+      "title": "Refuting hindutva mythology"
+    },
+    {
+      "start": 2087,
+      "end": 2663,
+      "title": "Muslim contributions to India"
+    },
+    {
+      "start": 2663,
+      "end": 3153,
+      "title": "Conversion and demographic"
+    },
+    {
+      "start": 3153,
+      "end": 3704,
+      "title": "Political ramifications"
+    },
+    {
+      "start": 3704,
+      "end": 4082,
+      "title": "Conclusion and advice"
+    }
+  ]
 }

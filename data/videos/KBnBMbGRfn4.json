@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1891,
-  "chapters": []
+  "uploadDate": "2023-10-29",
+  "duration": 1890,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 505,
+      "title": "Introduction"
+    },
+    {
+      "start": 505,
+      "end": 585,
+      "title": "Rage"
+    },
+    {
+      "start": 585,
+      "end": 885,
+      "title": "The Khalifa"
+    },
+    {
+      "start": 885,
+      "end": 1358,
+      "title": "Peace treaties"
+    },
+    {
+      "start": 1358,
+      "end": 1764,
+      "title": "Keeping the light alive"
+    },
+    {
+      "start": 1764,
+      "end": 1890,
+      "title": "Conclusion"
+    }
+  ]
 }

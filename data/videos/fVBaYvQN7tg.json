@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-11-08",
   "duration": 1245,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 163,
+      "title": "Intro"
+    },
+    {
+      "start": 163,
+      "end": 232,
+      "title": "You shall be victorious"
+    },
+    {
+      "start": 232,
+      "end": 273,
+      "title": "The loss is in vain"
+    },
+    {
+      "start": 273,
+      "end": 333,
+      "title": "The Iman of Gaza"
+    },
+    {
+      "start": 333,
+      "end": 429,
+      "title": "The Fruit of Iman"
+    },
+    {
+      "start": 429,
+      "end": 475,
+      "title": "Brainwashing"
+    },
+    {
+      "start": 475,
+      "end": 587,
+      "title": "Who Cares"
+    },
+    {
+      "start": 587,
+      "end": 623,
+      "title": "Genocide"
+    },
+    {
+      "start": 623,
+      "end": 717,
+      "title": "Trust in Allah"
+    },
+    {
+      "start": 717,
+      "end": 902,
+      "title": "Mass Protests"
+    },
+    {
+      "start": 902,
+      "end": 1007,
+      "title": "Mainstream Global Voices"
+    },
+    {
+      "start": 1007,
+      "end": 1245,
+      "title": "Good News"
+    }
+  ]
 }

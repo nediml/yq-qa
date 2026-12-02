@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1626,
-  "chapters": []
+  "uploadDate": "2023-11-20",
+  "duration": 1625,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 170,
+      "title": "Introduction to Abdul Kad"
+    },
+    {
+      "start": 170,
+      "end": 358,
+      "title": "The French invasion"
+    },
+    {
+      "start": 358,
+      "end": 420,
+      "title": "Rise of the Amir"
+    },
+    {
+      "start": 420,
+      "end": 578,
+      "title": "Resistance and ethics"
+    },
+    {
+      "start": 578,
+      "end": 719,
+      "title": "Treaty and renewal"
+    },
+    {
+      "start": 719,
+      "end": 926,
+      "title": "Surrender and exile"
+    },
+    {
+      "start": 926,
+      "end": 1076,
+      "title": "Imprisonment and release"
+    },
+    {
+      "start": 1076,
+      "end": 1288,
+      "title": "The Damascus massacre"
+    },
+    {
+      "start": 1288,
+      "end": 1416,
+      "title": "Global recognition"
+    },
+    {
+      "start": 1416,
+      "end": 1625,
+      "title": "Legacy and impact"
+    }
+  ]
 }

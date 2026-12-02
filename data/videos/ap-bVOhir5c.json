@@ -6,7 +6,123 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3209,
-  "chapters": []
+  "uploadDate": "2024-01-27",
+  "duration": 3208,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 50,
+      "title": "Intro"
+    },
+    {
+      "start": 50,
+      "end": 160,
+      "title": "Welcome"
+    },
+    {
+      "start": 160,
+      "end": 210,
+      "title": "Shaykh Dr Yasir Qadhi"
+    },
+    {
+      "start": 210,
+      "end": 363,
+      "title": "Saving Grace"
+    },
+    {
+      "start": 363,
+      "end": 495,
+      "title": "High School"
+    },
+    {
+      "start": 495,
+      "end": 607,
+      "title": "Quran"
+    },
+    {
+      "start": 607,
+      "end": 1034,
+      "title": "PR Program"
+    },
+    {
+      "start": 1034,
+      "end": 1096,
+      "title": "Maintaining Motivation"
+    },
+    {
+      "start": 1096,
+      "end": 1207,
+      "title": "Study Habits"
+    },
+    {
+      "start": 1207,
+      "end": 1299,
+      "title": "Homework"
+    },
+    {
+      "start": 1299,
+      "end": 1393,
+      "title": "Guidance"
+    },
+    {
+      "start": 1393,
+      "end": 1608,
+      "title": "Habits Evolution"
+    },
+    {
+      "start": 1608,
+      "end": 1651,
+      "title": "Sabbatical"
+    },
+    {
+      "start": 1651,
+      "end": 1681,
+      "title": "Travel"
+    },
+    {
+      "start": 1681,
+      "end": 1757,
+      "title": "Study"
+    },
+    {
+      "start": 1757,
+      "end": 1886,
+      "title": "Sports"
+    },
+    {
+      "start": 1886,
+      "end": 2092,
+      "title": "Writing Books"
+    },
+    {
+      "start": 2092,
+      "end": 2138,
+      "title": "First Books"
+    },
+    {
+      "start": 2138,
+      "end": 2283,
+      "title": "Hobbies"
+    },
+    {
+      "start": 2283,
+      "end": 2343,
+      "title": "Distractions"
+    },
+    {
+      "start": 2343,
+      "end": 2488,
+      "title": "Decision Making"
+    },
+    {
+      "start": 2488,
+      "end": 3061,
+      "title": "Nonnegotiables"
+    },
+    {
+      "start": 3061,
+      "end": 3208,
+      "title": "Let Them Be"
+    }
+  ]
 }

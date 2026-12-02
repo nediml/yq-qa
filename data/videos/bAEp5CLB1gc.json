@@ -6,7 +6,28 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1166,
-  "chapters": []
+  "uploadDate": "2023-10-26",
+  "duration": 1165,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 36,
+      "title": "The debate on protests"
+    },
+    {
+      "start": 36,
+      "end": 167,
+      "title": "Balancing faith and action"
+    },
+    {
+      "start": 167,
+      "end": 319,
+      "title": "Role of protests in change"
+    },
+    {
+      "start": 319,
+      "end": 1165,
+      "title": "Addressing protest concerns"
+    }
+  ]
 }

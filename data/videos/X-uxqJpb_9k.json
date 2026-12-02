@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1956,
-  "chapters": []
+  "uploadDate": "2024-02-04",
+  "duration": 1955,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Introduction"
+    },
+    {
+      "start": 30,
+      "end": 130,
+      "title": "The UNRWA Crisis"
+    },
+    {
+      "start": 130,
+      "end": 296,
+      "title": "What is UNRWA?"
+    },
+    {
+      "start": 296,
+      "end": 573,
+      "title": "Impact of Aid Cuts"
+    },
+    {
+      "start": 573,
+      "end": 868,
+      "title": "Political Analysis"
+    },
+    {
+      "start": 868,
+      "end": 1125,
+      "title": "Call for Unity"
+    },
+    {
+      "start": 1125,
+      "end": 1737,
+      "title": "Western Muslim Leadership"
+    },
+    {
+      "start": 1737,
+      "end": 1955,
+      "title": "Conclusion"
+    }
+  ]
 }

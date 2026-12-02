@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-11-10",
   "duration": 2488,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 36,
+      "title": "Introduction"
+    },
+    {
+      "start": 36,
+      "end": 175,
+      "title": "The first revelation"
+    },
+    {
+      "start": 175,
+      "end": 389,
+      "title": "Types of knowledge"
+    },
+    {
+      "start": 389,
+      "end": 560,
+      "title": "Prophetic educational model"
+    },
+    {
+      "start": 560,
+      "end": 747,
+      "title": "Preservation through scholars"
+    },
+    {
+      "start": 747,
+      "end": 868,
+      "title": "Institutionalizing education"
+    },
+    {
+      "start": 868,
+      "end": 1097,
+      "title": "The Nizamiyyah system"
+    },
+    {
+      "start": 1097,
+      "end": 1425,
+      "title": "Impact on literacy and science"
+    },
+    {
+      "start": 1425,
+      "end": 1647,
+      "title": "Bridging the modern gap"
+    },
+    {
+      "start": 1647,
+      "end": 1857,
+      "title": "Developing local scholarship"
+    },
+    {
+      "start": 1857,
+      "end": 2224,
+      "title": "Preserving identity"
+    },
+    {
+      "start": 2224,
+      "end": 2488,
+      "title": "Call to action"
+    }
+  ]
 }
