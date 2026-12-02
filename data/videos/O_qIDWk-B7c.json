@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1761,
-  "chapters": []
+  "uploadDate": "2025-02-12",
+  "duration": 1760,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 15,
+      "title": "Introduction"
+    },
+    {
+      "start": 15,
+      "end": 130,
+      "title": "Taking blessings for granted"
+    },
+    {
+      "start": 130,
+      "end": 269,
+      "title": "Defining Shukr and Kufr"
+    },
+    {
+      "start": 269,
+      "end": 451,
+      "title": "Iman and gratitude"
+    },
+    {
+      "start": 451,
+      "end": 643,
+      "title": "Lessons from prophets"
+    },
+    {
+      "start": 643,
+      "end": 886,
+      "title": "Pillars of gratitude"
+    },
+    {
+      "start": 886,
+      "end": 1044,
+      "title": "Using blessings properly"
+    },
+    {
+      "start": 1044,
+      "end": 1201,
+      "title": "Gratitude of heart and body"
+    },
+    {
+      "start": 1201,
+      "end": 1533,
+      "title": "Practical advice for Shukr"
+    },
+    {
+      "start": 1533,
+      "end": 1760,
+      "title": "Final supplication"
+    }
+  ]
 }

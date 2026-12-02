@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 631,
-  "chapters": []
+  "uploadDate": "2025-03-13",
+  "duration": 630,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 101,
+      "title": "Interfaith dinner success"
+    },
+    {
+      "start": 101,
+      "end": 177,
+      "title": "Community service as da'wah"
+    },
+    {
+      "start": 177,
+      "end": 241,
+      "title": "Building local relationships"
+    },
+    {
+      "start": 241,
+      "end": 298,
+      "title": "Combining faith and activism"
+    },
+    {
+      "start": 298,
+      "end": 372,
+      "title": "Civil rights concerns"
+    },
+    {
+      "start": 372,
+      "end": 426,
+      "title": "Constitutional rights risks"
+    },
+    {
+      "start": 426,
+      "end": 519,
+      "title": "Call for national unity"
+    },
+    {
+      "start": 519,
+      "end": 630,
+      "title": "Action and conclusion"
+    }
+  ]
 }

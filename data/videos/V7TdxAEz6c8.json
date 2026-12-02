@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1876,
-  "chapters": []
+  "uploadDate": "2025-01-11",
+  "duration": 1875,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 505,
+      "title": "Intro"
+    },
+    {
+      "start": 505,
+      "end": 805,
+      "title": "Understand"
+    },
+    {
+      "start": 805,
+      "end": 993,
+      "title": "Multiple Reasons"
+    },
+    {
+      "start": 993,
+      "end": 1077,
+      "title": "We Are Human"
+    },
+    {
+      "start": 1077,
+      "end": 1364,
+      "title": "How to Respond to Islamophobia"
+    },
+    {
+      "start": 1364,
+      "end": 1532,
+      "title": "Unite for the Greater Good"
+    },
+    {
+      "start": 1532,
+      "end": 1875,
+      "title": "Practical Points"
+    }
+  ]
 }

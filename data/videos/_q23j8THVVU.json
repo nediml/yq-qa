@@ -6,7 +6,83 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1910,
-  "chapters": []
+  "uploadDate": "2025-05-19",
+  "duration": 1909,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 135,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 135,
+      "end": 268,
+      "title": "Starting with a question"
+    },
+    {
+      "start": 268,
+      "end": 382,
+      "title": "Using analogy and metaphor"
+    },
+    {
+      "start": 382,
+      "end": 474,
+      "title": "Gradual learning"
+    },
+    {
+      "start": 474,
+      "end": 572,
+      "title": "Beginning with a story"
+    },
+    {
+      "start": 572,
+      "end": 654,
+      "title": "Practical demonstration"
+    },
+    {
+      "start": 654,
+      "end": 767,
+      "title": "Visual aids and gestures"
+    },
+    {
+      "start": 767,
+      "end": 817,
+      "title": "Repetition"
+    },
+    {
+      "start": 817,
+      "end": 946,
+      "title": "Physical and emotional cues"
+    },
+    {
+      "start": 946,
+      "end": 993,
+      "title": "Student encouragement"
+    },
+    {
+      "start": 993,
+      "end": 1143,
+      "title": "Context-based learning"
+    },
+    {
+      "start": 1143,
+      "end": 1360,
+      "title": "Humor in teaching"
+    },
+    {
+      "start": 1360,
+      "end": 1669,
+      "title": "Adaptive and tiered teaching"
+    },
+    {
+      "start": 1669,
+      "end": 1777,
+      "title": "Instilling curiosity"
+    },
+    {
+      "start": 1777,
+      "end": 1909,
+      "title": "Action as the best teacher"
+    }
+  ]
 }

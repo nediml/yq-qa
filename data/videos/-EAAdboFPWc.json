@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 496,
-  "chapters": []
+  "uploadDate": "2025-05-14",
+  "duration": 495,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 34,
+      "title": "The first mosque"
+    },
+    {
+      "start": 34,
+      "end": 101,
+      "title": "Immigration and settlement"
+    },
+    {
+      "start": 101,
+      "end": 268,
+      "title": "Meeting the elders"
+    },
+    {
+      "start": 268,
+      "end": 338,
+      "title": "Preserving Islamic education"
+    },
+    {
+      "start": 338,
+      "end": 495,
+      "title": "Legacy of American Muslims"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2122,
-  "chapters": []
+  "uploadDate": "2025-04-07",
+  "duration": 2121,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 81,
+      "title": "Introduction to Islamic Law"
+    },
+    {
+      "start": 81,
+      "end": 320,
+      "title": "Interpreting Islamic Texts"
+    },
+    {
+      "start": 320,
+      "end": 678,
+      "title": "Leeway in Sahaba Practice"
+    },
+    {
+      "start": 678,
+      "end": 1003,
+      "title": "Evolution of Fiqh"
+    },
+    {
+      "start": 1003,
+      "end": 1312,
+      "title": "Rise of the Four Madhabs"
+    },
+    {
+      "start": 1312,
+      "end": 1619,
+      "title": "Challenges in Minority Lands"
+    },
+    {
+      "start": 1619,
+      "end": 1901,
+      "title": "The Need for Scholar Advice"
+    },
+    {
+      "start": 1901,
+      "end": 2121,
+      "title": "Unity and Tolerance"
+    }
+  ]
 }

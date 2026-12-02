@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-04-27",
   "duration": 699,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 75,
+      "title": "The concept of al-mann"
+    },
+    {
+      "start": 75,
+      "end": 145,
+      "title": "Boasting about faith"
+    },
+    {
+      "start": 145,
+      "end": 219,
+      "title": "Defining Mann and Ada"
+    },
+    {
+      "start": 219,
+      "end": 262,
+      "title": "Rights of creation"
+    },
+    {
+      "start": 262,
+      "end": 336,
+      "title": "Broadening the definition"
+    },
+    {
+      "start": 336,
+      "end": 441,
+      "title": "Value of kind words"
+    },
+    {
+      "start": 441,
+      "end": 491,
+      "title": "Consequences of pride"
+    },
+    {
+      "start": 491,
+      "end": 699,
+      "title": "Sincerity in actions"
+    }
+  ]
 }

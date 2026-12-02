@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1953,
-  "chapters": []
+  "uploadDate": "2025-01-20",
+  "duration": 1952,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Intro"
+    },
+    {
+      "start": 120,
+      "end": 240,
+      "title": "Allah only gave us one day"
+    },
+    {
+      "start": 240,
+      "end": 600,
+      "title": "Time will become shorter"
+    },
+    {
+      "start": 600,
+      "end": 720,
+      "title": "How is M done"
+    },
+    {
+      "start": 720,
+      "end": 840,
+      "title": "A healthy balance"
+    },
+    {
+      "start": 840,
+      "end": 960,
+      "title": "Alone time"
+    },
+    {
+      "start": 960,
+      "end": 1080,
+      "title": "Procrastination"
+    },
+    {
+      "start": 1080,
+      "end": 1200,
+      "title": "Do something"
+    },
+    {
+      "start": 1200,
+      "end": 1320,
+      "title": "Distractions"
+    },
+    {
+      "start": 1320,
+      "end": 1440,
+      "title": "Dua to Allah"
+    },
+    {
+      "start": 1440,
+      "end": 1560,
+      "title": "Think of Death"
+    },
+    {
+      "start": 1560,
+      "end": 1680,
+      "title": "Success"
+    },
+    {
+      "start": 1680,
+      "end": 1800,
+      "title": "Effort"
+    },
+    {
+      "start": 1800,
+      "end": 1952,
+      "title": "Conclusion"
+    }
+  ]
 }
