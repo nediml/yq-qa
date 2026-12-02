@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2045,
-  "chapters": []
+  "uploadDate": "2023-10-25",
+  "duration": 2044,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "The Gaza crisis"
+    },
+    {
+      "start": 60,
+      "end": 241,
+      "title": "War of perception"
+    },
+    {
+      "start": 241,
+      "end": 358,
+      "title": "Armed with knowledge"
+    },
+    {
+      "start": 358,
+      "end": 489,
+      "title": "Addressing the 'condemn' question"
+    },
+    {
+      "start": 489,
+      "end": 749,
+      "title": "Historical context"
+    },
+    {
+      "start": 749,
+      "end": 941,
+      "title": "Life under occupation"
+    },
+    {
+      "start": 941,
+      "end": 1106,
+      "title": "Resistance and brutality"
+    },
+    {
+      "start": 1106,
+      "end": 1359,
+      "title": "Apartheid comparison"
+    },
+    {
+      "start": 1359,
+      "end": 1638,
+      "title": "Future perspectives"
+    },
+    {
+      "start": 1638,
+      "end": 1948,
+      "title": "Key resources and voices"
+    },
+    {
+      "start": 1948,
+      "end": 2044,
+      "title": "Legal rights and recourse"
+    }
+  ]
 }

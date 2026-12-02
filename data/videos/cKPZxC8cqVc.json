@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1378,
-  "chapters": []
+  "uploadDate": "2023-10-02",
+  "duration": 1377,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 121,
+      "end": 477,
+      "title": "Psychology of differences"
+    },
+    {
+      "start": 477,
+      "end": 896,
+      "title": "Historical perspectives"
+    },
+    {
+      "start": 896,
+      "end": 1120,
+      "title": "Contextualizing the debate"
+    },
+    {
+      "start": 1120,
+      "end": 1377,
+      "title": "Conclusion and call to unity"
+    }
+  ]
 }

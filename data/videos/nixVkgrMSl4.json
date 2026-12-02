@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-07-12",
   "duration": 1504,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Remembering Srebrenica"
+    },
+    {
+      "start": 63,
+      "end": 188,
+      "title": "History of Muslims in Europe"
+    },
+    {
+      "start": 188,
+      "end": 364,
+      "title": "The Srebrenica Massacre"
+    },
+    {
+      "start": 364,
+      "end": 568,
+      "title": "Theological Reflections"
+    },
+    {
+      "start": 568,
+      "end": 1504,
+      "title": "Wisdom in Suffering"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1182,
-  "chapters": []
+  "uploadDate": "2023-08-11",
+  "duration": 1181,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Introduction to Ayah Nur"
+    },
+    {
+      "start": 96,
+      "end": 182,
+      "title": "Recitation of the verse"
+    },
+    {
+      "start": 182,
+      "end": 384,
+      "title": "Interpreting Allah as light"
+    },
+    {
+      "start": 384,
+      "end": 487,
+      "title": "The Quran as light"
+    },
+    {
+      "start": 487,
+      "end": 703,
+      "title": "Breaking down the metaphor"
+    },
+    {
+      "start": 703,
+      "end": 863,
+      "title": "The heart of the believer"
+    },
+    {
+      "start": 863,
+      "end": 1075,
+      "title": "Guidance through the Quran"
+    },
+    {
+      "start": 1075,
+      "end": 1181,
+      "title": "Conclusion and prayer"
+    }
+  ]
 }

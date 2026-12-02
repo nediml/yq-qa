@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4295,
-  "chapters": []
+  "uploadDate": "2023-08-31",
+  "duration": 4294,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 261,
+      "title": "Introduction"
+    },
+    {
+      "start": 261,
+      "end": 857,
+      "title": "Constitutional freedoms"
+    },
+    {
+      "start": 857,
+      "end": 1073,
+      "title": "Community diversity"
+    },
+    {
+      "start": 1073,
+      "end": 1341,
+      "title": "Indigenous heritage"
+    },
+    {
+      "start": 1341,
+      "end": 1901,
+      "title": "Pioneer history"
+    },
+    {
+      "start": 1901,
+      "end": 2203,
+      "title": "Future potential"
+    },
+    {
+      "start": 2203,
+      "end": 2835,
+      "title": "Community challenges"
+    },
+    {
+      "start": 2835,
+      "end": 3496,
+      "title": "Generational crisis"
+    },
+    {
+      "start": 3496,
+      "end": 4294,
+      "title": "Call to action"
+    }
+  ]
 }

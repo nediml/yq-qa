@@ -6,7 +6,88 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2440,
-  "chapters": []
+  "uploadDate": "2023-10-04",
+  "duration": 2439,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Introduction and challenges"
+    },
+    {
+      "start": 96,
+      "end": 225,
+      "title": "Methodology of preaching"
+    },
+    {
+      "start": 225,
+      "end": 287,
+      "title": "Internal community struggles"
+    },
+    {
+      "start": 287,
+      "end": 394,
+      "title": "Dangers of fundamentalism"
+    },
+    {
+      "start": 394,
+      "end": 540,
+      "title": "Post-lecture reflections"
+    },
+    {
+      "start": 540,
+      "end": 620,
+      "title": "Opportunities in the West"
+    },
+    {
+      "start": 620,
+      "end": 909,
+      "title": "Confidence as a minority"
+    },
+    {
+      "start": 909,
+      "end": 1046,
+      "title": "LGBTQ discussion"
+    },
+    {
+      "start": 1046,
+      "end": 1227,
+      "title": "Interacting with others"
+    },
+    {
+      "start": 1227,
+      "end": 1443,
+      "title": "Muslims in politics"
+    },
+    {
+      "start": 1443,
+      "end": 1620,
+      "title": "Protecting children"
+    },
+    {
+      "start": 1620,
+      "end": 1806,
+      "title": "Secular trends"
+    },
+    {
+      "start": 1806,
+      "end": 1881,
+      "title": "Balancing life and Deen"
+    },
+    {
+      "start": 1881,
+      "end": 2076,
+      "title": "Productivity tips"
+    },
+    {
+      "start": 2076,
+      "end": 2242,
+      "title": "Best defense is attack"
+    },
+    {
+      "start": 2242,
+      "end": 2439,
+      "title": "Call to action for youth"
+    }
+  ]
 }

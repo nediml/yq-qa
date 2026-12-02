@@ -6,7 +6,128 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3555,
-  "chapters": []
+  "uploadDate": "2023-08-22",
+  "duration": 3554,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 6,
+      "title": "Welcome and housekeeping"
+    },
+    {
+      "start": 6,
+      "end": 107,
+      "title": "Guest introduction"
+    },
+    {
+      "start": 107,
+      "end": 145,
+      "title": "Life and legacy"
+    },
+    {
+      "start": 145,
+      "end": 265,
+      "title": "Historical context"
+    },
+    {
+      "start": 265,
+      "end": 393,
+      "title": "Uniqueness of Ibrahim"
+    },
+    {
+      "start": 393,
+      "end": 566,
+      "title": "Lessons on legacy"
+    },
+    {
+      "start": 566,
+      "end": 737,
+      "title": "Compassion in adversity"
+    },
+    {
+      "start": 737,
+      "end": 846,
+      "title": "Tension with parents"
+    },
+    {
+      "start": 846,
+      "end": 947,
+      "title": "Tests of life"
+    },
+    {
+      "start": 947,
+      "end": 1040,
+      "title": "Grief and battles"
+    },
+    {
+      "start": 1040,
+      "end": 1246,
+      "title": "Realities of marriage"
+    },
+    {
+      "start": 1246,
+      "end": 1417,
+      "title": "Spiritual awakening"
+    },
+    {
+      "start": 1417,
+      "end": 1543,
+      "title": "Faith and trust"
+    },
+    {
+      "start": 1543,
+      "end": 1756,
+      "title": "Modern paganism"
+    },
+    {
+      "start": 1756,
+      "end": 1855,
+      "title": "Truth and morality"
+    },
+    {
+      "start": 1855,
+      "end": 2004,
+      "title": "Confronting idols"
+    },
+    {
+      "start": 2004,
+      "end": 2211,
+      "title": "Introspection and guilt"
+    },
+    {
+      "start": 2211,
+      "end": 2341,
+      "title": "Conscience and purity"
+    },
+    {
+      "start": 2341,
+      "end": 2445,
+      "title": "Controversial topics"
+    },
+    {
+      "start": 2445,
+      "end": 2656,
+      "title": "Culture and Islam"
+    },
+    {
+      "start": 2656,
+      "end": 2858,
+      "title": "Knowledge and humility"
+    },
+    {
+      "start": 2858,
+      "end": 3086,
+      "title": "Healthy guilt"
+    },
+    {
+      "start": 3086,
+      "end": 3132,
+      "title": "Hot Cheetos"
+    },
+    {
+      "start": 3132,
+      "end": 3554,
+      "title": "Family boundaries"
+    }
+  ]
 }

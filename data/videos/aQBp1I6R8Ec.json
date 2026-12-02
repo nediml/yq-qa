@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1267,
-  "chapters": []
+  "uploadDate": "2023-08-16",
+  "duration": 1266,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 75,
+      "title": "The history of Hajar Aswad"
+    },
+    {
+      "start": 75,
+      "end": 225,
+      "title": "Early preservation efforts"
+    },
+    {
+      "start": 225,
+      "end": 366,
+      "title": "Protecting the stone"
+    },
+    {
+      "start": 366,
+      "end": 708,
+      "title": "The Qarmatian tragedy"
+    },
+    {
+      "start": 708,
+      "end": 864,
+      "title": "Structure of the relic"
+    },
+    {
+      "start": 864,
+      "end": 1143,
+      "title": "Stones in Istanbul"
+    },
+    {
+      "start": 1143,
+      "end": 1266,
+      "title": "Theological perspective"
+    }
+  ]
 }

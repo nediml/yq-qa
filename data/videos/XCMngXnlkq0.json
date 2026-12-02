@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1944,
-  "chapters": []
+  "uploadDate": "2023-10-18",
+  "duration": 1943,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 36,
+      "title": "Opening prayers and context"
+    },
+    {
+      "start": 36,
+      "end": 156,
+      "title": "Iman during times of trial"
+    },
+    {
+      "start": 156,
+      "end": 300,
+      "title": "Seeking Allah's help"
+    },
+    {
+      "start": 300,
+      "end": 379,
+      "title": "Two outcomes for believers"
+    },
+    {
+      "start": 379,
+      "end": 581,
+      "title": "Wisdom behind calamities"
+    },
+    {
+      "start": 581,
+      "end": 873,
+      "title": "Calling out oppressors"
+    },
+    {
+      "start": 873,
+      "end": 1360,
+      "title": "Unity and avoiding division"
+    },
+    {
+      "start": 1360,
+      "end": 1943,
+      "title": "Action and next steps"
+    }
+  ]
 }

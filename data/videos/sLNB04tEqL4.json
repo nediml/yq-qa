@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1371,
-  "chapters": []
+  "uploadDate": "2023-09-25",
+  "duration": 1370,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 100,
+      "title": "Introduction"
+    },
+    {
+      "start": 100,
+      "end": 220,
+      "title": "Footnote"
+    },
+    {
+      "start": 220,
+      "end": 332,
+      "title": "The Mad King"
+    },
+    {
+      "start": 332,
+      "end": 456,
+      "title": "The Birth of Modern Science"
+    },
+    {
+      "start": 456,
+      "end": 619,
+      "title": "The Techniques of Modern Science"
+    },
+    {
+      "start": 619,
+      "end": 783,
+      "title": "The Translation Movement"
+    },
+    {
+      "start": 783,
+      "end": 834,
+      "title": "Da Vinci and Galileo"
+    },
+    {
+      "start": 834,
+      "end": 1061,
+      "title": "Why did we decline"
+    },
+    {
+      "start": 1061,
+      "end": 1370,
+      "title": "Theories"
+    }
+  ]
 }

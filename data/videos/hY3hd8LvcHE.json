@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1783,
-  "chapters": []
+  "uploadDate": "2023-10-12",
+  "duration": 1782,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "Introduction of Peter Friedrich"
+    },
+    {
+      "start": 88,
+      "end": 185,
+      "title": "Friedrich's Motivation"
+    },
+    {
+      "start": 185,
+      "end": 409,
+      "title": "Defining Hindutva and the RSS"
+    },
+    {
+      "start": 409,
+      "end": 529,
+      "title": "Fascist Roots and Influence"
+    },
+    {
+      "start": 529,
+      "end": 649,
+      "title": "Global Islamophobia Campaign"
+    },
+    {
+      "start": 649,
+      "end": 1019,
+      "title": "RSS Influence in America"
+    },
+    {
+      "start": 1019,
+      "end": 1378,
+      "title": "Threats and Violence"
+    },
+    {
+      "start": 1378,
+      "end": 1782,
+      "title": "India-Israel Connection"
+    }
+  ]
 }
