@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1669,
-  "chapters": []
+  "uploadDate": "2022-10-23",
+  "duration": 1668,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction to cancel culture"
+    },
+    {
+      "start": 64,
+      "end": 223,
+      "title": "The nature of cancel culture"
+    },
+    {
+      "start": 223,
+      "end": 328,
+      "title": "Focusing on self-reflection"
+    },
+    {
+      "start": 328,
+      "end": 521,
+      "title": "Privacy and covering faults"
+    },
+    {
+      "start": 521,
+      "end": 666,
+      "title": "The ethics of social media"
+    },
+    {
+      "start": 666,
+      "end": 747,
+      "title": "Assuming the best of others"
+    },
+    {
+      "start": 747,
+      "end": 948,
+      "title": "Forgiveness and past errors"
+    },
+    {
+      "start": 948,
+      "end": 1042,
+      "title": "Rehabilitation vs punishment"
+    },
+    {
+      "start": 1042,
+      "end": 1192,
+      "title": "Nuance and defining sin"
+    },
+    {
+      "start": 1192,
+      "end": 1367,
+      "title": "Avoiding extremist mentalities"
+    },
+    {
+      "start": 1367,
+      "end": 1554,
+      "title": "Context and social engagement"
+    },
+    {
+      "start": 1554,
+      "end": 1668,
+      "title": "Conclusion"
+    }
+  ]
 }

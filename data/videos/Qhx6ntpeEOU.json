@@ -6,7 +6,93 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2133,
-  "chapters": []
+  "uploadDate": "2022-03-03",
+  "duration": 2132,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 164,
+      "title": "Introduction"
+    },
+    {
+      "start": 164,
+      "end": 348,
+      "title": "What is an evangelical"
+    },
+    {
+      "start": 348,
+      "end": 452,
+      "title": "Demarcate our differences"
+    },
+    {
+      "start": 452,
+      "end": 775,
+      "title": "The problem with being the majority"
+    },
+    {
+      "start": 775,
+      "end": 807,
+      "title": "Building bridges"
+    },
+    {
+      "start": 807,
+      "end": 965,
+      "title": "Pastor Roberts story"
+    },
+    {
+      "start": 965,
+      "end": 1033,
+      "title": "Rocket launcher story"
+    },
+    {
+      "start": 1033,
+      "end": 1154,
+      "title": "The camel story"
+    },
+    {
+      "start": 1154,
+      "end": 1213,
+      "title": "The call to prayer"
+    },
+    {
+      "start": 1213,
+      "end": 1281,
+      "title": "The problem"
+    },
+    {
+      "start": 1281,
+      "end": 1372,
+      "title": "The criticism"
+    },
+    {
+      "start": 1372,
+      "end": 1464,
+      "title": "Are you building hospitals schools because youre a Christian"
+    },
+    {
+      "start": 1464,
+      "end": 1572,
+      "title": "I love you Bob"
+    },
+    {
+      "start": 1572,
+      "end": 1635,
+      "title": "Does a person have value"
+    },
+    {
+      "start": 1635,
+      "end": 1689,
+      "title": "Be nice to them"
+    },
+    {
+      "start": 1689,
+      "end": 1790,
+      "title": "Become friends with evangelicals"
+    },
+    {
+      "start": 1790,
+      "end": 2132,
+      "title": "How to register"
+    }
+  ]
 }

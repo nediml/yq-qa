@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2185,
-  "chapters": []
+  "uploadDate": "2022-11-09",
+  "duration": 2184,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "The story of the cave"
+    },
+    {
+      "start": 96,
+      "end": 220,
+      "title": "Maintaining faith in crisis"
+    },
+    {
+      "start": 220,
+      "end": 457,
+      "title": "The imperative of unity"
+    },
+    {
+      "start": 457,
+      "end": 747,
+      "title": "Cooperation and diversity"
+    },
+    {
+      "start": 747,
+      "end": 940,
+      "title": "Marginalizing extremists"
+    },
+    {
+      "start": 940,
+      "end": 1236,
+      "title": "Modern challenges and solutions"
+    },
+    {
+      "start": 1236,
+      "end": 1416,
+      "title": "Political maturity"
+    },
+    {
+      "start": 1416,
+      "end": 1941,
+      "title": "Preserving the family unit"
+    },
+    {
+      "start": 1941,
+      "end": 2184,
+      "title": "Your role in the future"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1734,
-  "chapters": []
+  "uploadDate": "2022-10-06",
+  "duration": 1733,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "Introduction to Salahuddin"
+    },
+    {
+      "start": 93,
+      "end": 207,
+      "title": "Humanity of historical heroes"
+    },
+    {
+      "start": 207,
+      "end": 358,
+      "title": "The problem of radicalism"
+    },
+    {
+      "start": 358,
+      "end": 464,
+      "title": "Nuruddin Zangi's influence"
+    },
+    {
+      "start": 464,
+      "end": 667,
+      "title": "Rise in Fatimid Egypt"
+    },
+    {
+      "start": 667,
+      "end": 859,
+      "title": "Consolidating Sunni power"
+    },
+    {
+      "start": 859,
+      "end": 951,
+      "title": "Idealism versus pragmatism"
+    },
+    {
+      "start": 951,
+      "end": 1146,
+      "title": "Conflict with Nuruddin"
+    },
+    {
+      "start": 1146,
+      "end": 1273,
+      "title": "Taking control of Damascus"
+    },
+    {
+      "start": 1273,
+      "end": 1391,
+      "title": "Unifying the Muslim lands"
+    },
+    {
+      "start": 1391,
+      "end": 1733,
+      "title": "Conclusion on leadership"
+    }
+  ]
 }

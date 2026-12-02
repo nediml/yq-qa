@@ -6,7 +6,28 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1387,
-  "chapters": []
+  "uploadDate": "2022-10-09",
+  "duration": 1386,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "The reality of history"
+    },
+    {
+      "start": 83,
+      "end": 341,
+      "title": "Abu Amir the monk"
+    },
+    {
+      "start": 341,
+      "end": 534,
+      "title": "Hanzalah the martyr"
+    },
+    {
+      "start": 534,
+      "end": 1386,
+      "title": "Abdullah and the tragedy"
+    }
+  ]
 }

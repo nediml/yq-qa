@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4965,
-  "chapters": []
+  "uploadDate": "2022-06-30",
+  "duration": 4964,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 240,
+      "title": "Introduction of guests"
+    },
+    {
+      "start": 240,
+      "end": 620,
+      "title": "Proactive parenting"
+    },
+    {
+      "start": 620,
+      "end": 930,
+      "title": "Building family bonds"
+    },
+    {
+      "start": 930,
+      "end": 1750,
+      "title": "Instilling faith and creed"
+    },
+    {
+      "start": 1750,
+      "end": 2150,
+      "title": "Modern challenges for youth"
+    },
+    {
+      "start": 2150,
+      "end": 2500,
+      "title": "Practical parenting advice"
+    },
+    {
+      "start": 2500,
+      "end": 2930,
+      "title": "Age-appropriate discussions"
+    },
+    {
+      "start": 2930,
+      "end": 3340,
+      "title": "Media and social influence"
+    },
+    {
+      "start": 3340,
+      "end": 3760,
+      "title": "Technology and monitoring"
+    },
+    {
+      "start": 3760,
+      "end": 4700,
+      "title": "Identity and sexuality"
+    },
+    {
+      "start": 4700,
+      "end": 4964,
+      "title": "Concluding thoughts"
+    }
+  ]
 }

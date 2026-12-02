@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1595,
-  "chapters": []
+  "uploadDate": "2022-04-30",
+  "duration": 1594,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 116,
+      "title": "Post-Ramadan blues"
+    },
+    {
+      "start": 116,
+      "end": 285,
+      "title": "Maintaining spiritual growth"
+    },
+    {
+      "start": 285,
+      "end": 742,
+      "title": "The role of the masjid"
+    },
+    {
+      "start": 742,
+      "end": 1116,
+      "title": "Selecting good companions"
+    },
+    {
+      "start": 1116,
+      "end": 1453,
+      "title": "Daily Quran and zikr"
+    },
+    {
+      "start": 1453,
+      "end": 1594,
+      "title": "Appreciating Laylatul Qadr"
+    }
+  ]
 }

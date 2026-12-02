@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1513,
-  "chapters": []
+  "uploadDate": "2022-10-30",
+  "duration": 1512,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 134,
+      "title": "Context of Surah Abasa"
+    },
+    {
+      "start": 134,
+      "end": 296,
+      "title": "The story and main lessons"
+    },
+    {
+      "start": 296,
+      "end": 417,
+      "title": "Gentle teaching methods"
+    },
+    {
+      "start": 417,
+      "end": 607,
+      "title": "Context and prioritization"
+    },
+    {
+      "start": 607,
+      "end": 803,
+      "title": "Knowledge versus spirituality"
+    },
+    {
+      "start": 803,
+      "end": 993,
+      "title": "Arrogance and the goal of Dawah"
+    },
+    {
+      "start": 993,
+      "end": 1255,
+      "title": "Special needs and authenticity"
+    },
+    {
+      "start": 1255,
+      "end": 1512,
+      "title": "Parallels and concluding story"
+    }
+  ]
 }

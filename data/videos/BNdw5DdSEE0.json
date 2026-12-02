@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1971,
-  "chapters": []
+  "uploadDate": "2022-07-20",
+  "duration": 1970,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 100,
+      "title": "The inevitability of death"
+    },
+    {
+      "start": 100,
+      "end": 277,
+      "title": "Rethinking death in Islam"
+    },
+    {
+      "start": 277,
+      "end": 410,
+      "title": "Lessons from a tragedy"
+    },
+    {
+      "start": 410,
+      "end": 697,
+      "title": "Journey of the righteous soul"
+    },
+    {
+      "start": 697,
+      "end": 903,
+      "title": "Angelic ascension and comfort"
+    },
+    {
+      "start": 903,
+      "end": 1133,
+      "title": "Ascension to the heavens"
+    },
+    {
+      "start": 1133,
+      "end": 1374,
+      "title": "The questioning in the grave"
+    },
+    {
+      "start": 1374,
+      "end": 1506,
+      "title": "Glimpses of paradise"
+    },
+    {
+      "start": 1506,
+      "end": 1715,
+      "title": "Benefits for the deceased"
+    },
+    {
+      "start": 1715,
+      "end": 1970,
+      "title": "Reflection and conclusion"
+    }
+  ]
 }

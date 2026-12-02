@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-10-20",
   "duration": 4458,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 110,
+      "title": "Introduction of the guest"
+    },
+    {
+      "start": 110,
+      "end": 316,
+      "title": "Biography and background"
+    },
+    {
+      "start": 316,
+      "end": 443,
+      "title": "Path to Islamic activism"
+    },
+    {
+      "start": 443,
+      "end": 928,
+      "title": "Early days in America"
+    },
+    {
+      "start": 928,
+      "end": 1456,
+      "title": "Mentors and legacy"
+    },
+    {
+      "start": 1456,
+      "end": 1806,
+      "title": "Remembering Dr. Qaradawi"
+    },
+    {
+      "start": 1806,
+      "end": 2456,
+      "title": "Insights on leadership"
+    },
+    {
+      "start": 2456,
+      "end": 2860,
+      "title": "Cultural observations"
+    },
+    {
+      "start": 2860,
+      "end": 3329,
+      "title": "Challenges in the Arab world"
+    },
+    {
+      "start": 3329,
+      "end": 3825,
+      "title": "Challenges in the West"
+    },
+    {
+      "start": 3825,
+      "end": 4458,
+      "title": "Conclusion and advice"
+    }
+  ]
 }

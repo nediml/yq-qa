@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1978,
-  "chapters": []
+  "uploadDate": "2022-08-28",
+  "duration": 1977,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 150,
+      "title": "Introduction to Al-Hajjaj"
+    },
+    {
+      "start": 150,
+      "end": 287,
+      "title": "Early life and background"
+    },
+    {
+      "start": 287,
+      "end": 442,
+      "title": "Rise to power in the police"
+    },
+    {
+      "start": 442,
+      "end": 642,
+      "title": "Siege of Mecca and the Kaaba"
+    },
+    {
+      "start": 642,
+      "end": 894,
+      "title": "Conflict with Ibn Zubair"
+    },
+    {
+      "start": 894,
+      "end": 1004,
+      "title": "Governorship of Medina"
+    },
+    {
+      "start": 1004,
+      "end": 1155,
+      "title": "Taming Iraq with an iron fist"
+    },
+    {
+      "start": 1155,
+      "end": 1332,
+      "title": "The revolt of Ibn al-Ashath"
+    },
+    {
+      "start": 1332,
+      "end": 1482,
+      "title": "Clash with Anas ibn Malik"
+    },
+    {
+      "start": 1482,
+      "end": 1615,
+      "title": "Legacy and achievements"
+    },
+    {
+      "start": 1615,
+      "end": 1977,
+      "title": "Death and final reflection"
+    }
+  ]
 }
