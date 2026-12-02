@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2316,
-  "chapters": []
+  "uploadDate": "2015-12-21",
+  "duration": 2315,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 278,
+      "title": "Spiritual context of trials"
+    },
+    {
+      "start": 278,
+      "end": 542,
+      "title": "Understanding the fear factor"
+    },
+    {
+      "start": 542,
+      "end": 691,
+      "title": "Personal experience and hope"
+    },
+    {
+      "start": 691,
+      "end": 1035,
+      "title": "Orchestrated misinformation"
+    },
+    {
+      "start": 1035,
+      "end": 1362,
+      "title": "Financial motives of critics"
+    },
+    {
+      "start": 1362,
+      "end": 1837,
+      "title": "Practical defense strategies"
+    },
+    {
+      "start": 1837,
+      "end": 2315,
+      "title": "Maintaining spiritual focus"
+    }
+  ]
 }

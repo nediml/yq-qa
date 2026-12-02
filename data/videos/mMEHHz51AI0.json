@@ -6,7 +6,73 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2565,
-  "chapters": []
+  "uploadDate": "2017-01-17",
+  "duration": 2564,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 223,
+      "title": "Understanding injustice"
+    },
+    {
+      "start": 223,
+      "end": 331,
+      "title": "Types and consequences"
+    },
+    {
+      "start": 331,
+      "end": 553,
+      "title": "Tyranny of rulers"
+    },
+    {
+      "start": 553,
+      "end": 645,
+      "title": "Divine punishment"
+    },
+    {
+      "start": 645,
+      "end": 747,
+      "title": "Lessons from history"
+    },
+    {
+      "start": 747,
+      "end": 850,
+      "title": "Persecution and testing"
+    },
+    {
+      "start": 850,
+      "end": 1081,
+      "title": "The story of Pharaoh"
+    },
+    {
+      "start": 1081,
+      "end": 1288,
+      "title": "Justice in the afterlife"
+    },
+    {
+      "start": 1288,
+      "end": 1413,
+      "title": "Rights of the oppressed"
+    },
+    {
+      "start": 1413,
+      "end": 1583,
+      "title": "Effects of oppression"
+    },
+    {
+      "start": 1583,
+      "end": 1753,
+      "title": "Reaffirming faith"
+    },
+    {
+      "start": 1753,
+      "end": 1968,
+      "title": "The necessity of Jannah"
+    },
+    {
+      "start": 1968,
+      "end": 2564,
+      "title": "Taking action"
+    }
+  ]
 }

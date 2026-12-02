@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2334,
-  "chapters": []
+  "uploadDate": "2015-09-21",
+  "duration": 2333,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 338,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 338,
+      "end": 492,
+      "title": "The Blessings of Dhikr"
+    },
+    {
+      "start": 492,
+      "end": 572,
+      "title": "Benefits of Dhikr"
+    },
+    {
+      "start": 572,
+      "end": 1165,
+      "title": "Happiness Is through the Dhikr of Allah"
+    },
+    {
+      "start": 1165,
+      "end": 1239,
+      "title": "Blessings of Dhikr"
+    },
+    {
+      "start": 1239,
+      "end": 2239,
+      "title": "The Blessings of the Dhikr of Allah"
+    },
+    {
+      "start": 2239,
+      "end": 2333,
+      "title": "Accepting Islam Is a Commitment to an Islamic Lifestyle"
+    }
+  ]
 }
