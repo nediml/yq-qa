@@ -6,7 +6,38 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1312,
-  "chapters": []
+  "uploadDate": "2023-04-15",
+  "duration": 1311,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 162,
+      "title": "The virtue of consistency"
+    },
+    {
+      "start": 162,
+      "end": 346,
+      "title": "Commitment after Ramadan"
+    },
+    {
+      "start": 346,
+      "end": 461,
+      "title": "Reflecting on time"
+    },
+    {
+      "start": 461,
+      "end": 627,
+      "title": "Maintaining spiritual habits"
+    },
+    {
+      "start": 627,
+      "end": 936,
+      "title": "Strengthening salah and dua"
+    },
+    {
+      "start": 936,
+      "end": 1311,
+      "title": "Finishing the race strong"
+    }
+  ]
 }

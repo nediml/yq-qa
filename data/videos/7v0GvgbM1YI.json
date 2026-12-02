@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1134,
-  "chapters": []
+  "uploadDate": "2023-01-25",
+  "duration": 1133,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 119,
+      "title": "The ultimate exam"
+    },
+    {
+      "start": 119,
+      "end": 255,
+      "title": "Components of the test"
+    },
+    {
+      "start": 255,
+      "end": 374,
+      "title": "Syllabus and teacher"
+    },
+    {
+      "start": 374,
+      "end": 487,
+      "title": "The examination process"
+    },
+    {
+      "start": 487,
+      "end": 633,
+      "title": "Tailor-made questions"
+    },
+    {
+      "start": 633,
+      "end": 832,
+      "title": "Time and results"
+    },
+    {
+      "start": 832,
+      "end": 1133,
+      "title": "Lessons from crises"
+    }
+  ]
 }

@@ -6,7 +6,78 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1843,
-  "chapters": []
+  "uploadDate": "2023-03-18",
+  "duration": 1842,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 85,
+      "title": "Introduction to Ramadan"
+    },
+    {
+      "start": 85,
+      "end": 165,
+      "title": "Anxiety about the month"
+    },
+    {
+      "start": 165,
+      "end": 336,
+      "title": "Shaytan's tactics"
+    },
+    {
+      "start": 336,
+      "end": 438,
+      "title": "Submitting to obligations"
+    },
+    {
+      "start": 438,
+      "end": 539,
+      "title": "Handling spiritual ups and downs"
+    },
+    {
+      "start": 539,
+      "end": 617,
+      "title": "The Baraka of Ramadan"
+    },
+    {
+      "start": 617,
+      "end": 719,
+      "title": "Priorities of worship"
+    },
+    {
+      "start": 719,
+      "end": 859,
+      "title": "Qiyam and prayer advice"
+    },
+    {
+      "start": 859,
+      "end": 937,
+      "title": "Consistency in worship"
+    },
+    {
+      "start": 937,
+      "end": 1117,
+      "title": "Integrating worship into lifestyle"
+    },
+    {
+      "start": 1117,
+      "end": 1269,
+      "title": "Community and private devotion"
+    },
+    {
+      "start": 1269,
+      "end": 1345,
+      "title": "The final sprint"
+    },
+    {
+      "start": 1345,
+      "end": 1415,
+      "title": "Summary of goals"
+    },
+    {
+      "start": 1415,
+      "end": 1842,
+      "title": "Making Ramadan special for family"
+    }
+  ]
 }

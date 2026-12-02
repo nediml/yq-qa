@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2228,
-  "chapters": []
+  "uploadDate": "2022-09-16",
+  "duration": 2227,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 133,
+      "title": "Introduction"
+    },
+    {
+      "start": 133,
+      "end": 353,
+      "title": "Rise of the Mongol Empire"
+    },
+    {
+      "start": 353,
+      "end": 677,
+      "title": "Invasion and Massacres"
+    },
+    {
+      "start": 677,
+      "end": 968,
+      "title": "Sack of Baghdad"
+    },
+    {
+      "start": 968,
+      "end": 1272,
+      "title": "The Turning Point"
+    },
+    {
+      "start": 1272,
+      "end": 1640,
+      "title": "Lessons and Recovery"
+    },
+    {
+      "start": 1640,
+      "end": 2227,
+      "title": "Suicide Prevention"
+    }
+  ]
 }

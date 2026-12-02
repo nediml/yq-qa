@@ -6,7 +6,63 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2028,
-  "chapters": []
+  "uploadDate": "2022-10-07",
+  "duration": 2027,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 223,
+      "title": "The obligation of joy"
+    },
+    {
+      "start": 223,
+      "end": 364,
+      "title": "Quranic basis for happiness"
+    },
+    {
+      "start": 364,
+      "end": 465,
+      "title": "The status of the Prophet"
+    },
+    {
+      "start": 465,
+      "end": 972,
+      "title": "Love and devotion of companions"
+    },
+    {
+      "start": 972,
+      "end": 1259,
+      "title": "True expression of love"
+    },
+    {
+      "start": 1259,
+      "end": 1444,
+      "title": "The contentious issue of Mawlid"
+    },
+    {
+      "start": 1444,
+      "end": 1450,
+      "title": "Diversity in scholarly views"
+    },
+    {
+      "start": 1450,
+      "end": 1807,
+      "title": "Unity over division"
+    },
+    {
+      "start": 1807,
+      "end": 1979,
+      "title": "Conclusion and advice"
+    },
+    {
+      "start": 1979,
+      "end": 1984,
+      "title": "Concluding prayer"
+    },
+    {
+      "start": 1984,
+      "end": 2027,
+      "title": "Final remarks"
+    }
+  ]
 }

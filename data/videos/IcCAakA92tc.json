@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1323,
-  "chapters": []
+  "uploadDate": "2023-04-28",
+  "duration": 1322,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 107,
+      "title": "The importance of dawa"
+    },
+    {
+      "start": 107,
+      "end": 287,
+      "title": "Dawa in a modern context"
+    },
+    {
+      "start": 287,
+      "end": 500,
+      "title": "Integrating faith in daily life"
+    },
+    {
+      "start": 500,
+      "end": 710,
+      "title": "Lessons from the Prophetic era"
+    },
+    {
+      "start": 710,
+      "end": 868,
+      "title": "Wisdom in approach"
+    },
+    {
+      "start": 868,
+      "end": 1014,
+      "title": "Concluding thoughts on outreach"
+    },
+    {
+      "start": 1014,
+      "end": 1322,
+      "title": "The spiritual rewards of dawa"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2141,
-  "chapters": []
+  "uploadDate": "2022-08-26",
+  "duration": 2140,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 236,
+      "title": "The dangers of greed"
+    },
+    {
+      "start": 236,
+      "end": 421,
+      "title": "The Islamic paradigm"
+    },
+    {
+      "start": 421,
+      "end": 734,
+      "title": "Allah is the provider"
+    },
+    {
+      "start": 734,
+      "end": 867,
+      "title": "The definition of wealth"
+    },
+    {
+      "start": 867,
+      "end": 1018,
+      "title": "Balancing desire and faith"
+    },
+    {
+      "start": 1018,
+      "end": 1228,
+      "title": "Hierarchy of priorities"
+    },
+    {
+      "start": 1228,
+      "end": 1511,
+      "title": "Blessings of contentment"
+    },
+    {
+      "start": 1511,
+      "end": 1918,
+      "title": "The spectrum of desire"
+    },
+    {
+      "start": 1918,
+      "end": 2140,
+      "title": "Conclusion on success"
+    }
+  ]
 }

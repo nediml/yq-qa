@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2187,
-  "chapters": []
+  "uploadDate": "2022-09-30",
+  "duration": 2186,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 68,
+      "title": "Introduction"
+    },
+    {
+      "start": 68,
+      "end": 137,
+      "title": "Importance of a spouse"
+    },
+    {
+      "start": 137,
+      "end": 320,
+      "title": "Rules of marriage"
+    },
+    {
+      "start": 320,
+      "end": 560,
+      "title": "Examples of righteous couples"
+    },
+    {
+      "start": 560,
+      "end": 700,
+      "title": "Consequences of an evil spouse"
+    },
+    {
+      "start": 700,
+      "end": 1009,
+      "title": "Exceptions to the rule"
+    },
+    {
+      "start": 1009,
+      "end": 1250,
+      "title": "Advice for singles and couples"
+    },
+    {
+      "start": 1250,
+      "end": 1664,
+      "title": "Managing marital friction"
+    },
+    {
+      "start": 1664,
+      "end": 2186,
+      "title": "Legacy of scholars"
+    }
+  ]
 }

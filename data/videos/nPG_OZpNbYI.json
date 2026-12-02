@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1898,
-  "chapters": []
+  "uploadDate": "2023-03-17",
+  "duration": 1897,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 56,
+      "title": "Introduction to Ramadan"
+    },
+    {
+      "start": 56,
+      "end": 185,
+      "title": "The Wisdom of Diversity"
+    },
+    {
+      "start": 185,
+      "end": 356,
+      "title": "Understanding Barakah"
+    },
+    {
+      "start": 356,
+      "end": 660,
+      "title": "Lowering the bar for mercy"
+    },
+    {
+      "start": 660,
+      "end": 794,
+      "title": "Communal blessings"
+    },
+    {
+      "start": 794,
+      "end": 874,
+      "title": "Strategic worship"
+    },
+    {
+      "start": 874,
+      "end": 1150,
+      "title": "Rituals of Ramadan"
+    },
+    {
+      "start": 1150,
+      "end": 1237,
+      "title": "Good character"
+    },
+    {
+      "start": 1237,
+      "end": 1460,
+      "title": "Post-Ramadan spiritual growth"
+    },
+    {
+      "start": 1460,
+      "end": 1897,
+      "title": "Creating family memories"
+    }
+  ]
 }
