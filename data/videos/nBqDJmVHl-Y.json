@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1428,
-  "chapters": []
+  "uploadDate": "2026-09-12",
+  "duration": 1427,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 114,
+      "title": "Personal reflection on 9/11"
+    },
+    {
+      "start": 114,
+      "end": 269,
+      "title": "Islam and the tragedy"
+    },
+    {
+      "start": 269,
+      "end": 444,
+      "title": "Rejecting collective guilt"
+    },
+    {
+      "start": 444,
+      "end": 574,
+      "title": "Confronting new bigotry"
+    },
+    {
+      "start": 574,
+      "end": 753,
+      "title": "Belonging and civic identity"
+    },
+    {
+      "start": 753,
+      "end": 970,
+      "title": "Resilience and growth"
+    },
+    {
+      "start": 970,
+      "end": 1169,
+      "title": "Responsibility as Muslims"
+    },
+    {
+      "start": 1169,
+      "end": 1427,
+      "title": "Following the prophetic model"
+    }
+  ]
 }

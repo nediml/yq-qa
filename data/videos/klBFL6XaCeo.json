@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2332,
-  "chapters": []
+  "uploadDate": "2026-08-11",
+  "duration": 2331,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 84,
+      "title": "The impact of the election"
+    },
+    {
+      "start": 84,
+      "end": 401,
+      "title": "Shifts in political trends"
+    },
+    {
+      "start": 401,
+      "end": 718,
+      "title": "Grassroots and coalition efforts"
+    },
+    {
+      "start": 718,
+      "end": 944,
+      "title": "Addressing internal sectarianism"
+    },
+    {
+      "start": 944,
+      "end": 1133,
+      "title": "Overcoming cynicism and naysayers"
+    },
+    {
+      "start": 1133,
+      "end": 1346,
+      "title": "The necessity of civic engagement"
+    },
+    {
+      "start": 1346,
+      "end": 1500,
+      "title": "Challenging uncritical authority"
+    },
+    {
+      "start": 1500,
+      "end": 1860,
+      "title": "Facing bigotry with integrity"
+    },
+    {
+      "start": 1860,
+      "end": 1944,
+      "title": "Spiritual grounding in politics"
+    },
+    {
+      "start": 1944,
+      "end": 2331,
+      "title": "Resilience in the face of tragedy"
+    }
+  ]
 }

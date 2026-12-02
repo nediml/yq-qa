@@ -6,7 +6,38 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
+  "uploadDate": "2026-09-08",
   "duration": 659,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "Introduction"
+    },
+    {
+      "start": 26,
+      "end": 141,
+      "title": "Curriculum changes"
+    },
+    {
+      "start": 141,
+      "end": 230,
+      "title": "The impact on education"
+    },
+    {
+      "start": 230,
+      "end": 321,
+      "title": "The need for engagement"
+    },
+    {
+      "start": 321,
+      "end": 473,
+      "title": "Advocating for rights"
+    },
+    {
+      "start": 473,
+      "end": 659,
+      "title": "A call to action"
+    }
+  ]
 }

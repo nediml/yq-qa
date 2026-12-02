@@ -6,7 +6,68 @@
   "playlists": [
     "PL6FB4FF5E6FDD28C7"
   ],
-  "uploadDate": null,
-  "duration": 2361,
-  "chapters": []
+  "uploadDate": "2012-07-30",
+  "duration": 2360,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 172,
+      "title": "Introduction to zakat"
+    },
+    {
+      "start": 172,
+      "end": 268,
+      "title": "Zakat calculation basics"
+    },
+    {
+      "start": 268,
+      "end": 366,
+      "title": "Types of zakaable wealth"
+    },
+    {
+      "start": 366,
+      "end": 534,
+      "title": "Determining the nisab"
+    },
+    {
+      "start": 534,
+      "end": 703,
+      "title": "Zakat on gold and jewelry"
+    },
+    {
+      "start": 703,
+      "end": 903,
+      "title": "Zakat on liquid assets"
+    },
+    {
+      "start": 903,
+      "end": 962,
+      "title": "Exempt personal assets"
+    },
+    {
+      "start": 962,
+      "end": 1234,
+      "title": "Zakat on business inventory"
+    },
+    {
+      "start": 1234,
+      "end": 1288,
+      "title": "Zakat on rental properties"
+    },
+    {
+      "start": 1288,
+      "end": 1672,
+      "title": "Zakat on stocks and 401ks"
+    },
+    {
+      "start": 1672,
+      "end": 2183,
+      "title": "Recipients of zakat"
+    },
+    {
+      "start": 2183,
+      "end": 2360,
+      "title": "Handling haram money"
+    }
+  ]
 }

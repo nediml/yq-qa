@@ -6,7 +6,63 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2009,
-  "chapters": []
+  "uploadDate": "2026-11-14",
+  "duration": 2008,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 15,
+      "title": "Introduction"
+    },
+    {
+      "start": 15,
+      "end": 175,
+      "title": "Understanding Surah An-Nasr"
+    },
+    {
+      "start": 175,
+      "end": 490,
+      "title": "Defining true victory"
+    },
+    {
+      "start": 490,
+      "end": 753,
+      "title": "Reflecting on modern events"
+    },
+    {
+      "start": 753,
+      "end": 1044,
+      "title": "Spiritual and social lessons"
+    },
+    {
+      "start": 1044,
+      "end": 1147,
+      "title": "Responding to critics"
+    },
+    {
+      "start": 1147,
+      "end": 1385,
+      "title": "The prophetic response"
+    },
+    {
+      "start": 1385,
+      "end": 1541,
+      "title": "Sustained commitment"
+    },
+    {
+      "start": 1541,
+      "end": 1637,
+      "title": "Politics and faith"
+    },
+    {
+      "start": 1637,
+      "end": 1937,
+      "title": "Navigating modern idealism"
+    },
+    {
+      "start": 1937,
+      "end": 2008,
+      "title": "Conclusion and preparation"
+    }
+  ]
 }

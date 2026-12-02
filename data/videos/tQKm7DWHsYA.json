@@ -6,7 +6,33 @@
   "playlists": [
     "PL6FB4FF5E6FDD28C7"
   ],
-  "uploadDate": null,
-  "duration": 1309,
-  "chapters": []
+  "uploadDate": "2012-07-31",
+  "duration": 1308,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Introduction to the Session"
+    },
+    {
+      "start": 30,
+      "end": 361,
+      "title": "The Divinity of the Quran"
+    },
+    {
+      "start": 361,
+      "end": 500,
+      "title": "The Miraculous Nature"
+    },
+    {
+      "start": 500,
+      "end": 1151,
+      "title": "Impact and Beauty"
+    },
+    {
+      "start": 1151,
+      "end": 1308,
+      "title": "Recitation and Closing"
+    }
+  ]
 }

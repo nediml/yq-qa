@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1878,
-  "chapters": []
+  "uploadDate": "2026-05-11",
+  "duration": 1877,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "The impact of prejudice"
+    },
+    {
+      "start": 93,
+      "end": 201,
+      "title": "Flipping the narrative"
+    },
+    {
+      "start": 201,
+      "end": 982,
+      "title": "Six preventative concepts"
+    },
+    {
+      "start": 982,
+      "end": 1106,
+      "title": "The dangers of slander"
+    },
+    {
+      "start": 1106,
+      "end": 1502,
+      "title": "Four protective factors"
+    },
+    {
+      "start": 1502,
+      "end": 1612,
+      "title": "Building a faithful society"
+    },
+    {
+      "start": 1612,
+      "end": 1877,
+      "title": "Psychology of social conflict"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1689,
-  "chapters": []
+  "uploadDate": "2026-08-08",
+  "duration": 1688,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 85,
+      "title": "The nature of human motivation"
+    },
+    {
+      "start": 85,
+      "end": 281,
+      "title": "The hierarchy of love in Islam"
+    },
+    {
+      "start": 281,
+      "end": 457,
+      "title": "Love, sacrifice, and worship"
+    },
+    {
+      "start": 457,
+      "end": 638,
+      "title": "Allah as the source of love"
+    },
+    {
+      "start": 638,
+      "end": 863,
+      "title": "Love, action, and hatred"
+    },
+    {
+      "start": 863,
+      "end": 1041,
+      "title": "Avoiding extremes in worship"
+    },
+    {
+      "start": 1041,
+      "end": 1316,
+      "title": "The purity of loving Allah"
+    },
+    {
+      "start": 1316,
+      "end": 1688,
+      "title": "Love as a catalyst for action"
+    }
+  ]
 }
