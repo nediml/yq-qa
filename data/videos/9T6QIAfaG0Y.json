@@ -4,7 +4,28 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2014-07-04",
   "duration": 1075,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 34,
+      "title": "Introduction"
+    },
+    {
+      "start": 34,
+      "end": 579,
+      "title": "Muslim history in America"
+    },
+    {
+      "start": 579,
+      "end": 752,
+      "title": "Waves of immigration"
+    },
+    {
+      "start": 752,
+      "end": 1075,
+      "title": "Indigenizing Islam"
+    }
+  ]
 }

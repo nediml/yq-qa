@@ -4,7 +4,113 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2013-09-06",
   "duration": 5355,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 82,
+      "title": "Introduction to Imam Bukhari"
+    },
+    {
+      "start": 82,
+      "end": 381,
+      "title": "Lineage and upbringing"
+    },
+    {
+      "start": 381,
+      "end": 508,
+      "title": "Early education and orphanage"
+    },
+    {
+      "start": 508,
+      "end": 651,
+      "title": "Prodigy and early mastery"
+    },
+    {
+      "start": 651,
+      "end": 816,
+      "title": "Journey to Mecca"
+    },
+    {
+      "start": 816,
+      "end": 937,
+      "title": "First authored works"
+    },
+    {
+      "start": 937,
+      "end": 1016,
+      "title": "Meeting Imam Ahmad"
+    },
+    {
+      "start": 1016,
+      "end": 1174,
+      "title": "Photographic memory"
+    },
+    {
+      "start": 1174,
+      "end": 1439,
+      "title": "The Baghdad test"
+    },
+    {
+      "start": 1439,
+      "end": 1660,
+      "title": "Ethics and sincerity"
+    },
+    {
+      "start": 1660,
+      "end": 1818,
+      "title": "Mastery of multiple disciplines"
+    },
+    {
+      "start": 1818,
+      "end": 1977,
+      "title": "Teachers and students"
+    },
+    {
+      "start": 1977,
+      "end": 2060,
+      "title": "Recognition by peers"
+    },
+    {
+      "start": 2060,
+      "end": 2171,
+      "title": "Literary contributions"
+    },
+    {
+      "start": 2171,
+      "end": 2892,
+      "title": "Trials and final days"
+    },
+    {
+      "start": 2892,
+      "end": 3028,
+      "title": "Death and legacy"
+    },
+    {
+      "start": 3028,
+      "end": 3337,
+      "title": "Methodology of the Sahih"
+    },
+    {
+      "start": 3337,
+      "end": 3504,
+      "title": "Stringent conditions"
+    },
+    {
+      "start": 3504,
+      "end": 3727,
+      "title": "Inspiration for the Sahih"
+    },
+    {
+      "start": 3727,
+      "end": 4511,
+      "title": "Unique methodologies"
+    },
+    {
+      "start": 4511,
+      "end": 5355,
+      "title": "Structure of the Sahih"
+    }
+  ]
 }

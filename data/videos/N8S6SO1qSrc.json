@@ -4,7 +4,18 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 172,
-  "chapters": []
+  "uploadDate": "2013-11-30",
+  "duration": 171,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 4,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 4,
+      "end": 171,
+      "title": "Is Yasir Qadhi a scholar?"
+    }
+  ]
 }

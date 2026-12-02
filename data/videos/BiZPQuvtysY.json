@@ -4,7 +4,38 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 5523,
-  "chapters": []
+  "uploadDate": "2013-05-28",
+  "duration": 5522,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 173,
+      "title": "Introduction to Sharia"
+    },
+    {
+      "start": 173,
+      "end": 732,
+      "title": "Understanding Maqasid"
+    },
+    {
+      "start": 732,
+      "end": 1401,
+      "title": "Five Essential Goals"
+    },
+    {
+      "start": 1401,
+      "end": 2005,
+      "title": "Benefits and Dangers"
+    },
+    {
+      "start": 2005,
+      "end": 3449,
+      "title": "Sharia as Justice"
+    },
+    {
+      "start": 3449,
+      "end": 5522,
+      "title": "Dynamic Application"
+    }
+  ]
 }

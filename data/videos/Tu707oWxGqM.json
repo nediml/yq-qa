@@ -4,7 +4,18 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2014-06-06",
   "duration": 392,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 324,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 324,
+      "end": 392,
+      "title": "Is there a Gospel of Thomas?"
+    }
+  ]
 }

@@ -4,7 +4,133 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 5024,
-  "chapters": []
+  "uploadDate": "2012-09-28",
+  "duration": 5023,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 24,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 24,
+      "end": 250,
+      "title": "Understanding Khadija's life"
+    },
+    {
+      "start": 250,
+      "end": 409,
+      "title": "Lineage and family background"
+    },
+    {
+      "start": 409,
+      "end": 635,
+      "title": "Famous family and relatives"
+    },
+    {
+      "start": 635,
+      "end": 750,
+      "title": "Lineage and inquisitiveness"
+    },
+    {
+      "start": 750,
+      "end": 932,
+      "title": "Cousins and early monotheism"
+    },
+    {
+      "start": 932,
+      "end": 1051,
+      "title": "Previous marriages and wealth"
+    },
+    {
+      "start": 1051,
+      "end": 1242,
+      "title": "Business career and challenges"
+    },
+    {
+      "start": 1242,
+      "end": 1450,
+      "title": "Meeting the Prophet"
+    },
+    {
+      "start": 1450,
+      "end": 1611,
+      "title": "Caravan success and admiration"
+    },
+    {
+      "start": 1611,
+      "end": 1732,
+      "title": "Proposal and marriage"
+    },
+    {
+      "start": 1732,
+      "end": 2055,
+      "title": "Life as a married couple"
+    },
+    {
+      "start": 2055,
+      "end": 2150,
+      "title": "Khadija's age and children"
+    },
+    {
+      "start": 2150,
+      "end": 2286,
+      "title": "Character and marital support"
+    },
+    {
+      "start": 2286,
+      "end": 2505,
+      "title": "Seclusion and revelation"
+    },
+    {
+      "start": 2505,
+      "end": 2603,
+      "title": "Khadija's supportive actions"
+    },
+    {
+      "start": 2603,
+      "end": 2773,
+      "title": "Comforting the Prophet"
+    },
+    {
+      "start": 2773,
+      "end": 3051,
+      "title": "Reassurance of prophethood"
+    },
+    {
+      "start": 3051,
+      "end": 3297,
+      "title": "First convert to Islam"
+    },
+    {
+      "start": 3297,
+      "end": 3413,
+      "title": "Children with the Prophet"
+    },
+    {
+      "start": 3413,
+      "end": 3732,
+      "title": "Their children's legacy"
+    },
+    {
+      "start": 3732,
+      "end": 3960,
+      "title": "Jibreel's salutations to Khadija"
+    },
+    {
+      "start": 3960,
+      "end": 4165,
+      "title": "Perfection of faith"
+    },
+    {
+      "start": 4165,
+      "end": 4340,
+      "title": "Death and legacy"
+    },
+    {
+      "start": 4340,
+      "end": 5023,
+      "title": "Honoring Khadija's memory"
+    }
+  ]
 }

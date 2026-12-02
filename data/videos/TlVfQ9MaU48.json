@@ -4,7 +4,68 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2012-10-08",
   "duration": 6039,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 267,
+      "title": "Introduction to Hajj"
+    },
+    {
+      "start": 267,
+      "end": 818,
+      "title": "Entering state of Ihram"
+    },
+    {
+      "start": 818,
+      "end": 949,
+      "title": "Types of Hajj"
+    },
+    {
+      "start": 949,
+      "end": 1884,
+      "title": "Prohibitions of Ihram"
+    },
+    {
+      "start": 1884,
+      "end": 2200,
+      "title": "Performing Umrah"
+    },
+    {
+      "start": 2200,
+      "end": 2781,
+      "title": "Travel and itinerary"
+    },
+    {
+      "start": 2781,
+      "end": 3420,
+      "title": "Days of Hajj (8th and 9th)"
+    },
+    {
+      "start": 3420,
+      "end": 4049,
+      "title": "Night in Muzdalifah"
+    },
+    {
+      "start": 4049,
+      "end": 4464,
+      "title": "The 10th of Dhu al-Hijjah"
+    },
+    {
+      "start": 4464,
+      "end": 4868,
+      "title": "Final days and rituals"
+    },
+    {
+      "start": 4868,
+      "end": 5038,
+      "title": "Pillars of Hajj"
+    },
+    {
+      "start": 5038,
+      "end": 6039,
+      "title": "Special cases and Q&A"
+    }
+  ]
 }

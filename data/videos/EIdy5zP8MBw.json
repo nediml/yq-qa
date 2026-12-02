@@ -4,7 +4,93 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 5667,
-  "chapters": []
+  "uploadDate": "2013-06-04",
+  "duration": 5666,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Introduction to the journey"
+    },
+    {
+      "start": 60,
+      "end": 172,
+      "title": "Understanding umrah"
+    },
+    {
+      "start": 172,
+      "end": 318,
+      "title": "Rules of prevention"
+    },
+    {
+      "start": 318,
+      "end": 472,
+      "title": "The Prophet's four umrahs"
+    },
+    {
+      "start": 472,
+      "end": 778,
+      "title": "Blessings of umrah"
+    },
+    {
+      "start": 778,
+      "end": 998,
+      "title": "Guests of Allah"
+    },
+    {
+      "start": 998,
+      "end": 1112,
+      "title": "Umrah during Ramadan"
+    },
+    {
+      "start": 1112,
+      "end": 1351,
+      "title": "Pillars of umrah"
+    },
+    {
+      "start": 1351,
+      "end": 1635,
+      "title": "The mikat and ihram"
+    },
+    {
+      "start": 1635,
+      "end": 1847,
+      "title": "The niyyah and prohibitions"
+    },
+    {
+      "start": 1847,
+      "end": 2135,
+      "title": "Etiquette of ihram"
+    },
+    {
+      "start": 2135,
+      "end": 2702,
+      "title": "Ihram prohibitions explained"
+    },
+    {
+      "start": 2702,
+      "end": 3332,
+      "title": "Performing tawaf"
+    },
+    {
+      "start": 3332,
+      "end": 3566,
+      "title": "Post-tawaf rituals"
+    },
+    {
+      "start": 3566,
+      "end": 4188,
+      "title": "Performing sa'i"
+    },
+    {
+      "start": 4188,
+      "end": 4648,
+      "title": "Multiple umrahs and conclusion"
+    },
+    {
+      "start": 4648,
+      "end": 5666,
+      "title": "Questions and answers"
+    }
+  ]
 }
