@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1778,
-  "chapters": []
+  "uploadDate": "2024-02-27",
+  "duration": 1777,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 149,
+      "title": "Introduction of Dr. Nimmer"
+    },
+    {
+      "start": 149,
+      "end": 395,
+      "title": "Journey to Gaza"
+    },
+    {
+      "start": 395,
+      "end": 473,
+      "title": "Aid blockades at the border"
+    },
+    {
+      "start": 473,
+      "end": 701,
+      "title": "Living conditions in Gaza"
+    },
+    {
+      "start": 701,
+      "end": 848,
+      "title": "Danger in the safe zone"
+    },
+    {
+      "start": 848,
+      "end": 1011,
+      "title": "Medical realities and trauma"
+    },
+    {
+      "start": 1011,
+      "end": 1195,
+      "title": "Operating under fire"
+    },
+    {
+      "start": 1195,
+      "end": 1419,
+      "title": "The spirit of the people"
+    },
+    {
+      "start": 1419,
+      "end": 1777,
+      "title": "How to help"
+    }
+  ]
 }

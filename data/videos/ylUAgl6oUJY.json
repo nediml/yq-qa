@@ -6,7 +6,43 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2737,
-  "chapters": []
+  "uploadDate": "2023-06-02",
+  "duration": 2736,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 214,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 214,
+      "end": 952,
+      "title": "The Islamic view on same-sex acts"
+    },
+    {
+      "start": 952,
+      "end": 1246,
+      "title": "Publicizing vs. private sins"
+    },
+    {
+      "start": 1246,
+      "end": 1445,
+      "title": "Prioritizing social issues"
+    },
+    {
+      "start": 1445,
+      "end": 1883,
+      "title": "Compassion vs. normalization"
+    },
+    {
+      "start": 1883,
+      "end": 2218,
+      "title": "Cooperation and boundaries"
+    },
+    {
+      "start": 2218,
+      "end": 2736,
+      "title": "Guidance for the youth"
+    }
+  ]
 }

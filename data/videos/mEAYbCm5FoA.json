@@ -6,7 +6,93 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1982,
-  "chapters": []
+  "uploadDate": "2024-02-10",
+  "duration": 1981,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 5,
+      "title": "Intro"
+    },
+    {
+      "start": 5,
+      "end": 55,
+      "title": "All Praises You to Allah"
+    },
+    {
+      "start": 55,
+      "end": 150,
+      "title": "The Battle of the Trench"
+    },
+    {
+      "start": 150,
+      "end": 570,
+      "title": "Hope"
+    },
+    {
+      "start": 570,
+      "end": 930,
+      "title": "Wisdom"
+    },
+    {
+      "start": 930,
+      "end": 1000,
+      "title": "Embracing Potential"
+    },
+    {
+      "start": 1000,
+      "end": 1040,
+      "title": "Changing the Narrative"
+    },
+    {
+      "start": 1040,
+      "end": 1078,
+      "title": "Disconnected from Reality"
+    },
+    {
+      "start": 1078,
+      "end": 1138,
+      "title": "Hidden Agenda"
+    },
+    {
+      "start": 1138,
+      "end": 1240,
+      "title": "Time is Limited"
+    },
+    {
+      "start": 1240,
+      "end": 1280,
+      "title": "Laying the Foundations"
+    },
+    {
+      "start": 1280,
+      "end": 1420,
+      "title": "Organic and New"
+    },
+    {
+      "start": 1420,
+      "end": 1482,
+      "title": "Stand Up"
+    },
+    {
+      "start": 1482,
+      "end": 1528,
+      "title": "Conclusion"
+    },
+    {
+      "start": 1528,
+      "end": 1612,
+      "title": "Prayer"
+    },
+    {
+      "start": 1612,
+      "end": 1681,
+      "title": "Role Model"
+    },
+    {
+      "start": 1681,
+      "end": 1981,
+      "title": "Activism"
+    }
+  ]
 }

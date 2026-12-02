@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1823,
-  "chapters": []
+  "uploadDate": "2023-09-11",
+  "duration": 1822,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 196,
+      "title": "The profound impact of seerah"
+    },
+    {
+      "start": 196,
+      "end": 348,
+      "title": "Abdullah ibn Salam's story"
+    },
+    {
+      "start": 348,
+      "end": 477,
+      "title": "The essence of the Prophet"
+    },
+    {
+      "start": 477,
+      "end": 717,
+      "title": "Spreading peace and greetings"
+    },
+    {
+      "start": 717,
+      "end": 1014,
+      "title": "Feeding the hungry"
+    },
+    {
+      "start": 1014,
+      "end": 1307,
+      "title": "Prioritizing family and prayer"
+    },
+    {
+      "start": 1307,
+      "end": 1779,
+      "title": "Guarantee of paradise"
+    },
+    {
+      "start": 1779,
+      "end": 1822,
+      "title": "Conclusion"
+    }
+  ]
 }

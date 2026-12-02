@@ -6,7 +6,63 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
+  "uploadDate": "2024-03-08",
   "duration": 1977,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to Ramadan"
+    },
+    {
+      "start": 90,
+      "end": 239,
+      "title": "Ramadan for the struggling"
+    },
+    {
+      "start": 239,
+      "end": 394,
+      "title": "Reaching Allah's mercy"
+    },
+    {
+      "start": 394,
+      "end": 639,
+      "title": "Overcoming spiritual struggle"
+    },
+    {
+      "start": 639,
+      "end": 841,
+      "title": "Consistency in worship"
+    },
+    {
+      "start": 841,
+      "end": 1052,
+      "title": "The ultimate goal of Ramadan"
+    },
+    {
+      "start": 1052,
+      "end": 1216,
+      "title": "Opportunities for forgiveness"
+    },
+    {
+      "start": 1216,
+      "end": 1318,
+      "title": "Do not despair"
+    },
+    {
+      "start": 1318,
+      "end": 1547,
+      "title": "Reciting the Quran"
+    },
+    {
+      "start": 1547,
+      "end": 1679,
+      "title": "The importance of Dua"
+    },
+    {
+      "start": 1679,
+      "end": 1977,
+      "title": "Charity and community"
+    }
+  ]
 }

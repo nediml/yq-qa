@@ -6,7 +6,78 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2200,
-  "chapters": []
+  "uploadDate": "2023-11-10",
+  "duration": 2199,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "The Quraysh boycott"
+    },
+    {
+      "start": 63,
+      "end": 220,
+      "title": "Terms of the boycott"
+    },
+    {
+      "start": 220,
+      "end": 350,
+      "title": "Survival in the valley"
+    },
+    {
+      "start": 350,
+      "end": 558,
+      "title": "Kindness from outsiders"
+    },
+    {
+      "start": 558,
+      "end": 746,
+      "title": "Internal dissent grows"
+    },
+    {
+      "start": 746,
+      "end": 904,
+      "title": "Ending the boycott"
+    },
+    {
+      "start": 904,
+      "end": 1083,
+      "title": "Lessons from the boycott"
+    },
+    {
+      "start": 1083,
+      "end": 1255,
+      "title": "Parallels to modern times"
+    },
+    {
+      "start": 1255,
+      "end": 1438,
+      "title": "Seeking realistic solutions"
+    },
+    {
+      "start": 1438,
+      "end": 1524,
+      "title": "Call to action and unity"
+    },
+    {
+      "start": 1524,
+      "end": 1705,
+      "title": "Spiritual causes of victory"
+    },
+    {
+      "start": 1705,
+      "end": 1781,
+      "title": "The necessity of unity"
+    },
+    {
+      "start": 1781,
+      "end": 2021,
+      "title": "Taking proactive measures"
+    },
+    {
+      "start": 2021,
+      "end": 2199,
+      "title": "Final prayer and conclusion"
+    }
+  ]
 }

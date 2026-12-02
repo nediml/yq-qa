@@ -6,7 +6,73 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2131,
-  "chapters": []
+  "uploadDate": "2023-08-04",
+  "duration": 2130,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 48,
+      "title": "Introduction to Sharia"
+    },
+    {
+      "start": 48,
+      "end": 207,
+      "title": "Necessity of Divine Law"
+    },
+    {
+      "start": 207,
+      "end": 306,
+      "title": "Justice and Mercy in Sharia"
+    },
+    {
+      "start": 306,
+      "end": 413,
+      "title": "The Five Goals of Sharia"
+    },
+    {
+      "start": 413,
+      "end": 571,
+      "title": "Protecting Faith and Life"
+    },
+    {
+      "start": 571,
+      "end": 745,
+      "title": "Intellect and Family"
+    },
+    {
+      "start": 745,
+      "end": 913,
+      "title": "Protecting Wealth"
+    },
+    {
+      "start": 913,
+      "end": 1105,
+      "title": "Divine Wisdom and Order"
+    },
+    {
+      "start": 1105,
+      "end": 1354,
+      "title": "The Perils of Human Law"
+    },
+    {
+      "start": 1354,
+      "end": 1484,
+      "title": "Summary of Sharia Benefits"
+    },
+    {
+      "start": 1484,
+      "end": 1694,
+      "title": "Understanding Fiqh"
+    },
+    {
+      "start": 1694,
+      "end": 1812,
+      "title": "Navigating Legal Differences"
+    },
+    {
+      "start": 1812,
+      "end": 2130,
+      "title": "Contemporary Councils"
+    }
+  ]
 }

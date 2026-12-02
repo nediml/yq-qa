@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1531,
-  "chapters": []
+  "uploadDate": "2023-06-09",
+  "duration": 1530,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 126,
+      "title": "The Quran's core message"
+    },
+    {
+      "start": 126,
+      "end": 193,
+      "title": "Challenges to resurrection"
+    },
+    {
+      "start": 193,
+      "end": 357,
+      "title": "Five benefits of belief"
+    },
+    {
+      "start": 357,
+      "end": 571,
+      "title": "Purpose and meaning"
+    },
+    {
+      "start": 571,
+      "end": 747,
+      "title": "Higher ethical standards"
+    },
+    {
+      "start": 747,
+      "end": 951,
+      "title": "Optimism in adversity"
+    },
+    {
+      "start": 951,
+      "end": 1155,
+      "title": "Final divine justice"
+    },
+    {
+      "start": 1155,
+      "end": 1530,
+      "title": "Contentment and conclusion"
+    }
+  ]
 }

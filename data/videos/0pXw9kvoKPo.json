@@ -6,7 +6,98 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2338,
-  "chapters": []
+  "uploadDate": "2023-10-21",
+  "duration": 2337,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "Opening and introduction"
+    },
+    {
+      "start": 38,
+      "end": 177,
+      "title": "The story of Hudaibiyah"
+    },
+    {
+      "start": 177,
+      "end": 307,
+      "title": "Abu Jandal's struggle"
+    },
+    {
+      "start": 307,
+      "end": 449,
+      "title": "Prophet's patience and trust"
+    },
+    {
+      "start": 449,
+      "end": 559,
+      "title": "Lessons in trauma and trust"
+    },
+    {
+      "start": 559,
+      "end": 710,
+      "title": "Victory through hardship"
+    },
+    {
+      "start": 710,
+      "end": 807,
+      "title": "Connecting history to present"
+    },
+    {
+      "start": 807,
+      "end": 958,
+      "title": "Wisdom in current suffering"
+    },
+    {
+      "start": 958,
+      "end": 1106,
+      "title": "Building Iman through calamity"
+    },
+    {
+      "start": 1106,
+      "end": 1226,
+      "title": "Lessons from the Battle of Uhud"
+    },
+    {
+      "start": 1226,
+      "end": 1375,
+      "title": "Wisdom behind tragic events"
+    },
+    {
+      "start": 1375,
+      "end": 1526,
+      "title": "Transcending the Prophet's life"
+    },
+    {
+      "start": 1526,
+      "end": 1682,
+      "title": "Our mission as witnesses"
+    },
+    {
+      "start": 1682,
+      "end": 1752,
+      "title": "Final promise of victory"
+    },
+    {
+      "start": 1752,
+      "end": 1927,
+      "title": "Shifting perceptions and narrative"
+    },
+    {
+      "start": 1927,
+      "end": 2095,
+      "title": "Call to action for Muslims"
+    },
+    {
+      "start": 2095,
+      "end": 2205,
+      "title": "Cyclical nature of days"
+    },
+    {
+      "start": 2205,
+      "end": 2337,
+      "title": "Closing prayer"
+    }
+  ]
 }

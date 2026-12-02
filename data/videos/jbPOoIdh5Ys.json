@@ -6,7 +6,33 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1759,
-  "chapters": []
+  "uploadDate": "2023-08-26",
+  "duration": 1758,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 515,
+      "title": "The decline of family"
+    },
+    {
+      "start": 515,
+      "end": 749,
+      "title": "Sacredness of marriage"
+    },
+    {
+      "start": 749,
+      "end": 1143,
+      "title": "Advice for marital success"
+    },
+    {
+      "start": 1143,
+      "end": 1406,
+      "title": "Kindness over harshness"
+    },
+    {
+      "start": 1406,
+      "end": 1758,
+      "title": "Divorce and hope"
+    }
+  ]
 }

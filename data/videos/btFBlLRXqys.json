@@ -6,7 +6,53 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1651,
-  "chapters": []
+  "uploadDate": "2023-12-29",
+  "duration": 1650,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 214,
+      "title": "Introduction"
+    },
+    {
+      "start": 214,
+      "end": 319,
+      "title": "The most important organ"
+    },
+    {
+      "start": 319,
+      "end": 481,
+      "title": "The spiritual vs the physical"
+    },
+    {
+      "start": 481,
+      "end": 543,
+      "title": "The spiritual pulse"
+    },
+    {
+      "start": 543,
+      "end": 639,
+      "title": "The diseased heart"
+    },
+    {
+      "start": 639,
+      "end": 997,
+      "title": "The Salah"
+    },
+    {
+      "start": 997,
+      "end": 1155,
+      "title": "Strengthen your heart"
+    },
+    {
+      "start": 1155,
+      "end": 1227,
+      "title": "We are one"
+    },
+    {
+      "start": 1227,
+      "end": 1650,
+      "title": "Responsibility"
+    }
+  ]
 }
