@@ -4,7 +4,83 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 3622,
-  "chapters": []
+  "uploadDate": "2019-03-24",
+  "duration": 3621,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "Welcome and community praise"
+    },
+    {
+      "start": 158,
+      "end": 353,
+      "title": "The necessity of fearing death"
+    },
+    {
+      "start": 353,
+      "end": 541,
+      "title": "Prophet Muhammad's death"
+    },
+    {
+      "start": 541,
+      "end": 704,
+      "title": "Comfort in calamity"
+    },
+    {
+      "start": 704,
+      "end": 884,
+      "title": "Unpredictability of death"
+    },
+    {
+      "start": 884,
+      "end": 1146,
+      "title": "True intelligence in Islam"
+    },
+    {
+      "start": 1146,
+      "end": 1332,
+      "title": "Life expectancy and purpose"
+    },
+    {
+      "start": 1332,
+      "end": 1646,
+      "title": "The primordial existence"
+    },
+    {
+      "start": 1646,
+      "end": 1847,
+      "title": "Sleep as a form of death"
+    },
+    {
+      "start": 1847,
+      "end": 2029,
+      "title": "No sleep in Paradise"
+    },
+    {
+      "start": 2029,
+      "end": 2203,
+      "title": "The inevitable appointment"
+    },
+    {
+      "start": 2203,
+      "end": 2533,
+      "title": "Angel of death's arrival"
+    },
+    {
+      "start": 2533,
+      "end": 2802,
+      "title": "The Barzakh and grave"
+    },
+    {
+      "start": 2802,
+      "end": 3152,
+      "title": "Contact with the deceased"
+    },
+    {
+      "start": 3152,
+      "end": 3621,
+      "title": "Final reflections and closing"
+    }
+  ]
 }

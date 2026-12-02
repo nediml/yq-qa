@@ -4,7 +4,78 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 1653,
-  "chapters": []
+  "uploadDate": "2018-02-28",
+  "duration": 1652,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "Introduction to Ibn Taymiyyah"
+    },
+    {
+      "start": 62,
+      "end": 189,
+      "title": "Context of Mongol Invasions"
+    },
+    {
+      "start": 189,
+      "end": 275,
+      "title": "Early Life and Family"
+    },
+    {
+      "start": 275,
+      "end": 383,
+      "title": "Intellectual Achievements"
+    },
+    {
+      "start": 383,
+      "end": 522,
+      "title": "Spirituality and Devotion"
+    },
+    {
+      "start": 522,
+      "end": 708,
+      "title": "Trials and Optimism"
+    },
+    {
+      "start": 708,
+      "end": 846,
+      "title": "Bravery and Confrontation"
+    },
+    {
+      "start": 846,
+      "end": 1031,
+      "title": "Confronting the Mongol King"
+    },
+    {
+      "start": 1031,
+      "end": 1091,
+      "title": "The Mongol Conversion"
+    },
+    {
+      "start": 1091,
+      "end": 1280,
+      "title": "Standing Firm in Damascus"
+    },
+    {
+      "start": 1280,
+      "end": 1371,
+      "title": "Legacy of Courage"
+    },
+    {
+      "start": 1371,
+      "end": 1465,
+      "title": "Imprisonment and Popularity"
+    },
+    {
+      "start": 1465,
+      "end": 1545,
+      "title": "Final Days and Writing"
+    },
+    {
+      "start": 1545,
+      "end": 1652,
+      "title": "Passing and Funeral"
+    }
+  ]
 }

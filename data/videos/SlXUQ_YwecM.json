@@ -4,7 +4,33 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 663,
-  "chapters": []
+  "uploadDate": "2017-06-22",
+  "duration": 662,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 148,
+      "title": "The miracle of time"
+    },
+    {
+      "start": 148,
+      "end": 263,
+      "title": "The nature of human time"
+    },
+    {
+      "start": 263,
+      "end": 376,
+      "title": "Accountability and urgency"
+    },
+    {
+      "start": 376,
+      "end": 556,
+      "title": "Regret and perspective"
+    },
+    {
+      "start": 556,
+      "end": 662,
+      "title": "Investing time wisely"
+    }
+  ]
 }

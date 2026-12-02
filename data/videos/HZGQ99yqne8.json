@@ -4,7 +4,123 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2018-08-31",
   "duration": 4525,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 27,
+      "end": 90,
+      "title": "Lessons from History"
+    },
+    {
+      "start": 90,
+      "end": 166,
+      "title": "The World Development Index"
+    },
+    {
+      "start": 166,
+      "end": 514,
+      "title": "Why the Muslims Rose and Why They Fell"
+    },
+    {
+      "start": 514,
+      "end": 706,
+      "title": "Problem of Using Leather"
+    },
+    {
+      "start": 706,
+      "end": 1275,
+      "title": "The Battle of Palace"
+    },
+    {
+      "start": 1275,
+      "end": 1389,
+      "title": "Structure of a Book"
+    },
+    {
+      "start": 1389,
+      "end": 1418,
+      "title": "The Crusades"
+    },
+    {
+      "start": 1418,
+      "end": 1439,
+      "title": "The First Crusades"
+    },
+    {
+      "start": 1439,
+      "end": 1444,
+      "title": "First Crusade"
+    },
+    {
+      "start": 1444,
+      "end": 1642,
+      "title": "European Discovery of Paper"
+    },
+    {
+      "start": 1642,
+      "end": 1893,
+      "title": "Sicily and Italy"
+    },
+    {
+      "start": 1893,
+      "end": 2166,
+      "title": "Watermark on Paper"
+    },
+    {
+      "start": 2166,
+      "end": 2593,
+      "title": "The Printing Press"
+    },
+    {
+      "start": 2593,
+      "end": 2840,
+      "title": "Dante's Divine Comedy"
+    },
+    {
+      "start": 2840,
+      "end": 2998,
+      "title": "Why the Muslims Are in Decline"
+    },
+    {
+      "start": 2998,
+      "end": 3005,
+      "title": "1798 the First Blatant Act of Colonialism"
+    },
+    {
+      "start": 3005,
+      "end": 3217,
+      "title": "Napoleon Invades Egypt"
+    },
+    {
+      "start": 3217,
+      "end": 3285,
+      "title": "The Bullock Printing Press"
+    },
+    {
+      "start": 3285,
+      "end": 3316,
+      "title": "Why Did the Muslims Oppose the Printing Press in the 1500s"
+    },
+    {
+      "start": 3316,
+      "end": 3372,
+      "title": "Arabic Is a Complex Script"
+    },
+    {
+      "start": 3372,
+      "end": 3653,
+      "title": "Why the Printing Press Was Opposed"
+    },
+    {
+      "start": 3653,
+      "end": 4525,
+      "title": "Europe and Islam in the Muslim World"
+    }
+  ]
 }
