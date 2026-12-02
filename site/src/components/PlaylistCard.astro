@@ -1,11 +1,9 @@
 ---
 // A playlist as a thumbnail card with a count panel (the familiar "stacked" playlist tile).
 import Icon from './Icon.astro';
-import { url, thumb, hours, hasTranscript, latest, type Playlist } from '../lib/data';
+import { url, thumb, hours, latest, type Playlist } from '../lib/data';
 interface Props { p: Playlist }
 const { p } = Astro.props;
-const t = p.videos.filter((v) => hasTranscript(v.id)).length;
-const pct = Math.round((100 * t) / p.videos.length);
 const h = Math.round(hours(p.videos) * 10) / 10;
 const d = latest(p).date;
 const last = d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
@@ -20,7 +18,5 @@ const last = d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { month:
     <div class="meta">
       <span>{h} h</span>{last && <span>Latest {last}</span>}{p.kind === 'extra' && <span>{p.channel}</span>}
     </div>
-    <span class="progress" title={`${t} of ${p.videos.length} transcribed`}><span style={`width:${pct}%`}></span></span>
-    <span class="meta">{t === p.videos.length ? 'All transcribed' : t ? `${t} of ${p.videos.length} transcribed` : 'Transcripts coming'}</span>
   </div>
 </a>

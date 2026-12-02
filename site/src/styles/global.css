@@ -234,8 +234,6 @@ button.chip { cursor: pointer; }
 .badge.ok { background: var(--primary-soft); color: var(--primary); }
 .badge.q { background: var(--gold-soft); color: var(--gold); }
 
-.progress { display: block; height: 4px; border-radius: 4px; background: var(--surface-3); overflow: hidden; }
-.progress span { display: block; height: 100%; background: var(--gold); border-radius: 4px; }
 
 /* thumbnails: 16:9 with overlays (duration, count, resume bar) */
 .thumb { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r); overflow: hidden; background: var(--surface-3); }
@@ -352,7 +350,6 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .pl-hero h1 { font-size: 1.45rem; line-height: 1.2; }
 .pl-hero .facts { display: grid; gap: 6px; color: rgb(255 255 255 / 0.8); font-size: 0.88rem; }
 .pl-hero .facts b { color: #fff; }
-.pl-hero .progress { background: rgb(255 255 255 / 0.2); }
 .pl-hero .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .pl-hero .btn { border-color: transparent; }
 .pl-hero .btn.ghost { background: rgb(255 255 255 / 0.12); color: #fff; }

@@ -4,7 +4,7 @@ import Search from '../components/Search.astro';
 import PlaylistCard from '../components/PlaylistCard.astro';
 import Icon from '../components/Icon.astro';
 import {
-  url, channelPlaylists, otherUploads, extraPlaylists, hasTranscript, hours, byLatest, questions, categories, inCategory,
+  url, channelPlaylists, otherUploads, extraPlaylists, hours, byLatest, questions, categories, inCategory,
   category, mmss, hueOf, SCHOLAR,
 } from '../lib/data';
 
@@ -14,7 +14,6 @@ const shown = [...channelPlaylists, otherUploads, ...extraPlaylists].filter((p) 
 const ordered = [...shown.filter((p) => p.id === FIRST), ...shown.filter((p) => p.id !== FIRST).sort(byLatest)];
 
 const indexVideos = [...new Map([...channelPlaylists, otherUploads].flatMap((p) => p.videos).map((v) => [v.id, v])).values()];
-const done = indexVideos.filter((v) => hasTranscript(v.id));
 const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
 const newest = questions.slice(0, 12);
 const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCategory(a.slug).length).slice(0, 6);
@@ -27,7 +26,6 @@ const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCate
     <ul class="kpis hide-when-searching">
       <li><b>{fmt(indexVideos.length)}</b> videos</li>
       <li><b>{fmt(hours(indexVideos))}</b> hours</li>
-      <li><b>{fmt(done.length)}</b> transcribed</li>
       <li><b>{fmt(questions.length)}</b> answers</li>
     </ul>
   </section>
