@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2081,
-  "chapters": []
+  "uploadDate": "2026-11-01",
+  "duration": 2080,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 83,
+      "end": 206,
+      "title": "The incident of Taif"
+    },
+    {
+      "start": 206,
+      "end": 275,
+      "title": "Five lenses of analysis"
+    },
+    {
+      "start": 275,
+      "end": 492,
+      "title": "Iman and worldly success"
+    },
+    {
+      "start": 492,
+      "end": 637,
+      "title": "The nature of divine love"
+    },
+    {
+      "start": 637,
+      "end": 738,
+      "title": "Allah's constant witness"
+    },
+    {
+      "start": 738,
+      "end": 983,
+      "title": "Planning through adversity"
+    },
+    {
+      "start": 983,
+      "end": 1118,
+      "title": "The essence of complaining"
+    },
+    {
+      "start": 1118,
+      "end": 1340,
+      "title": "Prioritizing spiritual health"
+    },
+    {
+      "start": 1340,
+      "end": 1576,
+      "title": "Humanity in grief"
+    },
+    {
+      "start": 1576,
+      "end": 1812,
+      "title": "Immediate response to trial"
+    },
+    {
+      "start": 1812,
+      "end": 2080,
+      "title": "Character in difficulty"
+    }
+  ]
 }

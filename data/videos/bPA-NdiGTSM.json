@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1835,
-  "chapters": []
+  "uploadDate": "2026-11-15",
+  "duration": 1834,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 96,
+      "end": 177,
+      "title": "Normalization of human pain"
+    },
+    {
+      "start": 177,
+      "end": 1596,
+      "title": "Psychological lessons from trauma"
+    },
+    {
+      "start": 1596,
+      "end": 1603,
+      "title": "Avoiding stereotypes"
+    },
+    {
+      "start": 1603,
+      "end": 1786,
+      "title": "The power of perspective"
+    },
+    {
+      "start": 1786,
+      "end": 1834,
+      "title": "Closing and announcements"
+    }
+  ]
 }

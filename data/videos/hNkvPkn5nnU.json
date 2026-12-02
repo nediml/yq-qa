@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1959,
-  "chapters": []
+  "uploadDate": "2026-09-28",
+  "duration": 1958,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 83,
+      "end": 292,
+      "title": "The concept of intellect"
+    },
+    {
+      "start": 292,
+      "end": 497,
+      "title": "Defining intellect"
+    },
+    {
+      "start": 497,
+      "end": 809,
+      "title": "Four types of intellect"
+    },
+    {
+      "start": 809,
+      "end": 1025,
+      "title": "Reconciling reason and faith"
+    },
+    {
+      "start": 1025,
+      "end": 1516,
+      "title": "Four categories of Quranic verses"
+    },
+    {
+      "start": 1516,
+      "end": 1700,
+      "title": "Intellect increasing iman"
+    },
+    {
+      "start": 1700,
+      "end": 1958,
+      "title": "Extracting divine wisdom"
+    }
+  ]
 }

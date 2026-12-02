@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2773,
-  "chapters": []
+  "uploadDate": "2026-09-06",
+  "duration": 2772,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 50,
+      "title": "Context and background"
+    },
+    {
+      "start": 50,
+      "end": 136,
+      "title": "Collapse of the khilafah"
+    },
+    {
+      "start": 136,
+      "end": 268,
+      "title": "Geopolitical shifts"
+    },
+    {
+      "start": 268,
+      "end": 383,
+      "title": "Intellectual responses"
+    },
+    {
+      "start": 383,
+      "end": 703,
+      "title": "The Cairo conference"
+    },
+    {
+      "start": 703,
+      "end": 796,
+      "title": "Political tensions"
+    },
+    {
+      "start": 796,
+      "end": 1317,
+      "title": "The Makkah conference"
+    },
+    {
+      "start": 1317,
+      "end": 1450,
+      "title": "Jerusalem congress"
+    },
+    {
+      "start": 1450,
+      "end": 1779,
+      "title": "Geneva congress"
+    },
+    {
+      "start": 1779,
+      "end": 2729,
+      "title": "Tokyo conference and reflection"
+    },
+    {
+      "start": 2729,
+      "end": 2772,
+      "title": "Conclusion"
+    }
+  ]
 }

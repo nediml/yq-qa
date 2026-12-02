@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1089,
-  "chapters": []
+  "uploadDate": "2026-08-23",
+  "duration": 1088,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 147,
+      "title": "Lessons from Andalus"
+    },
+    {
+      "start": 147,
+      "end": 357,
+      "title": "The dangers of internal strife"
+    },
+    {
+      "start": 357,
+      "end": 568,
+      "title": "The story of El Cid"
+    },
+    {
+      "start": 568,
+      "end": 693,
+      "title": "Ibn Khaldun's observations"
+    },
+    {
+      "start": 693,
+      "end": 971,
+      "title": "Addressing modern Islamophobia"
+    },
+    {
+      "start": 971,
+      "end": 1088,
+      "title": "A call for unity and strategy"
+    }
+  ]
 }

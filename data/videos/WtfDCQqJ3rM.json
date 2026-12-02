@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1673,
-  "chapters": []
+  "uploadDate": "2026-09-22",
+  "duration": 1672,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 19,
+      "title": "The story of Ayyub"
+    },
+    {
+      "start": 19,
+      "end": 242,
+      "title": "Reflecting on blessings"
+    },
+    {
+      "start": 242,
+      "end": 353,
+      "title": "Maintaining blessings"
+    },
+    {
+      "start": 353,
+      "end": 781,
+      "title": "Mechanisms for gratitude"
+    },
+    {
+      "start": 781,
+      "end": 1142,
+      "title": "Warnings against ingratitude"
+    },
+    {
+      "start": 1142,
+      "end": 1337,
+      "title": "Lessons from history"
+    },
+    {
+      "start": 1337,
+      "end": 1672,
+      "title": "Responding to trials"
+    }
+  ]
 }

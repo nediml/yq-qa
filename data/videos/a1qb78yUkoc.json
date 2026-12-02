@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2138,
-  "chapters": []
+  "uploadDate": "2026-08-25",
+  "duration": 2137,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "The arrival of AI"
+    },
+    {
+      "start": 62,
+      "end": 235,
+      "title": "Defining artificial intelligence"
+    },
+    {
+      "start": 235,
+      "end": 456,
+      "title": "Islamic perspectives on AI"
+    },
+    {
+      "start": 456,
+      "end": 579,
+      "title": "Humanity versus machines"
+    },
+    {
+      "start": 579,
+      "end": 794,
+      "title": "Verification in the AI age"
+    },
+    {
+      "start": 794,
+      "end": 950,
+      "title": "AI and religious guidance"
+    },
+    {
+      "start": 950,
+      "end": 1137,
+      "title": "Combating intellectual laziness"
+    },
+    {
+      "start": 1137,
+      "end": 1528,
+      "title": "Spiritual dangers of information"
+    },
+    {
+      "start": 1528,
+      "end": 2137,
+      "title": "Addressing current Islamophobia"
+    }
+  ]
 }

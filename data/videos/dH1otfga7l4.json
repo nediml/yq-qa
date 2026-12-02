@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1794,
-  "chapters": []
+  "uploadDate": "2026-11-20",
+  "duration": 1793,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 127,
+      "title": "Age of distraction"
+    },
+    {
+      "start": 127,
+      "end": 467,
+      "title": "Importance of salah"
+    },
+    {
+      "start": 467,
+      "end": 785,
+      "title": "Power of dhikr and Quran"
+    },
+    {
+      "start": 785,
+      "end": 1103,
+      "title": "Purity and moral conduct"
+    },
+    {
+      "start": 1103,
+      "end": 1355,
+      "title": "Maintaining moral integrity"
+    },
+    {
+      "start": 1355,
+      "end": 1404,
+      "title": "Consistency in spirituality"
+    },
+    {
+      "start": 1404,
+      "end": 1793,
+      "title": "Rohingya genocide reflections"
+    }
+  ]
 }
