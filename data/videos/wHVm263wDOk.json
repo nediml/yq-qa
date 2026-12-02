@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 5295,
-  "chapters": []
+  "uploadDate": "2024-10-17",
+  "duration": 5294,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "Introduction"
+    },
+    {
+      "start": 175,
+      "end": 656,
+      "title": "Islamic views on democracy"
+    },
+    {
+      "start": 656,
+      "end": 968,
+      "title": "Layers of political action"
+    },
+    {
+      "start": 968,
+      "end": 1258,
+      "title": "Sharia principles for voting"
+    },
+    {
+      "start": 1258,
+      "end": 1563,
+      "title": "Critique of political boycotts"
+    },
+    {
+      "start": 1563,
+      "end": 1846,
+      "title": "Participation vs compliance"
+    },
+    {
+      "start": 1846,
+      "end": 2146,
+      "title": "Scholarship and election views"
+    },
+    {
+      "start": 2146,
+      "end": 2641,
+      "title": "Lesser of two evils"
+    },
+    {
+      "start": 2641,
+      "end": 3076,
+      "title": "Candidate endorsement"
+    },
+    {
+      "start": 3076,
+      "end": 3447,
+      "title": "Policy analysis"
+    },
+    {
+      "start": 3447,
+      "end": 4114,
+      "title": "American Muslim history"
+    },
+    {
+      "start": 4114,
+      "end": 4737,
+      "title": "Civil rights and engagement"
+    },
+    {
+      "start": 4737,
+      "end": 5294,
+      "title": "Future and conclusion"
+    }
+  ]
 }

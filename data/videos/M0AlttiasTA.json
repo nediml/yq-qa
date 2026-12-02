@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1113,
-  "chapters": []
+  "uploadDate": "2024-09-15",
+  "duration": 1112,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 125,
+      "title": "The dangers of argumentation"
+    },
+    {
+      "start": 125,
+      "end": 424,
+      "title": "Spiritual consequences"
+    },
+    {
+      "start": 424,
+      "end": 759,
+      "title": "Permissible vs prohibited"
+    },
+    {
+      "start": 759,
+      "end": 1069,
+      "title": "Choosing dignity over debate"
+    },
+    {
+      "start": 1069,
+      "end": 1112,
+      "title": "Conclusion"
+    }
+  ]
 }

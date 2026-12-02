@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1954,
-  "chapters": []
+  "uploadDate": "2024-08-12",
+  "duration": 1953,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 97,
+      "title": "Introduction to Bangladesh"
+    },
+    {
+      "start": 97,
+      "end": 271,
+      "title": "Early Islamic influence"
+    },
+    {
+      "start": 271,
+      "end": 420,
+      "title": "Political establishiment"
+    },
+    {
+      "start": 420,
+      "end": 661,
+      "title": "Sufi preachers"
+    },
+    {
+      "start": 661,
+      "end": 1025,
+      "title": "Mughal and Colonial era"
+    },
+    {
+      "start": 1025,
+      "end": 1435,
+      "title": "Battle of Plassey"
+    },
+    {
+      "start": 1435,
+      "end": 1618,
+      "title": "British Rule and Famine"
+    },
+    {
+      "start": 1618,
+      "end": 1953,
+      "title": "Freedom and Conclusion"
+    }
+  ]
 }

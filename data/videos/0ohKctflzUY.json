@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1129,
-  "chapters": []
+  "uploadDate": "2024-11-30",
+  "duration": 1128,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 204,
+      "title": "The Portuguese Empire"
+    },
+    {
+      "start": 204,
+      "end": 338,
+      "title": "Conflicts in India"
+    },
+    {
+      "start": 338,
+      "end": 508,
+      "title": "The Miri ship massacre"
+    },
+    {
+      "start": 508,
+      "end": 643,
+      "title": "Divine intervention"
+    },
+    {
+      "start": 643,
+      "end": 818,
+      "title": "1755 Lisbon earthquake"
+    },
+    {
+      "start": 818,
+      "end": 1128,
+      "title": "Legacy and lessons"
+    }
+  ]
 }

@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1960,
-  "chapters": []
+  "uploadDate": "2024-09-28",
+  "duration": 1959,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 90,
+      "end": 227,
+      "title": "Addressing complex dynamics"
+    },
+    {
+      "start": 227,
+      "end": 400,
+      "title": "Defensive perspective"
+    },
+    {
+      "start": 400,
+      "end": 578,
+      "title": "Islamic law and practice"
+    },
+    {
+      "start": 578,
+      "end": 780,
+      "title": "Realities of rigid policies"
+    },
+    {
+      "start": 780,
+      "end": 948,
+      "title": "Gradualism in implementation"
+    },
+    {
+      "start": 948,
+      "end": 1241,
+      "title": "Offensive on Western standards"
+    },
+    {
+      "start": 1241,
+      "end": 1409,
+      "title": "Selective Western outrage"
+    },
+    {
+      "start": 1409,
+      "end": 1632,
+      "title": "Hypocrisy and foreign policy"
+    },
+    {
+      "start": 1632,
+      "end": 1959,
+      "title": "Conclusion and call for unity"
+    }
+  ]
 }

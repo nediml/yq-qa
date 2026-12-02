@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2343,
-  "chapters": []
+  "uploadDate": "2024-11-06",
+  "duration": 2342,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 67,
+      "title": "Context and objectives"
+    },
+    {
+      "start": 67,
+      "end": 240,
+      "title": "Theological perspective"
+    },
+    {
+      "start": 240,
+      "end": 444,
+      "title": "Scholarship responsibility"
+    },
+    {
+      "start": 444,
+      "end": 620,
+      "title": "Addressing spiritual abuse"
+    },
+    {
+      "start": 620,
+      "end": 801,
+      "title": "Emotional reactions"
+    },
+    {
+      "start": 801,
+      "end": 1110,
+      "title": "Commercialization of dawa"
+    },
+    {
+      "start": 1110,
+      "end": 1268,
+      "title": "Separating faith from leaders"
+    },
+    {
+      "start": 1268,
+      "end": 1400,
+      "title": "Preventative community measures"
+    },
+    {
+      "start": 1400,
+      "end": 1975,
+      "title": "Handling gray areas"
+    },
+    {
+      "start": 1975,
+      "end": 2342,
+      "title": "Institutional protocols"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1179,
-  "chapters": []
+  "uploadDate": "2024-08-18",
+  "duration": 1178,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 183,
+      "title": "Introduction"
+    },
+    {
+      "start": 183,
+      "end": 532,
+      "title": "Overcoming Fear"
+    },
+    {
+      "start": 532,
+      "end": 555,
+      "title": "Allah Gives You Courage"
+    },
+    {
+      "start": 555,
+      "end": 627,
+      "title": "The Test"
+    },
+    {
+      "start": 627,
+      "end": 701,
+      "title": "Fear Factor"
+    },
+    {
+      "start": 701,
+      "end": 755,
+      "title": "Giving Charity"
+    },
+    {
+      "start": 755,
+      "end": 896,
+      "title": "Being Generous"
+    },
+    {
+      "start": 896,
+      "end": 1035,
+      "title": "Allah is with us"
+    },
+    {
+      "start": 1035,
+      "end": 1178,
+      "title": "Your biggest uncertainty"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1955,
-  "chapters": []
+  "uploadDate": "2024-11-09",
+  "duration": 1954,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 89,
+      "title": "Prophetic warnings"
+    },
+    {
+      "start": 89,
+      "end": 236,
+      "title": "Understanding current trials"
+    },
+    {
+      "start": 236,
+      "end": 467,
+      "title": "Wisdom behind hardships"
+    },
+    {
+      "start": 467,
+      "end": 678,
+      "title": "Success is based on effort"
+    },
+    {
+      "start": 678,
+      "end": 898,
+      "title": "Hope in the hereafter"
+    },
+    {
+      "start": 898,
+      "end": 1133,
+      "title": "Focus on personal duties"
+    },
+    {
+      "start": 1133,
+      "end": 1342,
+      "title": "Finding stability in worship"
+    },
+    {
+      "start": 1342,
+      "end": 1954,
+      "title": "Addressing community scandals"
+    }
+  ]
 }
