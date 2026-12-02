@@ -4,7 +4,38 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2024-03-30",
   "duration": 600,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 76,
+      "title": "Hope in good deeds"
+    },
+    {
+      "start": 76,
+      "end": 178,
+      "title": "Story of the companion"
+    },
+    {
+      "start": 178,
+      "end": 260,
+      "title": "Continuity of good deeds"
+    },
+    {
+      "start": 260,
+      "end": 348,
+      "title": "The repentant sinner"
+    },
+    {
+      "start": 348,
+      "end": 449,
+      "title": "The story of the dog"
+    },
+    {
+      "start": 449,
+      "end": 600,
+      "title": "Call to action for Ramadan"
+    }
+  ]
 }

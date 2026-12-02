@@ -4,7 +4,48 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 1212,
-  "chapters": []
+  "uploadDate": "2025-03-25",
+  "duration": 1211,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "Introduction"
+    },
+    {
+      "start": 27,
+      "end": 213,
+      "title": "Background"
+    },
+    {
+      "start": 213,
+      "end": 386,
+      "title": "Thumamah ibn Uthal's Capture"
+    },
+    {
+      "start": 386,
+      "end": 602,
+      "title": "What was the Prophet's (PBUH) Punishment for Thumamah?"
+    },
+    {
+      "start": 602,
+      "end": 682,
+      "title": "The Lessons from Thumamah's Story"
+    },
+    {
+      "start": 682,
+      "end": 884,
+      "title": "Thumamah Journey of Umrah"
+    },
+    {
+      "start": 884,
+      "end": 1140,
+      "title": "The First Boycott in Islam"
+    },
+    {
+      "start": 1140,
+      "end": 1211,
+      "title": "Reflections from Thumamah ibn Uthal's Life"
+    }
+  ]
 }

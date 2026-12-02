@@ -4,7 +4,23 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 115,
-  "chapters": []
+  "uploadDate": "2024-09-26",
+  "duration": 114,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "The challenges of social media"
+    },
+    {
+      "start": 27,
+      "end": 46,
+      "title": "Return to communication"
+    },
+    {
+      "start": 46,
+      "end": 114,
+      "title": "New newsletter announcement"
+    }
+  ]
 }

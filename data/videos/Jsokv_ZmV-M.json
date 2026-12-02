@@ -4,7 +4,38 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2021-05-10",
   "duration": 1122,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 140,
+      "title": "Intro"
+    },
+    {
+      "start": 140,
+      "end": 256,
+      "title": "The Paradigm"
+    },
+    {
+      "start": 256,
+      "end": 410,
+      "title": "The inevitability of death"
+    },
+    {
+      "start": 410,
+      "end": 495,
+      "title": "Two scenarios"
+    },
+    {
+      "start": 495,
+      "end": 823,
+      "title": "Angel of death"
+    },
+    {
+      "start": 823,
+      "end": 1122,
+      "title": "A scary hadith"
+    }
+  ]
 }

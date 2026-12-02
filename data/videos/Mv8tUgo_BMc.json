@@ -4,7 +4,63 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2020-04-11",
   "duration": 3305,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "Introduction to series"
+    },
+    {
+      "start": 35,
+      "end": 182,
+      "title": "Understanding Kufur"
+    },
+    {
+      "start": 182,
+      "end": 385,
+      "title": "Linguistic definition"
+    },
+    {
+      "start": 385,
+      "end": 659,
+      "title": "Categories of non-believers"
+    },
+    {
+      "start": 659,
+      "end": 1092,
+      "title": "Defining Shirk"
+    },
+    {
+      "start": 1092,
+      "end": 1367,
+      "title": "Understanding Nifaq"
+    },
+    {
+      "start": 1367,
+      "end": 1575,
+      "title": "Legal vs theological"
+    },
+    {
+      "start": 1575,
+      "end": 2124,
+      "title": "Types of Kufur"
+    },
+    {
+      "start": 2124,
+      "end": 2402,
+      "title": "Sins vs Kufur"
+    },
+    {
+      "start": 2402,
+      "end": 2702,
+      "title": "Major vs minor kufur"
+    },
+    {
+      "start": 2702,
+      "end": 3305,
+      "title": "Warning against takfir"
+    }
+  ]
 }

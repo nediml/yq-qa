@@ -4,7 +4,73 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 5788,
-  "chapters": []
+  "uploadDate": "2019-10-31",
+  "duration": 5787,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "Introduction to jinn"
+    },
+    {
+      "start": 178,
+      "end": 315,
+      "title": "Scholar introduction"
+    },
+    {
+      "start": 315,
+      "end": 949,
+      "title": "Nature of jinn"
+    },
+    {
+      "start": 949,
+      "end": 1204,
+      "title": "Understanding sorcery"
+    },
+    {
+      "start": 1204,
+      "end": 1517,
+      "title": "Jinn motivations"
+    },
+    {
+      "start": 1517,
+      "end": 1679,
+      "title": "Types of sorcery"
+    },
+    {
+      "start": 1679,
+      "end": 2006,
+      "title": "Signs of affliction"
+    },
+    {
+      "start": 2006,
+      "end": 2206,
+      "title": "Healing with ruqyah"
+    },
+    {
+      "start": 2206,
+      "end": 2636,
+      "title": "Magic techniques"
+    },
+    {
+      "start": 2636,
+      "end": 3212,
+      "title": "Symptoms and protection"
+    },
+    {
+      "start": 3212,
+      "end": 3757,
+      "title": "Ruqyah methods"
+    },
+    {
+      "start": 3757,
+      "end": 4584,
+      "title": "Dangerous practices"
+    },
+    {
+      "start": 4584,
+      "end": 5787,
+      "title": "Q&A and conclusion"
+    }
+  ]
 }
