@@ -6,7 +6,143 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4146,
-  "chapters": []
+  "uploadDate": "2012-07-22",
+  "duration": 4145,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Introduction to Sira"
+    },
+    {
+      "start": 74,
+      "end": 175,
+      "title": "Definition of Sira"
+    },
+    {
+      "start": 175,
+      "end": 309,
+      "title": "Benefits of studying Sira"
+    },
+    {
+      "start": 309,
+      "end": 440,
+      "title": "Increasing love and devotion"
+    },
+    {
+      "start": 440,
+      "end": 547,
+      "title": "Understanding the Quran"
+    },
+    {
+      "start": 547,
+      "end": 655,
+      "title": "Spiritual boost and optimism"
+    },
+    {
+      "start": 655,
+      "end": 864,
+      "title": "Sira as a miracle"
+    },
+    {
+      "start": 864,
+      "end": 1011,
+      "title": "Methodology for revival"
+    },
+    {
+      "start": 1011,
+      "end": 1174,
+      "title": "Defending the Prophet"
+    },
+    {
+      "start": 1174,
+      "end": 1305,
+      "title": "The best generation"
+    },
+    {
+      "start": 1305,
+      "end": 1583,
+      "title": "Primary sources of Sira"
+    },
+    {
+      "start": 1583,
+      "end": 1815,
+      "title": "Classical Sira books"
+    },
+    {
+      "start": 1815,
+      "end": 2020,
+      "title": "Ibn Ishaq's contribution"
+    },
+    {
+      "start": 2020,
+      "end": 2210,
+      "title": "Role of Ibn Hisham"
+    },
+    {
+      "start": 2210,
+      "end": 2346,
+      "title": "Historical manuscripts"
+    },
+    {
+      "start": 2346,
+      "end": 2476,
+      "title": "Other biographical sources"
+    },
+    {
+      "start": 2476,
+      "end": 2603,
+      "title": "Introduction to Arab tribes"
+    },
+    {
+      "start": 2603,
+      "end": 2749,
+      "title": "Extinct Arab civilizations"
+    },
+    {
+      "start": 2749,
+      "end": 2923,
+      "title": "The Qahtani Arabs"
+    },
+    {
+      "start": 2923,
+      "end": 3101,
+      "title": "Origins of the Semitic people"
+    },
+    {
+      "start": 3101,
+      "end": 3266,
+      "title": "Adnani Arabs and Ismail"
+    },
+    {
+      "start": 3266,
+      "end": 3419,
+      "title": "Ismail in Arabia"
+    },
+    {
+      "start": 3419,
+      "end": 3511,
+      "title": "Prestige of the Adnani"
+    },
+    {
+      "start": 3511,
+      "end": 3719,
+      "title": "Class methodology and goals"
+    },
+    {
+      "start": 3719,
+      "end": 3836,
+      "title": "Recommended Sira books"
+    },
+    {
+      "start": 3836,
+      "end": 4004,
+      "title": "Critique of sources"
+    },
+    {
+      "start": 4004,
+      "end": 4145,
+      "title": "Final questions and wrap up"
+    }
+  ]
 }

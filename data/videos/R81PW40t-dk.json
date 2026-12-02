@@ -6,7 +6,63 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4361,
-  "chapters": []
+  "uploadDate": "2012-07-25",
+  "duration": 4360,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "Introduction to early life"
+    },
+    {
+      "start": 93,
+      "end": 401,
+      "title": "Custom of desert fostering"
+    },
+    {
+      "start": 401,
+      "end": 559,
+      "title": "Banu Sa'd and Ibrahim's dua"
+    },
+    {
+      "start": 559,
+      "end": 940,
+      "title": "Halima's story and miracles"
+    },
+    {
+      "start": 940,
+      "end": 1530,
+      "title": "Cleansing of the heart"
+    },
+    {
+      "start": 1530,
+      "end": 1804,
+      "title": "Reunion with foster mother"
+    },
+    {
+      "start": 1804,
+      "end": 2043,
+      "title": "Journey to Yathrib and death"
+    },
+    {
+      "start": 2043,
+      "end": 2306,
+      "title": "Visiting Amina's grave"
+    },
+    {
+      "start": 2306,
+      "end": 2646,
+      "title": "Care of Abdul Muttalib"
+    },
+    {
+      "start": 2646,
+      "end": 3081,
+      "title": "Wisdom behind his trials"
+    },
+    {
+      "start": 3081,
+      "end": 4360,
+      "title": "Journey to Syria analysis"
+    }
+  ]
 }

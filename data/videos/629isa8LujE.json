@@ -6,7 +6,58 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4642,
-  "chapters": []
+  "uploadDate": "2015-01-24",
+  "duration": 4641,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 124,
+      "title": "The ancient Arabs"
+    },
+    {
+      "start": 124,
+      "end": 442,
+      "title": "Pure and Arabized Arabs"
+    },
+    {
+      "start": 442,
+      "end": 746,
+      "title": "Lineage of Prophet Muhammad"
+    },
+    {
+      "start": 746,
+      "end": 1450,
+      "title": "Debating timelines and genealogy"
+    },
+    {
+      "start": 1450,
+      "end": 2007,
+      "title": "Nobility of Prophet's lineage"
+    },
+    {
+      "start": 2007,
+      "end": 2223,
+      "title": "Origins of the Quraish tribe"
+    },
+    {
+      "start": 2223,
+      "end": 2741,
+      "title": "Ancestors who reshaped Mecca"
+    },
+    {
+      "start": 2741,
+      "end": 3661,
+      "title": "Hashim's legacy and trade"
+    },
+    {
+      "start": 3661,
+      "end": 4205,
+      "title": "Abdul Muttalib's stories"
+    },
+    {
+      "start": 4205,
+      "end": 4641,
+      "title": "The year of the elephant"
+    }
+  ]
 }

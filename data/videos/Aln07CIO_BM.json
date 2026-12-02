@@ -6,7 +6,48 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4171,
-  "chapters": []
+  "uploadDate": "2012-07-24",
+  "duration": 4170,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 487,
+      "title": "The nature of pre-Islamic idolatry"
+    },
+    {
+      "start": 487,
+      "end": 1004,
+      "title": "Why Allah chose Arabia for prophecy"
+    },
+    {
+      "start": 1004,
+      "end": 1571,
+      "title": "Arab characteristics and Abraham's prayer"
+    },
+    {
+      "start": 1571,
+      "end": 1846,
+      "title": "Lineage of the Prophet and his parents"
+    },
+    {
+      "start": 1846,
+      "end": 2237,
+      "title": "The marriage and death of Abdullah"
+    },
+    {
+      "start": 2237,
+      "end": 3266,
+      "title": "The birth of the Prophet and the date"
+    },
+    {
+      "start": 3266,
+      "end": 3784,
+      "title": "Events and omens surrounding the birth"
+    },
+    {
+      "start": 3784,
+      "end": 4170,
+      "title": "Early life events and the name Muhammad"
+    }
+  ]
 }

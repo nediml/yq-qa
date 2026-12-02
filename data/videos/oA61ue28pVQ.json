@@ -6,7 +6,113 @@
   "playlists": [
     "PL6FB4FF5E6FDD28C7"
   ],
-  "uploadDate": null,
-  "duration": 1349,
-  "chapters": []
+  "uploadDate": "2012-08-18",
+  "duration": 1348,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Intro"
+    },
+    {
+      "start": 60,
+      "end": 111,
+      "title": "Ramadan with a small window"
+    },
+    {
+      "start": 111,
+      "end": 156,
+      "title": "We will miss Ramadan"
+    },
+    {
+      "start": 156,
+      "end": 191,
+      "title": "The spirit of Ramadan"
+    },
+    {
+      "start": 191,
+      "end": 267,
+      "title": "What makes us feel"
+    },
+    {
+      "start": 267,
+      "end": 301,
+      "title": "Your bodies are tired"
+    },
+    {
+      "start": 301,
+      "end": 359,
+      "title": "The only productive thing you can do"
+    },
+    {
+      "start": 359,
+      "end": 398,
+      "title": "The biggest benefit of Ramadan"
+    },
+    {
+      "start": 398,
+      "end": 462,
+      "title": "The greatest of all pleasures"
+    },
+    {
+      "start": 462,
+      "end": 491,
+      "title": "The life of the soul"
+    },
+    {
+      "start": 491,
+      "end": 552,
+      "title": "The soul takes over"
+    },
+    {
+      "start": 552,
+      "end": 610,
+      "title": "The motif of light"
+    },
+    {
+      "start": 610,
+      "end": 676,
+      "title": "If something caused him any problems"
+    },
+    {
+      "start": 676,
+      "end": 716,
+      "title": "What are we going to do after Ramadan"
+    },
+    {
+      "start": 716,
+      "end": 791,
+      "title": "Signs of an accepted good deed"
+    },
+    {
+      "start": 791,
+      "end": 895,
+      "title": "The 5 daily salawats"
+    },
+    {
+      "start": 895,
+      "end": 941,
+      "title": "Ramadan has taught us consistency"
+    },
+    {
+      "start": 941,
+      "end": 1028,
+      "title": "Whats your watch time"
+    },
+    {
+      "start": 1028,
+      "end": 1095,
+      "title": "You seek pleasure"
+    },
+    {
+      "start": 1095,
+      "end": 1213,
+      "title": "You feel proud"
+    },
+    {
+      "start": 1213,
+      "end": 1348,
+      "title": "You feel lonely"
+    }
+  ]
 }

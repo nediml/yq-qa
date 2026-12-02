@@ -6,7 +6,103 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4351,
-  "chapters": []
+  "uploadDate": "2012-07-26",
+  "duration": 4350,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Transitioning from Ramadan"
+    },
+    {
+      "start": 96,
+      "end": 242,
+      "title": "Methods for spiritual growth"
+    },
+    {
+      "start": 242,
+      "end": 300,
+      "title": "Recap of early life events"
+    },
+    {
+      "start": 300,
+      "end": 661,
+      "title": "Journey to Syria and Bahira"
+    },
+    {
+      "start": 661,
+      "end": 757,
+      "title": "Critique of historical reports"
+    },
+    {
+      "start": 757,
+      "end": 911,
+      "title": "Syria journey analysis"
+    },
+    {
+      "start": 911,
+      "end": 1003,
+      "title": "Documentation of early life"
+    },
+    {
+      "start": 1003,
+      "end": 1204,
+      "title": "The Prophet as a shepherd"
+    },
+    {
+      "start": 1204,
+      "end": 1591,
+      "title": "Wisdom behind shepherding"
+    },
+    {
+      "start": 1591,
+      "end": 1830,
+      "title": "Value of manual labor"
+    },
+    {
+      "start": 1830,
+      "end": 1922,
+      "title": "Allah's protection and guidance"
+    },
+    {
+      "start": 1922,
+      "end": 2250,
+      "title": "The Fijar wars"
+    },
+    {
+      "start": 2250,
+      "end": 2603,
+      "title": "The Treaty of Hilf al-Fudul"
+    },
+    {
+      "start": 2603,
+      "end": 2859,
+      "title": "The pact of Hilf al-Fudul"
+    },
+    {
+      "start": 2859,
+      "end": 3055,
+      "title": "Lessons from the treaties"
+    },
+    {
+      "start": 3055,
+      "end": 3225,
+      "title": "Community involvement"
+    },
+    {
+      "start": 3225,
+      "end": 3334,
+      "title": "Status of the Prophet"
+    },
+    {
+      "start": 3334,
+      "end": 3429,
+      "title": "Future topics and concluding"
+    },
+    {
+      "start": 3429,
+      "end": 4350,
+      "title": "Q&A on faith and activism"
+    }
+  ]
 }

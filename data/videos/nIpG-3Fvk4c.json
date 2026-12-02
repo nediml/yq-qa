@@ -6,7 +6,103 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 5181,
-  "chapters": []
+  "uploadDate": "2012-07-28",
+  "duration": 5180,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 278,
+      "title": "Symbolism of rebuilding"
+    },
+    {
+      "start": 278,
+      "end": 513,
+      "title": "Purifying Kaaba funding"
+    },
+    {
+      "start": 513,
+      "end": 1029,
+      "title": "Story of Zayd ibn Harithah"
+    },
+    {
+      "start": 1029,
+      "end": 1267,
+      "title": "Zayd chooses the Prophet"
+    },
+    {
+      "start": 1267,
+      "end": 1503,
+      "title": "Zayd's life and status"
+    },
+    {
+      "start": 1503,
+      "end": 1618,
+      "title": "Zayd's marriages and leadership"
+    },
+    {
+      "start": 1618,
+      "end": 1717,
+      "title": "Martyrdom at Mutah"
+    },
+    {
+      "start": 1717,
+      "end": 1952,
+      "title": "Legacy of Zayd"
+    },
+    {
+      "start": 1952,
+      "end": 2216,
+      "title": "Pre-revelation signs"
+    },
+    {
+      "start": 2216,
+      "end": 2501,
+      "title": "True dreams and revelations"
+    },
+    {
+      "start": 2501,
+      "end": 2783,
+      "title": "The first revelation"
+    },
+    {
+      "start": 2783,
+      "end": 3033,
+      "title": "Interpretation of Iqra"
+    },
+    {
+      "start": 3033,
+      "end": 3665,
+      "title": "Significance of Iqra"
+    },
+    {
+      "start": 3665,
+      "end": 3933,
+      "title": "Khadijah's consolation"
+    },
+    {
+      "start": 3933,
+      "end": 4162,
+      "title": "Consultation with Waraqah"
+    },
+    {
+      "start": 4162,
+      "end": 4330,
+      "title": "Waraqah's predictions"
+    },
+    {
+      "start": 4330,
+      "end": 4440,
+      "title": "Intermission of revelation"
+    },
+    {
+      "start": 4440,
+      "end": 4535,
+      "title": "Second revelation"
+    },
+    {
+      "start": 4535,
+      "end": 5180,
+      "title": "Questions and answers"
+    }
+  ]
 }

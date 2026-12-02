@@ -6,7 +6,38 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4356,
-  "chapters": []
+  "uploadDate": "2012-07-27",
+  "duration": 4355,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 27,
+      "end": 54,
+      "title": "Pre Prophethood Stories"
+    },
+    {
+      "start": 54,
+      "end": 1269,
+      "title": "Marriage to Khadija"
+    },
+    {
+      "start": 1269,
+      "end": 2860,
+      "title": "First Marriage"
+    },
+    {
+      "start": 2860,
+      "end": 4041,
+      "title": "Incident of the Building of the Kaaba"
+    },
+    {
+      "start": 4041,
+      "end": 4355,
+      "title": "Door of the Kaaba"
+    }
+  ]
 }

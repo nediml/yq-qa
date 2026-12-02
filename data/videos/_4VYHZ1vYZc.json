@@ -6,7 +6,43 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4636,
-  "chapters": []
+  "uploadDate": "2012-07-30",
+  "duration": 4635,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 630,
+      "title": "The Private Dawa Stage"
+    },
+    {
+      "start": 630,
+      "end": 1028,
+      "title": "The Five Stages of Dawa"
+    },
+    {
+      "start": 1028,
+      "end": 1467,
+      "title": "Public Dawa to Relatives"
+    },
+    {
+      "start": 1467,
+      "end": 1811,
+      "title": "Proclaiming Dawa in Mecca"
+    },
+    {
+      "start": 1811,
+      "end": 2635,
+      "title": "Quarysh Pressure on Abu Talib"
+    },
+    {
+      "start": 2635,
+      "end": 4108,
+      "title": "The Fate of Abu Talib"
+    },
+    {
+      "start": 4108,
+      "end": 4635,
+      "title": "Q&A on Sharia and History"
+    }
+  ]
 }

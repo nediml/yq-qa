@@ -6,7 +6,63 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 2731,
-  "chapters": []
+  "uploadDate": "2012-07-20",
+  "duration": 2730,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 274,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 274,
+      "end": 556,
+      "title": "Names and meanings"
+    },
+    {
+      "start": 556,
+      "end": 710,
+      "title": "Praised in heaven and earth"
+    },
+    {
+      "start": 710,
+      "end": 953,
+      "title": "The day of judgment intercession"
+    },
+    {
+      "start": 953,
+      "end": 1246,
+      "title": "Al-Maqam al-Mahmud"
+    },
+    {
+      "start": 1246,
+      "end": 1561,
+      "title": "Names indicating erasure of kufr"
+    },
+    {
+      "start": 1561,
+      "end": 1825,
+      "title": "Prophet for all humanity"
+    },
+    {
+      "start": 1825,
+      "end": 2084,
+      "title": "Divine help and largest ummah"
+    },
+    {
+      "start": 2084,
+      "end": 2235,
+      "title": "The miraculous Quran and night journey"
+    },
+    {
+      "start": 2235,
+      "end": 2493,
+      "title": "Special privileges in paradise"
+    },
+    {
+      "start": 2493,
+      "end": 2730,
+      "title": "Conclusion"
+    }
+  ]
 }
