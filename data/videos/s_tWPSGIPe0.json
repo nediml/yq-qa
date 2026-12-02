@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2356,
-  "chapters": []
+  "uploadDate": "2025-09-15",
+  "duration": 2355,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 221,
+      "title": "Introduction to evil eye"
+    },
+    {
+      "start": 221,
+      "end": 840,
+      "title": "Historical context"
+    },
+    {
+      "start": 840,
+      "end": 1195,
+      "title": "Universal belief in evil eye"
+    },
+    {
+      "start": 1195,
+      "end": 1765,
+      "title": "Evil eye in the Quran"
+    },
+    {
+      "start": 1765,
+      "end": 2355,
+      "title": "Evil eye in the Sunnah"
+    }
+  ]
 }

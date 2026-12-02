@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2012,
-  "chapters": []
+  "uploadDate": "2025-07-15",
+  "duration": 2011,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 66,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 66,
+      "end": 240,
+      "title": "Favors to children of Israel"
+    },
+    {
+      "start": 240,
+      "end": 393,
+      "title": "The ascent of Prophet Dawud"
+    },
+    {
+      "start": 393,
+      "end": 526,
+      "title": "Prophet kings and gratitude"
+    },
+    {
+      "start": 526,
+      "end": 650,
+      "title": "Inheritance and unique gifts"
+    },
+    {
+      "start": 650,
+      "end": 801,
+      "title": "Language of birds and modesty"
+    },
+    {
+      "start": 801,
+      "end": 933,
+      "title": "Communication with animals"
+    },
+    {
+      "start": 933,
+      "end": 1057,
+      "title": "Subjugation of the jinns"
+    },
+    {
+      "start": 1057,
+      "end": 1173,
+      "title": "Misconceptions of controlling jinns"
+    },
+    {
+      "start": 1173,
+      "end": 1327,
+      "title": "The valley of ants and gratitude"
+    },
+    {
+      "start": 1327,
+      "end": 1473,
+      "title": "The missing Hoopoe bird"
+    },
+    {
+      "start": 1473,
+      "end": 1682,
+      "title": "Kingdom of Sheba discovered"
+    },
+    {
+      "start": 1682,
+      "end": 1784,
+      "title": "The throne and idolatry"
+    },
+    {
+      "start": 1784,
+      "end": 2011,
+      "title": "A message to the Queen"
+    }
+  ]
 }

@@ -6,7 +6,128 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 6792,
-  "chapters": []
+  "uploadDate": "2025-09-09",
+  "duration": 6791,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 118,
+      "title": "Introduction of Dr. Yasir"
+    },
+    {
+      "start": 118,
+      "end": 239,
+      "title": "Reception of the new book"
+    },
+    {
+      "start": 239,
+      "end": 384,
+      "title": "Dealing with online criticism"
+    },
+    {
+      "start": 384,
+      "end": 622,
+      "title": "Contextualizing scholarly views"
+    },
+    {
+      "start": 622,
+      "end": 810,
+      "title": "Shifting perspectives on salafism"
+    },
+    {
+      "start": 810,
+      "end": 1153,
+      "title": "Positives and negatives of salafism"
+    },
+    {
+      "start": 1153,
+      "end": 1301,
+      "title": "Psychology over theology"
+    },
+    {
+      "start": 1301,
+      "end": 1570,
+      "title": "Understanding religious rituals"
+    },
+    {
+      "start": 1570,
+      "end": 1712,
+      "title": "Embracing ideological diversity"
+    },
+    {
+      "start": 1712,
+      "end": 1953,
+      "title": "Personal spiritual journeys"
+    },
+    {
+      "start": 1953,
+      "end": 2405,
+      "title": "Lessons from companions"
+    },
+    {
+      "start": 2405,
+      "end": 2800,
+      "title": "Rethinking seminary education"
+    },
+    {
+      "start": 2800,
+      "end": 3056,
+      "title": "Western seminary challenges"
+    },
+    {
+      "start": 3056,
+      "end": 3317,
+      "title": "Integrating psychology and Islam"
+    },
+    {
+      "start": 3317,
+      "end": 3773,
+      "title": "History of Islamic knowledge"
+    },
+    {
+      "start": 3773,
+      "end": 4080,
+      "title": "Absorbing external knowledge"
+    },
+    {
+      "start": 4080,
+      "end": 4403,
+      "title": "Critique of cultural isolation"
+    },
+    {
+      "start": 4403,
+      "end": 4776,
+      "title": "Philanthropy and community"
+    },
+    {
+      "start": 4776,
+      "end": 5099,
+      "title": "Reflecting on institutional progress"
+    },
+    {
+      "start": 5099,
+      "end": 5467,
+      "title": "Future of Western Islam"
+    },
+    {
+      "start": 5467,
+      "end": 5836,
+      "title": "Localizing charity efforts"
+    },
+    {
+      "start": 5836,
+      "end": 6210,
+      "title": "Funding and authenticity"
+    },
+    {
+      "start": 6210,
+      "end": 6400,
+      "title": "Navigating political suppression"
+    },
+    {
+      "start": 6400,
+      "end": 6791,
+      "title": "Hijra vs staying in the West"
+    }
+  ]
 }

@@ -6,7 +6,93 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 7230,
-  "chapters": []
+  "uploadDate": "2025-07-22",
+  "duration": 7229,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 105,
+      "title": "Introduction"
+    },
+    {
+      "start": 105,
+      "end": 302,
+      "title": "Motivation for the book"
+    },
+    {
+      "start": 302,
+      "end": 565,
+      "title": "Anticipated reception"
+    },
+    {
+      "start": 565,
+      "end": 800,
+      "title": "Defining proto-Salafism"
+    },
+    {
+      "start": 800,
+      "end": 1161,
+      "title": "Legacy of Ibn Taymiyyah"
+    },
+    {
+      "start": 1161,
+      "end": 1665,
+      "title": "Unique methodological contributions"
+    },
+    {
+      "start": 1665,
+      "end": 2082,
+      "title": "Construction of Taymiyyah's legacy"
+    },
+    {
+      "start": 2082,
+      "end": 2217,
+      "title": "Western academic analysis"
+    },
+    {
+      "start": 2217,
+      "end": 2400,
+      "title": "Contrasting views of Abdul Wahhab"
+    },
+    {
+      "start": 2400,
+      "end": 3399,
+      "title": "Takfir and violence in Wahhabism"
+    },
+    {
+      "start": 3399,
+      "end": 3784,
+      "title": "Future of the movement"
+    },
+    {
+      "start": 3784,
+      "end": 4226,
+      "title": "Saudi petrodollars and growth"
+    },
+    {
+      "start": 4226,
+      "end": 4427,
+      "title": "Typology of the movement"
+    },
+    {
+      "start": 4427,
+      "end": 5078,
+      "title": "Academic analysis of jihadism"
+    },
+    {
+      "start": 5078,
+      "end": 5806,
+      "title": "Post-Salafism"
+    },
+    {
+      "start": 5806,
+      "end": 6255,
+      "title": "Academic scholarship and belief"
+    },
+    {
+      "start": 6255,
+      "end": 7229,
+      "title": "Conclusion"
+    }
+  ]
 }

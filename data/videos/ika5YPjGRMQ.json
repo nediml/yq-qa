@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2851,
-  "chapters": []
+  "uploadDate": "2025-09-24",
+  "duration": 2850,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 81,
+      "title": "Purpose and motivations"
+    },
+    {
+      "start": 81,
+      "end": 261,
+      "title": "Handling fame and titles"
+    },
+    {
+      "start": 261,
+      "end": 435,
+      "title": "The test of leadership"
+    },
+    {
+      "start": 435,
+      "end": 602,
+      "title": "Responding to critics"
+    },
+    {
+      "start": 602,
+      "end": 848,
+      "title": "Nuance in religious advice"
+    },
+    {
+      "start": 848,
+      "end": 1037,
+      "title": "Practical Dawah realities"
+    },
+    {
+      "start": 1037,
+      "end": 1259,
+      "title": "Youth and life lessons"
+    },
+    {
+      "start": 1259,
+      "end": 1432,
+      "title": "Combating sectarianism"
+    },
+    {
+      "start": 1432,
+      "end": 1805,
+      "title": "Balancing private and public"
+    },
+    {
+      "start": 1805,
+      "end": 2136,
+      "title": "Legacy and cooperation"
+    },
+    {
+      "start": 2136,
+      "end": 2520,
+      "title": "Niche approaches in Dawah"
+    },
+    {
+      "start": 2520,
+      "end": 2850,
+      "title": "Final reflections and dua"
+    }
+  ]
 }

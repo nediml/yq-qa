@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 5390,
-  "chapters": []
+  "uploadDate": "2025-07-10",
+  "duration": 5389,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 128,
+      "end": 247,
+      "title": "Books on salafism"
+    },
+    {
+      "start": 247,
+      "end": 516,
+      "title": "Adressing critique"
+    },
+    {
+      "start": 516,
+      "end": 730,
+      "title": "The insider perspective"
+    },
+    {
+      "start": 730,
+      "end": 1075,
+      "title": "Albani's methodology"
+    },
+    {
+      "start": 1075,
+      "end": 1521,
+      "title": "Understanding authority"
+    },
+    {
+      "start": 1521,
+      "end": 2232,
+      "title": "Albani's global impact"
+    },
+    {
+      "start": 2232,
+      "end": 2649,
+      "title": "Evolution of scholarship"
+    },
+    {
+      "start": 2649,
+      "end": 3307,
+      "title": "Salafism in America"
+    },
+    {
+      "start": 3307,
+      "end": 3532,
+      "title": "The need for unity"
+    },
+    {
+      "start": 3532,
+      "end": 4134,
+      "title": "Scholarly growth and views"
+    },
+    {
+      "start": 4134,
+      "end": 5389,
+      "title": "Conclusion"
+    }
+  ]
 }

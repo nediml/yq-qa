@@ -6,7 +6,113 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4401,
-  "chapters": []
+  "uploadDate": "2025-07-03",
+  "duration": 4400,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 204,
+      "title": "Introduction to celebrations"
+    },
+    {
+      "start": 204,
+      "end": 372,
+      "title": "Summary of fatwas"
+    },
+    {
+      "start": 372,
+      "end": 523,
+      "title": "The argument against holidays"
+    },
+    {
+      "start": 523,
+      "end": 765,
+      "title": "Concept of Eid in Islam"
+    },
+    {
+      "start": 765,
+      "end": 951,
+      "title": "Alternative scholarly view"
+    },
+    {
+      "start": 951,
+      "end": 1100,
+      "title": "Technical definition of Bida"
+    },
+    {
+      "start": 1100,
+      "end": 1368,
+      "title": "Interpreting Hadith on festivals"
+    },
+    {
+      "start": 1368,
+      "end": 1508,
+      "title": "Ibn Taymiyyah's perspective"
+    },
+    {
+      "start": 1508,
+      "end": 1695,
+      "title": "Linguistic meaning of Eid"
+    },
+    {
+      "start": 1695,
+      "end": 1977,
+      "title": "Imitation and cultural context"
+    },
+    {
+      "start": 1977,
+      "end": 2243,
+      "title": "Cultural identity and adoption"
+    },
+    {
+      "start": 2243,
+      "end": 2424,
+      "title": "Defining 'imitation' legally"
+    },
+    {
+      "start": 2424,
+      "end": 2777,
+      "title": "Psychology of cultural change"
+    },
+    {
+      "start": 2777,
+      "end": 2947,
+      "title": "Rules for adopting culture"
+    },
+    {
+      "start": 2947,
+      "end": 3135,
+      "title": "Origin versus perception"
+    },
+    {
+      "start": 3135,
+      "end": 3333,
+      "title": "Consistency in ruling"
+    },
+    {
+      "start": 3333,
+      "end": 3400,
+      "title": "Case study: Thanksgiving"
+    },
+    {
+      "start": 3400,
+      "end": 3561,
+      "title": "Conclusion on holiday rulings"
+    },
+    {
+      "start": 3561,
+      "end": 3727,
+      "title": "Summary of holiday categories"
+    },
+    {
+      "start": 3727,
+      "end": 3904,
+      "title": "Halloween and secularization"
+    },
+    {
+      "start": 3904,
+      "end": 4400,
+      "title": "Final verdict on celebrations"
+    }
+  ]
 }

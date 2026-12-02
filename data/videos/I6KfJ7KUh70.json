@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-09-13",
   "duration": 3702,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 171,
+      "title": "Introduction"
+    },
+    {
+      "start": 171,
+      "end": 247,
+      "title": "Context of French Muslims"
+    },
+    {
+      "start": 247,
+      "end": 741,
+      "title": "Seeking knowledgeable leaders"
+    },
+    {
+      "start": 741,
+      "end": 1073,
+      "title": "Balanced approach"
+    },
+    {
+      "start": 1073,
+      "end": 1381,
+      "title": "Role of Muslims in the West"
+    },
+    {
+      "start": 1381,
+      "end": 1759,
+      "title": "Citizenship and rights"
+    },
+    {
+      "start": 1759,
+      "end": 2086,
+      "title": "Proactive vs reactive"
+    },
+    {
+      "start": 2086,
+      "end": 2628,
+      "title": "The importance of voting"
+    },
+    {
+      "start": 2628,
+      "end": 3031,
+      "title": "Political engagement"
+    },
+    {
+      "start": 3031,
+      "end": 3301,
+      "title": "Future vision"
+    },
+    {
+      "start": 3301,
+      "end": 3702,
+      "title": "Final advice and conclusion"
+    }
+  ]
 }

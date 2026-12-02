@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1811,
-  "chapters": []
+  "uploadDate": "2025-07-02",
+  "duration": 1810,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 107,
+      "title": "Napoleon's Egypt invasion"
+    },
+    {
+      "start": 107,
+      "end": 268,
+      "title": "Technological disparity"
+    },
+    {
+      "start": 268,
+      "end": 487,
+      "title": "Tactics and propaganda"
+    },
+    {
+      "start": 487,
+      "end": 748,
+      "title": "Legitimizing the regime"
+    },
+    {
+      "start": 748,
+      "end": 870,
+      "title": "French impact on Cairo"
+    },
+    {
+      "start": 870,
+      "end": 1025,
+      "title": "Ottoman and British roles"
+    },
+    {
+      "start": 1025,
+      "end": 1254,
+      "title": "Resistance and massacres"
+    },
+    {
+      "start": 1254,
+      "end": 1337,
+      "title": "Napoleon's flight"
+    },
+    {
+      "start": 1337,
+      "end": 1624,
+      "title": "Modernization and legacy"
+    },
+    {
+      "start": 1624,
+      "end": 1810,
+      "title": "Impact on colonization"
+    }
+  ]
 }

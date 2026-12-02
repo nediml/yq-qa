@@ -6,7 +6,88 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-10-07",
   "duration": 4582,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 170,
+      "title": "Introduction"
+    },
+    {
+      "start": 170,
+      "end": 460,
+      "title": "US foreign policy"
+    },
+    {
+      "start": 460,
+      "end": 758,
+      "title": "American Muslims making hijrah"
+    },
+    {
+      "start": 758,
+      "end": 848,
+      "title": "Support us"
+    },
+    {
+      "start": 848,
+      "end": 963,
+      "title": "Muslims and narrative"
+    },
+    {
+      "start": 963,
+      "end": 1355,
+      "title": "The Right and 9/11"
+    },
+    {
+      "start": 1355,
+      "end": 1397,
+      "title": "Subscribe to Thinking Youth"
+    },
+    {
+      "start": 1397,
+      "end": 1632,
+      "title": "American Muslims resources"
+    },
+    {
+      "start": 1632,
+      "end": 2153,
+      "title": "Dangerous to ally with the right?"
+    },
+    {
+      "start": 2153,
+      "end": 2410,
+      "title": "Moral compromises?"
+    },
+    {
+      "start": 2410,
+      "end": 2706,
+      "title": "Left and Right"
+    },
+    {
+      "start": 2706,
+      "end": 2914,
+      "title": "Liberalism"
+    },
+    {
+      "start": 2914,
+      "end": 3131,
+      "title": "Understanding Islam"
+    },
+    {
+      "start": 3131,
+      "end": 3408,
+      "title": "Non-negotiables in fiqh"
+    },
+    {
+      "start": 3408,
+      "end": 3810,
+      "title": "Responsibility of scholars"
+    },
+    {
+      "start": 3810,
+      "end": 4582,
+      "title": "Gaza’s position in Islam"
+    }
+  ]
 }

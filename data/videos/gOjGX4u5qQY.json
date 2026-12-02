@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-09-30",
   "duration": 3176,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 517,
+      "title": "Theological perspective"
+    },
+    {
+      "start": 517,
+      "end": 1055,
+      "title": "American consciousness"
+    },
+    {
+      "start": 1055,
+      "end": 1333,
+      "title": "Global grassroots movement"
+    },
+    {
+      "start": 1333,
+      "end": 1610,
+      "title": "Shift in political tides"
+    },
+    {
+      "start": 1610,
+      "end": 2133,
+      "title": "Power of the grassroots"
+    },
+    {
+      "start": 2133,
+      "end": 2603,
+      "title": "History of liberation"
+    },
+    {
+      "start": 2603,
+      "end": 3176,
+      "title": "Trust in Allah's promise"
+    }
+  ]
 }

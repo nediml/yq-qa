@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2422,
-  "chapters": []
+  "uploadDate": "2025-08-11",
+  "duration": 2421,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "The repercussions of war"
+    },
+    {
+      "start": 178,
+      "end": 518,
+      "title": "Transporting the throne"
+    },
+    {
+      "start": 518,
+      "end": 855,
+      "title": "Knowledge over brute strength"
+    },
+    {
+      "start": 855,
+      "end": 1354,
+      "title": "The test of political power"
+    },
+    {
+      "start": 1354,
+      "end": 1602,
+      "title": "The Queen's clever response"
+    },
+    {
+      "start": 1602,
+      "end": 2067,
+      "title": "The palace of glass"
+    },
+    {
+      "start": 2067,
+      "end": 2421,
+      "title": "Submission and moral lessons"
+    }
+  ]
 }
