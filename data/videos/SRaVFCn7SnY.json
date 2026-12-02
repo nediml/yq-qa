@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 730,
-  "chapters": []
+  "uploadDate": "2026-03-27",
+  "duration": 729,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Congressman's claims"
+    },
+    {
+      "start": 30,
+      "end": 104,
+      "title": "Context of the accusation"
+    },
+    {
+      "start": 104,
+      "end": 227,
+      "title": "Historical context of Islam"
+    },
+    {
+      "start": 227,
+      "end": 417,
+      "title": "Direct threats to community"
+    },
+    {
+      "start": 417,
+      "end": 526,
+      "title": "Accusation of hypocrisy"
+    },
+    {
+      "start": 526,
+      "end": 729,
+      "title": "Call for unity and safety"
+    }
+  ]
 }

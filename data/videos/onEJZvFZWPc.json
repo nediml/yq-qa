@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1179,
-  "chapters": []
+  "uploadDate": "2026-03-30",
+  "duration": 1178,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 61,
+      "title": "The freedom of the soul"
+    },
+    {
+      "start": 61,
+      "end": 146,
+      "title": "The promise of Allah"
+    },
+    {
+      "start": 146,
+      "end": 280,
+      "title": "A story of reliance"
+    },
+    {
+      "start": 280,
+      "end": 471,
+      "title": "Understanding the way out"
+    },
+    {
+      "start": 471,
+      "end": 585,
+      "title": "Help from unexpected sources"
+    },
+    {
+      "start": 585,
+      "end": 753,
+      "title": "Trust and effort"
+    },
+    {
+      "start": 753,
+      "end": 940,
+      "title": "Accepting divine decree"
+    },
+    {
+      "start": 940,
+      "end": 1178,
+      "title": "Living with taqwa"
+    }
+  ]
 }

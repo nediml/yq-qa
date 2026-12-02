@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1652,
-  "chapters": []
+  "uploadDate": "2026-06-08",
+  "duration": 1651,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "The first attempt"
+    },
+    {
+      "start": 60,
+      "end": 283,
+      "title": "Legacy of the prophecy"
+    },
+    {
+      "start": 283,
+      "end": 421,
+      "title": "The Umayyad expedition"
+    },
+    {
+      "start": 421,
+      "end": 720,
+      "title": "Logistics and challenges"
+    },
+    {
+      "start": 720,
+      "end": 893,
+      "title": "Island hopping and strategy"
+    },
+    {
+      "start": 893,
+      "end": 1113,
+      "title": "The siege at the walls"
+    },
+    {
+      "start": 1113,
+      "end": 1412,
+      "title": "Greek fire and defeat"
+    },
+    {
+      "start": 1412,
+      "end": 1651,
+      "title": "Lessons of history"
+    }
+  ]
 }

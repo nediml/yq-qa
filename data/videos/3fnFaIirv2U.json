@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 421,
-  "chapters": []
+  "uploadDate": "2026-01-08",
+  "duration": 420,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 105,
+      "title": "Arrival and early advocacy"
+    },
+    {
+      "start": 105,
+      "end": 170,
+      "title": "Immigrant life and challenges"
+    },
+    {
+      "start": 170,
+      "end": 226,
+      "title": "Building the Muslim community"
+    },
+    {
+      "start": 226,
+      "end": 278,
+      "title": "Securing a permanent center"
+    },
+    {
+      "start": 278,
+      "end": 329,
+      "title": "Prioritizing family values"
+    },
+    {
+      "start": 329,
+      "end": 420,
+      "title": "Advice for the next generation"
+    }
+  ]
 }

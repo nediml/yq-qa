@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2130,
-  "chapters": []
+  "uploadDate": "2026-04-18",
+  "duration": 2129,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "The reality of human emotion"
+    },
+    {
+      "start": 91,
+      "end": 326,
+      "title": "Lessons from Quranic figures"
+    },
+    {
+      "start": 326,
+      "end": 589,
+      "title": "Validating internal struggle"
+    },
+    {
+      "start": 589,
+      "end": 703,
+      "title": "The trap of social comparison"
+    },
+    {
+      "start": 703,
+      "end": 941,
+      "title": "Theology of divine testing"
+    },
+    {
+      "start": 941,
+      "end": 1035,
+      "title": "Practical steps for relief"
+    },
+    {
+      "start": 1035,
+      "end": 1321,
+      "title": "Mastering inner responses"
+    },
+    {
+      "start": 1321,
+      "end": 1615,
+      "title": "Dunya as a temporary abode"
+    },
+    {
+      "start": 1615,
+      "end": 1873,
+      "title": "Prophetic dua for depression"
+    },
+    {
+      "start": 1873,
+      "end": 2129,
+      "title": "Community and kindness"
+    }
+  ]
 }

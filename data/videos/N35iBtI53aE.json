@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2271,
-  "chapters": []
+  "uploadDate": "2026-04-14",
+  "duration": 2270,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Modern space exploration"
+    },
+    {
+      "start": 96,
+      "end": 272,
+      "title": "Quranic view on the cosmos"
+    },
+    {
+      "start": 272,
+      "end": 544,
+      "title": "Historical astronomical models"
+    },
+    {
+      "start": 544,
+      "end": 737,
+      "title": "Al-Khawarizmi and astronomy"
+    },
+    {
+      "start": 737,
+      "end": 903,
+      "title": "Tension between traditions"
+    },
+    {
+      "start": 903,
+      "end": 1066,
+      "title": "Al-Biruni's contributions"
+    },
+    {
+      "start": 1066,
+      "end": 1332,
+      "title": "Challenging the old models"
+    },
+    {
+      "start": 1332,
+      "end": 1570,
+      "title": "Nasir al-Din al-Tusi"
+    },
+    {
+      "start": 1570,
+      "end": 1711,
+      "title": "Transition to heliocentricism"
+    },
+    {
+      "start": 1711,
+      "end": 2029,
+      "title": "Theological debates on Earth"
+    },
+    {
+      "start": 2029,
+      "end": 2270,
+      "title": "Reconciling science and faith"
+    }
+  ]
 }

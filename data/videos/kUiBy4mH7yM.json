@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 782,
-  "chapters": []
+  "uploadDate": "2026-03-02",
+  "duration": 781,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "The frustration of war"
+    },
+    {
+      "start": 88,
+      "end": 157,
+      "title": "Geopolitical reflections"
+    },
+    {
+      "start": 157,
+      "end": 249,
+      "title": "Defining true victory"
+    },
+    {
+      "start": 249,
+      "end": 311,
+      "title": "The expansion of Islam"
+    },
+    {
+      "start": 311,
+      "end": 438,
+      "title": "Observations from travel"
+    },
+    {
+      "start": 438,
+      "end": 520,
+      "title": "The power of the Ummah"
+    },
+    {
+      "start": 520,
+      "end": 574,
+      "title": "Message of hope"
+    },
+    {
+      "start": 574,
+      "end": 781,
+      "title": "Living faith as an action"
+    }
+  ]
 }

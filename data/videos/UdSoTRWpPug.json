@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1332,
-  "chapters": []
+  "uploadDate": "2026-01-25",
+  "duration": 1331,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 140,
+      "title": "Contextual Quranic study"
+    },
+    {
+      "start": 140,
+      "end": 330,
+      "title": "Blessings of Ayat al-Kursi"
+    },
+    {
+      "start": 330,
+      "end": 636,
+      "title": "Ring composition theory"
+    },
+    {
+      "start": 636,
+      "end": 1206,
+      "title": "Analysis of Ayat al-Kursi"
+    },
+    {
+      "start": 1206,
+      "end": 1331,
+      "title": "Embracing new interpretations"
+    }
+  ]
 }

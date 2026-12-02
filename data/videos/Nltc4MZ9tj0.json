@@ -6,7 +6,63 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2929,
-  "chapters": []
+  "uploadDate": "2026-01-14",
+  "duration": 2928,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 46,
+      "title": "The humble cleaner"
+    },
+    {
+      "start": 46,
+      "end": 371,
+      "title": "Leadership via the Sira"
+    },
+    {
+      "start": 371,
+      "end": 521,
+      "title": "Spiritual foundation"
+    },
+    {
+      "start": 521,
+      "end": 554,
+      "title": "Shy Lion sponsorship"
+    },
+    {
+      "start": 554,
+      "end": 985,
+      "title": "Resilience in adversity"
+    },
+    {
+      "start": 985,
+      "end": 1028,
+      "title": "Samir Speaks sponsorship"
+    },
+    {
+      "start": 1028,
+      "end": 1509,
+      "title": "Leading with empathy"
+    },
+    {
+      "start": 1509,
+      "end": 1969,
+      "title": "Building trust"
+    },
+    {
+      "start": 1969,
+      "end": 2425,
+      "title": "Unity and pragmatism"
+    },
+    {
+      "start": 2425,
+      "end": 2683,
+      "title": "The power of sincerity"
+    },
+    {
+      "start": 2683,
+      "end": 2928,
+      "title": "Future projects and wrap-up"
+    }
+  ]
 }

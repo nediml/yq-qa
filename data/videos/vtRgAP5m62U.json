@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1030,
-  "chapters": []
+  "uploadDate": "2026-03-23",
+  "duration": 1029,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 17,
+      "title": "Introduction to blessings"
+    },
+    {
+      "start": 17,
+      "end": 74,
+      "title": "The importance of praise"
+    },
+    {
+      "start": 74,
+      "end": 121,
+      "title": "Timeless concept of gratitude"
+    },
+    {
+      "start": 121,
+      "end": 208,
+      "title": "The example of Prophet Adam"
+    },
+    {
+      "start": 208,
+      "end": 258,
+      "title": "Gratitude of the prophets"
+    },
+    {
+      "start": 258,
+      "end": 322,
+      "title": "Daily habits of gratitude"
+    },
+    {
+      "start": 322,
+      "end": 420,
+      "title": "True manifestation of shukr"
+    },
+    {
+      "start": 420,
+      "end": 497,
+      "title": "Rewards of praising Allah"
+    },
+    {
+      "start": 497,
+      "end": 622,
+      "title": "Gratitude on Eid day"
+    },
+    {
+      "start": 622,
+      "end": 743,
+      "title": "Gratitude in hard times"
+    },
+    {
+      "start": 743,
+      "end": 844,
+      "title": "Lessons from trials"
+    },
+    {
+      "start": 844,
+      "end": 1029,
+      "title": "Perseverance and conclusion"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1817,
-  "chapters": []
+  "uploadDate": "2026-04-04",
+  "duration": 1816,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Introduction to divine aid"
+    },
+    {
+      "start": 69,
+      "end": 387,
+      "title": "Cultivating positive thought"
+    },
+    {
+      "start": 387,
+      "end": 587,
+      "title": "Increasing religious devotion"
+    },
+    {
+      "start": 587,
+      "end": 923,
+      "title": "Fostering Muslim unity"
+    },
+    {
+      "start": 923,
+      "end": 1115,
+      "title": "Effort and strategic action"
+    },
+    {
+      "start": 1115,
+      "end": 1484,
+      "title": "Financial responsibility"
+    },
+    {
+      "start": 1484,
+      "end": 1816,
+      "title": "Responding to modern trials"
+    }
+  ]
 }

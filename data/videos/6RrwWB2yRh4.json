@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 902,
-  "chapters": []
+  "uploadDate": "2026-04-28",
+  "duration": 901,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Mercy versus justice"
+    },
+    {
+      "start": 64,
+      "end": 204,
+      "title": "The conquest of Mecca"
+    },
+    {
+      "start": 204,
+      "end": 358,
+      "title": "Factors for forgiveness"
+    },
+    {
+      "start": 358,
+      "end": 551,
+      "title": "Noble versus evil enemies"
+    },
+    {
+      "start": 551,
+      "end": 703,
+      "title": "Betrayal and accountability"
+    },
+    {
+      "start": 703,
+      "end": 901,
+      "title": "The perfection of the Seerah"
+    }
+  ]
 }

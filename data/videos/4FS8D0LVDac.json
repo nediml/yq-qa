@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2025-11-29",
   "duration": 2429,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 86,
+      "title": "Divine connection"
+    },
+    {
+      "start": 86,
+      "end": 270,
+      "title": "Motherly love"
+    },
+    {
+      "start": 270,
+      "end": 447,
+      "title": "Rights of parents"
+    },
+    {
+      "start": 447,
+      "end": 681,
+      "title": "Humility towards parents"
+    },
+    {
+      "start": 681,
+      "end": 922,
+      "title": "Parental honor as worship"
+    },
+    {
+      "start": 922,
+      "end": 1112,
+      "title": "Examples of piety"
+    },
+    {
+      "start": 1112,
+      "end": 1363,
+      "title": "Repentance through service"
+    },
+    {
+      "start": 1363,
+      "end": 1605,
+      "title": "Honoring parents after death"
+    },
+    {
+      "start": 1605,
+      "end": 1690,
+      "title": "Maintaining family ties"
+    },
+    {
+      "start": 1690,
+      "end": 1809,
+      "title": "Highest good deeds"
+    },
+    {
+      "start": 1809,
+      "end": 2040,
+      "title": "The difficulty of perfection"
+    },
+    {
+      "start": 2040,
+      "end": 2213,
+      "title": "Allah's mercy on efforts"
+    },
+    {
+      "start": 2213,
+      "end": 2429,
+      "title": "Reunion in paradise"
+    }
+  ]
 }
