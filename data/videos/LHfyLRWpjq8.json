@@ -6,7 +6,48 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1551,
-  "chapters": []
+  "uploadDate": "2022-12-07",
+  "duration": 1550,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 85,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 85,
+      "end": 430,
+      "title": "Addressing FIFA fatwas"
+    },
+    {
+      "start": 430,
+      "end": 487,
+      "title": "Handling Haram environments"
+    },
+    {
+      "start": 487,
+      "end": 738,
+      "title": "Sports and Ummah unity"
+    },
+    {
+      "start": 738,
+      "end": 840,
+      "title": "Cynicism towards FIFA hosting"
+    },
+    {
+      "start": 840,
+      "end": 1036,
+      "title": "Islamophobia and hypocrisy"
+    },
+    {
+      "start": 1036,
+      "end": 1224,
+      "title": "Celebrating sports victories"
+    },
+    {
+      "start": 1224,
+      "end": 1550,
+      "title": "Conclusion on Islamic ease"
+    }
+  ]
 }

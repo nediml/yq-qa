@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2068,
-  "chapters": []
+  "uploadDate": "2023-02-15",
+  "duration": 2067,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Introduction to Bashir Jones"
+    },
+    {
+      "start": 120,
+      "end": 252,
+      "title": "Family and faith background"
+    },
+    {
+      "start": 252,
+      "end": 422,
+      "title": "Entering politics and service"
+    },
+    {
+      "start": 422,
+      "end": 576,
+      "title": "Political aspirations and goals"
+    },
+    {
+      "start": 576,
+      "end": 804,
+      "title": "Overcoming obstacles in office"
+    },
+    {
+      "start": 804,
+      "end": 1039,
+      "title": "Local versus national politics"
+    },
+    {
+      "start": 1039,
+      "end": 1465,
+      "title": "Navigating moral compromises"
+    },
+    {
+      "start": 1465,
+      "end": 1727,
+      "title": "Lessons from his book"
+    },
+    {
+      "start": 1727,
+      "end": 2067,
+      "title": "Future outlook and conclusion"
+    }
+  ]
 }

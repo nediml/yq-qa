@@ -6,7 +6,58 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2456,
-  "chapters": []
+  "uploadDate": "2023-01-14",
+  "duration": 2455,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 35,
+      "end": 139,
+      "title": "Program Introduction By Imam Bakeer"
+    },
+    {
+      "start": 139,
+      "end": 279,
+      "title": "You can pick any Mazhab that seems best for you?"
+    },
+    {
+      "start": 279,
+      "end": 595,
+      "title": "Do you deny the existence of Yajuj Majud?"
+    },
+    {
+      "start": 595,
+      "end": 657,
+      "title": "Shaking hands with the opposite gender is allowed?"
+    },
+    {
+      "start": 657,
+      "end": 1091,
+      "title": "Did you say we have to reform the religion?"
+    },
+    {
+      "start": 1091,
+      "end": 1224,
+      "title": "What is your opinion on jizya?"
+    },
+    {
+      "start": 1224,
+      "end": 1488,
+      "title": "You have had conversations with those who are enemies of Islam and you have an agenda?"
+    },
+    {
+      "start": 1488,
+      "end": 1656,
+      "title": "What is your position on someone who mocks the Prophet (SAW)"
+    },
+    {
+      "start": 1656,
+      "end": 2455,
+      "title": "Why did you take your PHD in Islam from a western university?"
+    }
+  ]
 }

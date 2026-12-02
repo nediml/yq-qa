@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1261,
-  "chapters": []
+  "uploadDate": "2023-02-06",
+  "duration": 1260,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 105,
+      "title": "The legacy of Hyderabad"
+    },
+    {
+      "start": 105,
+      "end": 445,
+      "title": "The richest man alive"
+    },
+    {
+      "start": 445,
+      "end": 603,
+      "title": "The Ottoman collapse"
+    },
+    {
+      "start": 603,
+      "end": 926,
+      "title": "A royal marriage"
+    },
+    {
+      "start": 926,
+      "end": 1260,
+      "title": "The fall of the empire"
+    }
+  ]
 }

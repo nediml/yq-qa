@@ -6,7 +6,38 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1008,
-  "chapters": []
+  "uploadDate": "2022-11-17",
+  "duration": 1007,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 153,
+      "title": "The gender divide crisis"
+    },
+    {
+      "start": 153,
+      "end": 335,
+      "title": "Masculinity as a battleground"
+    },
+    {
+      "start": 335,
+      "end": 489,
+      "title": "Gender roles and biology"
+    },
+    {
+      "start": 489,
+      "end": 687,
+      "title": "Defining masculinity in Quran"
+    },
+    {
+      "start": 687,
+      "end": 841,
+      "title": "Chivalry vs toxic behavior"
+    },
+    {
+      "start": 841,
+      "end": 1007,
+      "title": "Reclaiming Islamic manhood"
+    }
+  ]
 }

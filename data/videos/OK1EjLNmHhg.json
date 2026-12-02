@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2155,
-  "chapters": []
+  "uploadDate": "2023-01-10",
+  "duration": 2154,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 66,
+      "title": "Introduction to the cause"
+    },
+    {
+      "start": 66,
+      "end": 191,
+      "title": "The theological question"
+    },
+    {
+      "start": 191,
+      "end": 354,
+      "title": "Theodicy and divine wisdom"
+    },
+    {
+      "start": 354,
+      "end": 450,
+      "title": "Separating wisdom from existence"
+    },
+    {
+      "start": 450,
+      "end": 631,
+      "title": "Purpose of trials and charity"
+    },
+    {
+      "start": 631,
+      "end": 782,
+      "title": "Suffering in the hereafter"
+    },
+    {
+      "start": 782,
+      "end": 872,
+      "title": "The test of wealth"
+    },
+    {
+      "start": 872,
+      "end": 1043,
+      "title": "Believers as instruments"
+    },
+    {
+      "start": 1043,
+      "end": 1208,
+      "title": "Command to feed the hungry"
+    },
+    {
+      "start": 1208,
+      "end": 1339,
+      "title": "Generosity regardless of faith"
+    },
+    {
+      "start": 1339,
+      "end": 1563,
+      "title": "Psychology of giving"
+    },
+    {
+      "start": 1563,
+      "end": 1689,
+      "title": "Story of the two neighbors"
+    },
+    {
+      "start": 1689,
+      "end": 1892,
+      "title": "Story of the two brothers"
+    },
+    {
+      "start": 1892,
+      "end": 2154,
+      "title": "Final appeal and conclusion"
+    }
+  ]
 }
