@@ -6,7 +6,53 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4435,
-  "chapters": []
+  "uploadDate": "2015-01-06",
+  "duration": 4434,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 108,
+      "title": "Introduction to final lessons"
+    },
+    {
+      "start": 108,
+      "end": 472,
+      "title": "The Hajj of Abu Bakr"
+    },
+    {
+      "start": 472,
+      "end": 1181,
+      "title": "Prohibiting pagan rituals"
+    },
+    {
+      "start": 1181,
+      "end": 1460,
+      "title": "Announcing Surah Bara'ah"
+    },
+    {
+      "start": 1460,
+      "end": 1982,
+      "title": "Treaty termination rules"
+    },
+    {
+      "start": 1982,
+      "end": 2517,
+      "title": "The verse of the sword"
+    },
+    {
+      "start": 2517,
+      "end": 3031,
+      "title": "Ali and Abu Bakr's roles"
+    },
+    {
+      "start": 3031,
+      "end": 3384,
+      "title": "Four major announcements"
+    },
+    {
+      "start": 3384,
+      "end": 4434,
+      "title": "Conversion of Najran"
+    }
+  ]
 }

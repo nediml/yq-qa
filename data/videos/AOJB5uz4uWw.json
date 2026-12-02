@@ -4,7 +4,73 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2026-03-18",
   "duration": 1592,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 37,
+      "title": "The crusader conquest"
+    },
+    {
+      "start": 37,
+      "end": 151,
+      "title": "Roots of the crusades"
+    },
+    {
+      "start": 151,
+      "end": 269,
+      "title": "Rise of the Zengid dynasty"
+    },
+    {
+      "start": 269,
+      "end": 369,
+      "title": "Nur ad-Din and Shirkuh"
+    },
+    {
+      "start": 369,
+      "end": 467,
+      "title": "Saladin takes Egypt"
+    },
+    {
+      "start": 467,
+      "end": 563,
+      "title": "Unifying Muslim forces"
+    },
+    {
+      "start": 563,
+      "end": 644,
+      "title": "Breaking the truce"
+    },
+    {
+      "start": 644,
+      "end": 749,
+      "title": "The battle of Hattin"
+    },
+    {
+      "start": 749,
+      "end": 843,
+      "title": "The path to Jerusalem"
+    },
+    {
+      "start": 843,
+      "end": 971,
+      "title": "Liberation of Jerusalem"
+    },
+    {
+      "start": 971,
+      "end": 1070,
+      "title": "End of the third crusade"
+    },
+    {
+      "start": 1070,
+      "end": 1229,
+      "title": "The Ayyubid decline"
+    },
+    {
+      "start": 1229,
+      "end": 1592,
+      "title": "Lessons and legacy"
+    }
+  ]
 }

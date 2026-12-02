@@ -4,7 +4,33 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2025-12-08",
   "duration": 518,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "History of Kobe mosque"
+    },
+    {
+      "start": 63,
+      "end": 114,
+      "title": "Surviving war and earthquake"
+    },
+    {
+      "start": 114,
+      "end": 296,
+      "title": "Generational impact"
+    },
+    {
+      "start": 296,
+      "end": 450,
+      "title": "Journey to Islam"
+    },
+    {
+      "start": 450,
+      "end": 518,
+      "title": "Conclusion"
+    }
+  ]
 }

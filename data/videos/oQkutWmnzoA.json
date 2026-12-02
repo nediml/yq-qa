@@ -4,7 +4,93 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 5162,
-  "chapters": []
+  "uploadDate": "2025-11-02",
+  "duration": 5161,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 34,
+      "title": "Introduction"
+    },
+    {
+      "start": 34,
+      "end": 411,
+      "title": "Litmus Tests to figure out if you're afflicted by Sihr"
+    },
+    {
+      "start": 411,
+      "end": 530,
+      "title": "Rational Reasons vs Sihr"
+    },
+    {
+      "start": 530,
+      "end": 795,
+      "title": "On confronting the Sahir"
+    },
+    {
+      "start": 795,
+      "end": 1093,
+      "title": "On the Overlap between rational causes and sihr"
+    },
+    {
+      "start": 1093,
+      "end": 1203,
+      "title": "Bizarre Dreams"
+    },
+    {
+      "start": 1203,
+      "end": 1285,
+      "title": "Sihr alongside Ayn and Hasad"
+    },
+    {
+      "start": 1285,
+      "end": 1406,
+      "title": "More Symptoms"
+    },
+    {
+      "start": 1406,
+      "end": 1505,
+      "title": "If you are still not cured"
+    },
+    {
+      "start": 1505,
+      "end": 1898,
+      "title": "On doing Ruqya yourself"
+    },
+    {
+      "start": 1898,
+      "end": 2670,
+      "title": "How to do Ruqya"
+    },
+    {
+      "start": 2670,
+      "end": 3178,
+      "title": "Signs of the wrong Raqi"
+    },
+    {
+      "start": 3178,
+      "end": 3334,
+      "title": "On Paying for Ruqya Services"
+    },
+    {
+      "start": 3334,
+      "end": 4140,
+      "title": "On dealing with the object used for Sihr"
+    },
+    {
+      "start": 4140,
+      "end": 4200,
+      "title": "InShaAllah we will have future sessions for unanswered questions"
+    },
+    {
+      "start": 4200,
+      "end": 4760,
+      "title": "Differentiating between Ayn and Sihr"
+    },
+    {
+      "start": 4760,
+      "end": 5161,
+      "title": "Conclusion"
+    }
+  ]
 }

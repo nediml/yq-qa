@@ -6,7 +6,103 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4798,
-  "chapters": []
+  "uploadDate": "2014-11-24",
+  "duration": 4797,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to delegations"
+    },
+    {
+      "start": 90,
+      "end": 378,
+      "title": "Delegation of Banu Hanifa"
+    },
+    {
+      "start": 378,
+      "end": 612,
+      "title": "Musaylimah's false prophecy"
+    },
+    {
+      "start": 612,
+      "end": 771,
+      "title": "Musaylimah's arrogant letters"
+    },
+    {
+      "start": 771,
+      "end": 1011,
+      "title": "Downfall of Musaylimah"
+    },
+    {
+      "start": 1011,
+      "end": 1269,
+      "title": "The miracle of Jurash"
+    },
+    {
+      "start": 1269,
+      "end": 1561,
+      "title": "Delegation of the Abdul Qays"
+    },
+    {
+      "start": 1561,
+      "end": 1809,
+      "title": "Praise for the people of Yemen"
+    },
+    {
+      "start": 1809,
+      "end": 2030,
+      "title": "Mu'adh ibn Jabal to Yemen"
+    },
+    {
+      "start": 2030,
+      "end": 2235,
+      "title": "Lessons on modesty and ease"
+    },
+    {
+      "start": 2235,
+      "end": 2466,
+      "title": "Delegation seeking blessings"
+    },
+    {
+      "start": 2466,
+      "end": 2921,
+      "title": "Christians of Najran dialogue"
+    },
+    {
+      "start": 2921,
+      "end": 3158,
+      "title": "The mutual cursing incident"
+    },
+    {
+      "start": 3158,
+      "end": 3380,
+      "title": "Najran treaty and dispute"
+    },
+    {
+      "start": 3380,
+      "end": 3619,
+      "title": "The profound impact of the Prophet"
+    },
+    {
+      "start": 3619,
+      "end": 3788,
+      "title": "Fabricated narrations"
+    },
+    {
+      "start": 3788,
+      "end": 4038,
+      "title": "Consolidation of Arabia"
+    },
+    {
+      "start": 4038,
+      "end": 4323,
+      "title": "Pluralism and mosque usage"
+    },
+    {
+      "start": 4323,
+      "end": 4797,
+      "title": "Conclusion and Q&A"
+    }
+  ]
 }

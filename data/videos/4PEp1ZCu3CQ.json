@@ -4,7 +4,68 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2025-12-01",
   "duration": 2675,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "A visit to Srebrenica"
+    },
+    {
+      "start": 69,
+      "end": 227,
+      "title": "Theology of evil"
+    },
+    {
+      "start": 227,
+      "end": 420,
+      "title": "Angels and human suffering"
+    },
+    {
+      "start": 420,
+      "end": 570,
+      "title": "Finding purpose in tragedy"
+    },
+    {
+      "start": 570,
+      "end": 720,
+      "title": "Goodness amid darkness"
+    },
+    {
+      "start": 720,
+      "end": 974,
+      "title": "Iman as a paradigm shift"
+    },
+    {
+      "start": 974,
+      "end": 1101,
+      "title": "Dayton accords history"
+    },
+    {
+      "start": 1101,
+      "end": 1352,
+      "title": "Bosnian resistance"
+    },
+    {
+      "start": 1352,
+      "end": 1623,
+      "title": "International pressure"
+    },
+    {
+      "start": 1623,
+      "end": 1867,
+      "title": "Post-war Bosnia"
+    },
+    {
+      "start": 1867,
+      "end": 2266,
+      "title": "Faith and identity"
+    },
+    {
+      "start": 2266,
+      "end": 2675,
+      "title": "Rebuilding and future"
+    }
+  ]
 }

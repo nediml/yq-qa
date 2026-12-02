@@ -6,7 +6,68 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4389,
-  "chapters": []
+  "uploadDate": "2014-10-26",
+  "duration": 4388,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 203,
+      "title": "Tabuk expedition recap"
+    },
+    {
+      "start": 203,
+      "end": 639,
+      "title": "Five specific blessings"
+    },
+    {
+      "start": 639,
+      "end": 1018,
+      "title": "Signs of the day of judgment"
+    },
+    {
+      "start": 1018,
+      "end": 1407,
+      "title": "Abd al-Rahman ibn Awf"
+    },
+    {
+      "start": 1407,
+      "end": 1912,
+      "title": "Death and miracles"
+    },
+    {
+      "start": 1912,
+      "end": 2248,
+      "title": "Passing through Al-Hijr"
+    },
+    {
+      "start": 2248,
+      "end": 2537,
+      "title": "Miracles on the return"
+    },
+    {
+      "start": 2537,
+      "end": 2848,
+      "title": "Theology of rain and star"
+    },
+    {
+      "start": 2848,
+      "end": 3034,
+      "title": "Hypocrite's plot"
+    },
+    {
+      "start": 3034,
+      "end": 3678,
+      "title": "Mockery and revelation"
+    },
+    {
+      "start": 3678,
+      "end": 3939,
+      "title": "Assassination plot"
+    },
+    {
+      "start": 3939,
+      "end": 4388,
+      "title": "Return to Medina"
+    }
+  ]
 }

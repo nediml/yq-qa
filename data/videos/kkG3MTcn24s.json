@@ -6,7 +6,53 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 3850,
-  "chapters": []
+  "uploadDate": "2014-09-25",
+  "duration": 3849,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 224,
+      "title": "Farewell and Ali's role"
+    },
+    {
+      "start": 224,
+      "end": 386,
+      "title": "Ali's status explained"
+    },
+    {
+      "start": 386,
+      "end": 540,
+      "title": "The journey and Thaniyyat"
+    },
+    {
+      "start": 540,
+      "end": 741,
+      "title": "Army organization"
+    },
+    {
+      "start": 741,
+      "end": 1422,
+      "title": "Hadith on entering Jannah"
+    },
+    {
+      "start": 1422,
+      "end": 1755,
+      "title": "Prayer during the journey"
+    },
+    {
+      "start": 1755,
+      "end": 2294,
+      "title": "Sermon at Tabuk"
+    },
+    {
+      "start": 2294,
+      "end": 2732,
+      "title": "Expeditions and treaties"
+    },
+    {
+      "start": 2732,
+      "end": 3849,
+      "title": "Heraclius and the prophecy"
+    }
+  ]
 }

@@ -4,7 +4,33 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
-  "duration": 712,
-  "chapters": []
+  "uploadDate": "2025-04-04",
+  "duration": 711,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 102,
+      "title": "Eid takbirs and praise"
+    },
+    {
+      "start": 102,
+      "end": 267,
+      "title": "Maintaining piety after Ramadan"
+    },
+    {
+      "start": 267,
+      "end": 438,
+      "title": "Global responsibility and impact"
+    },
+    {
+      "start": 438,
+      "end": 584,
+      "title": "Strengthening family bonds"
+    },
+    {
+      "start": 584,
+      "end": 711,
+      "title": "Closing dua and greetings"
+    }
+  ]
 }

@@ -4,7 +4,43 @@
   "channel": "Yasir Qadhi",
   "channelHandle": "YasirQadhi",
   "playlists": [],
-  "uploadDate": null,
+  "uploadDate": "2025-04-06",
   "duration": 622,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 5,
+      "title": "Introduction"
+    },
+    {
+      "start": 5,
+      "end": 113,
+      "title": "Abu Bakr's early life"
+    },
+    {
+      "start": 113,
+      "end": 218,
+      "title": "Stories of love and devotion"
+    },
+    {
+      "start": 218,
+      "end": 335,
+      "title": "The conquest of Mecca"
+    },
+    {
+      "start": 335,
+      "end": 442,
+      "title": "Abu Bakr's deep sadness"
+    },
+    {
+      "start": 442,
+      "end": 526,
+      "title": "Legacy and status"
+    },
+    {
+      "start": 526,
+      "end": 622,
+      "title": "Conclusion"
+    }
+  ]
 }

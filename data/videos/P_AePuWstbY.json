@@ -6,7 +6,148 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2015-01-29",
   "duration": 4882,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction to the Hajj"
+    },
+    {
+      "start": 63,
+      "end": 235,
+      "title": "Timing of the Hajj Verse"
+    },
+    {
+      "start": 235,
+      "end": 353,
+      "title": "Prophet's Departure for Hajj"
+    },
+    {
+      "start": 353,
+      "end": 548,
+      "title": "Farewell Pilgrimage Name"
+    },
+    {
+      "start": 548,
+      "end": 625,
+      "title": "Arrival in Mecca"
+    },
+    {
+      "start": 625,
+      "end": 857,
+      "title": "Hajj Ritual Alterations"
+    },
+    {
+      "start": 857,
+      "end": 1028,
+      "title": "Ali and Fatima's Hajj"
+    },
+    {
+      "start": 1028,
+      "end": 1223,
+      "title": "Hadith of Jabir"
+    },
+    {
+      "start": 1223,
+      "end": 1500,
+      "title": "Rituals at the Kaaba"
+    },
+    {
+      "start": 1500,
+      "end": 1646,
+      "title": "Completion of Umrah"
+    },
+    {
+      "start": 1646,
+      "end": 1827,
+      "title": "Journey to Mina and Arafat"
+    },
+    {
+      "start": 1827,
+      "end": 2041,
+      "title": "The Standing at Arafat"
+    },
+    {
+      "start": 2041,
+      "end": 2223,
+      "title": "Sermon at Arafat"
+    },
+    {
+      "start": 2223,
+      "end": 2352,
+      "title": "Supplication and Departure"
+    },
+    {
+      "start": 2352,
+      "end": 2422,
+      "title": "Night at Muzdalifah"
+    },
+    {
+      "start": 2422,
+      "end": 2561,
+      "title": "Stoning and Sacrifice"
+    },
+    {
+      "start": 2561,
+      "end": 2667,
+      "title": "Final Tawaf"
+    },
+    {
+      "start": 2667,
+      "end": 2860,
+      "title": "The Sermon of Arafat"
+    },
+    {
+      "start": 2860,
+      "end": 3046,
+      "title": "Abolition of Pre-Islamic Ways"
+    },
+    {
+      "start": 3046,
+      "end": 3390,
+      "title": "Rights of Women and Scripture"
+    },
+    {
+      "start": 3390,
+      "end": 3564,
+      "title": "Testimony and Conclusion"
+    },
+    {
+      "start": 3564,
+      "end": 3722,
+      "title": "Restoration of Time"
+    },
+    {
+      "start": 3722,
+      "end": 3850,
+      "title": "Final Exhortations"
+    },
+    {
+      "start": 3850,
+      "end": 4013,
+      "title": "Protection from Idolatry"
+    },
+    {
+      "start": 4013,
+      "end": 4141,
+      "title": "The Pillars of Islam"
+    },
+    {
+      "start": 4141,
+      "end": 4333,
+      "title": "Return to Medina"
+    },
+    {
+      "start": 4333,
+      "end": 4734,
+      "title": "Incident of the Well"
+    },
+    {
+      "start": 4734,
+      "end": 4882,
+      "title": "Legacy of the Farewell Hajj"
+    }
+  ]
 }

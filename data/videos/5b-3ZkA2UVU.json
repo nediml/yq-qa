@@ -6,7 +6,33 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 1646,
-  "chapters": []
+  "uploadDate": "2015-02-24",
+  "duration": 1645,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 116,
+      "title": "Context of the prophet's death"
+    },
+    {
+      "start": 116,
+      "end": 354,
+      "title": "The incident of Thursday"
+    },
+    {
+      "start": 354,
+      "end": 634,
+      "title": "Different scholarly perspectives"
+    },
+    {
+      "start": 634,
+      "end": 1136,
+      "title": "Omar's role and justification"
+    },
+    {
+      "start": 1136,
+      "end": 1645,
+      "title": "Leadership and final conclusion"
+    }
+  ]
 }
