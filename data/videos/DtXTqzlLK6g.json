@@ -6,7 +6,48 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1977,
-  "chapters": []
+  "uploadDate": "2022-07-15",
+  "duration": 1976,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 84,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 84,
+      "end": 208,
+      "title": "The concept of hard heart"
+    },
+    {
+      "start": 208,
+      "end": 353,
+      "title": "Importance of monitoring heart"
+    },
+    {
+      "start": 353,
+      "end": 613,
+      "title": "Symptoms of a hard heart"
+    },
+    {
+      "start": 613,
+      "end": 978,
+      "title": "Causes of heart hardening"
+    },
+    {
+      "start": 978,
+      "end": 1496,
+      "title": "Cures for a hard heart"
+    },
+    {
+      "start": 1496,
+      "end": 1672,
+      "title": "Final cure: Reminding of death"
+    },
+    {
+      "start": 1672,
+      "end": 1976,
+      "title": "Unique challenges in modern times"
+    }
+  ]
 }

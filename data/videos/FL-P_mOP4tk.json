@@ -6,7 +6,28 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 826,
-  "chapters": []
+  "uploadDate": "2021-11-09",
+  "duration": 825,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 51,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 51,
+      "end": 77,
+      "title": "Verses of Surat Al-Qalam"
+    },
+    {
+      "start": 77,
+      "end": 236,
+      "title": "Divine Pen"
+    },
+    {
+      "start": 236,
+      "end": 825,
+      "title": "The Blessing of Guidance the Blessing of Reward"
+    }
+  ]
 }

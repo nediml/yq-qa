@@ -6,7 +6,38 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2225,
-  "chapters": []
+  "uploadDate": "2022-08-05",
+  "duration": 2224,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 137,
+      "title": "The origin of Iblis"
+    },
+    {
+      "start": 137,
+      "end": 355,
+      "title": "Iblis's challenge to Allah"
+    },
+    {
+      "start": 355,
+      "end": 570,
+      "title": "Wisdom behind Iblis's creation"
+    },
+    {
+      "start": 570,
+      "end": 967,
+      "title": "Therapeutic wisdom of Iblis"
+    },
+    {
+      "start": 967,
+      "end": 1617,
+      "title": "Tactics of Shaytan"
+    },
+    {
+      "start": 1617,
+      "end": 2224,
+      "title": "Protection against Shaytan"
+    }
+  ]
 }

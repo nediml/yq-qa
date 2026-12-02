@@ -6,7 +6,73 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1915,
-  "chapters": []
+  "uploadDate": "2022-04-15",
+  "duration": 1914,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "The first half of Ramadan"
+    },
+    {
+      "start": 175,
+      "end": 264,
+      "title": "Training sincerity through fasting"
+    },
+    {
+      "start": 264,
+      "end": 341,
+      "title": "Developing patience and willpower"
+    },
+    {
+      "start": 341,
+      "end": 464,
+      "title": "Perfecting manners and consciousness"
+    },
+    {
+      "start": 464,
+      "end": 562,
+      "title": "Minimizing sins and overcoming habits"
+    },
+    {
+      "start": 562,
+      "end": 600,
+      "title": "Connection with the Quran"
+    },
+    {
+      "start": 600,
+      "end": 751,
+      "title": "Reconnecting with the Ummah"
+    },
+    {
+      "start": 751,
+      "end": 864,
+      "title": "Generosity and gratitude"
+    },
+    {
+      "start": 864,
+      "end": 1066,
+      "title": "The spiritual sweetness of faith"
+    },
+    {
+      "start": 1066,
+      "end": 1261,
+      "title": "Maintaining spiritual growth"
+    },
+    {
+      "start": 1261,
+      "end": 1436,
+      "title": "Awareness of global crises"
+    },
+    {
+      "start": 1436,
+      "end": 1580,
+      "title": "The situation in Palestine"
+    },
+    {
+      "start": 1580,
+      "end": 1914,
+      "title": "Maximizing the last ten nights"
+    }
+  ]
 }

@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1565,
-  "chapters": []
+  "uploadDate": "2022-06-18",
+  "duration": 1564,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 75,
+      "title": "Introduction"
+    },
+    {
+      "start": 75,
+      "end": 201,
+      "title": "Understanding barakah"
+    },
+    {
+      "start": 201,
+      "end": 415,
+      "title": "The source of barakah"
+    },
+    {
+      "start": 415,
+      "end": 505,
+      "title": "Taqwa brings barakah"
+    },
+    {
+      "start": 505,
+      "end": 664,
+      "title": "Honesty in transactions"
+    },
+    {
+      "start": 664,
+      "end": 823,
+      "title": "The role of the Quran"
+    },
+    {
+      "start": 823,
+      "end": 1003,
+      "title": "Work hard and start early"
+    },
+    {
+      "start": 1003,
+      "end": 1133,
+      "title": "Maintaining family ties"
+    },
+    {
+      "start": 1133,
+      "end": 1319,
+      "title": "Following the sunnah"
+    },
+    {
+      "start": 1319,
+      "end": 1564,
+      "title": "Supplication and conclusion"
+    }
+  ]
 }

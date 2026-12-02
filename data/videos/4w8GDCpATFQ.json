@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1647,
-  "chapters": []
+  "uploadDate": "2022-08-03",
+  "duration": 1646,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "Love for Medina"
+    },
+    {
+      "start": 62,
+      "end": 187,
+      "title": "Historical context of Yathrib"
+    },
+    {
+      "start": 187,
+      "end": 314,
+      "title": "Geographical advantage"
+    },
+    {
+      "start": 314,
+      "end": 433,
+      "title": "Water resources"
+    },
+    {
+      "start": 433,
+      "end": 516,
+      "title": "Agriculture and civilization"
+    },
+    {
+      "start": 516,
+      "end": 674,
+      "title": "Multi-religious society"
+    },
+    {
+      "start": 674,
+      "end": 874,
+      "title": "Yemeni roots of Yathrib"
+    },
+    {
+      "start": 874,
+      "end": 1051,
+      "title": "Civil unrest and war"
+    },
+    {
+      "start": 1051,
+      "end": 1452,
+      "title": "Divine selection of Yathrib"
+    },
+    {
+      "start": 1452,
+      "end": 1646,
+      "title": "Lessons of the Hijrah"
+    }
+  ]
 }

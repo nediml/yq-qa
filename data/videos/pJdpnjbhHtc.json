@@ -6,7 +6,68 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 1993,
-  "chapters": []
+  "uploadDate": "2022-05-21",
+  "duration": 1992,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "Introduction to differences"
+    },
+    {
+      "start": 121,
+      "end": 303,
+      "title": "The reality of diversity"
+    },
+    {
+      "start": 303,
+      "end": 474,
+      "title": "Valid differences of opinion"
+    },
+    {
+      "start": 474,
+      "end": 585,
+      "title": "Tolerating atypical views"
+    },
+    {
+      "start": 585,
+      "end": 661,
+      "title": "Intolerable views and violence"
+    },
+    {
+      "start": 661,
+      "end": 832,
+      "title": "Knowledge breeds tolerance"
+    },
+    {
+      "start": 832,
+      "end": 1031,
+      "title": "Islam is not a sect"
+    },
+    {
+      "start": 1031,
+      "end": 1213,
+      "title": "Understanding hadith on sects"
+    },
+    {
+      "start": 1213,
+      "end": 1372,
+      "title": "Diversity in revival methods"
+    },
+    {
+      "start": 1372,
+      "end": 1550,
+      "title": "Finding common ground"
+    },
+    {
+      "start": 1550,
+      "end": 1862,
+      "title": "Lessons from early history"
+    },
+    {
+      "start": 1862,
+      "end": 1992,
+      "title": "Conclusion"
+    }
+  ]
 }

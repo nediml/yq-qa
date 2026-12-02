@@ -6,7 +6,58 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2537,
-  "chapters": []
+  "uploadDate": "2021-12-24",
+  "duration": 2536,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "Introduction"
+    },
+    {
+      "start": 121,
+      "end": 236,
+      "title": "Historical context of Isa"
+    },
+    {
+      "start": 236,
+      "end": 404,
+      "title": "The family of Imran"
+    },
+    {
+      "start": 404,
+      "end": 648,
+      "title": "Miracles of Mary"
+    },
+    {
+      "start": 648,
+      "end": 790,
+      "title": "Birth of Isa"
+    },
+    {
+      "start": 790,
+      "end": 1105,
+      "title": "Isa speaks in the cradle"
+    },
+    {
+      "start": 1105,
+      "end": 1395,
+      "title": "Mission and message"
+    },
+    {
+      "start": 1395,
+      "end": 1693,
+      "title": "Did Isa die on the cross"
+    },
+    {
+      "start": 1693,
+      "end": 1838,
+      "title": "The return of Isa"
+    },
+    {
+      "start": 1838,
+      "end": 2536,
+      "title": "Modern Christianity"
+    }
+  ]
 }

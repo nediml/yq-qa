@@ -6,7 +6,28 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
+  "uploadDate": "2022-05-27",
   "duration": 1999,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 440,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 440,
+      "end": 1292,
+      "title": "Basics of Islam"
+    },
+    {
+      "start": 1292,
+      "end": 1872,
+      "title": "Internal Sectarianism within Mainstream Islam"
+    },
+    {
+      "start": 1872,
+      "end": 1999,
+      "title": "Final Message"
+    }
+  ]
 }

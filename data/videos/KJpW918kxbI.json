@@ -6,7 +6,68 @@
   "playlists": [
     "PL53177EEC8ED8B6F6"
   ],
-  "uploadDate": null,
-  "duration": 2209,
-  "chapters": []
+  "uploadDate": "2022-06-04",
+  "duration": 2208,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 174,
+      "title": "Introduction and Context"
+    },
+    {
+      "start": 174,
+      "end": 376,
+      "title": "Interacting with Sects"
+    },
+    {
+      "start": 376,
+      "end": 521,
+      "title": "Defining Muslim Identity"
+    },
+    {
+      "start": 521,
+      "end": 713,
+      "title": "Avoiding False Accusations"
+    },
+    {
+      "start": 713,
+      "end": 795,
+      "title": "Judging by Taqwa, Not Labels"
+    },
+    {
+      "start": 795,
+      "end": 932,
+      "title": "The Default of Unity"
+    },
+    {
+      "start": 932,
+      "end": 1118,
+      "title": "The Danger of Radicalization"
+    },
+    {
+      "start": 1118,
+      "end": 1283,
+      "title": "Prioritizing Unity over Hate"
+    },
+    {
+      "start": 1283,
+      "end": 1419,
+      "title": "Focusing on the Big Picture"
+    },
+    {
+      "start": 1419,
+      "end": 1496,
+      "title": "The Crisis of Faith"
+    },
+    {
+      "start": 1496,
+      "end": 1627,
+      "title": "Series Conclusion"
+    },
+    {
+      "start": 1627,
+      "end": 2208,
+      "title": "Practical Cooperation"
+    }
+  ]
 }
