@@ -6,7 +6,108 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4810,
-  "chapters": []
+  "uploadDate": "2013-01-29",
+  "duration": 4809,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "Origins of Arabian tribes"
+    },
+    {
+      "start": 158,
+      "end": 350,
+      "title": "Rise of the Quraysh"
+    },
+    {
+      "start": 350,
+      "end": 530,
+      "title": "Lineage of the Prophet"
+    },
+    {
+      "start": 530,
+      "end": 718,
+      "title": "Economic and political context"
+    },
+    {
+      "start": 718,
+      "end": 939,
+      "title": "Arabian culture and society"
+    },
+    {
+      "start": 939,
+      "end": 1216,
+      "title": "Miracles of Abdul Mutalib"
+    },
+    {
+      "start": 1216,
+      "end": 1378,
+      "title": "Birth and early childhood"
+    },
+    {
+      "start": 1378,
+      "end": 1535,
+      "title": "Early life and adulthood"
+    },
+    {
+      "start": 1535,
+      "end": 1765,
+      "title": "Marriage to Khadijah"
+    },
+    {
+      "start": 1765,
+      "end": 1947,
+      "title": "Rebuilding the Kaaba"
+    },
+    {
+      "start": 1947,
+      "end": 2221,
+      "title": "Beginning of revelation"
+    },
+    {
+      "start": 2221,
+      "end": 2401,
+      "title": "Stages of Da'wah"
+    },
+    {
+      "start": 2401,
+      "end": 2884,
+      "title": "Quraysh opposition tactics"
+    },
+    {
+      "start": 2884,
+      "end": 3223,
+      "title": "Migration to Abyssinia"
+    },
+    {
+      "start": 3223,
+      "end": 3511,
+      "title": "Conversions and persecution"
+    },
+    {
+      "start": 3511,
+      "end": 3816,
+      "title": "Year of Sorrow"
+    },
+    {
+      "start": 3816,
+      "end": 4187,
+      "title": "Journey to Ta'if"
+    },
+    {
+      "start": 4187,
+      "end": 4411,
+      "title": "Pledges of Aqabah"
+    },
+    {
+      "start": 4411,
+      "end": 4553,
+      "title": "Isra and Mi'raj"
+    },
+    {
+      "start": 4553,
+      "end": 4809,
+      "title": "Migration to Medina"
+    }
+  ]
 }

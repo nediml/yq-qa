@@ -6,7 +6,73 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4544,
-  "chapters": []
+  "uploadDate": "2013-03-15",
+  "duration": 4543,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 77,
+      "title": "Introduction to series"
+    },
+    {
+      "start": 77,
+      "end": 146,
+      "title": "Marriage to Sawda bint Zama"
+    },
+    {
+      "start": 146,
+      "end": 444,
+      "title": "Sawda's role and later years"
+    },
+    {
+      "start": 444,
+      "end": 495,
+      "title": "Overview of Aisha"
+    },
+    {
+      "start": 495,
+      "end": 801,
+      "title": "Marriage to Hafsa bint Umar"
+    },
+    {
+      "start": 801,
+      "end": 1185,
+      "title": "Hafsa's virtues and life"
+    },
+    {
+      "start": 1185,
+      "end": 1428,
+      "title": "Marriage to Zaynab bint Khuzayma"
+    },
+    {
+      "start": 1428,
+      "end": 1914,
+      "title": "The noble lineage of Zaynab"
+    },
+    {
+      "start": 1914,
+      "end": 2728,
+      "title": "Marriage to Umm Salama"
+    },
+    {
+      "start": 2728,
+      "end": 2831,
+      "title": "Later marital developments"
+    },
+    {
+      "start": 2831,
+      "end": 2971,
+      "title": "Delayed battle of Badr"
+    },
+    {
+      "start": 2971,
+      "end": 3703,
+      "title": "Ghazwa Dhat al-Riqa"
+    },
+    {
+      "start": 3703,
+      "end": 4543,
+      "title": "Story of Jabir's camel"
+    }
+  ]
 }

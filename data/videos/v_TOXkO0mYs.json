@@ -6,7 +6,93 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 5099,
-  "chapters": []
+  "uploadDate": "2013-04-18",
+  "duration": 5098,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 117,
+      "title": "Context and origins"
+    },
+    {
+      "start": 117,
+      "end": 300,
+      "title": "The nature of the slander"
+    },
+    {
+      "start": 300,
+      "end": 516,
+      "title": "Aisha's return and illness"
+    },
+    {
+      "start": 516,
+      "end": 855,
+      "title": "Discovering the truth"
+    },
+    {
+      "start": 855,
+      "end": 1154,
+      "title": "Emotional reaction and anxiety"
+    },
+    {
+      "start": 1154,
+      "end": 1464,
+      "title": "The roles of key figures"
+    },
+    {
+      "start": 1464,
+      "end": 1763,
+      "title": "Prophetic investigation"
+    },
+    {
+      "start": 1763,
+      "end": 2010,
+      "title": "Witness testimony"
+    },
+    {
+      "start": 2010,
+      "end": 2367,
+      "title": "Masjid assembly and tension"
+    },
+    {
+      "start": 2367,
+      "end": 2662,
+      "title": "Aisha's continued distress"
+    },
+    {
+      "start": 2662,
+      "end": 2976,
+      "title": "The Prophet confronts Aisha"
+    },
+    {
+      "start": 2976,
+      "end": 3350,
+      "title": "Divine vindication"
+    },
+    {
+      "start": 3350,
+      "end": 3662,
+      "title": "Aftermath and forgiveness"
+    },
+    {
+      "start": 3662,
+      "end": 4064,
+      "title": "Impact on individuals"
+    },
+    {
+      "start": 4064,
+      "end": 4366,
+      "title": "Lessons on speech"
+    },
+    {
+      "start": 4366,
+      "end": 4716,
+      "title": "The status of Aisha"
+    },
+    {
+      "start": 4716,
+      "end": 5098,
+      "title": "Q&A session"
+    }
+  ]
 }

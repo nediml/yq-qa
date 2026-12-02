@@ -6,7 +6,68 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 3340,
-  "chapters": []
+  "uploadDate": "2013-05-08",
+  "duration": 3339,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 6,
+      "title": "Introduction"
+    },
+    {
+      "start": 6,
+      "end": 156,
+      "title": "Trench digging and shortages"
+    },
+    {
+      "start": 156,
+      "end": 554,
+      "title": "Miracles and predictions"
+    },
+    {
+      "start": 554,
+      "end": 828,
+      "title": "Prophetic predictions of victory"
+    },
+    {
+      "start": 828,
+      "end": 1010,
+      "title": "Predictions regarding Ammar"
+    },
+    {
+      "start": 1010,
+      "end": 1166,
+      "title": "Confederate forces assemble"
+    },
+    {
+      "start": 1166,
+      "end": 1466,
+      "title": "Key figures in the alliance"
+    },
+    {
+      "start": 1466,
+      "end": 1858,
+      "title": "Character study of Uyaynah"
+    },
+    {
+      "start": 1858,
+      "end": 2172,
+      "title": "Tulayha's history and repentance"
+    },
+    {
+      "start": 2172,
+      "end": 2361,
+      "title": "Negotiations with Ghatafan"
+    },
+    {
+      "start": 2361,
+      "end": 2715,
+      "title": "Patrolling the trench"
+    },
+    {
+      "start": 2715,
+      "end": 3339,
+      "title": "Treachery of Banu Qurayza"
+    }
+  ]
 }

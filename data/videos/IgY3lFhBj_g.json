@@ -6,7 +6,78 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4864,
-  "chapters": []
+  "uploadDate": "2012-12-11",
+  "duration": 4863,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Introduction to aftermath"
+    },
+    {
+      "start": 69,
+      "end": 351,
+      "title": "The assassination plot"
+    },
+    {
+      "start": 351,
+      "end": 579,
+      "title": "Umair's conversion"
+    },
+    {
+      "start": 579,
+      "end": 829,
+      "title": "Divine knowledge and faith"
+    },
+    {
+      "start": 829,
+      "end": 1018,
+      "title": "Umair returns to Mecca"
+    },
+    {
+      "start": 1018,
+      "end": 1264,
+      "title": "Safwan embraces Islam"
+    },
+    {
+      "start": 1264,
+      "end": 1573,
+      "title": "Context of Jewish conflicts"
+    },
+    {
+      "start": 1573,
+      "end": 1947,
+      "title": "Historical Jewish coexistence"
+    },
+    {
+      "start": 1947,
+      "end": 2233,
+      "title": "Tension with Banu Qaynuqa"
+    },
+    {
+      "start": 2233,
+      "end": 2603,
+      "title": "Banu Qaynuqa's defiance"
+    },
+    {
+      "start": 2603,
+      "end": 3108,
+      "title": "The siege and surrender"
+    },
+    {
+      "start": 3108,
+      "end": 3516,
+      "title": "Expulsion of the tribe"
+    },
+    {
+      "start": 3516,
+      "end": 3899,
+      "title": "Lessons and Q&A"
+    },
+    {
+      "start": 3899,
+      "end": 4863,
+      "title": "Interpreting Islamic diplomacy"
+    }
+  ]
 }

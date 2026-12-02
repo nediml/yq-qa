@@ -6,7 +6,93 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4578,
-  "chapters": []
+  "uploadDate": "2013-05-08",
+  "duration": 4577,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 209,
+      "title": "The plot to flip Banu Qurayzah"
+    },
+    {
+      "start": 209,
+      "end": 379,
+      "title": "Persuading the tribe"
+    },
+    {
+      "start": 379,
+      "end": 504,
+      "title": "Treachery confirmed"
+    },
+    {
+      "start": 504,
+      "end": 745,
+      "title": "Delegation to verify"
+    },
+    {
+      "start": 745,
+      "end": 890,
+      "title": "Prophet's reaction"
+    },
+    {
+      "start": 890,
+      "end": 1034,
+      "title": "Impact on Muslims"
+    },
+    {
+      "start": 1034,
+      "end": 1228,
+      "title": "Secrecy and morale"
+    },
+    {
+      "start": 1228,
+      "end": 1366,
+      "title": "Faith amid uncertainty"
+    },
+    {
+      "start": 1366,
+      "end": 1557,
+      "title": "Defending the city"
+    },
+    {
+      "start": 1557,
+      "end": 1849,
+      "title": "Skirmishes at the trench"
+    },
+    {
+      "start": 1849,
+      "end": 2004,
+      "title": "Low casualties"
+    },
+    {
+      "start": 2004,
+      "end": 2256,
+      "title": "Tragic death of Sa'd"
+    },
+    {
+      "start": 2256,
+      "end": 2745,
+      "title": "Legacy of Sa'd ibn Mu'adh"
+    },
+    {
+      "start": 2745,
+      "end": 3038,
+      "title": "Sa'd's final days"
+    },
+    {
+      "start": 3038,
+      "end": 3435,
+      "title": "Prayers missed in battle"
+    },
+    {
+      "start": 3435,
+      "end": 3879,
+      "title": "A clever strategist"
+    },
+    {
+      "start": 3879,
+      "end": 4577,
+      "title": "Divide and conquer"
+    }
+  ]
 }

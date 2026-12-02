@@ -6,7 +6,43 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
+  "uploadDate": "2013-03-07",
   "duration": 4190,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 183,
+      "title": "Post-battle skirmishes"
+    },
+    {
+      "start": 183,
+      "end": 636,
+      "title": "Mission to eliminate Sufyan"
+    },
+    {
+      "start": 636,
+      "end": 963,
+      "title": "The incident of al-Raji"
+    },
+    {
+      "start": 963,
+      "end": 1694,
+      "title": "Martyrdom of Sahabah"
+    },
+    {
+      "start": 1694,
+      "end": 2833,
+      "title": "The well of Ma'unah massacre"
+    },
+    {
+      "start": 2833,
+      "end": 3535,
+      "title": "Aftermath and reflections"
+    },
+    {
+      "start": 3535,
+      "end": 4190,
+      "title": "Scholarly discussions"
+    }
+  ]
 }

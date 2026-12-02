@@ -6,7 +6,43 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4448,
-  "chapters": []
+  "uploadDate": "2013-04-03",
+  "duration": 4447,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 209,
+      "title": "Zaid learns Hebrew"
+    },
+    {
+      "start": 209,
+      "end": 396,
+      "title": "Prohibition of alcohol"
+    },
+    {
+      "start": 396,
+      "end": 859,
+      "title": "Forcing religion on kids"
+    },
+    {
+      "start": 859,
+      "end": 1838,
+      "title": "Birth of Hassan"
+    },
+    {
+      "start": 1838,
+      "end": 2695,
+      "title": "Expedition of Banu Mustaliq"
+    },
+    {
+      "start": 2695,
+      "end": 3854,
+      "title": "Marriage to Juwayriyya"
+    },
+    {
+      "start": 3854,
+      "end": 4447,
+      "title": "Q&A session"
+    }
+  ]
 }

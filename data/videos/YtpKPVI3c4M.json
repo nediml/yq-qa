@@ -6,7 +6,123 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 4899,
-  "chapters": []
+  "uploadDate": "2013-02-01",
+  "duration": 4898,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 86,
+      "title": "Introduction to Uhud"
+    },
+    {
+      "start": 86,
+      "end": 304,
+      "title": "Causes of the Battle"
+    },
+    {
+      "start": 304,
+      "end": 622,
+      "title": "Quraysh Preparation"
+    },
+    {
+      "start": 622,
+      "end": 868,
+      "title": "Alliances and Logistics"
+    },
+    {
+      "start": 868,
+      "end": 1056,
+      "title": "Women in the Quraysh Army"
+    },
+    {
+      "start": 1056,
+      "end": 1282,
+      "title": "Abbas Warns the Prophet"
+    },
+    {
+      "start": 1282,
+      "end": 1323,
+      "title": "Prophetic Intelligence"
+    },
+    {
+      "start": 1323,
+      "end": 1627,
+      "title": "The Prophet's Dream"
+    },
+    {
+      "start": 1627,
+      "end": 1947,
+      "title": "Consultation (Shura)"
+    },
+    {
+      "start": 1947,
+      "end": 2157,
+      "title": "Decision to March Out"
+    },
+    {
+      "start": 2157,
+      "end": 2294,
+      "title": "Prophetic Wisdom and Adab"
+    },
+    {
+      "start": 2294,
+      "end": 2605,
+      "title": "Prophetic Status in Shura"
+    },
+    {
+      "start": 2605,
+      "end": 2888,
+      "title": "Following the Shura"
+    },
+    {
+      "start": 2888,
+      "end": 3081,
+      "title": "Mobilizing the Army"
+    },
+    {
+      "start": 3081,
+      "end": 3342,
+      "title": "Significance of Uhud"
+    },
+    {
+      "start": 3342,
+      "end": 3522,
+      "title": "The Haram of Medina"
+    },
+    {
+      "start": 3522,
+      "end": 3668,
+      "title": "Military Strategy at Uhud"
+    },
+    {
+      "start": 3668,
+      "end": 3855,
+      "title": "Desertion of Hypocrites"
+    },
+    {
+      "start": 3855,
+      "end": 4034,
+      "title": "The Purpose of Trials"
+    },
+    {
+      "start": 4034,
+      "end": 4205,
+      "title": "Wavering Tribes"
+    },
+    {
+      "start": 4205,
+      "end": 4274,
+      "title": "Positioning at Uhud"
+    },
+    {
+      "start": 4274,
+      "end": 4483,
+      "title": "Conclusion"
+    },
+    {
+      "start": 4483,
+      "end": 4898,
+      "title": "Q&A Session"
+    }
+  ]
 }

@@ -6,7 +6,108 @@
   "playlists": [
     "PLAEA99D24CA2F9A8F"
   ],
-  "uploadDate": null,
-  "duration": 5120,
-  "chapters": []
+  "uploadDate": "2012-11-09",
+  "duration": 5119,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Introduction to Bad"
+    },
+    {
+      "start": 90,
+      "end": 235,
+      "title": "Sacrifice of Umayr"
+    },
+    {
+      "start": 235,
+      "end": 335,
+      "title": "Prophetic tactics and dust"
+    },
+    {
+      "start": 335,
+      "end": 518,
+      "title": "Divine help and battle"
+    },
+    {
+      "start": 518,
+      "end": 780,
+      "title": "Angels join the fight"
+    },
+    {
+      "start": 780,
+      "end": 1001,
+      "title": "Angelic assistance stories"
+    },
+    {
+      "start": 1001,
+      "end": 1239,
+      "title": "Exceptions and honor"
+    },
+    {
+      "start": 1239,
+      "end": 1421,
+      "title": "Divine aid significance"
+    },
+    {
+      "start": 1421,
+      "end": 1707,
+      "title": "Lessons on effort"
+    },
+    {
+      "start": 1707,
+      "end": 1816,
+      "title": "Miracle of the twigs"
+    },
+    {
+      "start": 1816,
+      "end": 2522,
+      "title": "Death of Abu Jahl"
+    },
+    {
+      "start": 2522,
+      "end": 2841,
+      "title": "Abu Jahl's final moments"
+    },
+    {
+      "start": 2841,
+      "end": 3300,
+      "title": "Death of Umayyah"
+    },
+    {
+      "start": 3300,
+      "end": 3412,
+      "title": "Divine justice served"
+    },
+    {
+      "start": 3412,
+      "end": 3600,
+      "title": "Abu Ubaydah's story"
+    },
+    {
+      "start": 3600,
+      "end": 3841,
+      "title": "Incident with Abu Hudhayfah"
+    },
+    {
+      "start": 3841,
+      "end": 3942,
+      "title": "Lessons on human error"
+    },
+    {
+      "start": 3942,
+      "end": 4181,
+      "title": "Aftermath and stories"
+    },
+    {
+      "start": 4181,
+      "end": 4540,
+      "title": "Community announcements"
+    },
+    {
+      "start": 4540,
+      "end": 5119,
+      "title": "Q&A session"
+    }
+  ]
 }
