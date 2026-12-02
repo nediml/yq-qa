@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1069,
-  "chapters": []
+  "uploadDate": "2023-05-24",
+  "duration": 1068,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "Context of the verses"
+    },
+    {
+      "start": 65,
+      "end": 164,
+      "title": "Welcoming believers"
+    },
+    {
+      "start": 164,
+      "end": 271,
+      "title": "Allah's mercy and forgiveness"
+    },
+    {
+      "start": 271,
+      "end": 351,
+      "title": "Recognizing the path of sin"
+    },
+    {
+      "start": 351,
+      "end": 435,
+      "title": "Refusal to follow false desires"
+    },
+    {
+      "start": 435,
+      "end": 557,
+      "title": "Allah's absolute knowledge"
+    },
+    {
+      "start": 557,
+      "end": 756,
+      "title": "Divine control and protection"
+    },
+    {
+      "start": 756,
+      "end": 866,
+      "title": "Warning of punishment"
+    },
+    {
+      "start": 866,
+      "end": 1068,
+      "title": "Limitations of the Prophet"
+    }
+  ]
 }

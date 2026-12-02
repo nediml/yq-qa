@@ -6,7 +6,78 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 4449,
-  "chapters": []
+  "uploadDate": "2023-06-06",
+  "duration": 4448,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 158,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 158,
+      "end": 398,
+      "title": "Abduction and allegations"
+    },
+    {
+      "start": 398,
+      "end": 636,
+      "title": "Legal battle and action plan"
+    },
+    {
+      "start": 636,
+      "end": 825,
+      "title": "Senator Mushtaq's address"
+    },
+    {
+      "start": 825,
+      "end": 1228,
+      "title": "Senator's plea to the Ummah"
+    },
+    {
+      "start": 1228,
+      "end": 1547,
+      "title": "Impact of Aafia's story"
+    },
+    {
+      "start": 1547,
+      "end": 1803,
+      "title": "Dr. Fowzia's emotional plea"
+    },
+    {
+      "start": 1803,
+      "end": 2125,
+      "title": "Correcting the narrative"
+    },
+    {
+      "start": 2125,
+      "end": 2411,
+      "title": "The journey to visit Aafia"
+    },
+    {
+      "start": 2411,
+      "end": 2765,
+      "title": "Entering the prison"
+    },
+    {
+      "start": 2765,
+      "end": 3146,
+      "title": "The emotional reunion"
+    },
+    {
+      "start": 3146,
+      "end": 3480,
+      "title": "Children and mental trauma"
+    },
+    {
+      "start": 3480,
+      "end": 3931,
+      "title": "Specific calls to action"
+    },
+    {
+      "start": 3931,
+      "end": 4448,
+      "title": "Final plea and prayer"
+    }
+  ]
 }

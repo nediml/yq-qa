@@ -6,7 +6,53 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-05-06",
   "duration": 5727,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 193,
+      "title": "The complexity of politics"
+    },
+    {
+      "start": 193,
+      "end": 610,
+      "title": "Defining the spectrum"
+    },
+    {
+      "start": 610,
+      "end": 1082,
+      "title": "Priorities for minorities"
+    },
+    {
+      "start": 1082,
+      "end": 1544,
+      "title": "Five spheres of influence"
+    },
+    {
+      "start": 1544,
+      "end": 2253,
+      "title": "Political participation"
+    },
+    {
+      "start": 2253,
+      "end": 3141,
+      "title": "Navigating red lines"
+    },
+    {
+      "start": 3141,
+      "end": 3516,
+      "title": "Addressing communal challenges"
+    },
+    {
+      "start": 3516,
+      "end": 4178,
+      "title": "The revival of the caliphate"
+    },
+    {
+      "start": 4178,
+      "end": 5727,
+      "title": "Modernism and orthodoxy"
+    }
+  ]
 }

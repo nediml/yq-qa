@@ -6,7 +6,73 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 6950,
-  "chapters": []
+  "uploadDate": "2023-03-09",
+  "duration": 6949,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 226,
+      "title": "Introduction of speaker"
+    },
+    {
+      "start": 226,
+      "end": 533,
+      "title": "Personal academic journey"
+    },
+    {
+      "start": 533,
+      "end": 879,
+      "title": "Seminary vs. academy"
+    },
+    {
+      "start": 879,
+      "end": 1166,
+      "title": "Biases in higher education"
+    },
+    {
+      "start": 1166,
+      "end": 1397,
+      "title": "Strengths of madrasa"
+    },
+    {
+      "start": 1397,
+      "end": 1873,
+      "title": "Memorization and language"
+    },
+    {
+      "start": 1873,
+      "end": 2486,
+      "title": "Strengths of the academy"
+    },
+    {
+      "start": 2486,
+      "end": 2811,
+      "title": "Source criticism"
+    },
+    {
+      "start": 2811,
+      "end": 3117,
+      "title": "Mutual hostility"
+    },
+    {
+      "start": 3117,
+      "end": 3433,
+      "title": "Ideological challenges"
+    },
+    {
+      "start": 3433,
+      "end": 3721,
+      "title": "Creating a third space"
+    },
+    {
+      "start": 3721,
+      "end": 4176,
+      "title": "Reforming curriculum"
+    },
+    {
+      "start": 4176,
+      "end": 6949,
+      "title": "Q&A session"
+    }
+  ]
 }

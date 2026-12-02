@@ -6,7 +6,118 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 3174,
-  "chapters": []
+  "uploadDate": "2023-02-24",
+  "duration": 3173,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 24,
+      "title": "Intro"
+    },
+    {
+      "start": 24,
+      "end": 36,
+      "title": "Train strike"
+    },
+    {
+      "start": 36,
+      "end": 80,
+      "title": "Bosnian conflict"
+    },
+    {
+      "start": 80,
+      "end": 242,
+      "title": "The Bosnian Conflict"
+    },
+    {
+      "start": 242,
+      "end": 1035,
+      "title": "Kashmir"
+    },
+    {
+      "start": 1035,
+      "end": 1265,
+      "title": "Different Path"
+    },
+    {
+      "start": 1265,
+      "end": 1385,
+      "title": "narcissism of small differences"
+    },
+    {
+      "start": 1385,
+      "end": 1505,
+      "title": "human psychology defense mechanism"
+    },
+    {
+      "start": 1505,
+      "end": 1625,
+      "title": "nation states"
+    },
+    {
+      "start": 1625,
+      "end": 1745,
+      "title": "tolerance"
+    },
+    {
+      "start": 1745,
+      "end": 1865,
+      "title": "values"
+    },
+    {
+      "start": 1865,
+      "end": 1985,
+      "title": "ethnicity"
+    },
+    {
+      "start": 1985,
+      "end": 2105,
+      "title": "chicken tikka masala"
+    },
+    {
+      "start": 2105,
+      "end": 2225,
+      "title": "loyalties to the ummah"
+    },
+    {
+      "start": 2225,
+      "end": 2345,
+      "title": "the rise of extremism"
+    },
+    {
+      "start": 2345,
+      "end": 2465,
+      "title": "the potential of a dialogue"
+    },
+    {
+      "start": 2465,
+      "end": 2585,
+      "title": "the voices of entertainment"
+    },
+    {
+      "start": 2585,
+      "end": 2705,
+      "title": "we live in strange times"
+    },
+    {
+      "start": 2705,
+      "end": 2825,
+      "title": "if we buckle down"
+    },
+    {
+      "start": 2825,
+      "end": 2945,
+      "title": "why not"
+    },
+    {
+      "start": 2945,
+      "end": 3065,
+      "title": "walk the walk"
+    },
+    {
+      "start": 3065,
+      "end": 3173,
+      "title": "conclusion"
+    }
+  ]
 }

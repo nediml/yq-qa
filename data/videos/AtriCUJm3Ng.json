@@ -6,7 +6,103 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 2757,
-  "chapters": []
+  "uploadDate": "2023-03-22",
+  "duration": 2756,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction to red lines"
+    },
+    {
+      "start": 64,
+      "end": 178,
+      "title": "Finality of prophethood"
+    },
+    {
+      "start": 178,
+      "end": 317,
+      "title": "Historical false claimants"
+    },
+    {
+      "start": 317,
+      "end": 421,
+      "title": "Prophetic warnings realized"
+    },
+    {
+      "start": 421,
+      "end": 537,
+      "title": "Scholarly consensus on heresy"
+    },
+    {
+      "start": 537,
+      "end": 710,
+      "title": "Historical analysis of heresy"
+    },
+    {
+      "start": 710,
+      "end": 880,
+      "title": "The Nation of Islam"
+    },
+    {
+      "start": 880,
+      "end": 1032,
+      "title": "Rising modern movements"
+    },
+    {
+      "start": 1032,
+      "end": 1262,
+      "title": "Origins of the Ahmadi movement"
+    },
+    {
+      "start": 1262,
+      "end": 1400,
+      "title": "Claiming the Messiah title"
+    },
+    {
+      "start": 1400,
+      "end": 1563,
+      "title": "The deceptive \"revelations\""
+    },
+    {
+      "start": 1563,
+      "end": 1646,
+      "title": "Political alliances"
+    },
+    {
+      "start": 1646,
+      "end": 1848,
+      "title": "Critique of the \"Quran\""
+    },
+    {
+      "start": 1848,
+      "end": 1937,
+      "title": "Global expansion and tactics"
+    },
+    {
+      "start": 1937,
+      "end": 2063,
+      "title": "Connection to Nation of Islam"
+    },
+    {
+      "start": 2063,
+      "end": 2167,
+      "title": "Refutation and divine judgment"
+    },
+    {
+      "start": 2167,
+      "end": 2240,
+      "title": "Scholarly condemnation"
+    },
+    {
+      "start": 2240,
+      "end": 2364,
+      "title": "Constitutional stance"
+    },
+    {
+      "start": 2364,
+      "end": 2756,
+      "title": "Final verdict and advice"
+    }
+  ]
 }

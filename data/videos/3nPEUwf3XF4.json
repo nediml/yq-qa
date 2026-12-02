@@ -6,7 +6,68 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 977,
-  "chapters": []
+  "uploadDate": "2023-06-01",
+  "duration": 976,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 15,
+      "title": "The context of the treaty"
+    },
+    {
+      "start": 15,
+      "end": 45,
+      "title": "Messages to great empires"
+    },
+    {
+      "start": 45,
+      "end": 105,
+      "title": "Delivery to the Persian King"
+    },
+    {
+      "start": 105,
+      "end": 163,
+      "title": "Kisra destroys the letter"
+    },
+    {
+      "start": 163,
+      "end": 232,
+      "title": "The Prophet's prophecy"
+    },
+    {
+      "start": 232,
+      "end": 305,
+      "title": "The Sassanid Empire's decline"
+    },
+    {
+      "start": 305,
+      "end": 376,
+      "title": "Kisra's command for arrest"
+    },
+    {
+      "start": 376,
+      "end": 484,
+      "title": "Persian emissaries in Medina"
+    },
+    {
+      "start": 484,
+      "end": 559,
+      "title": "A shocking revelation"
+    },
+    {
+      "start": 559,
+      "end": 694,
+      "title": "The demise of Kisra"
+    },
+    {
+      "start": 694,
+      "end": 783,
+      "title": "Confirmation of the prophecy"
+    },
+    {
+      "start": 783,
+      "end": 976,
+      "title": "Conquest of Yemen and legacy"
+    }
+  ]
 }

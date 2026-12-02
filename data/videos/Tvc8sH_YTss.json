@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
-  "duration": 1126,
-  "chapters": []
+  "uploadDate": "2023-06-15",
+  "duration": 1125,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 103,
+      "title": "The Prophet's vision"
+    },
+    {
+      "start": 103,
+      "end": 264,
+      "title": "Civilizational prediction"
+    },
+    {
+      "start": 264,
+      "end": 372,
+      "title": "Global reach and security"
+    },
+    {
+      "start": 372,
+      "end": 537,
+      "title": "The two treasures"
+    },
+    {
+      "start": 537,
+      "end": 754,
+      "title": "Three Duas for the Ummah"
+    },
+    {
+      "start": 754,
+      "end": 969,
+      "title": "Allah's decree on strife"
+    },
+    {
+      "start": 969,
+      "end": 1125,
+      "title": "Lessons in unity"
+    }
+  ]
 }

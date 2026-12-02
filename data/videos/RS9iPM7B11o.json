@@ -6,7 +6,33 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-03-13",
   "duration": 1565,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 76,
+      "title": "Introduction to the khilafa"
+    },
+    {
+      "start": 76,
+      "end": 294,
+      "title": "Ottoman zenith and decline"
+    },
+    {
+      "start": 294,
+      "end": 699,
+      "title": "Mustafa Kamal and reforms"
+    },
+    {
+      "start": 699,
+      "end": 1457,
+      "title": "Effects of the abolition"
+    },
+    {
+      "start": 1457,
+      "end": 1565,
+      "title": "Conclusion"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-05-03",
   "duration": 2335,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "Intro"
+    },
+    {
+      "start": 128,
+      "end": 442,
+      "title": "Shaykh Dr Yasir Qadhi"
+    },
+    {
+      "start": 442,
+      "end": 1029,
+      "title": "Islam in the West"
+    },
+    {
+      "start": 1029,
+      "end": 1525,
+      "title": "The Rise of the Far Right"
+    },
+    {
+      "start": 1525,
+      "end": 2002,
+      "title": "Political Correctness"
+    },
+    {
+      "start": 2002,
+      "end": 2208,
+      "title": "The Tension"
+    },
+    {
+      "start": 2208,
+      "end": 2335,
+      "title": "Conclusion"
+    }
+  ]
 }

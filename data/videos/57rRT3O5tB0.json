@@ -6,7 +6,113 @@
   "playlists": [
     "PL17AAF4654F29FB36"
   ],
-  "uploadDate": null,
+  "uploadDate": "2023-06-11",
   "duration": 1900,
-  "chapters": []
+  "chapters": [
+    {
+      "start": 0,
+      "end": 23,
+      "title": "Intro"
+    },
+    {
+      "start": 23,
+      "end": 165,
+      "title": "Tolerance is British Value"
+    },
+    {
+      "start": 165,
+      "end": 206,
+      "title": "Todays Brief"
+    },
+    {
+      "start": 206,
+      "end": 248,
+      "title": "Todays Topic"
+    },
+    {
+      "start": 248,
+      "end": 330,
+      "title": "The Progressive Left"
+    },
+    {
+      "start": 330,
+      "end": 485,
+      "title": "What is inclusiveness"
+    },
+    {
+      "start": 485,
+      "end": 616,
+      "title": "Amnesia of Tolerance"
+    },
+    {
+      "start": 616,
+      "end": 659,
+      "title": "Family Values"
+    },
+    {
+      "start": 659,
+      "end": 708,
+      "title": "Tolerance"
+    },
+    {
+      "start": 708,
+      "end": 890,
+      "title": "Racism"
+    },
+    {
+      "start": 890,
+      "end": 960,
+      "title": "Identity Politics"
+    },
+    {
+      "start": 960,
+      "end": 971,
+      "title": "Privilege"
+    },
+    {
+      "start": 971,
+      "end": 1102,
+      "title": "Comparing"
+    },
+    {
+      "start": 1102,
+      "end": 1110,
+      "title": "Muslims vs Christians"
+    },
+    {
+      "start": 1110,
+      "end": 1223,
+      "title": "What should our stance be"
+    },
+    {
+      "start": 1223,
+      "end": 1432,
+      "title": "Sexuality"
+    },
+    {
+      "start": 1432,
+      "end": 1526,
+      "title": "Navigating Differences"
+    },
+    {
+      "start": 1526,
+      "end": 1631,
+      "title": "The Response"
+    },
+    {
+      "start": 1631,
+      "end": 1768,
+      "title": "White Evangelicals"
+    },
+    {
+      "start": 1768,
+      "end": 1797,
+      "title": "Talking Points"
+    },
+    {
+      "start": 1797,
+      "end": 1900,
+      "title": "Bottom Line"
+    }
+  ]
 }
