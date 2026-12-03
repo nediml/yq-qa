@@ -12,10 +12,14 @@ import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
   <div style="margin-bottom:28px"><Search scope="Q&A" /></div>
   <div class="topics hide-when-searching">
     {categories.map((c) => (
-      <div class="card topic">
+      <div class="card topic" data-topic={c.slug}>
         <span class="mono" style={`--h:${hueOf(c.slug)}`}>{c.name[0]}</span>
         <span class="name"><a href={url(`/category/${c.slug}/`)}>{c.name}</a><span class="n">{inCategory(c.slug).length}</span></span>
         <p>{c.description}</p>
+        <div class="topic-seen" hidden>
+          <span class="track"><span class="fill"></span></span>
+          <span class="label"></span>
+        </div>
         <div class="subs">
           {c.subs.filter((s) => inCategory(c.slug, s.slug).length).map((s) => (
             <a class="chip" href={url(`/category/${c.slug}/${s.slug}/`)}>{s.name} <span class="n">{inCategory(c.slug, s.slug).length}</span></a>
@@ -24,4 +28,36 @@ import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
       </div>
     ))}
   </div>
+  <script is:inline define:vars={{ src: url('/topic-slugs.json') }}>
+    // "X of N opened" per topic, from the answers opened in this browser (yqqa.seenq).
+    // The slug list per topic is only fetched once this browser has opened an answer.
+    (() => {
+      let byTopic = null, loading = null;
+      const draw = () => {
+        const seen = window.yqSeenQ ? window.yqSeenQ() : {};
+        document.querySelectorAll('.topic[data-topic]').forEach((card) => {
+          const slugs = byTopic[card.dataset.topic] || [];
+          const n = slugs.filter((s) => s in seen).length;
+          const row = card.querySelector('.topic-seen');
+          row.hidden = !n;
+          if (!n) return;
+          const all = n === slugs.length;
+          row.classList.toggle('is-done', all);
+          row.querySelector('.fill').style.width = Math.max(4, Math.round((n / slugs.length) * 100)) + '%';
+          row.querySelector('.label').textContent = all ? `All ${n} opened` : `${n} of ${slugs.length} opened`;
+        });
+      };
+      const paint = () => {
+        if (byTopic) return draw();
+        const seen = window.yqSeenQ ? window.yqSeenQ() : {};
+        if (!Object.keys(seen).length || loading) return;
+        loading = fetch(src).then((r) => (r.ok ? r.json() : Promise.reject()))
+          .then((d) => { byTopic = d; draw(); })
+          .catch(() => { loading = null; });
+      };
+      paint();
+      addEventListener('pageshow', (e) => { if (e.persisted) paint(); });
+      addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') paint(); });
+    })();
+  </script>
 </Base>
