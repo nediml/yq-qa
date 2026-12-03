@@ -440,20 +440,44 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 }
 
 .yt { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; background: #000; }
-.yt button { all: unset; cursor: pointer; position: absolute; inset: 0; display: grid; place-items: center; }
+.yt > button { all: unset; cursor: pointer; position: absolute; inset: 0; display: grid; place-items: center; }
 .yt img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.9; transition: opacity 0.2s; }
-.yt button:hover img { opacity: 1; }
+.yt > button:hover img { opacity: 1; }
 .yt .play {
   position: relative; width: 76px; height: 76px; border-radius: 50%; background: rgb(255 255 255 / 0.95);
   display: grid; place-items: center; box-shadow: 0 8px 30px rgb(0 0 0 / 0.4); transition: transform 0.15s;
 }
-.yt button:hover .play, .yt button:focus-visible .play { transform: scale(1.07); }
+.yt > button:hover .play, .yt > button:focus-visible .play { transform: scale(1.07); }
 .yt .play::after { content: ""; border-style: solid; border-width: 13px 0 13px 21px; border-color: transparent transparent transparent #0f1c40; margin-left: 6px; }
 .yt .badge {
   position: absolute; left: 12px; bottom: 12px; background: rgb(0 0 0 / 0.75); color: #fff; font-size: 0.8rem;
   padding: 5px 10px; border-radius: 999px; font-family: var(--sans);
 }
 .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* end of video: next in the playlist, over the player */
+.v-end {
+  position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  padding: 16px 48px; text-align: center; background: rgb(8 12 24 / 0.9); color: #fff; font-family: var(--sans); animation: now-in 0.2s ease-out;
+}
+.v-end small { font-size: 0.8rem; color: rgb(255 255 255 / 0.72); }
+.v-end b { font-size: 1.05rem; line-height: 1.3; max-width: 34em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.v-end-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px; }
+.v-end .btn.tonal { background: rgb(255 255 255 / 0.16); color: #fff; border-color: transparent; }
+.v-end .btn.tonal:hover { background: rgb(255 255 255 / 0.26); }
+.v-end .btn:focus-visible, .v-end-x:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.v-end-x { all: unset; cursor: pointer; position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 999px; color: rgb(255 255 255 / 0.8); }
+.v-end-x:hover { background: rgb(255 255 255 / 0.16); color: #fff; }
+.v-player.docked .v-end { padding: 8px 44px; gap: 2px; }
+.v-player.docked .v-end b { font-size: 0.9rem; }
+.v-player.docked .v-end-acts { margin-top: 4px; }
+.v-player.docked .v-end .btn { min-height: 34px; padding-block: 4px; font-size: 0.84rem; }
+@media (max-width: 767px) {
+  .v-end { padding: 8px 44px; gap: 2px; }
+  .v-end b { font-size: 0.92rem; }
+  .v-end-acts { margin-top: 4px; }
+  .v-end .btn { min-height: 38px; padding-block: 6px; font-size: 0.86rem; }
+}
+@media (prefers-reduced-motion: reduce) { .v-end { animation: none; } }
 .yt-caption { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
 
 .v-title { font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem); margin: 16px 0 12px; line-height: 1.25; }
