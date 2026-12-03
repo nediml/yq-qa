@@ -99,7 +99,13 @@ const tabs = [
         <div class="v-actions">
           <button class="btn tonal" type="button" id="save" aria-pressed="false" hidden><Icon name="saved" /><span>Save</span></button>
           <button class="btn tonal" type="button" id="watched" aria-pressed="false" hidden><Icon name="check" /><span>Mark watched</span></button>
-          <button class="btn tonal" type="button" id="share"><Icon name="share" />Share</button>
+          <span class="share-wrap">
+            <button class="btn tonal" type="button" id="share"><Icon name="share" />Share</button>
+            <span class="share-menu" id="share-menu" role="menu" aria-label="Share this video" hidden>
+              <button type="button" role="menuitem" data-from="now">From <b></b>, where it is playing</button>
+              <button type="button" role="menuitem" data-from="start">From the start</button>
+            </span>
+          </span>
           <a class="btn tonal" href={ytUrl(v.id)} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
         </div>
       </div>
@@ -583,12 +589,46 @@ const tabs = [
         if (find.value) apply();   // a value the browser restored on back/reload
       }
 
-      // Share: the system sheet where there is one, else copy the link.
-      document.getElementById('share').addEventListener('click', async () => {
-        const data = { title: document.title, url: location.href };
-        if (navigator.share) { try { await navigator.share(data); } catch {} return; }
-        try { await navigator.clipboard.writeText(location.href); window.yqToast('Link copied'); } catch {}
+      // Share: the system sheet where there is one, else copy the link. While the video
+      // is playing, a small menu first asks whether the link should start at this moment.
+      const shareBtn = document.getElementById('share'), menu = document.getElementById('share-menu');
+      const share = async (t) => {
+        const link = t == null ? location.href : location.href.split('#')[0] + (t > 0 ? '#t-' + t : '');
+        if (navigator.share) { try { await navigator.share({ title: document.title, url: link }); } catch {} return; }
+        try {
+          await navigator.clipboard.writeText(link);
+          window.yqToast(t > 0 ? 'Link copied · starts at ' + clock(t) : 'Link copied');
+        } catch { window.yqToast('Could not copy the link'); }
+      };
+      const items = [...menu.querySelectorAll('button')];
+      let shareAt = 0;
+      const closeMenu = (refocus) => {
+        if (menu.hidden) return;
+        menu.hidden = true;
+        shareBtn.setAttribute('aria-expanded', 'false');
+        if (refocus) shareBtn.focus();
+      };
+      shareBtn.addEventListener('click', () => {
+        if (!menu.hidden) return closeMenu();
+        const t = frame && heard >= 10 && !ended(heard) ? Math.floor(heard) : 0;
+        if (!t) return share();
+        shareAt = t;
+        items[0].querySelector('b').textContent = clock(t);
+        menu.classList.remove('end');
+        menu.hidden = false;
+        shareBtn.setAttribute('aria-expanded', 'true');
+        // Keep the menu inside the window when the button sits near the right edge.
+        if (menu.getBoundingClientRect().right > root.clientWidth - 8) menu.classList.add('end');
+        items[0].focus();
       });
+      for (const b of items) b.addEventListener('click', () => { closeMenu(true); share(b.dataset.from === 'now' ? shareAt : 0); });
+      menu.addEventListener('keydown', (e) => {
+        const i = items.indexOf(document.activeElement);
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus(); }
+        else if (e.key === 'Escape') { e.preventDefault(); closeMenu(true); }
+        else if (e.key === 'Tab') closeMenu();
+      });
+      document.addEventListener('pointerdown', (e) => { if (!e.target.closest('.share-wrap')) closeMenu(); });
 
       // A shared #t-754 opens the player there. If no paragraph starts exactly at that
       // second (e.g. a link with a rounded time), jump to the one containing it.
