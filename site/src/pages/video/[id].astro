@@ -120,7 +120,7 @@ const tabs = [
                   <h3 class:list={['tstamp', { chap: p.chapter }]} id={`t-${Math.floor(p.start)}`}>
                     <a href={`#t-${Math.floor(p.start)}`}>{mmss(p.start)}</a>{p.chapter && <span>{p.chapter}</span>}
                   </h3>
-                  <p dir="auto">{p.text}</p>
+                  <p dir={p.dir}>{p.text}</p>
                 </>
               ))}
             </div>

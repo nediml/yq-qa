@@ -152,7 +152,15 @@ const transcribed = new Set(
 export const hasTranscript = (id: string) => transcribed.has(id);
 export const hours = (vs: Video[]) => vs.reduce((s, v) => s + (v.duration || 0), 0) / 3600;
 
-export interface Para { start: number; text: string; chapter?: string }
+export interface Para { start: number; text: string; chapter?: string; dir: 'ltr' | 'rtl' }
+
+// Direction by majority script, not by the first letter (which is what dir="auto" uses):
+// an English paragraph that opens with an Arabic phrase must still read left to right.
+// Letters only (\p{L}), so Arabic vowel marks do not count double.
+const RTL = /(?=\p{L})[\p{Script=Arabic}\p{Script=Hebrew}]/gu;
+const LTR = /\p{Script=Latin}/gu;
+export const textDir = (t: string): 'ltr' | 'rtl' =>
+  (t.match(RTL)?.length ?? 0) > (t.match(LTR)?.length ?? 0) ? 'rtl' : 'ltr';
 
 // Whisper sometimes loops over silence or music ("A'a'a'a…", "hul'a-hul'a-…").
 // A run of a short unit repeated 6+ times shrinks to three repeats and an ellipsis;
@@ -187,7 +195,7 @@ export function transcript(id: string, marks: Mark[] = []): Para[] | null {
       out.push({ start, end, text, chapter });
     else { cur.text += ' ' + text; cur.end = end; }
   }
-  return out.map(({ start, text, chapter }) => ({ start, text, chapter }));
+  return out.map(({ start, text, chapter }) => ({ start, text, chapter, dir: textDir(text) }));
 }
 
 // A video's chapters: the ones made from its transcript (pipeline/chapters.py,
