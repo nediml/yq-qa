@@ -1,4 +1,5 @@
 ---
+import TopicSeenScript from '../../components/TopicSeenScript.astro';
 import Base from '../../layouts/Base.astro';
 import Search from '../../components/Search.astro';
 import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
@@ -28,36 +29,5 @@ import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
       </div>
     ))}
   </div>
-  <script is:inline define:vars={{ src: url('/topic-slugs.json') }}>
-    // "X of N opened" per topic, from the answers opened in this browser (yqqa.seenq).
-    // The slug list per topic is only fetched once this browser has opened an answer.
-    (() => {
-      let byTopic = null, loading = null;
-      const draw = () => {
-        const seen = window.yqSeenQ ? window.yqSeenQ() : {};
-        document.querySelectorAll('.topic[data-topic]').forEach((card) => {
-          const slugs = byTopic[card.dataset.topic] || [];
-          const n = slugs.filter((s) => s in seen).length;
-          const row = card.querySelector('.topic-seen');
-          row.hidden = !n;
-          if (!n) return;
-          const all = n === slugs.length;
-          row.classList.toggle('is-done', all);
-          row.querySelector('.fill').style.width = Math.max(4, Math.round((n / slugs.length) * 100)) + '%';
-          row.querySelector('.label').textContent = all ? `All ${n} opened` : `${n} of ${slugs.length} opened`;
-        });
-      };
-      const paint = () => {
-        if (byTopic) return draw();
-        const seen = window.yqSeenQ ? window.yqSeenQ() : {};
-        if (!Object.keys(seen).length || loading) return;
-        loading = fetch(src).then((r) => (r.ok ? r.json() : Promise.reject()))
-          .then((d) => { byTopic = d; draw(); })
-          .catch(() => { loading = null; });
-      };
-      paint();
-      addEventListener('pageshow', (e) => { if (e.persisted) paint(); });
-      addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') paint(); });
-    })();
-  </script>
+  <TopicSeenScript />
 </Base>
