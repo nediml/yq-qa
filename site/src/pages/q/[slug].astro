@@ -49,6 +49,9 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
 
     <div data-pagefind-ignore>
       <YouTube id={q.videoId} start={q.start} title={q.question} end={q.end} />
+      <p class="v-keys" hidden>
+        Keyboard: <kbd>K</kbd> play or pause · <kbd>J</kbd> back 10 s · <kbd>L</kbd> forward 10 s
+      </p>
       <div class="q-ended" id="q-ended" role="status" hidden data-start={Math.floor(q.start)} data-end={Math.floor(q.end)}>
         <p>
           <b>The answer ends here, at {mmss(Math.floor(q.end))}.</b>
@@ -141,10 +144,13 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       if (ended && yt) {
         const start = Number(ended.dataset.start), end = Number(ended.dataset.end);
         let frame = null, api = false, inside = false, dismissed = false;
+        let playing = false, heard = -1, nudged = -1, nudgedAt = -1e9;
+        const keys = document.querySelector('.v-keys');
         const send = (msg) => frame && frame.contentWindow && frame.contentWindow.postMessage(JSON.stringify({ ...msg, id: 'yq', channel: 'widget' }), '*');
         yt.addEventListener('yq:play', (e) => {
           const f = e.detail;
           frame = f; api = false; inside = false; dismissed = false; ended.hidden = true;
+          playing = true; heard = -1; if (keys) keys.hidden = false;
           let n = 0;
           const ask = setInterval(() => {
             if (api || frame !== f || ++n > 60) return clearInterval(ask);
@@ -156,12 +162,41 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
           let d;
           try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch { return; }
           api = true;
+          // 1 = playing, 3 = buffering (as info.playerState, or an onStateChange event).
+          const st = d && (d.event === 'onStateChange' ? d.info : d.info && d.info.playerState);
+          if (typeof st === 'number' && st >= 0) playing = st === 1 || st === 3;
           const t = d && d.info && d.info.currentTime;
           if (typeof t !== 'number') return;
+          heard = t;
           if (t >= start - 2 && t < end) { inside = true; dismissed = false; ended.hidden = true; }
           // Only when playback ran out of the answer, not when someone scrubbed elsewhere.
           else if (inside && t >= end && t < end + 20) { inside = false; if (!dismissed) ended.hidden = false; }
           else if (t < start - 2 || t >= end + 20) inside = false;
+        });
+        // Keyboard, as on the video page, while focus is on the page rather than inside
+        // the player: K plays or pauses, J and L go back and forward 10 seconds.
+        addEventListener('keydown', (e) => {
+          const k = e.key.length === 1 ? e.key.toLowerCase() : '';
+          if (!k || !'jkl'.includes(k) || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
+          const el = e.target;
+          if (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable) return;
+          if (k === 'k') {
+            if (e.repeat) return;
+            e.preventDefault();
+            // Not started yet: start it at the question.
+            if (!frame) return void yt.querySelector('button')?.click();
+            if (!api) return;
+            playing = !playing;
+            send({ event: 'command', func: playing ? 'playVideo' : 'pauseVideo', args: [] });
+            return;
+          }
+          if (!(frame && api) || heard < 0) return;
+          e.preventDefault();
+          // Several presses in a row add up, even before the player has reported the new time.
+          const now = performance.now();
+          const t = Math.max(0, (now - nudgedAt < 1200 ? nudged : heard) + (k === 'j' ? -10 : 10));
+          nudged = t; nudgedAt = now;
+          send({ event: 'command', func: 'seekTo', args: [t, true] });
         });
         document.getElementById('q-replay').addEventListener('click', () => {
           ended.hidden = true;
