@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
 import QuestionList from '../../components/QuestionList.astro';
 import Icon from '../../components/Icon.astro';
-import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, readMinutes, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms } from '../../lib/data';
+import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, readMinutes, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms, thumb } from '../../lib/data';
 
 export function getStaticPaths() {
   return questions.map((q) => ({ params: { slug: q.slug }, props: { q } }));
@@ -18,7 +18,7 @@ const next = siblings[pos + 1];
 const rel = related(q);
 const savePayload = JSON.stringify({ slug: q.slug, question: q.question, category: c.name });
 ---
-<Base title={q.question} description={q.excerpt} section="topics">
+<Base title={q.question} description={q.excerpt} image={thumb(q.videoId, 'hq')} section="topics">
   <article class="article" data-pagefind-body>
     <nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore>
       <a href={url("/")}>Home</a><span aria-hidden="true">›</span>

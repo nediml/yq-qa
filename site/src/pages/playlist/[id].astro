@@ -11,7 +11,7 @@ export function getStaticPaths() {
 const { p } = Astro.props as { p: Playlist };
 const answers = p.videos.reduce((n, v) => n + inVideo(v.id).length, 0);
 ---
-<Base title={p.title} section="playlists">
+<Base title={p.title} description={`${p.videos.length} ${p.videos.length === 1 ? 'video' : 'videos'}${answers ? ` · ${answers} answers` : ''} · with searchable transcripts linked to the exact moment in each video.`} image={thumb(p.videos[0].id, 'hq')} section="playlists">
   <div class="pl-layout">
     <aside class="pl-hero">
       <nav class="crumbs" aria-label="Breadcrumb">

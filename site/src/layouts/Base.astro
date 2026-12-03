@@ -5,14 +5,18 @@ import { url } from '../lib/data';
 
 interface Props {
   title?: string; description?: string;
+  image?: string;             // absolute URL of a 16:9 picture for link previews (a video thumbnail)
   section?: 'home' | 'playlists' | 'topics' | 'latest' | 'saved' | 'about' | 'search';
   compact?: boolean;          // the side navigation stays a rail (watch page)
   width?: 'wide' | 'narrow';
 }
-const { title, description, section, compact = false, width = 'wide' } = Astro.props;
+const { title, description, image, section, compact = false, width = 'wide' } = Astro.props;
 const siteName = 'Yasir Qadhi Index';
 const fullTitle = title ? `${title} · ${siteName}` : `${siteName} — Search every lecture, khutbah and Q&A by Shaykh Dr. Yasir Qadhi`;
 const desc = description ?? "An unofficial index of Shaykh Dr. Yasir Qadhi's YouTube channel: every playlist, with full searchable transcripts linked to the exact moment in the video.";
+// Link previews (chat apps, social): the page's own address and a picture, both absolute.
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const shareImage = image ?? new URL(url('/yq.jpg'), Astro.site).href;
 // Side navigation (sidebar / rail) and the phone tab bar.
 const nav = [
   { href: '/', label: 'Home', short: 'Home', key: 'home', icon: 'home' },
@@ -38,8 +42,16 @@ const here = (k: string) => (section === k ? 'page' : undefined);
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
     <meta property="og:title" content={title ?? siteName} />
     <meta property="og:description" content={desc} />
+    <meta property="og:image" content={shareImage} />
+    {image && <meta property="og:image:width" content="480" />}
+    {image && <meta property="og:image:height" content="360" />}
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
     <link rel="icon" type="image/svg+xml" href={url("/favicon.svg")} />
     <meta name="theme-color" content="#1e3a8a" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0a0e16" media="(prefers-color-scheme: dark)" />

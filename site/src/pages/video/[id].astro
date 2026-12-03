@@ -30,13 +30,21 @@ const minutes = (a: number, b: number | undefined) => (b && b > a ? `${Math.max(
 const dup = duplicateOf(v.id);
 const extraTerms = glossaryTerms(v.title);
 // Tabs (phones/tablets): chapters first (the default when there are any), then questions, then the transcript.
+// Link preview text: where the video sits and what the page offers.
+const about = [
+  home?.title,
+  v.uploadDate ? formatDate(v.uploadDate) : '',
+  ch ? `${ch.marks.length} chapters` : '',
+  qs.length ? `${qs.length} ${qs.length === 1 ? 'question' : 'questions'} answered` : '',
+  paras ? 'full transcript linked to the moment in the video' : '',
+].filter(Boolean).join(' · ');
 const tabs = [
   ...(ch ? [{ id: 'chapters', label: 'Chapters', n: ch.marks.length }] : []),
   ...(qs.length ? [{ id: 'questions', label: 'Questions', n: qs.length }] : []),
   { id: 'transcript', label: 'Transcript', n: 0 },
 ];
 ---
-<Base title={v.title} section="playlists" compact>
+<Base title={v.title} description={about || undefined} image={thumb(v.id, 'hq')} section="playlists" compact>
   <article class="watch tabbed" data-pagefind-body>
     <div class="watch-main">
       <div class="v-player" data-pagefind-ignore>
