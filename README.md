@@ -48,4 +48,9 @@ npm run build      # astro build + pagefind index
 npm run preview    # http://localhost:4321/yq-qa/
 ```
 
-Live at https://nediml.github.io/yq-qa/. Every push to `main` deploys it via `.github/workflows/deploy.yml`. The site is served under the `/yq-qa` base path, so internal links must go through `url()` in `site/src/lib/data.ts`.
+Every push to `main` deploys two builds via `.github/workflows/deploy.yml`:
+
+- Cloudflare Pages, project `yq-index`, at the domain root: https://yasirqadhi.info (built with `SITE_URL=https://yasirqadhi.info BASE_PATH=/`). Needs the `CLOUDFLARE_API_TOKEN` (Cloudflare Pages: Edit) and `CLOUDFLARE_ACCOUNT_ID` repo secrets.
+- GitHub Pages under the `/yq-qa` base path: https://nediml.github.io/yq-qa/ (the default build).
+
+The base path differs between the two, so internal links must go through `url()` in `site/src/lib/data.ts`.
