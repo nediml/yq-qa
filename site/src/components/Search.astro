@@ -134,8 +134,30 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
           ? `<ul class="r-hits">${hits.map((s) =>
               `<li><a href="${esc(s.url)}"><span class="r-ts">▶ ${clock(tOf(s.url))}</span><span class="r-ex">${s.excerpt}</span></a></li>`).join('')}</ul>`
           : `<p class="r-ex">${bodyExcerpt(d, words)}</p>`) + '</div>';
+      const slug = isAnswer && (d.url.match(/\/q\/([^/?#]+)/) || [])[1];
+      if (slug) { li.dataset.rslug = decodeURIComponent(slug); markSeen(li, window.yqSeenQ ? window.yqSeenQ() : {}); }
       return li;
     }
+
+    // Answers already opened in this browser get the same "Opened" mark as in the question lists.
+    function markSeen(li, seen) {
+      const on = Object.prototype.hasOwnProperty.call(seen, li.dataset.rslug);
+      const meta = li.querySelector('.r-meta');
+      let tag = li.querySelector('.q-seen');
+      li.classList.toggle('is-seen', on);
+      if (on && !tag && meta) {
+        tag = document.createElement('span');
+        tag.className = 'q-seen';
+        tag.textContent = 'Opened';
+        meta.append(' · ', tag);
+      } else if (!on && tag) { tag.previousSibling && tag.previousSibling.nodeType === 3 && tag.previousSibling.remove(); tag.remove(); }
+    }
+    const repaintSeen = () => {
+      const seen = window.yqSeenQ ? window.yqSeenQ() : {};
+      for (const li of list.querySelectorAll('[data-rslug]')) markSeen(li, seen);
+    };
+    addEventListener('pageshow', (e) => { if (e.persisted) repaintSeen(); });
+    addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') repaintSeen(); });
 
     async function showMore(my) {
       const chunk = await Promise.all(results.slice(shown, shown + PAGE).map((r) => r.data()));

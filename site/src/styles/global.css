@@ -427,6 +427,7 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .q-seen::before { content: "✓"; }
 .qrow.is-seen h3 a, .qcard.is-seen h3 { color: var(--muted); }
 .qcard .q-seen { margin-left: auto; align-self: center; }
+.result.is-seen .r-title { color: var(--muted); }
 
 .pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 28px 0 0; }
 .pager a, .pager span {
