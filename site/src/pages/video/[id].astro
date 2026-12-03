@@ -72,6 +72,7 @@ const tabs = [
           <div><b>{v.channel}</b><span>{[formatDate(v.uploadDate), v.duration ? mmss(v.duration) : ''].filter(Boolean).join(' · ')}</span></div>
         </div>
         <div class="v-actions">
+          <button class="btn tonal" type="button" id="save" aria-pressed="false" hidden><Icon name="saved" /><span>Save</span></button>
           <button class="btn tonal" type="button" id="share"><Icon name="share" />Share</button>
           <a class="btn tonal" href={ytUrl(v.id)} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
         </div>
@@ -187,6 +188,32 @@ const tabs = [
     </aside>
     {extraTerms.length > 0 && <span class="sr-only">{extraTerms.join(' ')}</span>}
   </article>
+
+  <script is:inline define:vars={{ item: { id: v.id, title: v.title, dur: v.duration || 0, playlist: home?.title || '' } }}>
+    // Save this video to the Saved page (kept in this browser only).
+    (() => {
+      const KEY = 'yqqa.savedVideos';
+      const read = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } };
+      const btn = document.getElementById('save'), label = btn.querySelector('span');
+      const sync = () => {
+        const on = read().some((x) => x.id === item.id);
+        btn.setAttribute('aria-pressed', String(on));
+        label.textContent = on ? 'Saved' : 'Save';
+      };
+      btn.addEventListener('click', () => {
+        const list = read(), i = list.findIndex((x) => x.id === item.id);
+        if (i >= 0) list.splice(i, 1); else list.unshift({ ...item, savedAt: Date.now() });
+        try { localStorage.setItem(KEY, JSON.stringify(list)); } catch { window.yqToast && window.yqToast('Could not save in this browser'); return; }
+        sync();
+        window.yqToast && window.yqToast(i >= 0 ? 'Removed from Saved' : 'Saved. Find it under Saved.');
+      });
+      // Saved or removed in another tab, or coming back to this page from Saved.
+      addEventListener('storage', (e) => { if (e.key === KEY) sync(); });
+      addEventListener('pageshow', sync);
+      sync();
+      btn.hidden = false;
+    })();
+  </script>
 
   <script is:inline define:vars={{ meta: { id: v.id, title: v.title, dur: v.duration || 0 } }}>
     // Timestamp links (#t-754) play the video from there without leaving the page.

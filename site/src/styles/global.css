@@ -367,6 +367,18 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .vrow .meta { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; color: var(--muted); font-size: 0.8rem; }
 @media (max-width: 600px) { .vrow { grid-template-columns: 132px minmax(0, 1fr); gap: 12px; padding: 6px 0; } .vrow .n { display: none; } .vrow h3 { font-size: 0.92rem; } }
 .vrow.wait .thumb img { filter: grayscale(0.7); opacity: 0.75; }
+/* Saved page: saved videos as rows with a Remove chip beside each. */
+.saved-sec + .saved-sec { margin-top: 36px; }
+.saved-sec[hidden] { display: none; }
+.saved-sec .section-head h2 .n { font-size: 0.76rem; font-weight: 650; color: var(--muted); background: var(--surface-2); padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+.saved-sec .section-head h2 .n:empty { display: none; }
+.saved-v { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.saved-v .vrow { grid-template-columns: 168px minmax(0, 1fr); }
+@media (max-width: 600px) {
+  .saved-v { grid-template-columns: minmax(0, 1fr); gap: 0; padding-bottom: 10px; }
+  .saved-v .vrow { grid-template-columns: 132px minmax(0, 1fr); }
+  .saved-v > .chip { justify-self: start; margin-left: 144px; }
+}
 
 /* ============ question lists ============ */
 .qlist { list-style: none; padding: 0; margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); box-shadow: var(--shadow-1); overflow: hidden; }
