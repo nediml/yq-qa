@@ -98,19 +98,27 @@ import { url } from '../lib/data';
           li.append(a, remover(VK, (x) => x.id === it.id, it.title));
           return li;
         }));
+        // Same "Opened" mark as every other question list, so the list reads as a to-do:
+        // what was saved and not opened yet stands out.
+        const seen = window.yqSeenQ ? window.yqSeenQ() : {};
         qList.replaceChildren(...qs.map((it) => {
           const li = el('li', 'qrow');
+          const opened = Object.prototype.hasOwnProperty.call(seen, it.slug);
+          li.dataset.qslug = it.slug;
+          li.classList.toggle('is-seen', opened);
           const h = el('h3');
           const a = el('a', '', it.question);
           a.href = `${base}q/${it.slug}/`;
           h.append(a);
           const meta = el('div', 'meta');
-          meta.append(el('span', 'chip primary', it.category), remover(QK, (x) => x.slug === it.slug, it.question));
+          meta.append(el('span', 'chip primary', it.category));
+          if (opened) meta.append(el('span', 'q-seen', 'Opened'));
+          meta.append(remover(QK, (x) => x.slug === it.slug, it.question));
           li.append(h, meta);
           return li;
         }));
       };
-      addEventListener('storage', (e) => { if (e.key === QK || e.key === VK) render(); });
+      addEventListener('storage', (e) => { if (e.key === QK || e.key === VK || e.key === 'yqqa.seenq') render(); });
       addEventListener('pageshow', (e) => { if (e.persisted) render(); });
       render();
     })();
