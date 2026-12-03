@@ -546,15 +546,25 @@ const tabs = [
           for (const r of marked) r.p.textContent = r.text;
           marked = [];
           const on = terms.length > 0 && terms.every(Boolean);
-          const re = on && new RegExp(terms.map(reEsc).sort((a, b) => b.length - a.length).join('|'), 'gi');
+          // Words match from their start ("sin" finds "sins" and "sincere", not "business").
+          // Only when that finds nothing do matches inside longer words count.
+          const build = (pre) => ({
+            each: terms.map((t) => new RegExp(pre + reEsc(t), 'iu')),
+            all: new RegExp(pre + '(?:' + terms.map(reEsc).sort((a, b) => b.length - a.length).join('|') + ')', 'giu'),
+          });
+          let m = null, inside = false;
+          if (on) {
+            try { m = build('(?<![\\p{L}\\p{N}])'); } catch { m = null; }   // no lookbehind: plain matching
+            if (!m || !rows.some((r) => m.each.every((x) => x.test(r.text)))) { inside = !!m; m = build(''); }
+          }
           let n = 0;
           for (const r of rows) {
-            const hit = !on || terms.every((t) => r.low.includes(t));
+            const hit = !on || m.each.every((x) => x.test(r.text));
             r.h.hidden = r.p.hidden = !hit;
             if (on && hit) {
               n++;
               let out = '', last = 0;
-              for (const m of r.text.matchAll(re)) { out += esc(r.text.slice(last, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; last = m.index + m[0].length; }
+              for (const k of r.text.matchAll(m.all)) { out += esc(r.text.slice(last, k.index)) + '<mark>' + esc(k[0]) + '</mark>'; last = k.index + k[0].length; }
               r.p.innerHTML = out + esc(r.text.slice(last));
               marked.push(r);
             }
@@ -562,7 +572,7 @@ const tabs = [
           wrap.classList.toggle('finding', on);
           none.hidden = !on || n > 0;
           pillSoon();
-          count.textContent = !on ? '' : n ? `${n} ${n === 1 ? 'passage' : 'passages'}` : 'No matches';
+          count.textContent = !on ? '' : n ? `${n} ${n === 1 ? 'passage' : 'passages'}${inside ? ', inside longer words' : ''}` : 'No matches';
         };
         find.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 120); });
         find.addEventListener('keydown', (e) => {
