@@ -18,6 +18,9 @@ const home = pls[0];
 const pos = home ? home.videos.findIndex((x) => x.id === v.id) : -1;
 // Up next: the following videos in its playlist (wrapping round), up to six.
 const upNext = home ? [...home.videos.slice(pos + 1), ...home.videos.slice(0, Math.max(0, pos))].slice(0, 6) : [];
+// Neighbours in the playlist, for the Previous / Next links under the title (no wrapping).
+const prev = home && pos > 0 ? home.videos[pos - 1] : undefined;
+const next = home && pos >= 0 && pos < home.videos.length - 1 ? home.videos[pos + 1] : undefined;
 const ch = chaptersOf(v);
 const paras = transcript(v.id, ch?.marks);
 // Long chapter lists show the first few until "Show all" (see the script below).
@@ -88,6 +91,21 @@ const tabs = [
             ({mmss(dup.from)}–{mmss(dup.to)}), where the answers are written up.</span>
           )}
         </div>
+      )}
+
+      {(prev || next) && (
+        <nav class="v-seq" aria-label={`Videos in ${home!.title}`} data-pagefind-ignore>
+          {prev ? (
+            <a class="prev" href={url(`/video/${prev.id}/`)} rel="prev" title={prev.title}>
+              <Icon name="chevronRight" size={18} /><span><small>Previous · video {pos}</small><b>{prev.title}</b></span>
+            </a>
+          ) : <span></span>}
+          {next && (
+            <a class="next" href={url(`/video/${next.id}/`)} rel="next" title={next.title}>
+              <span><small>Next · video {pos + 2}</small><b>{next.title}</b></span><Icon name="chevronRight" size={18} />
+            </a>
+          )}
+        </nav>
       )}
 
       <div class="tabs" role="tablist" aria-label="Video sections" data-pagefind-ignore>

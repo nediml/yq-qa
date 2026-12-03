@@ -464,6 +464,15 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .v-channel span { color: var(--muted); font-size: 0.82rem; }
 .v-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .v-info { margin-top: 14px; padding: 12px 14px; border-radius: var(--r); background: var(--surface-2); font-size: 0.88rem; color: var(--text-2); display: grid; gap: 4px; }
+.v-seq { margin-top: 10px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.v-seq a { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 8px 12px; border-radius: var(--r); border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.v-seq a:hover { border-color: var(--primary); text-decoration: none; }
+.v-seq a.next { justify-content: flex-end; text-align: right; }
+.v-seq a > span { min-width: 0; display: grid; }
+.v-seq small { color: var(--muted); font-size: 0.74rem; }
+.v-seq b { font-size: 0.86rem; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.v-seq svg { flex: none; color: var(--muted); }
+.v-seq .prev svg { transform: scaleX(-1); }
 
 /* tabs on phones and tablets; on wide screens every panel shows */
 .tabs { display: flex; gap: 4px; margin: 22px 0 18px; padding: 4px; background: var(--surface-2); border-radius: 999px; }
