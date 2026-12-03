@@ -76,6 +76,16 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`;
     };
 
+    // Pagefind marks matches only in excerpts. Mark the same words in the title: collect the
+    // word forms at the page's match positions (content is whitespace-tokenised, the title is in it).
+    const norm = (w) => w.toLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+    function markTitle(d) {
+      const words = d.content.split(/\s+/);
+      const hit = new Set(d.locations.map((i) => norm(words[i] ?? '')).filter(Boolean));
+      return String(d.meta.title ?? '').split(/(\s+)/)
+        .map((w) => (hit.has(norm(w)) ? `<mark>${esc(w)}</mark>` : esc(w))).join('');
+    }
+
     function render(d) {
       const li = document.createElement('li');
       li.className = 'result card';
@@ -92,7 +102,7 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       if (!vid) li.style.gridTemplateColumns = '1fr';
       li.innerHTML =
         (vid ? `<a class="thumb" href="${esc(d.url)}" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/${esc(vid)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"></a>` : '') +
-        `<div class="r-body"><a class="r-title" href="${esc(d.url)}">${esc(d.meta.title)}</a>` +
+        `<div class="r-body"><a class="r-title" href="${esc(d.url)}">${markTitle(d)}</a>` +
         (meta ? `<div class="r-meta">${meta}</div>` : '') +
         (hits.length
           ? `<ul class="r-hits">${hits.map((s) =>
