@@ -109,6 +109,9 @@ const tabs = [
           <a class="btn tonal" href={ytUrl(v.id)} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
         </div>
       </div>
+      <p class="v-keys" data-pagefind-ignore hidden>
+        Keyboard: <kbd>K</kbd> play or pause · <kbd>J</kbd> back 10 s · <kbd>L</kbd> forward 10 s
+      </p>
 
       {(home || dup) && (
         <div class="v-info" data-pagefind-ignore>
@@ -466,6 +469,7 @@ const tabs = [
         // or as an onStateChange event whose info is the state itself).
         const st = d && (d.event === 'onStateChange' ? d.info : d.info && d.info.playerState);
         if (st === 0) finish(); else if (st === 1 || st === 3) endCard && endCard.remove();
+        if (typeof st === 'number' && st >= 0) playing = st === 1 || st === 3;
         const t = d && d.info && d.info.currentTime;
         if (typeof t === 'number') {
           heard = t; heardAt = performance.now(); mark(t, true);
@@ -514,6 +518,40 @@ const tabs = [
           if (n === seeks && frame === f && !(heardAt > sent && Math.abs(heard - t) < 5)) window.yqEmbed(yt, t);
         }, 1500);
       };
+      // Keyboard, as on YouTube, while focus is on the page rather than inside the player:
+      // K plays or pauses, J and L go back and forward 10 seconds. The hint under the
+      // player appears once the video has been started (and only where there is a keyboard).
+      let playing = false, nudged = -1, nudgedAt = -1e9;
+      const keys = document.querySelector('.v-keys');
+      yt.addEventListener('yq:play', () => { playing = true; if (keys) keys.hidden = false; });
+      addEventListener('keydown', (e) => {
+        const k = e.key.length === 1 ? e.key.toLowerCase() : '';
+        if (!'jkl'.includes(k) || !k || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
+        const el = e.target;
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable) return;
+        if (k === 'k') {
+          if (e.repeat) return;
+          e.preventDefault();
+          // Not started yet (or closed): start it, resuming where it was left.
+          if (!frame) return void (yt.querySelector('button') || idle).click();
+          if (!api) return;
+          playing = !playing;
+          send({ event: 'command', func: playing ? 'playVideo' : 'pauseVideo', args: [] });
+          if (playing) endCard && endCard.remove();
+          return;
+        }
+        if (!(frame && api) || heard < 0) return;
+        e.preventDefault();
+        // Several presses in a row add up, even before the player has reported the new time.
+        const now = performance.now();
+        const from = now - nudgedAt < 1200 ? nudged : heard;
+        let t = Math.max(0, from + (k === 'j' ? -10 : 10));
+        if (meta.dur > 0) t = Math.min(t, Math.max(0, meta.dur - 1));
+        nudged = t; nudgedAt = now;
+        send({ event: 'command', func: 'seekTo', args: [t, true] });
+        mark(Math.floor(t));
+        endCard && endCard.remove();
+      });
       document.addEventListener('click', (e) => {
         const a = e.target.closest('a[href^="#t-"]');
         if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
