@@ -28,7 +28,7 @@ jobs:
       run:
         working-directory: infra
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_TF_TOKEN }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_INFRA_TOKEN }}
       TF_VAR_account_id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       TF_VAR_state_passphrase: ${{ secrets.TOFU_STATE_PASSPHRASE }}
       TF_IN_AUTOMATION: '1'

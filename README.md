@@ -64,7 +64,7 @@ The state is encrypted by OpenTofu (PBKDF2 + AES-GCM) and committed as `infra/te
 | Secret | What |
 |---|---|
 | `TOFU_STATE_PASSPHRASE` | State encryption passphrase (32+ chars) |
-| `CLOUDFLARE_TF_TOKEN` | API token: Account › Cloudflare Pages › Edit; Zone › Zone, DNS, Zone Settings, Single Redirect › Edit (all zones in the account) |
+| `CLOUDFLARE_INFRA_TOKEN` | API token: Account › Cloudflare Pages › Edit; Zone › Zone, DNS, Zone Settings, Single Redirect › Edit (all zones in the account) |
 | `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account id (shared with the deploy job) |
 
 Running it locally (commit `infra/terraform.tfstate` afterwards, and don't run it while a CI apply is going):
