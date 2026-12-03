@@ -15,5 +15,5 @@ const { t } = Astro.props as { t: ReturnType<typeof tags.get> & {} };
     <h1>#{t.name}</h1>
     <p class="lede">{t.items.length} {t.items.length === 1 ? 'question' : 'questions'} tagged “{t.name}”.</p>
   </header>
-  <QuestionList items={t.items} showSub />
+  <QuestionList items={t.items} showSub filter />
 </Base>

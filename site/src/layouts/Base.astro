@@ -227,10 +227,43 @@ const here = (k: string) => (section === k ? 'page' : undefined);
               meta.append(tag);
             } else if (!on && tag) tag.remove();
           }
+          paintHideSeen();
         };
+        // "Hide opened" above a question list: offered once an answer in that list has been
+        // opened, and remembered across pages. Works on the page at hand only (lists are paged).
+        const hideSeen = () => { try { return localStorage.getItem('yqqa.hideseen') === '1'; } catch { return false; } };
+        const paintHideSeen = () => {
+          const hide = hideSeen();
+          for (const tools of document.querySelectorAll('[data-qtools]')) {
+            const list = tools.parentElement.querySelector('.qlist');
+            if (!list) continue;
+            const none = tools.parentElement.querySelector('[data-qnone]');
+            const rows = [...list.children];
+            const seen = rows.filter((r) => r.classList.contains('is-seen')).length;
+            for (const r of rows) r.hidden = hide && r.classList.contains('is-seen');
+            tools.hidden = seen === 0;
+            tools.querySelector('.qtools-n').textContent = hide && seen
+              ? `${seen} opened ${seen === 1 ? 'answer' : 'answers'} hidden on this page`
+              : `${seen} of ${rows.length} on this page opened`;
+            const btn = tools.querySelector('button');
+            btn.setAttribute('aria-pressed', String(hide));
+            const all = hide && seen > 0 && seen === rows.length;
+            list.hidden = all;
+            if (none) none.hidden = !all;
+          }
+        };
+        document.addEventListener('click', (e) => {
+          const btn = e.target.closest && e.target.closest('[data-qtools] button, [data-qnone] button');
+          if (!btn) return;
+          const on = btn.closest('[data-qnone]') ? false : !hideSeen();
+          try { on ? localStorage.setItem('yqqa.hideseen', '1') : localStorage.removeItem('yqqa.hideseen'); }
+          catch { window.yqToast && window.yqToast('Could not save in this browser'); return; }
+          paintHideSeen();
+          if (btn.closest('[data-qnone]')) { const t = document.querySelector('[data-qtools] button'); t && t.focus(); }
+        });
         paintSeenQ();
         addEventListener('pageshow', (e) => { if (e.persisted) paintSeenQ(); });
-        addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') paintSeenQ(); });
+        addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq' || e.key === 'yqqa.hideseen') paintSeenQ(); });
         // A small snackbar for confirmations ("Link copied").
         const toast = document.querySelector('.toast');
         let timer;

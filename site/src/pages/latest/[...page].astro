@@ -19,6 +19,6 @@ const { items, current, total } = Astro.props;
     <h1>Latest answers</h1>
     <p class="lede">{questions.length.toLocaleString('en-US')} questions, newest sessions first{current > 1 && ` · page ${current} of ${total}`}.</p>
   </header>
-  <QuestionList items={items} />
+  <QuestionList items={items} filter />
   <Pager base="/latest/" current={current} total={total} />
 </Base>

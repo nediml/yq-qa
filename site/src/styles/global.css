@@ -407,7 +407,11 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 
 /* ============ question lists ============ */
 .qlist { list-style: none; padding: 0; margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); box-shadow: var(--shadow-1); overflow: hidden; }
-.qlist > li + li { border-top: 1px solid var(--border); }
+.qlist > li:not([hidden]) ~ li { border-top: 1px solid var(--border); }
+/* "Hide opened" above a list, shown once an answer in it has been opened */
+.qtools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 0 0 10px; font-size: 0.84rem; color: var(--muted); }
+.qtools .chip[aria-pressed="true"]::before { content: "✓"; }
+.qtools-none { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0; padding: 18px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); color: var(--muted); font-size: 0.92rem; }
 .qrow { display: grid; gap: 6px; padding: 16px 18px; position: relative; }
 .qrow:hover { background: color-mix(in srgb, var(--surface-2) 55%, var(--surface)); }
 .qrow h3 { font-size: 1.04rem; line-height: 1.35; }

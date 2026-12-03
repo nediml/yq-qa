@@ -53,6 +53,6 @@ const title = s ? `${s.name} — ${c.name}` : c.name;
     })}
   </nav>
 
-  <QuestionList items={items} showSub={!s} />
+  <QuestionList items={items} showSub={!s} filter />
   <Pager base={base} current={current} total={total} />
 </Base>
