@@ -16,6 +16,8 @@ const pos = siblings.findIndex((x) => x.id === q.id);
 const prev = siblings[pos - 1];
 const next = siblings[pos + 1];
 const rel = related(q);
+const len = Math.round(q.end - q.start);
+const runs = len >= 90 ? `about ${Math.round(len / 60)} min` : len >= 45 ? 'about a minute' : 'under a minute';
 const savePayload = JSON.stringify({ slug: q.slug, question: q.question, category: c.name });
 ---
 <Base title={q.question} description={q.excerpt} image={thumb(q.videoId, 'hq')} section="topics">
@@ -49,7 +51,18 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
     </div>
 
     <div data-pagefind-ignore>
-      <YouTube id={q.videoId} start={q.start} title={q.question} end={q.end} />
+      <div class="v-player q-player">
+        <div class="v-dock">
+          <YouTube id={q.videoId} start={q.start} title={q.question} />
+          <div class="dock-bar">
+            <span class="dock-now">{q.question}</span>
+            <button class="dock-close" type="button" aria-label="Close the player" title="Close the player"><Icon name="close" size={18} /></button>
+          </div>
+        </div>
+      </div>
+      <p class="yt-caption">
+        The video starts at <a href={ytUrl(q.videoId, Math.floor(q.start))} target="_blank" rel="noopener">{mmss(Math.floor(q.start))}</a>, where this question begins. The answer runs {runs}, to {mmss(Math.floor(q.end))}.
+      </p>
       <p class="v-keys" hidden>
         Keyboard: <kbd>K</kbd> play or pause · <kbd>J</kbd> back 10 s · <kbd>L</kbd> forward 10 s
       </p>
@@ -193,11 +206,27 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
         let frame = null, api = false, inside = false, dismissed = false;
         let playing = false, heard = -1, nudged = -1, nudgedAt = -1e9;
         const keys = document.querySelector('.v-keys');
+        // The player docks (top on phones, corner on wide screens) while it is playing
+        // and scrolled out of view, so the answer can be read along with the video.
+        const box = yt.closest('.v-player'), idle = yt.firstElementChild;
+        let visible = true;
+        const dock = () => box && box.classList.toggle('docked', !!frame && !visible);
+        if (box) {
+          const hdr = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hdr')) || 0;
+          new IntersectionObserver(([e]) => { visible = e.isIntersecting; dock(); },
+            { rootMargin: `-${hdr}px 0px 0px 0px`, threshold: 0.35 }).observe(box);
+          box.querySelector('.dock-close').addEventListener('click', () => {
+            yt.replaceChildren(idle);
+            frame = null; api = false; inside = false; playing = false; heard = -1; ended.hidden = true;
+            dock();
+          });
+        }
         const send = (msg) => frame && frame.contentWindow && frame.contentWindow.postMessage(JSON.stringify({ ...msg, id: 'yq', channel: 'widget' }), '*');
         yt.addEventListener('yq:play', (e) => {
           const f = e.detail;
           frame = f; api = false; inside = false; dismissed = false; ended.hidden = true;
           playing = true; heard = -1; if (keys) keys.hidden = false;
+          dock();
           let n = 0;
           const ask = setInterval(() => {
             if (api || frame !== f || ++n > 60) return clearInterval(ask);
