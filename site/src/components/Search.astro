@@ -79,16 +79,42 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
     // Pagefind marks matches only in excerpts. Mark the same words in the title: collect the
     // word forms at the page's match positions (content is whitespace-tokenised, the title is in it).
     const norm = (w) => w.toLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
-    function markTitle(d) {
-      const words = d.content.split(/\s+/);
+    function markTitle(d, words) {
       const hit = new Set(d.locations.map((i) => norm(words[i] ?? '')).filter(Boolean));
       return String(d.meta.title ?? '').split(/(\s+)/)
         .map((w) => (hit.has(norm(w)) ? `<mark>${esc(w)}</mark>` : esc(w))).join('');
     }
 
+    // Pagefind's excerpt is the densest run of matches, which on a short answer page is
+    // usually the title again. Rebuild it from the body: drop matches inside the title,
+    // take the EX-word window with the most matches left, or the body's opening if none.
+    const EX = 28;
+    function bodyExcerpt(d, words) {
+      const tw = String(d.meta.title ?? '').split(/\s+/).filter(Boolean);
+      let ts = -1;
+      for (let i = 0; i < Math.min(50, words.length - tw.length + 1); i++) {
+        if (tw.every((w, j) => words[i + j] === w)) { ts = i; break; }
+      }
+      if (ts < 0) return d.excerpt;
+      const te = ts + tw.length;
+      const locs = [...new Set(d.locations)].filter((i) => i < ts || i >= te).sort((a, b) => a - b);
+      let start = te;
+      if (locs.length) {
+        let best = 0;
+        for (let a = 0, b = 0; a < locs.length; a++) {
+          while (b < locs.length && locs[b] < locs[a] + EX) b++;
+          if (b - a > best) { best = b - a; start = locs[a]; }
+        }
+        start = Math.max(start >= te ? te : 0, start - 3);
+      }
+      const hit = new Set(locs);
+      return words.slice(start, start + EX).map((w, k) => (hit.has(start + k) ? `<mark>${esc(w)}</mark>` : esc(w))).join(' ');
+    }
+
     function render(d) {
       const li = document.createElement('li');
       li.className = 'result card';
+      const words = d.content.split(/\s+/);
       const isAnswer = (d.filters?.type ?? []).includes('Q&A answer');
       const meta = [isAnswer ? 'Q&A answer' : d.meta.playlist, d.meta.date].filter(Boolean).map(esc).join(' · ');
       // The passages with the most matches, shown in video order.
@@ -102,12 +128,12 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       if (!vid) li.style.gridTemplateColumns = '1fr';
       li.innerHTML =
         (vid ? `<a class="thumb" href="${esc(d.url)}" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/${esc(vid)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"></a>` : '') +
-        `<div class="r-body"><a class="r-title" href="${esc(d.url)}">${markTitle(d)}</a>` +
+        `<div class="r-body"><a class="r-title" href="${esc(d.url)}">${markTitle(d, words)}</a>` +
         (meta ? `<div class="r-meta">${meta}</div>` : '') +
         (hits.length
           ? `<ul class="r-hits">${hits.map((s) =>
               `<li><a href="${esc(s.url)}"><span class="r-ts">▶ ${clock(tOf(s.url))}</span><span class="r-ex">${s.excerpt}</span></a></li>`).join('')}</ul>`
-          : `<p class="r-ex">${d.excerpt}</p>`) + '</div>';
+          : `<p class="r-ex">${bodyExcerpt(d, words)}</p>`) + '</div>';
       return li;
     }
 
