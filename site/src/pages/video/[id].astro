@@ -94,7 +94,7 @@ const tabs = [
           <>
             <p class="t-note" data-pagefind-ignore>
               Made automatically from the audio, unedited: names and Arabic terms are often misheard.
-              Tap a timestamp to play from there; the player stays with you as you read.
+              Tap a timestamp to play from there; the player stays with you, and the page follows along while you read the part being played.
             </p>
             <div class="t-find" data-pagefind-ignore hidden>
               <label class="t-find-box">
@@ -104,6 +104,7 @@ const tabs = [
               <span class="t-count" role="status" aria-live="polite"></span>
             </div>
             <p class="t-none" data-pagefind-ignore hidden>Nothing in this transcript matches. It is unedited, so try another spelling or fewer words.</p>
+            <button class="t-now" type="button" data-pagefind-ignore hidden></button>
             <div class="transcript">
               {paras.map((p) => (
                 <>
@@ -206,7 +207,7 @@ const tabs = [
         }
       };
       tabs.forEach((b, i) => {
-        b.addEventListener('click', () => select(b.dataset.tab));
+        b.addEventListener('click', () => { select(b.dataset.tab); pillSoon(); });
         b.addEventListener('keydown', (e) => {
           const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
           if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); select(n.dataset.tab); }
@@ -237,9 +238,43 @@ const tabs = [
       const nowLabel = box.querySelector('.dock-now');
       const at = (list, t) => { let x = null; for (const [s, el] of list) { if (s <= t + 0.5) x = el; else break; } return x; };
       let nowHead = null, nowChap = null;
-      const mark = (t) => {
+      // Reading along: where the paragraph being played sits relative to the readable
+      // part of the window (below the pinned header or docked player, above the tab bar).
+      const pill = document.querySelector('.t-now'), tWrap = document.querySelector('.transcript');
+      const place = (h) => {
+        if (!h || h.hidden || !h.offsetParent) return null;
+        const top = h.getBoundingClientRect().top, bottom = h.nextElementSibling.getBoundingClientRect().bottom;
+        const lo = parseFloat(getComputedStyle(h).scrollMarginTop) || 0, hi = innerHeight - 72;
+        return { top, lo, where: bottom < lo + 24 ? -1 : top > hi - 24 ? 1 : 0 };
+      };
+      const smooth = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+      // A pill to get back to the paragraph being played once it is out of sight.
+      let pillDue = false;
+      const showPill = () => {
+        pillDue = false;
+        if (!pill) return;
+        const pos = frame && heard >= 0 ? place(nowHead) : null;
+        pill.hidden = !pos || pos.where === 0;
+        if (pill.hidden) return;
+        const r = tWrap.getBoundingClientRect();
+        pill.style.left = Math.round(r.left + r.width / 2) + 'px';
+        pill.textContent = `${pos.where < 0 ? '↑' : '↓'} Now playing · ${nowHead.firstElementChild.textContent}`;
+      };
+      const pillSoon = () => { if (!pillDue) { pillDue = true; requestAnimationFrame(showPill); } };
+      // Hands off while the reader is scrolling, typing or selecting text.
+      let touched = 0;
+      for (const ev of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(ev, () => { touched = performance.now(); }, { passive: true });
+      const busy = () => performance.now() - touched < 3000 || !getSelection().isCollapsed || /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+      const mark = (t, follow) => {
         const h = at(heads, t), c = at(chaps, t);
-        if (h !== nowHead) { nowHead && nowHead.classList.remove('now'); h && h.classList.add('now'); nowHead = h; }
+        if (h !== nowHead) {
+          // Follow playback only for a reader who had the last paragraph on screen.
+          const was = follow && h ? place(nowHead) : null;
+          nowHead && nowHead.classList.remove('now'); h && h.classList.add('now'); nowHead = h;
+          const now = was && was.where === 0 && !busy() ? place(h) : null;
+          if (now && (now.top < now.lo - 4 || now.top > innerHeight * 0.5)) h.scrollIntoView({ behavior: smooth(), block: 'start' });
+          pillSoon();
+        }
         if (c !== nowChap) {
           nowChap && nowChap.classList.remove('now');
           if (c) { c.classList.add('now'); nowLabel.textContent = c.querySelector('.t').textContent; }
@@ -273,7 +308,7 @@ const tabs = [
         api = true;
         const t = d && d.info && d.info.currentTime;
         if (typeof t === 'number') {
-          heard = t; heardAt = performance.now(); mark(t);
+          heard = t; heardAt = performance.now(); mark(t, true);
           if (heardAt - savedAt > 5000 && t > 0) { savedAt = heardAt; remember(Math.floor(t)); }
         }
       });
@@ -281,9 +316,15 @@ const tabs = [
         { rootMargin: `-${pinned()}px 0px 0px 0px`, threshold: 0.35 }).observe(box);
       box.querySelector('.dock-close').addEventListener('click', () => {
         yt.replaceChildren(idle);
-        frame = null; api = false;
+        frame = null; api = false; heard = -1;
         update();
+        showPill();
       });
+      if (pill) {
+        addEventListener('scroll', pillSoon, { passive: true });
+        addEventListener('resize', pillSoon);
+        pill.addEventListener('click', () => { touched = 0; nowHead && nowHead.scrollIntoView({ behavior: smooth(), block: 'start' }); });
+      }
 
       // Seek over postMessage when the player talks back; if it hasn't reported
       // the new time within 1.5 s, reload it there instead.
@@ -352,6 +393,7 @@ const tabs = [
           }
           wrap.classList.toggle('finding', on);
           none.hidden = !on || n > 0;
+          pillSoon();
           count.textContent = !on ? '' : n ? `${n} ${n === 1 ? 'passage' : 'passages'}` : 'No matches';
         };
         find.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 120); });

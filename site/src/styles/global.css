@@ -508,6 +508,20 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .transcript.finding .tstamp.chap { margin-top: 22px; }
 .transcript.finding .tstamp.chap span { font-size: 0.9rem; color: var(--text-2); }
 
+/* back to the paragraph being played, when it is out of sight */
+.t-now {
+  all: unset; box-sizing: border-box; cursor: pointer; position: fixed; z-index: 34; left: 50%; top: calc(var(--hdr) + 12px); transform: translateX(-50%);
+  font: 650 0.84rem/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; padding: 10px 16px; border-radius: 999px;
+  background: var(--gold); color: #fff; box-shadow: var(--shadow-3); animation: now-in 0.18s ease-out;
+}
+@keyframes now-in { from { opacity: 0; } }
+:root[data-theme="dark"] .t-now { color: #1a1304; }
+.t-now[hidden] { display: none; }
+.t-now:hover { filter: brightness(1.08); }
+.t-now:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (max-width: 767px) { .t-now { top: auto; bottom: calc(76px + env(safe-area-inset-bottom)); } }
+@media (prefers-reduced-motion: reduce) { .t-now { animation: none; } }
+
 /* docked player: top on phones, corner mini player on wider screens */
 .v-player { scroll-margin-top: calc(var(--hdr) + 12px); }
 .dock-bar { display: none; }
