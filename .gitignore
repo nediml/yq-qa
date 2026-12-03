@@ -5,3 +5,8 @@ node_modules/
 site/dist/
 site/.astro/
 .DS_Store
+
+# OpenTofu (infra/): terraform.tfstate is encrypted and committed on purpose
+infra/.terraform/
+infra/*.tfstate.backup
+tfplan

@@ -1,0 +1,69 @@
+name: Infra (OpenTofu)
+
+# Plans on every push that touches infra/. Apply: Actions → Infra → Run workflow → apply.
+# The state is encrypted and lives in the repo (infra/terraform.tfstate); an apply
+# commits it back. Pushes made with GITHUB_TOKEN don't trigger workflows, so no loop.
+on:
+  push:
+    branches: [main]
+    paths: ['infra/**', '.github/workflows/infra.yml']
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Apply the plan
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: infra
+  cancel-in-progress: false
+
+jobs:
+  tofu:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: infra
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_TF_TOKEN }}
+      TF_VAR_account_id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      TF_VAR_state_passphrase: ${{ secrets.TOFU_STATE_PASSPHRASE }}
+      TF_IN_AUTOMATION: '1'
+      TF_INPUT: '0'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: opentofu/setup-opentofu@v2
+        with:
+          tofu_version: 1.13.11
+          tofu_wrapper: false
+      - run: tofu fmt -check -diff
+      - run: tofu init
+      - run: tofu validate
+      - run: tofu plan -out tfplan
+      - id: apply
+        if: inputs.apply
+        run: tofu apply tfplan
+      # Save the state even when the apply failed halfway: it records what was created.
+      - if: always() && steps.apply.outcome != 'skipped'
+        uses: actions/upload-artifact@v7
+        with:
+          name: tfstate-${{ github.run_id }}
+          path: infra/terraform.tfstate
+          if-no-files-found: ignore
+      - if: always() && steps.apply.outcome != 'skipped'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
+          git add terraform.tfstate
+          if git diff --cached --quiet; then echo 'State unchanged'; exit 0; fi
+          git commit -q -m "infra: update encrypted state (run ${{ github.run_id }})"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+      - if: inputs.apply
+        run: tofu output

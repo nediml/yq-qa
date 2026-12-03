@@ -44,7 +44,8 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v5
 
-  # Cloudflare Pages: https://yasirqadhi.info (project yq-index, base /).
+  # Cloudflare Pages: https://yasirqadhi.info (base /). The project and domain are
+  # OpenTofu (infra/); this job only uploads builds.
   cloudflare:
     runs-on: ubuntu-latest
     permissions:
@@ -69,9 +70,4 @@ jobs:
         env:
           SITE_URL: https://yasirqadhi.info
           BASE_PATH: /
-      - name: Create the Pages project on the first deploy
-        run: |
-          if ! $WRANGLER pages project list | grep -qw "$PROJECT"; then
-            $WRANGLER pages project create "$PROJECT" --production-branch main
-          fi
       - run: $WRANGLER pages deploy dist --project-name "$PROJECT" --branch main --commit-hash "$GITHUB_SHA" --commit-dirty=true

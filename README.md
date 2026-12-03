@@ -54,3 +54,25 @@ Every push to `main` deploys two builds via `.github/workflows/deploy.yml`:
 - GitHub Pages under the `/yq-qa` base path: https://nediml.github.io/yq-qa/ (the default build).
 
 The base path differs between the two, so internal links must go through `url()` in `site/src/lib/data.ts`.
+
+## Infra
+
+`infra/` is OpenTofu for the Cloudflare side: the `yasirqadhi.info` zone, the `yq-index` Pages project and its custom domain, DNS, the `www` → apex redirect and `always_use_https`. `.github/workflows/infra.yml` plans on every push that touches `infra/`; to apply, run the workflow by hand with `apply` ticked.
+
+The state is encrypted by OpenTofu (PBKDF2 + AES-GCM) and committed as `infra/terraform.tfstate`; an apply in CI commits it back. Without the passphrase the state can't be read: keep a copy outside GitHub. Losing it means re-importing everything.
+
+| Secret | What |
+|---|---|
+| `TOFU_STATE_PASSPHRASE` | State encryption passphrase (32+ chars) |
+| `CLOUDFLARE_TF_TOKEN` | API token: Account › Cloudflare Pages › Edit; Zone › Zone, DNS, Zone Settings, Single Redirect › Edit (all zones in the account) |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account id (shared with the deploy job) |
+
+Running it locally (commit `infra/terraform.tfstate` afterwards, and don't run it while a CI apply is going):
+
+```bash
+cd infra
+export TF_VAR_state_passphrase=… TF_VAR_account_id=… CLOUDFLARE_API_TOKEN=…
+tofu init && tofu plan
+```
+
+Done by hand, outside OpenTofu: both tokens, the passphrase, and pointing the domain's nameservers at Namecheap to the two in the `name_servers` output.
