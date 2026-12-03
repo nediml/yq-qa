@@ -418,6 +418,11 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .qrow .meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 0.8rem; color: var(--muted); }
 .qrow .meta a, .qrow .meta button { position: relative; z-index: 1; }
 .qrow .meta .chip { height: 24px; font-size: 0.74rem; padding: 0 9px; }
+/* answers already opened in this browser */
+.q-seen { display: inline-flex; align-items: center; gap: 4px; font-size: 0.74rem; font-weight: 600; color: var(--muted); }
+.q-seen::before { content: "✓"; }
+.qrow.is-seen h3 a, .qcard.is-seen h3 { color: var(--muted); }
+.qcard .q-seen { margin-left: auto; align-self: center; }
 
 .pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 28px 0 0; }
 .pager a, .pager span {

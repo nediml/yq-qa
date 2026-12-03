@@ -40,7 +40,7 @@ const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCate
       <div class="section-head"><h2>Latest answers</h2><a href={url('/latest/')}>See all ›</a></div>
       <div class="shelf">
         {newest.map((q) => (
-          <a class="card qcard" href={url(`/q/${q.slug}/`)}>
+          <a class="card qcard" href={url(`/q/${q.slug}/`)} data-qslug={q.slug}>
             <div class="meta"><span class="chip primary">{category(q.category).name}</span><span class="chip">▶ {mmss(q.start)}</span></div>
             <h3 class="clamp-3">{q.question}</h3>
             <p class="clamp-3">{q.excerpt}</p>

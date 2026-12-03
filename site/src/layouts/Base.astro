@@ -75,6 +75,14 @@ const here = (k: string) => (section === k ? 'page' : undefined);
           } catch {}
           return all;
         };
+        // Answers opened in this browser: { slug: when }. The question page records them.
+        window.yqSeenQ = () => {
+          try {
+            const p = JSON.parse(localStorage.getItem('yqqa.seenq') || '{}');
+            if (p && typeof p === 'object' && !Array.isArray(p)) return p;
+          } catch {}
+          return {};
+        };
       })();
     </script>
     <slot name="head" />
@@ -202,6 +210,27 @@ const here = (k: string) => (section === k ? 'page' : undefined);
         paintProgress();
         addEventListener('pageshow', (e) => { if (e.persisted) paintProgress(); });
         addEventListener('storage', (e) => { if (e.key === 'yqqa.progress') paintProgress(); });
+        // Question rows and cards: an "Opened" label on answers already opened in this browser.
+        const paintSeenQ = () => {
+          const rows = document.querySelectorAll('[data-qslug]');
+          if (!rows.length) return;
+          const seen = window.yqSeenQ();
+          for (const r of rows) {
+            const on = Object.prototype.hasOwnProperty.call(seen, r.dataset.qslug);
+            const meta = r.querySelector('.meta');
+            let tag = r.querySelector('.q-seen');
+            r.classList.toggle('is-seen', on);
+            if (on && !tag && meta) {
+              tag = document.createElement('span');
+              tag.className = 'q-seen';
+              tag.textContent = 'Opened';
+              meta.append(tag);
+            } else if (!on && tag) tag.remove();
+          }
+        };
+        paintSeenQ();
+        addEventListener('pageshow', (e) => { if (e.persisted) paintSeenQ(); });
+        addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') paintSeenQ(); });
         // A small snackbar for confirmations ("Link copied").
         const toast = document.querySelector('.toast');
         let timer;

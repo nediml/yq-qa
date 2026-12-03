@@ -109,6 +109,32 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} };
       const btn = document.getElementById('save');
       const item = JSON.parse(btn.dataset.q);
+      // Remember that this answer was opened, so lists can mark it. Counted once the page
+      // has been in view for a few seconds (not for a tab opened in the background and
+      // closed unread), or as soon as the video is started.
+      {
+        let left = 4000, since = 0, timer = 0, done = false;
+        const mark = () => {
+          if (done) return;
+          done = true;
+          clearTimeout(timer);
+          try {
+            const seen = window.yqSeenQ();
+            seen[item.slug] = Date.now();
+            localStorage.setItem('yqqa.seenq', JSON.stringify(seen));
+          } catch {}
+        };
+        const tick = () => {
+          clearTimeout(timer);
+          if (done) return;
+          if (document.visibilityState === 'visible') { since = Date.now(); timer = setTimeout(mark, left); }
+          else if (since) { left = Math.max(0, left - (Date.now() - since)); since = 0; }
+        };
+        document.addEventListener('visibilitychange', tick);
+        tick();
+        const player = document.querySelector('.yt[data-yt]');
+        if (player) player.addEventListener('yq:play', mark);
+      }
       const label = btn.querySelector('span');
       const sync = () => {
         const on = read().some((x) => x.slug === item.slug);

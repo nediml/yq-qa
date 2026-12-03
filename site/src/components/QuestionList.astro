@@ -11,7 +11,7 @@ const { items, showSub = false, excerpt = true } = Astro.props;
 ) : (
   <ul class="qlist">
     {items.map((q) => (
-      <li class="qrow">
+      <li class="qrow" data-qslug={q.slug}>
         <h3><a href={url(`/q/${q.slug}/`)}>{q.question}</a></h3>
         {excerpt && <p class="clamp-2">{q.excerpt}</p>}
         <div class="meta">
