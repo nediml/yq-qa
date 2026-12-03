@@ -266,6 +266,14 @@ button.chip { cursor: pointer; }
   box-shadow: var(--shadow-3); transition: opacity 0.2s, transform 0.2s;
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
+.toast.has-action { display: flex; align-items: center; gap: 6px; padding: 5px 6px 5px 18px; max-width: calc(100vw - 32px); white-space: nowrap; }
+.toast.has-action.show { pointer-events: auto; }
+.toast button {
+  font: inherit; font-weight: 700; color: inherit; background: color-mix(in srgb, var(--bg) 14%, transparent); border: 0; border-radius: 999px;
+  padding: 6px 12px; min-height: 36px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.8rem;
+}
+.toast button:hover { background: color-mix(in srgb, var(--bg) 26%, transparent); }
+.toast button:focus-visible { outline: 2px solid var(--bg); outline-offset: 1px; }
 @media (max-width: 767px) { .toast { bottom: calc(84px + env(safe-area-inset-bottom)); } }
 
 /* ============ home ============ */

@@ -158,12 +158,27 @@ const here = (k: string) => (section === k ? 'page' : undefined);
         // A small snackbar for confirmations ("Link copied").
         const toast = document.querySelector('.toast');
         let timer;
-        window.yqToast = (msg) => {
-          toast.textContent = msg;
+        // Optional second argument { label, run } adds one action button ("Undo") and keeps
+        // the toast up longer, and for as long as the pointer or keyboard focus is on it.
+        const hide = () => toast.classList.remove('show', 'has-action');
+        const arm = (ms) => { clearTimeout(timer); timer = setTimeout(hide, ms); };
+        window.yqToast = (msg, action) => {
+          toast.replaceChildren(document.createTextNode(msg));
+          toast.classList.toggle('has-action', !!action);
+          if (action) {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = action.label;
+            b.addEventListener('click', () => { clearTimeout(timer); hide(); action.run(); });
+            toast.append(b);
+          }
           toast.classList.add('show');
-          clearTimeout(timer);
-          timer = setTimeout(() => toast.classList.remove('show'), 2200);
+          arm(action ? 7000 : 2200);
         };
+        toast.addEventListener('pointerenter', () => clearTimeout(timer));
+        toast.addEventListener('pointerleave', () => { if (toast.classList.contains('show')) arm(2500); });
+        toast.addEventListener('focusin', () => clearTimeout(timer));
+        toast.addEventListener('focusout', () => { if (toast.classList.contains('show')) arm(2500); });
       })();
     </script>
   </body>

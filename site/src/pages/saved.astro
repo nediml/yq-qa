@@ -38,16 +38,27 @@ import { url } from '../lib/data';
       const vSec = document.getElementById('saved-videos'), qSec = document.getElementById('saved-questions');
       const vList = vSec.querySelector('ul'), qList = qSec.querySelector('ul');
       const empty = document.getElementById('saved-empty');
-      // Remove with a chance to change your mind: the toast is all the feedback there is,
-      // so the row comes back if the same item is saved again from its own page.
+      // Remove with a chance to change your mind: the toast offers Undo, which puts the
+      // item back where it was in the list (unless it was saved again in the meantime).
       const remover = (k, same, name) => {
         const rm = el('button', 'chip', 'Remove');
         rm.type = 'button';
         rm.setAttribute('aria-label', 'Remove from Saved: ' + name);
         rm.addEventListener('click', () => {
-          write(k, read(k).filter((x) => !same(x)));
+          const before = read(k), i = before.findIndex(same);
+          if (i < 0) { render(); return; }
+          const item = before[i];
+          write(k, before.filter((x) => !same(x)));
           render();
-          window.yqToast && window.yqToast('Removed from Saved');
+          window.yqToast && window.yqToast('Removed from Saved', {
+            label: 'Undo',
+            run: () => {
+              const now = read(k);
+              if (!now.some(same)) { now.splice(Math.min(i, now.length), 0, item); write(k, now); }
+              render();
+              window.yqToast('Put back in Saved');
+            },
+          });
         });
         return rm;
       };
