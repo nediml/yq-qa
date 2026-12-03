@@ -64,6 +64,7 @@ import { url } from '../lib/data';
       };
       const render = () => {
         const vs = read(VK).filter((x) => x && x.id), qs = read(QK).filter((x) => x && x.slug);
+        const all = window.yqProgress ? window.yqProgress() : {};
         const recent = new Map(read(RK).map((x) => [x.id, x]));
         empty.hidden = vs.length + qs.length > 0;
         vSec.hidden = !vs.length;
@@ -72,7 +73,8 @@ import { url } from '../lib/data';
         qSec.querySelector('.n').textContent = qs.length || '';
         vList.replaceChildren(...vs.map((it) => {
           const li = el('li', 'saved-v');
-          const t = Math.floor((recent.get(it.id) || {}).t || 0), resume = t > 5;
+          const pr = all[it.id];
+          const t = Math.floor((pr ? pr[0] : (recent.get(it.id) || {}).t) || 0), resume = t > 5 && !(pr && pr[2]);
           const a = el('a', 'vrow');
           a.href = `${base}video/${encodeURIComponent(it.id)}/${resume ? '#t-' + t : ''}`;
           const thumb = el('div', 'thumb');

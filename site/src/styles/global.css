@@ -244,6 +244,11 @@ button.chip { cursor: pointer; }
 }
 .thumb .resume { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgb(255 255 255 / 0.4); }
 .thumb .resume span { display: block; height: 100%; background: #e53935; }
+.thumb .seen {
+  position: absolute; left: 6px; bottom: 6px; background: rgb(0 0 0 / 0.8); color: #fff;
+  font: 600 0.72rem/1 var(--sans); padding: 3px 6px; border-radius: 5px;
+}
+a[data-vid]:has(.seen) .thumb img { opacity: 0.6; }
 .thumb .stack {
   position: absolute; top: 0; right: 0; bottom: 0; width: 38%; display: grid; place-content: center; justify-items: center; gap: 4px;
   background: rgb(10 14 22 / 0.8); color: #fff; font-size: 0.8rem; font-weight: 650; text-align: center; line-height: 1.2;

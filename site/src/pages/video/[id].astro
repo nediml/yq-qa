@@ -174,7 +174,7 @@ const tabs = [
           <div class="panel-head" style="display:flex"><h2>Up next</h2><a class="small" href={url(`/playlist/${home!.id}/`)}>Playlist ›</a></div>
           <div class="upnext">
             {upNext.map((x) => (
-              <a href={url(`/video/${x.id}/`)}>
+              <a href={url(`/video/${x.id}/`)} data-vid={x.id} data-dur={x.duration || 0}>
                 <div class="thumb">
                   <img src={thumb(x.id)} alt="" loading="lazy" decoding="async" width="320" height="180" />
                   {x.duration > 0 && <span class="dur">{mmss(x.duration)}</span>}
@@ -256,14 +256,37 @@ const tabs = [
 
       // "Continue watching" on the home page: remember this video and how far it got.
       const RECENT = 'yqqa.recent';
-      const remember = (t) => {
+      const remember = (t, played) => {
         try {
           const list = JSON.parse(localStorage.getItem(RECENT) || '[]').filter((x) => x.id !== meta.id);
           const prev = JSON.parse(localStorage.getItem(RECENT) || '[]').find((x) => x.id === meta.id);
           list.unshift({ ...meta, t: t ?? (prev ? prev.t : 0), at: Date.now() });
           localStorage.setItem(RECENT, JSON.stringify(list.slice(0, 12)));
         } catch {}
+        if (t != null) progress(t, played);
       };
+      // How far every video got (not just the recent dozen): { id: [seconds, when, finished] }.
+      // Cards across the site show it as a bar or "Watched"; this page resumes from it.
+      const PROGRESS = 'yqqa.progress';
+      const ended = (t) => meta.dur > 0 && t >= Math.max(meta.dur * 0.95, meta.dur - 90);
+      const progress = (t, played) => {
+        try {
+          let all = JSON.parse(localStorage.getItem(PROGRESS) || '{}');
+          if (!all || typeof all !== 'object' || Array.isArray(all)) all = {};
+          const was = all[meta.id];
+          all[meta.id] = [Math.floor(t), Date.now(), (was && was[2]) || (played && ended(t)) ? 1 : 0];
+          const ids = Object.keys(all);
+          if (ids.length > 1500) for (const id of ids.sort((a, b) => all[a][1] - all[b][1]).slice(0, ids.length - 1500)) delete all[id];
+          localStorage.setItem(PROGRESS, JSON.stringify(all));
+        } catch {}
+      };
+      // Where this video was left, from before this page was opened.
+      let left = 0;
+      try {
+        const e = (JSON.parse(localStorage.getItem(PROGRESS) || '{}') || {})[meta.id]
+          || [(JSON.parse(localStorage.getItem(RECENT) || '[]').find((x) => x.id === meta.id) || {}).t || 0];
+        left = Number(e[0]) || 0;
+      } catch {}
       remember();
       let savedAt = 0;
 
@@ -344,7 +367,7 @@ const tabs = [
         const t = d && d.info && d.info.currentTime;
         if (typeof t === 'number') {
           heard = t; heardAt = performance.now(); mark(t, true);
-          if (heardAt - savedAt > 5000 && t > 0) { savedAt = heardAt; remember(Math.floor(t)); }
+          if (heardAt - savedAt > 5000 && t > 0) { savedAt = heardAt; remember(Math.floor(t), true); }
         }
       });
       new IntersectionObserver(([e]) => { visible = e.isIntersecting; update(); },
@@ -459,6 +482,15 @@ const tabs = [
         mark(t);
         const h = document.getElementById('t-' + t) || at(heads, t);
         if (h) requestAnimationFrame(() => h.scrollIntoView());
+      } else if (left > 30 && !ended(left) && idle) {
+        // Opened without a time: pick up where this browser left the video.
+        yt.dataset.start = String(left);
+        const b = document.createElement('span');
+        b.className = 'badge';
+        b.textContent = 'Resumes at ' + clock(left);
+        idle.append(b);
+        idle.setAttribute('aria-label', idle.getAttribute('aria-label').replace(/ from [\d:]+$/, '') + ' from ' + clock(left));
+        mark(left);
       }
     })();
   </script>

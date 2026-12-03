@@ -61,6 +61,20 @@ const here = (k: string) => (section === k ? 'page' : undefined);
         try { t = localStorage.getItem('yqqa.theme'); } catch {}
         if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         document.documentElement.dataset.theme = t;
+        // How far each video got in this browser: { id: [seconds, when, finished] }.
+        // Defined here so page scripts that run before the end of the body can use it.
+        window.yqProgress = () => {
+          let all = {};
+          try {
+            const p = JSON.parse(localStorage.getItem('yqqa.progress') || '{}');
+            if (p && typeof p === 'object' && !Array.isArray(p)) all = p;
+            // Videos opened before progress was kept for all of them.
+            for (const x of JSON.parse(localStorage.getItem('yqqa.recent') || '[]')) {
+              if (x && x.id && !all[x.id] && x.t > 0) all[x.id] = [x.t, x.at || 0, 0];
+            }
+          } catch {}
+          return all;
+        };
       })();
     </script>
     <slot name="head" />
@@ -155,6 +169,39 @@ const here = (k: string) => (section === k ? 'page' : undefined);
         if (shell && own && 'IntersectionObserver' in window) {
           new IntersectionObserver(([e]) => shell.classList.toggle('search-away', !e.isIntersecting), { rootMargin: '-60px 0px 0px 0px' }).observe(own);
         } else if (shell) shell.classList.add('search-away');
+        // Watch progress on video cards: a bar for a video partly watched in this browser,
+        // "Watched" for one that was finished (the video page records it; yqProgress is in the head).
+        const clock = (t) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = Math.floor(t % 60), p = (x) => String(x).padStart(2, '0'); return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`; };
+        const paintProgress = () => {
+          const cards = document.querySelectorAll('a[data-vid]');
+          if (!cards.length) return;
+          const all = window.yqProgress();
+          for (const a of cards) {
+            const th = a.querySelector('.thumb');
+            if (!th) continue;
+            th.querySelectorAll('.resume, .seen').forEach((x) => x.remove());
+            const e = all[a.dataset.vid], dur = Number(a.dataset.dur) || 0;
+            if (!e) continue;
+            const t = Number(e[0]) || 0;
+            if (e[2]) {
+              const s = document.createElement('span');
+              s.className = 'seen';
+              s.textContent = 'Watched';
+              th.append(s);
+            } else if (t > 5 && dur) {
+              const bar = document.createElement('span'), fill = document.createElement('span');
+              bar.className = 'resume';
+              bar.setAttribute('role', 'img');
+              bar.setAttribute('aria-label', 'Watched to ' + clock(t));
+              fill.style.width = Math.max(3, Math.min(100, Math.round((100 * t) / dur))) + '%';
+              bar.append(fill);
+              th.append(bar);
+            }
+          }
+        };
+        paintProgress();
+        addEventListener('pageshow', (e) => { if (e.persisted) paintProgress(); });
+        addEventListener('storage', (e) => { if (e.key === 'yqqa.progress') paintProgress(); });
         // A small snackbar for confirmations ("Link copied").
         const toast = document.querySelector('.toast');
         let timer;
