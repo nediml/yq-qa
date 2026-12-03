@@ -479,6 +479,16 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 }
 @media (prefers-reduced-motion: reduce) { .v-end { animation: none; } }
 .yt-caption { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+/* question page: shown under the player once playback runs past the answer */
+.q-ended { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 10px; padding: 12px 14px; border-radius: var(--r); background: var(--surface-2); border: 1px solid var(--border); font-size: 0.9rem; }
+.q-ended[hidden] { display: none; }
+.q-ended p { margin: 0; flex: 1 1 16em; min-width: 0; }
+.q-ended p b { display: block; }
+.q-ended p span { color: var(--muted); }
+.q-ended-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.q-ended-x { all: unset; cursor: pointer; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; color: var(--muted); }
+.q-ended-x:hover { background: var(--surface); color: var(--text); }
+.q-ended-x:focus-visible { outline: 2px solid var(--primary); }
 
 .v-title { font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem); margin: 16px 0 12px; line-height: 1.25; }
 .v-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }

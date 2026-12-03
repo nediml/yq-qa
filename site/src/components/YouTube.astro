@@ -1,9 +1,12 @@
 ---
 import { mmss, ytUrl } from '../lib/data';
 
-interface Props { id: string; start: number; title: string; caption?: boolean }
-const { id, start, title, caption = true } = Astro.props;
+interface Props { id: string; start: number; title: string; caption?: boolean; end?: number }
+const { id, start, title, caption = true, end } = Astro.props;
 const s = Math.floor(start);
+// How long the answer runs, when the caller knows where it ends.
+const len = end && end > start ? Math.round(end - start) : 0;
+const runs = len >= 90 ? `about ${Math.round(len / 60)} min` : len >= 45 ? 'about a minute' : 'under a minute';
 ---
 <div class="yt" data-yt={id} data-start={s}>
   <button type="button" aria-label={`Play “${title}” from ${mmss(s)}`}>
@@ -14,7 +17,7 @@ const s = Math.floor(start);
 </div>
 {caption && (
   <p class="yt-caption">
-    The video starts at <a href={ytUrl(id, s)} target="_blank" rel="noopener">{mmss(s)}</a>, where this question begins.
+    The video starts at <a href={ytUrl(id, s)} target="_blank" rel="noopener">{mmss(s)}</a>, where this question begins.{len > 0 && <> The answer runs {runs}, to {mmss(Math.floor(end!))}.</>}
   </p>
 )}
 

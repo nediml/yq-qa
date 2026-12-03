@@ -48,7 +48,18 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
     </div>
 
     <div data-pagefind-ignore>
-      <YouTube id={q.videoId} start={q.start} title={q.question} />
+      <YouTube id={q.videoId} start={q.start} title={q.question} end={q.end} />
+      <div class="q-ended" id="q-ended" role="status" hidden data-start={Math.floor(q.start)} data-end={Math.floor(q.end)}>
+        <p>
+          <b>The answer ends here, at {mmss(Math.floor(q.end))}.</b>
+          <span>{next ? 'The video carries on with the next question.' : 'The video carries on past this question.'}</span>
+        </p>
+        <span class="q-ended-acts">
+          {next && <a class="btn primary" href={url(`/q/${next.slug}/`)}>Next question<Icon name="chevronRight" /></a>}
+          <button class="btn tonal" type="button" id="q-replay">Replay the answer</button>
+          <button class="q-ended-x" type="button" aria-label="Dismiss" title="Dismiss"><Icon name="close" size={18} /></button>
+        </span>
+      </div>
       {alsoOn(q.id).map(({ video, start }) => (
         <p class="also-on">
           Also on YouTube: <a href={ytUrl(video.id, start)} target="_blank" rel="noopener">{video.title}</a> ↗
@@ -122,11 +133,49 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       });
       sync();
 
+      // Follow the player: once playback runs past the end of this answer, say so
+      // under the player and offer the next question or a replay. The video itself
+      // is left playing.
+      const ended = document.getElementById('q-ended');
+      const yt = document.querySelector('.yt[data-yt]');
+      if (ended && yt) {
+        const start = Number(ended.dataset.start), end = Number(ended.dataset.end);
+        let frame = null, api = false, inside = false, dismissed = false;
+        const send = (msg) => frame && frame.contentWindow && frame.contentWindow.postMessage(JSON.stringify({ ...msg, id: 'yq', channel: 'widget' }), '*');
+        yt.addEventListener('yq:play', (e) => {
+          const f = e.detail;
+          frame = f; api = false; inside = false; dismissed = false; ended.hidden = true;
+          let n = 0;
+          const ask = setInterval(() => {
+            if (api || frame !== f || ++n > 60) return clearInterval(ask);
+            send({ event: 'listening' });
+          }, 250);
+        });
+        addEventListener('message', (e) => {
+          if (!frame || e.source !== frame.contentWindow) return;
+          let d;
+          try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch { return; }
+          api = true;
+          const t = d && d.info && d.info.currentTime;
+          if (typeof t !== 'number') return;
+          if (t >= start - 2 && t < end) { inside = true; dismissed = false; ended.hidden = true; }
+          // Only when playback ran out of the answer, not when someone scrubbed elsewhere.
+          else if (inside && t >= end && t < end + 20) { inside = false; if (!dismissed) ended.hidden = false; }
+          else if (t < start - 2 || t >= end + 20) inside = false;
+        });
+        document.getElementById('q-replay').addEventListener('click', () => {
+          ended.hidden = true;
+          send({ event: 'command', func: 'seekTo', args: [start, true] });
+          send({ event: 'command', func: 'playVideo', args: [] });
+        });
+        ended.querySelector('.q-ended-x').addEventListener('click', () => { dismissed = true; ended.hidden = true; });
+      }
+
       const share = document.getElementById('share');
       share.addEventListener('click', async () => {
         const data = { title: document.title, url: location.href };
         if (navigator.share) { try { await navigator.share(data); } catch {} return; }
-        try { await navigator.clipboard.writeText(location.href); window.yqToast('Link copied'); } catch {}
+        try { await navigator.clipboard.writeText(location.href); window.yqToast('Link copied'); } catch { window.yqToast('Could not copy the link'); }
       });
     })();
   </script>
