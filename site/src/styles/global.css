@@ -744,4 +744,8 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: 6px; }
 .btn[aria-pressed="true"] svg path { fill: currentColor; }
-#watched[aria-pressed="true"] svg path { fill: none; }
+#watched[aria-pressed="true"] svg path, #opened[aria-pressed="true"] svg path { fill: none; }
+/* Both labels share one cell, so the button keeps its width when the page marks the answer opened. */
+.btn .swap { display: inline-grid; }
+.btn .swap > span { grid-area: 1 / 1; }
+.btn[aria-pressed="true"] .swap > :last-child, .btn[aria-pressed="false"] .swap > :first-child { visibility: hidden; }

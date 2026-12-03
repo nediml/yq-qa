@@ -42,6 +42,7 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
         <div><b><a href={url('/about/')}>{SCHOLAR}</a></b><span>{[formatDate(q.video.uploadDate), `${readMinutes(q.words)} min read`, `at ${mmss(q.start)}`].filter(Boolean).join(' · ')}</span></div>
       </div>
       <span class="actions">
+        <button class="btn tonal" type="button" id="opened" aria-pressed="false" hidden><Icon name="check" /><span class="swap"><span>Opened</span><span>Mark opened</span></span></button>
         <button class="btn tonal" type="button" id="share"><Icon name="share" /><span>Share</span></button>
         <button class="btn tonal" type="button" id="save" aria-pressed="false" data-q={savePayload}><Icon name="saved" /><span>Save</span></button>
       </span>
@@ -107,23 +108,44 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       const KEY = 'yqqa.saved';
       const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
       const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} };
-      const btn = document.getElementById('save');
+      const btn = document.getElementById('save'), label = btn.querySelector('span');
       const item = JSON.parse(btn.dataset.q);
       // Remember that this answer was opened, so lists can mark it. Counted once the page
       // has been in view for a few seconds (not for a tab opened in the background and
-      // closed unread), or as soon as the video is started.
+      // closed unread), or as soon as the video is started. The Opened button shows the
+      // mark and clears or sets it by hand; after that the page stops marking on its own.
       {
         let left = 4000, since = 0, timer = 0, done = false;
+        const ob = document.getElementById('opened');
+        const put = (seen) => { try { localStorage.setItem('yqqa.seenq', JSON.stringify(seen)); return true; } catch { return false; } };
+        const osync = () => ob.setAttribute('aria-pressed', String(!!window.yqSeenQ()[item.slug]));
         const mark = () => {
           if (done) return;
           done = true;
           clearTimeout(timer);
-          try {
-            const seen = window.yqSeenQ();
-            seen[item.slug] = Date.now();
-            localStorage.setItem('yqqa.seenq', JSON.stringify(seen));
-          } catch {}
+          const seen = window.yqSeenQ();
+          seen[item.slug] = Date.now();
+          put(seen);
+          osync();
         };
+        ob.hidden = false;
+        osync();
+        ob.addEventListener('click', () => {
+          done = true;
+          clearTimeout(timer);
+          const seen = window.yqSeenQ(), was = seen[item.slug];
+          if (was) delete seen[item.slug]; else seen[item.slug] = Date.now();
+          if (!put(seen)) { window.yqToast('Could not save in this browser'); return; }
+          osync();
+          window.yqToast(was ? 'Marked as not opened' : 'Marked as opened', { label: 'Undo', run: () => {
+            const now = window.yqSeenQ();
+            if (was) now[item.slug] = was; else delete now[item.slug];
+            if (!put(now)) return;
+            osync(); ob.focus();
+          } });
+        });
+        addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') osync(); });
+        addEventListener('pageshow', osync);
         const tick = () => {
           clearTimeout(timer);
           if (done) return;
@@ -135,7 +157,6 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
         const player = document.querySelector('.yt[data-yt]');
         if (player) player.addEventListener('yq:play', mark);
       }
-      const label = btn.querySelector('span');
       const sync = () => {
         const on = read().some((x) => x.slug === item.slug);
         btn.setAttribute('aria-pressed', String(on));
