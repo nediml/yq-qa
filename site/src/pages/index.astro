@@ -71,22 +71,52 @@ const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCate
   </div>
 
   <script is:inline define:vars={{ base: url('/') }}>
-    // "Continue watching": videos opened in this browser, with how far they got (video page writes it).
+    // "Continue watching": videos opened in this browser and not finished, with how far they
+    // got (the video page writes both stores). Each card can be dismissed, with Undo.
     (() => {
-      let items = [];
-      try { items = JSON.parse(localStorage.getItem('yqqa.recent') || '[]'); } catch {}
-      if (!items.length) return;
-      const shelf = document.getElementById('continue-shelf');
+      const KEY = 'yqqa.recent';
+      const section = document.getElementById('continue'), shelf = document.getElementById('continue-shelf');
+      const read = () => { try { const l = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(l) ? l.filter((x) => x && x.id) : []; } catch { return []; } };
+      const write = (l) => { try { localStorage.setItem(KEY, JSON.stringify(l)); } catch {} };
       const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
       const clock = (t) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = Math.floor(t % 60), p = (x) => String(x).padStart(2, '0'); return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`; };
-      shelf.innerHTML = items.slice(0, 10).map((v) => {
-        const t = Math.floor(v.t || 0), pct = v.dur ? Math.min(100, Math.round((100 * t) / v.dur)) : 0;
-        return `<a class="vcard" href="${base}video/${esc(v.id)}/${t > 5 ? '#t-' + t : ''}">
-          <div class="thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
-          ${v.dur ? `<span class="dur">${clock(v.dur)}</span>` : ''}${pct ? `<span class="resume"><span style="width:${pct}%"></span></span>` : ''}</div>
-          <div class="body"><h3 class="clamp-2">${esc(v.title)}</h3><div class="meta">${t > 5 ? 'Resume at ' + clock(t) : 'Opened recently'}</div></div></a>`;
-      }).join('');
-      document.getElementById('continue').hidden = false;
+      const render = () => {
+        const prog = window.yqProgress ? window.yqProgress() : {};
+        const items = read().filter((v) => !(prog[v.id] && prog[v.id][2])).slice(0, 10);
+        shelf.innerHTML = items.map((v) => {
+          const t = Math.floor(Number((prog[v.id] || [])[0]) || v.t || 0), pct = v.dur ? Math.max(3, Math.min(100, Math.round((100 * t) / v.dur))) : 0;
+          return `<div class="cw"><a class="vcard" href="${base}video/${esc(v.id)}/${t > 5 ? '#t-' + t : ''}">
+            <div class="thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+            ${v.dur ? `<span class="dur">${clock(v.dur)}</span>` : ''}${t > 5 && pct ? `<span class="resume"><span style="width:${pct}%"></span></span>` : ''}</div>
+            <div class="body"><h3 class="clamp-2">${esc(v.title)}</h3><div class="meta">${t > 5 ? 'Resume at ' + clock(t) : 'Opened recently'}</div></div></a>
+            <button type="button" class="cw-x" data-id="${esc(v.id)}" aria-label="Remove from Continue watching: ${esc(v.title)}" title="Remove from Continue watching">×</button></div>`;
+        }).join('');
+        section.hidden = !items.length;
+      };
+      shelf.addEventListener('click', (e) => {
+        const b = e.target.closest('.cw-x');
+        if (!b) return;
+        const list = read(), i = list.findIndex((x) => x.id === b.dataset.id);
+        if (i < 0) return render();
+        const [gone] = list.splice(i, 1);
+        write(list);
+        // Keep the keyboard where it was: the card that took this one's place, or the one before.
+        const n = [...shelf.querySelectorAll('.cw-x')].indexOf(b);
+        render();
+        const xs = shelf.querySelectorAll('.cw-x');
+        if (xs.length) xs[Math.min(n, xs.length - 1)].focus({ preventScroll: true });
+        window.yqToast && window.yqToast('Removed from Continue watching', {
+          label: 'Undo',
+          run: () => {
+            const now = read();
+            if (!now.some((x) => x.id === gone.id)) { now.splice(Math.min(i, now.length), 0, gone); write(now); }
+            render();
+          },
+        });
+      });
+      render();
+      addEventListener('pageshow', (e) => { if (e.persisted) render(); });
+      addEventListener('storage', (e) => { if (e.key === KEY || e.key === 'yqqa.progress') render(); });
     })();
   </script>
 </Base>
