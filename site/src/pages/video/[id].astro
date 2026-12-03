@@ -202,10 +202,23 @@ const tabs = [
       };
       btn.addEventListener('click', () => {
         const list = read(), i = list.findIndex((x) => x.id === item.id);
-        if (i >= 0) list.splice(i, 1); else list.unshift({ ...item, savedAt: Date.now() });
-        try { localStorage.setItem(KEY, JSON.stringify(list)); } catch { window.yqToast && window.yqToast('Could not save in this browser'); return; }
+        const was = i >= 0 ? list.splice(i, 1)[0] : null;
+        if (!was) list.unshift({ ...item, savedAt: Date.now() });
+        const put = (l) => { try { localStorage.setItem(KEY, JSON.stringify(l)); return true; } catch { window.yqToast && window.yqToast('Could not save in this browser'); return false; } };
+        if (!put(list)) return;
         sync();
-        window.yqToast && window.yqToast(i >= 0 ? 'Removed from Saved' : 'Saved. Find it under Saved.');
+        if (!window.yqToast) return;
+        if (was) {
+          // Undo puts it back where it was in the Saved list, with its original date.
+          window.yqToast('Removed from Saved', { label: 'Undo', run: () => {
+            const l = read();
+            if (!l.some((x) => x.id === item.id)) { l.splice(Math.min(i, l.length), 0, was); if (!put(l)) return; }
+            sync(); btn.focus(); window.yqToast('Put back in Saved');
+          } });
+        } else {
+          const link = document.querySelector('a[href$="/saved/"]');
+          window.yqToast('Saved in this browser', link ? { label: 'View', run: () => { location.href = link.href; } } : undefined);
+        }
       });
       // Saved or removed in another tab, or coming back to this page from Saved.
       addEventListener('storage', (e) => { if (e.key === KEY) sync(); });

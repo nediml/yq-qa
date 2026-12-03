@@ -104,10 +104,21 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       btn.addEventListener('click', () => {
         const list = read();
         const i = list.findIndex((x) => x.slug === item.slug);
-        if (i >= 0) list.splice(i, 1); else list.unshift({ ...item, savedAt: Date.now() });
+        const was = i >= 0 ? list.splice(i, 1)[0] : null;
+        if (!was) list.unshift({ ...item, savedAt: Date.now() });
         write(list);
         sync();
-        window.yqToast(i >= 0 ? 'Removed from Saved' : 'Saved. Find it under Saved.');
+        if (was) {
+          // Undo puts it back where it was in the Saved list, with its original date.
+          window.yqToast('Removed from Saved', { label: 'Undo', run: () => {
+            const l = read();
+            if (!l.some((x) => x.slug === item.slug)) { l.splice(Math.min(i, l.length), 0, was); write(l); }
+            sync(); btn.focus(); window.yqToast('Put back in Saved');
+          } });
+        } else {
+          const link = document.querySelector('a[href$="/saved/"]');
+          window.yqToast('Saved in this browser', link ? { label: 'View', run: () => { location.href = link.href; } } : undefined);
+        }
       });
       sync();
 
