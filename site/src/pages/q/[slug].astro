@@ -56,6 +56,11 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
           <YouTube id={q.videoId} start={q.start} title={q.question} />
           <div class="dock-bar">
             <span class="dock-now">{q.question}</span>
+            <span class="dock-over" hidden>
+              <b>Answer ended</b>
+              {next && <a href={url(`/q/${next.slug}/`)}>Next question ›</a>}
+              <button type="button" id="dock-replay">Replay</button>
+            </span>
             <button class="dock-close" type="button" aria-label="Close the player" title="Close the player"><Icon name="close" size={18} /></button>
           </div>
         </div>
@@ -211,20 +216,27 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
         const box = yt.closest('.v-player'), idle = yt.firstElementChild;
         let visible = true;
         const dock = () => box && box.classList.toggle('docked', !!frame && !visible);
+        // The notice sits under the player's place in the article, which is off screen while
+        // the player is docked, so the docked bar says the same in short.
+        const over = box && box.querySelector('.dock-over'), now = box && box.querySelector('.dock-now');
+        const notice = (show) => {
+          ended.hidden = !show;
+          if (over) { over.hidden = !show; now.hidden = show; }
+        };
         if (box) {
           const hdr = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hdr')) || 0;
           new IntersectionObserver(([e]) => { visible = e.isIntersecting; dock(); },
             { rootMargin: `-${hdr}px 0px 0px 0px`, threshold: 0.35 }).observe(box);
           box.querySelector('.dock-close').addEventListener('click', () => {
             yt.replaceChildren(idle);
-            frame = null; api = false; inside = false; playing = false; heard = -1; ended.hidden = true;
+            frame = null; api = false; inside = false; playing = false; heard = -1; notice(false);
             dock();
           });
         }
         const send = (msg) => frame && frame.contentWindow && frame.contentWindow.postMessage(JSON.stringify({ ...msg, id: 'yq', channel: 'widget' }), '*');
         yt.addEventListener('yq:play', (e) => {
           const f = e.detail;
-          frame = f; api = false; inside = false; dismissed = false; ended.hidden = true;
+          frame = f; api = false; inside = false; dismissed = false; notice(false);
           playing = true; heard = -1; if (keys) keys.hidden = false;
           dock();
           let n = 0;
@@ -244,9 +256,9 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
           const t = d && d.info && d.info.currentTime;
           if (typeof t !== 'number') return;
           heard = t;
-          if (t >= start - 2 && t < end) { inside = true; dismissed = false; ended.hidden = true; }
+          if (t >= start - 2 && t < end) { inside = true; dismissed = false; notice(false); }
           // Only when playback ran out of the answer, not when someone scrubbed elsewhere.
-          else if (inside && t >= end && t < end + 20) { inside = false; if (!dismissed) ended.hidden = false; }
+          else if (inside && t >= end && t < end + 20) { inside = false; if (!dismissed) notice(true); }
           else if (t < start - 2 || t >= end + 20) inside = false;
         });
         // Keyboard, as on the video page, while focus is on the page rather than inside
@@ -274,12 +286,14 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
           nudged = t; nudgedAt = now;
           send({ event: 'command', func: 'seekTo', args: [t, true] });
         });
-        document.getElementById('q-replay').addEventListener('click', () => {
-          ended.hidden = true;
+        const replay = () => {
+          notice(false);
           send({ event: 'command', func: 'seekTo', args: [start, true] });
           send({ event: 'command', func: 'playVideo', args: [] });
-        });
-        ended.querySelector('.q-ended-x').addEventListener('click', () => { dismissed = true; ended.hidden = true; });
+        };
+        document.getElementById('q-replay').addEventListener('click', replay);
+        document.getElementById('dock-replay')?.addEventListener('click', replay);
+        ended.querySelector('.q-ended-x').addEventListener('click', () => { dismissed = true; notice(false); });
       }
 
       const share = document.getElementById('share');

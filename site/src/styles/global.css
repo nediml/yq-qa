@@ -652,6 +652,12 @@ a.topic:hover { text-decoration: none; border-color: var(--primary); box-shadow:
 .v-player.docked .yt { border-radius: 0; }
 .v-player.docked .dock-bar { display: flex; align-items: center; gap: 8px; padding: 4px 4px 4px 14px; font-size: 0.84rem; }
 .dock-now { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text-2); font-weight: 600; }
+.dock-now[hidden], .dock-over[hidden] { display: none; }
+.dock-over { flex: 1; min-width: 0; display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap; }
+.dock-over b { color: var(--text-2); margin-right: auto; }
+.dock-over a, .dock-over button { all: unset; cursor: pointer; display: inline-flex; align-items: center; min-height: 34px; padding: 0 6px; border-radius: 8px; color: var(--primary); font-weight: 600; white-space: nowrap; }
+.dock-over a:hover, .dock-over button:hover { background: var(--surface-2); }
+.dock-over a:focus-visible, .dock-over button:focus-visible { outline: 2px solid var(--primary); }
 .dock-close { all: unset; cursor: pointer; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 999px; color: var(--muted); }
 .dock-close:hover { background: var(--surface-2); color: var(--text); }
 .dock-close:focus-visible { outline: 2px solid var(--primary); }
