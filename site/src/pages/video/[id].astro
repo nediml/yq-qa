@@ -96,6 +96,14 @@ const tabs = [
               Made automatically from the audio, unedited: names and Arabic terms are often misheard.
               Tap a timestamp to play from there; the player stays with you as you read.
             </p>
+            <div class="t-find" data-pagefind-ignore hidden>
+              <label class="t-find-box">
+                <Icon name="search" size={18} />
+                <input type="search" id="t-find" placeholder="Find in this transcript" aria-label="Find in this transcript" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+              </label>
+              <span class="t-count" role="status" aria-live="polite"></span>
+            </div>
+            <p class="t-none" data-pagefind-ignore hidden>Nothing in this transcript matches. It is unedited, so try another spelling or fewer words.</p>
             <div class="transcript">
               {paras.map((p) => (
                 <>
@@ -311,6 +319,48 @@ const tabs = [
         list.classList.add('clipped');
         more.hidden = false;
         more.addEventListener('click', () => { list.classList.remove('clipped'); more.remove(); });
+      }
+
+      // Find in this transcript: keep only the paragraphs containing every word typed
+      // (or the exact phrase, in quotes), with the words marked. Timestamps still play.
+      const find = document.getElementById('t-find');
+      if (find) {
+        const wrap = document.querySelector('.transcript'), count = document.querySelector('.t-count'), none = document.querySelector('.t-none');
+        const rows = heads.map(([, h]) => { const p = h.nextElementSibling; return { h, p, text: p.textContent, low: p.textContent.toLowerCase() }; });
+        const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
+        const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        let marked = [], timer;
+        const apply = () => {
+          const q = find.value.trim().toLowerCase();
+          const phrase = q.match(/^["“](.+?)["”]?$/);
+          const terms = q.length < 2 ? [] : phrase ? [phrase[1].trim()] : q.split(/\s+/);
+          for (const r of marked) r.p.textContent = r.text;
+          marked = [];
+          const on = terms.length > 0 && terms.every(Boolean);
+          const re = on && new RegExp(terms.map(reEsc).sort((a, b) => b.length - a.length).join('|'), 'gi');
+          let n = 0;
+          for (const r of rows) {
+            const hit = !on || terms.every((t) => r.low.includes(t));
+            r.h.hidden = r.p.hidden = !hit;
+            if (on && hit) {
+              n++;
+              let out = '', last = 0;
+              for (const m of r.text.matchAll(re)) { out += esc(r.text.slice(last, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; last = m.index + m[0].length; }
+              r.p.innerHTML = out + esc(r.text.slice(last));
+              marked.push(r);
+            }
+          }
+          wrap.classList.toggle('finding', on);
+          none.hidden = !on || n > 0;
+          count.textContent = !on ? '' : n ? `${n} ${n === 1 ? 'passage' : 'passages'}` : 'No matches';
+        };
+        find.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 120); });
+        find.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') { e.preventDefault(); clearTimeout(timer); apply(); }
+          if (e.key === 'Escape' && find.value) { e.preventDefault(); find.value = ''; apply(); }
+        });
+        find.closest('.t-find').hidden = false;
+        if (find.value) apply();   // a value the browser restored on back/reload
       }
 
       // Share: the system sheet where there is one, else copy the link.
