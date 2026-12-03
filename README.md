@@ -54,3 +54,17 @@ Every push to `main` deploys two builds via `.github/workflows/deploy.yml`:
 - GitHub Pages under the `/yq-qa` base path: https://nediml.github.io/yq-qa/ (the default build).
 
 The base path differs between the two, so internal links must go through `url()` in `site/src/lib/data.ts`.
+
+## Infra
+
+`infra/` is Terraform for the Cloudflare side: the `yasirqadhi.info` zone, the `yq-index` Pages project and its custom domain, DNS, the `www` → apex redirect and `always_use_https`. State is in the R2 bucket `yq-index-tfstate`. `.github/workflows/infra.yml` plans on every push that touches `infra/`; to apply, run the workflow by hand with `apply` ticked.
+
+Repo secrets it uses:
+
+| Secret | What |
+|---|---|
+| `CLOUDFLARE_TF_TOKEN` | API token: Account › Cloudflare Pages › Edit; Zone › Zone, DNS, Zone Settings, Single Redirect › Edit (all zones in the account) |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account id (shared with the deploy job) |
+| `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | R2 token with Object Read & Write on `yq-index-tfstate` |
+
+Done by hand once, outside Terraform: creating the state bucket and both tokens, and pointing the domain's nameservers at Namecheap to the two in the `name_servers` output.
