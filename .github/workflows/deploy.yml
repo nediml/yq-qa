@@ -16,6 +16,9 @@ concurrency:
 
 jobs:
   # GitHub Pages: https://nediml.github.io/yq-qa/ (base /yq-qa).
+  # It also carries a preview of the newest gnhf/* branch at /yq-qa/gnhf/, to look at
+  # an agent's work before merging. The preview goes away once no gnhf/* branch is left.
+  # A push to a gnhf/* branch doesn't deploy: run this workflow by hand to refresh it.
   build:
     runs-on: ubuntu-latest
     defaults:
@@ -30,6 +33,20 @@ jobs:
           cache-dependency-path: site/package-lock.json
       - run: npm ci
       - run: npm run build
+      - name: Build the gnhf/* preview
+        working-directory: .
+        run: |
+          git fetch --depth=1 origin '+refs/heads/gnhf/*:refs/remotes/origin/gnhf/*'
+          ref=$(git for-each-ref --sort=-committerdate --count=1 --format='%(refname:short)' refs/remotes/origin/gnhf/)
+          if [ -z "$ref" ]; then echo "No gnhf/* branch, no preview."; exit 0; fi
+          echo "Preview of $ref at /yq-qa/gnhf/"
+          git worktree add --detach "$RUNNER_TEMP/preview" "$ref"
+          cd "$RUNNER_TEMP/preview/site"
+          npm ci
+          BASE_PATH=/yq-qa/gnhf npm run build
+          # Keep the preview out of search engines.
+          find dist -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex">|' {} +
+          mv dist "$GITHUB_WORKSPACE/site/dist/gnhf"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site/dist
