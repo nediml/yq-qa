@@ -1,5 +1,17 @@
 {
   "id": "AqQQzsAcx3E",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Historical epistemology: how we know"
+    },
+    {
+      "start": 170.7,
+      "title": "Historical analysis and interpretation"
+    },
+    {
+      "start": 311.9,
+      "title": "Historiography: the history of history"
+    }
+  ]
 }

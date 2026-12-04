@@ -1,5 +1,21 @@
 {
   "id": "jknkgMzunNM",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 22,
+      "title": "Why the majority is not a guide"
+    },
+    {
+      "start": 122.6,
+      "title": "Success means breaking from the crowd"
+    },
+    {
+      "start": 177.4,
+      "title": "The cigarette example"
+    },
+    {
+      "start": 243.5,
+      "title": "Prohibitions are for our own good"
+    }
+  ]
 }

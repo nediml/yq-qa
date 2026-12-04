@@ -1,5 +1,21 @@
 {
   "id": "X3liehaz6_E",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Explaining to young children"
+    },
+    {
+      "start": 83.7,
+      "title": "Evidence: festivals and imitation"
+    },
+    {
+      "start": 186.2,
+      "title": "Pagan origins of December 25th"
+    },
+    {
+      "start": 313.7,
+      "title": "Which festivals we cannot join"
+    }
+  ]
 }

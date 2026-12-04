@@ -1,5 +1,13 @@
 {
   "id": "vm2EN33mIh4",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 3.7,
+      "title": "A century of assaults on social norms"
+    },
+    {
+      "start": 158,
+      "title": "Denying biological sex"
+    }
+  ]
 }

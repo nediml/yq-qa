@@ -1,5 +1,17 @@
 {
   "id": "WDwc7NBGA6M",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 4,
+      "title": "Youth and health"
+    },
+    {
+      "start": 118,
+      "title": "Free time and wealth"
+    },
+    {
+      "start": 208.2,
+      "title": "Life before death"
+    }
+  ]
 }

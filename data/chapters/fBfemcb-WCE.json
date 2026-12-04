@@ -1,5 +1,17 @@
 {
   "id": "fBfemcb-WCE",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 30,
+      "title": "Qutham ibn Abbas, cousin of the Prophet"
+    },
+    {
+      "start": 121.1,
+      "title": "Shahi Zinda necropolis"
+    },
+    {
+      "start": 205.5,
+      "title": "Qutham's life and death in Samarkand"
+    }
+  ]
 }

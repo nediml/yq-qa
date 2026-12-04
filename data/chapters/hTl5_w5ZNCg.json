@@ -1,5 +1,21 @@
 {
   "id": "hTl5_w5ZNCg",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "What cryptocurrency is"
+    },
+    {
+      "start": 88.9,
+      "title": "Fiqh Council: halal by default"
+    },
+    {
+      "start": 205.6,
+      "title": "Objections: value and government backing"
+    },
+    {
+      "start": 292.4,
+      "title": "Spot trades and caution on investing"
+    }
+  ]
 }

@@ -1,5 +1,17 @@
 {
   "id": "iva7vsxRryc",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 33.6,
+      "title": "The message of universal equality"
+    },
+    {
+      "start": 125.7,
+      "title": "Early converts from low classes"
+    },
+    {
+      "start": 183.5,
+      "title": "Why class society resisted equality"
+    }
+  ]
 }

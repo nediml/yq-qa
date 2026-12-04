@@ -1,5 +1,13 @@
 {
   "id": "x8Q1739w9iw",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "How short selling works"
+    },
+    {
+      "start": 133.9,
+      "title": "Selling what you do not own"
+    }
+  ]
 }

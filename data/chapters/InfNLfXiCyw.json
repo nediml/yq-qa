@@ -1,5 +1,17 @@
 {
   "id": "InfNLfXiCyw",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Prizes from a third party"
+    },
+    {
+      "start": 95.2,
+      "title": "Contestants pooling the prize"
+    },
+    {
+      "start": 201.9,
+      "title": "Ibn Qayyim's exception for Quran contests"
+    }
+  ]
 }

@@ -1,5 +1,17 @@
 {
   "id": "MDm8xGAUpDc",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Why not limit qasr to four days"
+    },
+    {
+      "start": 121.2,
+      "title": "Short trips versus six months"
+    },
+    {
+      "start": 186.1,
+      "title": "Counting each city separately"
+    }
+  ]
 }

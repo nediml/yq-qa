@@ -1,5 +1,17 @@
 {
   "id": "nhWYNueVjEw",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Five areas of contribution"
+    },
+    {
+      "start": 128.2,
+      "title": "Flip the order: start with yourself"
+    },
+    {
+      "start": 212.7,
+      "title": "Using global issues as motivation"
+    }
+  ]
 }

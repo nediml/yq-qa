@@ -1,5 +1,17 @@
 {
   "id": "pIx62jBdTUA",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 25.6,
+      "title": "Hadith: the imam sitting"
+    },
+    {
+      "start": 109.4,
+      "title": "Hadith: who should lead the prayer"
+    },
+    {
+      "start": 244.8,
+      "title": "Hadith: where followers stand"
+    }
+  ]
 }

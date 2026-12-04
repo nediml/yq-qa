@@ -1,5 +1,17 @@
 {
   "id": "v6YMAf8DuXs",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Why zakat is restricted to eight categories"
+    },
+    {
+      "start": 139.6,
+      "title": "Zakat workers and organization salaries"
+    },
+    {
+      "start": 289.2,
+      "title": "Debtors and the remaining categories"
+    }
+  ]
 }

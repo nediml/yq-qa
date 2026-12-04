@@ -1,5 +1,17 @@
 {
   "id": "31ogT4a1NSc",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "How an endowment works"
+    },
+    {
+      "start": 47.2,
+      "title": "Endowments and independent scholars"
+    },
+    {
+      "start": 275.6,
+      "title": "Endowment as an Islamic concept"
+    }
+  ]
 }

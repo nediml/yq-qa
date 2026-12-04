@@ -1,5 +1,17 @@
 {
   "id": "gDTHwhVh45I",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 44.1,
+      "title": "Entering the mausoleum"
+    },
+    {
+      "start": 130.6,
+      "title": "Timur Lane's legacy"
+    },
+    {
+      "start": 222.1,
+      "title": "Inscriptions and hadith on the panel"
+    }
+  ]
 }

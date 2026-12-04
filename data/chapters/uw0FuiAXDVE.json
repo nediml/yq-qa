@@ -1,5 +1,17 @@
 {
   "id": "uw0FuiAXDVE",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Fiqh Council fatwa on cryptocurrency"
+    },
+    {
+      "start": 93.3,
+      "title": "Default ruling and the objections"
+    },
+    {
+      "start": 200.1,
+      "title": "Mining and trading rules, and caution"
+    }
+  ]
 }

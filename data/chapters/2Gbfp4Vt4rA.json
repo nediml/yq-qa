@@ -1,5 +1,17 @@
 {
   "id": "2Gbfp4Vt4rA",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 30,
+      "title": "Fa-Yuan-Si Mosque and Islam in China"
+    },
+    {
+      "start": 106.5,
+      "title": "Acclimatizing Islam to local culture"
+    },
+    {
+      "start": 181.3,
+      "title": "The Sa'd ibn Abi Waqas story"
+    }
+  ]
 }

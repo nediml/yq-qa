@@ -1,5 +1,21 @@
 {
   "id": "giMsQSgm0DE",
-  "chapters": [],
-  "skipped": "single topic"
+  "chapters": [
+    {
+      "start": 30.6,
+      "title": "Friday hour and between adhan and iqama"
+    },
+    {
+      "start": 105,
+      "title": "Dua in salah and sajda"
+    },
+    {
+      "start": 224.9,
+      "title": "Dua at iftar"
+    },
+    {
+      "start": 287.2,
+      "title": "Dua of Laylatul Qadr"
+    }
+  ]
 }
