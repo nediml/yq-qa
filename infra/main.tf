@@ -3,7 +3,7 @@ locals {
   project = "yq-index"
   # Extra domains that only 301 to the main one (path and query kept), so search
   # engines see one site.
-  redirect_domains = toset(["yasirqadhi.org", "yasirqadhi.space"])
+  redirect_domains = toset(["yasirqadhi.org"])
 }
 
 variable "account_id" {
