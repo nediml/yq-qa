@@ -1,6 +1,9 @@
 locals {
   domain  = "yasirqadhi.info"
   project = "yq-index"
+  # Extra domains that only 301 to the main one (path and query kept), so search
+  # engines see one site.
+  redirect_domains = toset(["yasirqadhi.org", "yasirqadhi.space"])
 }
 
 variable "account_id" {
@@ -81,6 +84,51 @@ resource "cloudflare_ruleset" "redirects" {
   }]
 }
 
+resource "cloudflare_zone" "redirect" {
+  for_each = local.redirect_domains
+  account  = { id = var.account_id }
+  name     = each.key
+  type     = "full"
+}
+
+# Apex and www of each extra domain. 100:: is the placeholder for "no origin":
+# the record is proxied only so the redirect rule below runs at the edge.
+resource "cloudflare_dns_record" "redirect" {
+  for_each = {
+    for p in setproduct(local.redirect_domains, ["", "www."]) : "${p[1]}${p[0]}" => p[0]
+  }
+  zone_id = cloudflare_zone.redirect[each.value].id
+  name    = each.key
+  type    = "AAAA"
+  content = "100::"
+  proxied = true
+  ttl     = 1
+}
+
+resource "cloudflare_ruleset" "redirect" {
+  for_each = local.redirect_domains
+  zone_id  = cloudflare_zone.redirect[each.key].id
+  name     = "redirects"
+  kind     = "zone"
+  phase    = "http_request_dynamic_redirect"
+
+  rules = [{
+    ref         = "to_main_domain"
+    description = "Everything to ${local.domain}"
+    expression  = "true"
+    action      = "redirect"
+    action_parameters = {
+      from_value = {
+        status_code           = 301
+        preserve_query_string = true
+        target_url = {
+          expression = "concat(\"https://${local.domain}\", http.request.uri.path)"
+        }
+      }
+    }
+  }]
+}
+
 output "name_servers" {
   description = "Set these as Custom DNS for the domain at Namecheap."
   value       = cloudflare_zone.site.name_servers
@@ -88,4 +136,13 @@ output "name_servers" {
 
 output "zone_status" {
   value = cloudflare_zone.site.status
+}
+
+output "redirect_name_servers" {
+  description = "Set these as Custom DNS for each extra domain at Namecheap."
+  value       = { for d, z in cloudflare_zone.redirect : d => z.name_servers }
+}
+
+output "redirect_zone_status" {
+  value = { for d, z in cloudflare_zone.redirect : d => z.status }
 }
