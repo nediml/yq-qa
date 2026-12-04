@@ -1,12 +1,18 @@
 """Chapters made from a video's transcript: data/chapters/<id>.json.
 
+  chapters.py todo [MIN_SEC [MAX_SEC]]  # ids still without chapters, longest first
   chapters.py prepare IDS        # work/chapters/<id>.txt: "<start>\t<text>", one transcript line per row
   chapters.py check ID FILE      # validate an editor's chapter list and write data/chapters/<id>.json
+  chapters.py skip ID            # single-topic video: record it with no chapters
 
 An editor (a Claude subagent following CHAPTERS.md) reads the job and writes a
 JSON list of {"start", "title"}. `check` accepts only starts that are the exact
 start of a transcript line, ascending and at least MIN_GAP apart, so a chapter
 link lands on the sentence where the topic begins.
+
+A video needs chapters when it has no data/chapters/<id>.json and fewer than 2
+YouTube chapters. A skipped video gets a file with an empty list, which the site
+treats as "no chapters" and `todo` no longer lists.
 """
 import json
 import sys
@@ -21,6 +27,25 @@ MAX_TITLE = 70    # characters
 
 def segments(vid: str) -> list[list]:
     return read_json(SITE_TRANSCRIPTS / f"{vid}.json")["segments"]
+
+
+def todo(min_sec: int = 0, max_sec: int = 10**9) -> None:
+    done = {p.stem for p in CHAPTERS.glob("*.json")}
+    need = []
+    for p in VIDEOS.glob("*.json"):
+        v = read_json(p)
+        d = v.get("duration") or 0
+        if (v["id"] not in done and len(v.get("chapters") or []) < 2
+                and min_sec <= d < max_sec and (SITE_TRANSCRIPTS / f"{v['id']}.json").exists()):
+            need.append((d, v["id"]))
+    for d, vid in sorted(need, reverse=True):
+        print(f"{vid}\t{d}")
+
+
+def skip(vid: str) -> None:
+    read_json(VIDEOS / f"{vid}.json")  # fails on an unknown id
+    write_json(CHAPTERS / f"{vid}.json", {"id": vid, "chapters": [], "skipped": "single topic"})
+    print(f"{vid}: skipped (single topic) -> {CHAPTERS / f'{vid}.json'}")
 
 
 def prepare(ids: list[str]) -> None:
@@ -60,9 +85,13 @@ def check(vid: str, path: str) -> None:
 
 if __name__ == "__main__":
     cmd, args = sys.argv[1], sys.argv[2:]
-    if cmd == "prepare":
+    if cmd == "todo":
+        todo(*map(int, args))
+    elif cmd == "prepare":
         prepare(args)
     elif cmd == "check":
         check(*args)
+    elif cmd == "skip":
+        skip(*args)
     else:
         sys.exit(__doc__)

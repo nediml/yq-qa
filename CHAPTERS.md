@@ -34,6 +34,12 @@ Read the whole job, then write a JSON list to the output path you were given:
   spellings). Fix an obvious mishearing only when you are near certain.
 - The first chapter may be "Introduction" or "Recap of last session" if that is what it is.
 
+## Single topic
+
+If the whole video stays on one topic (common in short clips), don't force
+chapters: run `chapters.py skip <id>` instead and say so in the report. One
+chapter adds nothing. A long lecture almost never qualifies.
+
 ## Report
 
 Reply with the number of chapters and anything you were unsure of
