@@ -3,7 +3,7 @@
   chapters.py todo [MIN_SEC [MAX_SEC]]  # ids still without chapters, longest first
   chapters.py prepare IDS        # work/chapters/<id>.txt: "<start>\t<text>", one transcript line per row
   chapters.py check ID FILE      # validate an editor's chapter list and write data/chapters/<id>.json
-  chapters.py skip ID            # single-topic video: record it with no chapters
+  chapters.py skip ID [REASON]   # single-topic (default) or unusable video: record it with no chapters
 
 An editor (a Claude subagent following CHAPTERS.md) reads the job and writes a
 JSON list of {"start", "title"}. `check` accepts only starts that are the exact
@@ -42,10 +42,10 @@ def todo(min_sec: int = 0, max_sec: int = 10**9) -> None:
         print(f"{vid}\t{d}")
 
 
-def skip(vid: str) -> None:
+def skip(vid: str, reason: str = "single topic") -> None:
     read_json(VIDEOS / f"{vid}.json")  # fails on an unknown id
-    write_json(CHAPTERS / f"{vid}.json", {"id": vid, "chapters": [], "skipped": "single topic"})
-    print(f"{vid}: skipped (single topic) -> {CHAPTERS / f'{vid}.json'}")
+    write_json(CHAPTERS / f"{vid}.json", {"id": vid, "chapters": [], "skipped": reason})
+    print(f"{vid}: skipped ({reason}) -> {CHAPTERS / f'{vid}.json'}")
 
 
 def prepare(ids: list[str]) -> None:
