@@ -1,4 +1,5 @@
 ---
+import TopicSeenScript from '../../components/TopicSeenScript.astro';
 import Base from '../../layouts/Base.astro';
 import Search from '../../components/Search.astro';
 import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
@@ -12,10 +13,14 @@ import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
   <div style="margin-bottom:28px"><Search scope="Q&A" /></div>
   <div class="topics hide-when-searching">
     {categories.map((c) => (
-      <div class="card topic">
+      <div class="card topic" data-topic={c.slug}>
         <span class="mono" style={`--h:${hueOf(c.slug)}`}>{c.name[0]}</span>
         <span class="name"><a href={url(`/category/${c.slug}/`)}>{c.name}</a><span class="n">{inCategory(c.slug).length}</span></span>
         <p>{c.description}</p>
+        <div class="topic-seen" hidden>
+          <span class="track"><span class="fill"></span></span>
+          <span class="label"></span>
+        </div>
         <div class="subs">
           {c.subs.filter((s) => inCategory(c.slug, s.slug).length).map((s) => (
             <a class="chip" href={url(`/category/${c.slug}/${s.slug}/`)}>{s.name} <span class="n">{inCategory(c.slug, s.slug).length}</span></a>
@@ -24,4 +29,5 @@ import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
       </div>
     ))}
   </div>
+  <TopicSeenScript />
 </Base>

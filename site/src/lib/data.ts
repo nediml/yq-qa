@@ -41,8 +41,29 @@ export const slugify = (s: string) =>
 const plain = (md: string) =>
   md.replace(/^>\s?/gm, '').replace(/[*_`#]/g, '').replace(/\s+/g, ' ').trim();
 
+// Answers are edited speech and often open with a spoken warm-up ("Okay, so…", "That's a very
+// good question."). Excerpts skip it so list previews and link descriptions start on substance.
+// "Yes" and "No" are answers, not filler, and stay.
+const FILLER = [
+  /^(?:okay|ok|alright|all right|right|now|so|well|yeah|see|look|listen|again|and|oh|i mean|honestly|actually|basically|you know|bismillah|subhanallah)\s*[,.:;!…—–-]+\s+/i,
+  /^(?:okay |ok |alright |now |well |and |yeah )*so,?\s+(?=\p{L})/iu,
+  /^(?:now|and|well|okay|again) (?=(?:this|that|the|it|there|we|i|you|if|in|as|our|one|what|when|with|regarding|firstly|first)\b)/i,
+  /^(?:(?:that|this|it)(?:'s| is| was) |what )?(?:a |an )?(?:(?:very|really|truly|quite|such an?) )*(?:good|excellent|great|interesting|important|beautiful|nice|wonderful|fantastic|valid|fair|deep|profound|common|difficult|tough|sensitive|tricky)(?:,? (?:and )?(?:very |really )?\p{L}+)? (?:question|point)(?:[.!:…]+|,(?! (?:don't|isn't|is it|no|right)\b)(?: (?:and|so|but|actually|honestly))?| (?:and|so)(?= ))\s+/iu,
+];
+export const skipFiller = (t: string) => {
+  let out = t;
+  for (let again = true; again; ) {
+    again = false;
+    for (const re of FILLER) {
+      const cut = out.replace(re, '');
+      if (cut !== out && cut.length >= 60) { out = cut; again = true; }
+    }
+  }
+  return out === t ? t : out.replace(/^\p{Ll}/u, (c) => c.toUpperCase());
+};
+
 const excerpt = (md: string, n = 190) => {
-  const t = plain(md);
+  const t = skipFiller(plain(md));
   return t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…';
 };
 
@@ -152,7 +173,15 @@ const transcribed = new Set(
 export const hasTranscript = (id: string) => transcribed.has(id);
 export const hours = (vs: Video[]) => vs.reduce((s, v) => s + (v.duration || 0), 0) / 3600;
 
-export interface Para { start: number; text: string; chapter?: string }
+export interface Para { start: number; text: string; chapter?: string; dir: 'ltr' | 'rtl' }
+
+// Direction by majority script, not by the first letter (which is what dir="auto" uses):
+// an English paragraph that opens with an Arabic phrase must still read left to right.
+// Letters only (\p{L}), so Arabic vowel marks do not count double.
+const RTL = /(?=\p{L})[\p{Script=Arabic}\p{Script=Hebrew}]/gu;
+const LTR = /\p{Script=Latin}/gu;
+export const textDir = (t: string): 'ltr' | 'rtl' =>
+  (t.match(RTL)?.length ?? 0) > (t.match(LTR)?.length ?? 0) ? 'rtl' : 'ltr';
 
 // Whisper sometimes loops over silence or music ("A'a'a'a…", "hul'a-hul'a-…").
 // A run of a short unit repeated 6+ times shrinks to three repeats and an ellipsis;
@@ -187,7 +216,7 @@ export function transcript(id: string, marks: Mark[] = []): Para[] | null {
       out.push({ start, end, text, chapter });
     else { cur.text += ' ' + text; cur.end = end; }
   }
-  return out.map(({ start, text, chapter }) => ({ start, text, chapter }));
+  return out.map(({ start, text, chapter }) => ({ start, text, chapter, dir: textDir(text) }));
 }
 
 // A video's chapters: the ones made from its transcript (pipeline/chapters.py,

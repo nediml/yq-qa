@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
 import QuestionList from '../../components/QuestionList.astro';
 import Icon from '../../components/Icon.astro';
-import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, readMinutes, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms } from '../../lib/data';
+import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, readMinutes, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms, thumb } from '../../lib/data';
 
 export function getStaticPaths() {
   return questions.map((q) => ({ params: { slug: q.slug }, props: { q } }));
@@ -16,9 +16,11 @@ const pos = siblings.findIndex((x) => x.id === q.id);
 const prev = siblings[pos - 1];
 const next = siblings[pos + 1];
 const rel = related(q);
+const len = Math.round(q.end - q.start);
+const runs = len >= 90 ? `about ${Math.round(len / 60)} min` : len >= 45 ? 'about a minute' : 'under a minute';
 const savePayload = JSON.stringify({ slug: q.slug, question: q.question, category: c.name });
 ---
-<Base title={q.question} description={q.excerpt} section="topics">
+<Base title={q.question} description={q.excerpt} image={thumb(q.videoId, 'hq')} section="topics">
   <article class="article" data-pagefind-body>
     <nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore>
       <a href={url("/")}>Home</a><span aria-hidden="true">›</span>
@@ -42,13 +44,44 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
         <div><b><a href={url('/about/')}>{SCHOLAR}</a></b><span>{[formatDate(q.video.uploadDate), `${readMinutes(q.words)} min read`, `at ${mmss(q.start)}`].filter(Boolean).join(' · ')}</span></div>
       </div>
       <span class="actions">
+        <button class="btn tonal" type="button" id="opened" aria-pressed="false" hidden><Icon name="check" /><span class="swap"><span>Opened</span><span>Mark opened</span></span></button>
         <button class="btn tonal" type="button" id="share"><Icon name="share" /><span>Share</span></button>
         <button class="btn tonal" type="button" id="save" aria-pressed="false" data-q={savePayload}><Icon name="saved" /><span>Save</span></button>
       </span>
     </div>
 
     <div data-pagefind-ignore>
-      <YouTube id={q.videoId} start={q.start} title={q.question} />
+      <div class="v-player q-player">
+        <div class="v-dock">
+          <YouTube id={q.videoId} start={q.start} title={q.question} />
+          <div class="dock-bar">
+            <span class="dock-now">{q.question}</span>
+            <span class="dock-over" hidden>
+              <b>Answer ended</b>
+              {next && <a href={url(`/q/${next.slug}/`)}>Next question ›</a>}
+              <button type="button" id="dock-replay">Replay</button>
+            </span>
+            <button class="dock-close" type="button" aria-label="Close the player" title="Close the player"><Icon name="close" size={18} /></button>
+          </div>
+        </div>
+      </div>
+      <p class="yt-caption">
+        The video starts at <a href={ytUrl(q.videoId, Math.floor(q.start))} target="_blank" rel="noopener">{mmss(Math.floor(q.start))}</a>, where this question begins. The answer runs {runs}, to {mmss(Math.floor(q.end))}.
+      </p>
+      <p class="v-keys" hidden>
+        Keyboard: <kbd>K</kbd> play or pause · <kbd>J</kbd> back 10 s · <kbd>L</kbd> forward 10 s
+      </p>
+      <div class="q-ended" id="q-ended" role="status" hidden data-start={Math.floor(q.start)} data-end={Math.floor(q.end)}>
+        <p>
+          <b>The answer ends here, at {mmss(Math.floor(q.end))}.</b>
+          <span>{next ? 'The video carries on with the next question.' : 'The video carries on past this question.'}</span>
+        </p>
+        <span class="q-ended-acts">
+          {next && <a class="btn primary" href={url(`/q/${next.slug}/`)}>Next question<Icon name="chevronRight" /></a>}
+          <button class="btn tonal" type="button" id="q-replay">Replay the answer</button>
+          <button class="q-ended-x" type="button" aria-label="Dismiss" title="Dismiss"><Icon name="close" size={18} /></button>
+        </span>
+      </div>
       {alsoOn(q.id).map(({ video, start }) => (
         <p class="also-on">
           Also on YouTube: <a href={ytUrl(video.id, start)} target="_blank" rel="noopener">{video.title}</a> ↗
@@ -93,9 +126,55 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       const KEY = 'yqqa.saved';
       const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
       const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} };
-      const btn = document.getElementById('save');
+      const btn = document.getElementById('save'), label = btn.querySelector('span');
       const item = JSON.parse(btn.dataset.q);
-      const label = btn.querySelector('span');
+      // Remember that this answer was opened, so lists can mark it. Counted once the page
+      // has been in view for a few seconds (not for a tab opened in the background and
+      // closed unread), or as soon as the video is started. The Opened button shows the
+      // mark and clears or sets it by hand; after that the page stops marking on its own.
+      {
+        let left = 4000, since = 0, timer = 0, done = false;
+        const ob = document.getElementById('opened');
+        const put = (seen) => { try { localStorage.setItem('yqqa.seenq', JSON.stringify(seen)); return true; } catch { return false; } };
+        const osync = () => ob.setAttribute('aria-pressed', String(!!window.yqSeenQ()[item.slug]));
+        const mark = () => {
+          if (done) return;
+          done = true;
+          clearTimeout(timer);
+          const seen = window.yqSeenQ();
+          seen[item.slug] = Date.now();
+          put(seen);
+          osync();
+        };
+        ob.hidden = false;
+        osync();
+        ob.addEventListener('click', () => {
+          done = true;
+          clearTimeout(timer);
+          const seen = window.yqSeenQ(), was = seen[item.slug];
+          if (was) delete seen[item.slug]; else seen[item.slug] = Date.now();
+          if (!put(seen)) { window.yqToast('Could not save in this browser'); return; }
+          osync();
+          window.yqToast(was ? 'Marked as not opened' : 'Marked as opened', { label: 'Undo', run: () => {
+            const now = window.yqSeenQ();
+            if (was) now[item.slug] = was; else delete now[item.slug];
+            if (!put(now)) return;
+            osync(); ob.focus();
+          } });
+        });
+        addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') osync(); });
+        addEventListener('pageshow', osync);
+        const tick = () => {
+          clearTimeout(timer);
+          if (done) return;
+          if (document.visibilityState === 'visible') { since = Date.now(); timer = setTimeout(mark, left); }
+          else if (since) { left = Math.max(0, left - (Date.now() - since)); since = 0; }
+        };
+        document.addEventListener('visibilitychange', tick);
+        tick();
+        const player = document.querySelector('.yt[data-yt]');
+        if (player) player.addEventListener('yq:play', mark);
+      }
       const sync = () => {
         const on = read().some((x) => x.slug === item.slug);
         btn.setAttribute('aria-pressed', String(on));
@@ -104,18 +183,124 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
       btn.addEventListener('click', () => {
         const list = read();
         const i = list.findIndex((x) => x.slug === item.slug);
-        if (i >= 0) list.splice(i, 1); else list.unshift({ ...item, savedAt: Date.now() });
+        const was = i >= 0 ? list.splice(i, 1)[0] : null;
+        if (!was) list.unshift({ ...item, savedAt: Date.now() });
         write(list);
         sync();
-        window.yqToast(i >= 0 ? 'Removed from Saved' : 'Saved. Find it under Saved.');
+        if (was) {
+          // Undo puts it back where it was in the Saved list, with its original date.
+          window.yqToast('Removed from Saved', { label: 'Undo', run: () => {
+            const l = read();
+            if (!l.some((x) => x.slug === item.slug)) { l.splice(Math.min(i, l.length), 0, was); write(l); }
+            sync(); btn.focus(); window.yqToast('Put back in Saved');
+          } });
+        } else {
+          const link = document.querySelector('a[href$="/saved/"]');
+          window.yqToast('Saved in this browser', link ? { label: 'View', run: () => { location.href = link.href; } } : undefined);
+        }
       });
       sync();
+
+      // Follow the player: once playback runs past the end of this answer, say so
+      // under the player and offer the next question or a replay. The video itself
+      // is left playing.
+      const ended = document.getElementById('q-ended');
+      const yt = document.querySelector('.yt[data-yt]');
+      if (ended && yt) {
+        const start = Number(ended.dataset.start), end = Number(ended.dataset.end);
+        let frame = null, api = false, inside = false, dismissed = false;
+        let playing = false, heard = -1, nudged = -1, nudgedAt = -1e9;
+        const keys = document.querySelector('.v-keys');
+        // The player docks (top on phones, corner on wide screens) while it is playing
+        // and scrolled out of view, so the answer can be read along with the video.
+        const box = yt.closest('.v-player'), idle = yt.firstElementChild;
+        let visible = true;
+        const dock = () => box && box.classList.toggle('docked', !!frame && !visible);
+        // The notice sits under the player's place in the article, which is off screen while
+        // the player is docked, so the docked bar says the same in short.
+        const over = box && box.querySelector('.dock-over'), now = box && box.querySelector('.dock-now');
+        const notice = (show) => {
+          ended.hidden = !show;
+          if (over) { over.hidden = !show; now.hidden = show; }
+        };
+        if (box) {
+          const hdr = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hdr')) || 0;
+          new IntersectionObserver(([e]) => { visible = e.isIntersecting; dock(); },
+            { rootMargin: `-${hdr}px 0px 0px 0px`, threshold: 0.35 }).observe(box);
+          box.querySelector('.dock-close').addEventListener('click', () => {
+            yt.replaceChildren(idle);
+            frame = null; api = false; inside = false; playing = false; heard = -1; notice(false);
+            dock();
+          });
+        }
+        const send = (msg) => frame && frame.contentWindow && frame.contentWindow.postMessage(JSON.stringify({ ...msg, id: 'yq', channel: 'widget' }), '*');
+        yt.addEventListener('yq:play', (e) => {
+          const f = e.detail;
+          frame = f; api = false; inside = false; dismissed = false; notice(false);
+          playing = true; heard = -1; if (keys) keys.hidden = false;
+          dock();
+          let n = 0;
+          const ask = setInterval(() => {
+            if (api || frame !== f || ++n > 60) return clearInterval(ask);
+            send({ event: 'listening' });
+          }, 250);
+        });
+        addEventListener('message', (e) => {
+          if (!frame || e.source !== frame.contentWindow) return;
+          let d;
+          try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch { return; }
+          api = true;
+          // 1 = playing, 3 = buffering (as info.playerState, or an onStateChange event).
+          const st = d && (d.event === 'onStateChange' ? d.info : d.info && d.info.playerState);
+          if (typeof st === 'number' && st >= 0) playing = st === 1 || st === 3;
+          const t = d && d.info && d.info.currentTime;
+          if (typeof t !== 'number') return;
+          heard = t;
+          if (t >= start - 2 && t < end) { inside = true; dismissed = false; notice(false); }
+          // Only when playback ran out of the answer, not when someone scrubbed elsewhere.
+          else if (inside && t >= end && t < end + 20) { inside = false; if (!dismissed) notice(true); }
+          else if (t < start - 2 || t >= end + 20) inside = false;
+        });
+        // Keyboard, as on the video page, while focus is on the page rather than inside
+        // the player: K plays or pauses, J and L go back and forward 10 seconds.
+        addEventListener('keydown', (e) => {
+          const k = e.key.length === 1 ? e.key.toLowerCase() : '';
+          if (!k || !'jkl'.includes(k) || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
+          const el = e.target;
+          if (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable) return;
+          if (k === 'k') {
+            if (e.repeat) return;
+            e.preventDefault();
+            // Not started yet: start it at the question.
+            if (!frame) return void yt.querySelector('button')?.click();
+            if (!api) return;
+            playing = !playing;
+            send({ event: 'command', func: playing ? 'playVideo' : 'pauseVideo', args: [] });
+            return;
+          }
+          if (!(frame && api) || heard < 0) return;
+          e.preventDefault();
+          // Several presses in a row add up, even before the player has reported the new time.
+          const now = performance.now();
+          const t = Math.max(0, (now - nudgedAt < 1200 ? nudged : heard) + (k === 'j' ? -10 : 10));
+          nudged = t; nudgedAt = now;
+          send({ event: 'command', func: 'seekTo', args: [t, true] });
+        });
+        const replay = () => {
+          notice(false);
+          send({ event: 'command', func: 'seekTo', args: [start, true] });
+          send({ event: 'command', func: 'playVideo', args: [] });
+        };
+        document.getElementById('q-replay').addEventListener('click', replay);
+        document.getElementById('dock-replay')?.addEventListener('click', replay);
+        ended.querySelector('.q-ended-x').addEventListener('click', () => { dismissed = true; notice(false); });
+      }
 
       const share = document.getElementById('share');
       share.addEventListener('click', async () => {
         const data = { title: document.title, url: location.href };
         if (navigator.share) { try { await navigator.share(data); } catch {} return; }
-        try { await navigator.clipboard.writeText(location.href); window.yqToast('Link copied'); } catch {}
+        try { await navigator.clipboard.writeText(location.href); window.yqToast('Link copied'); } catch { window.yqToast('Could not copy the link'); }
       });
     })();
   </script>

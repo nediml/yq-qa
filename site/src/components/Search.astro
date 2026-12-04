@@ -6,8 +6,9 @@
 // passes its own title the same way. The channel's own
 // Q&A playlists aren't offered: their videos end up in "Q&A" as they are edited.
 import { url, allPlaylists, aliases, qaPlaylistIds } from '../lib/data';
-interface Props { autofocus?: boolean; scope?: string }
-const { autofocus = false, scope } = Astro.props;
+// recent: list this browser's last few searches under the box while it is empty (search page only).
+interface Props { autofocus?: boolean; scope?: string; recent?: boolean }
+const { autofocus = false, scope, recent = false } = Astro.props;
 const QA = 'Q&A';
 const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.length && !qaPlaylistIds.has(p.id)).map((p) => p.title))]
   .sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base', ignorePunctuation: true }))];
@@ -26,6 +27,11 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
         </div>}
   </form>
   <p class="search-hint">{scope ? '' : 'Searches every word spoken. '}Put a phrase in quotes for an exact match, e.g. <code>"ibn taymiyyah"</code>.</p>
+  {recent && <div class="search-recent" hidden>
+    <span class="sr-label" id="sr-label">Recent searches</span>
+    <ul class="sr-list" aria-labelledby="sr-label"></ul>
+    <button class="sr-clear" type="button">Clear</button>
+  </div>}
   <p class="search-status" aria-live="polite"></p>
   <ol class="results"></ol>
   <button class="btn tonal more" type="button" hidden>Show more results</button>
@@ -57,6 +63,38 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
     input.value = params.get('q') ?? '';
     if (!scope) selP.value = params.get('playlist') ?? '';
     showFilters();
+
+    // Recent searches, kept in this browser only. A search counts once it is submitted, arrives
+    // in the URL, or one of its results is opened; half-typed words are never stored.
+    const recentBox = root.querySelector('.search-recent'), RK = 'yqqa.searches';
+    const getRecent = () => { try { const a = JSON.parse(localStorage.getItem(RK)); return Array.isArray(a) ? a.filter((x) => typeof x === 'string' && x) : []; } catch { return []; } };
+    const setRecent = (a) => { try { a.length ? localStorage.setItem(RK, JSON.stringify(a)) : localStorage.removeItem(RK); } catch {} };
+    function paintRecent() {
+      if (!recentBox) return;
+      const a = input.value.trim() ? [] : getRecent();
+      recentBox.hidden = !a.length;
+      recentBox.querySelector('.sr-list').innerHTML = a.map((q) => `<li><button class="chip" type="button">${esc(q)}</button></li>`).join('');
+    }
+    function remember() {
+      const q = input.value.trim().replace(/\s+/g, ' ');
+      if (!recentBox || q.length < 2 || q.length > 80) return;
+      setRecent([q, ...getRecent().filter((x) => x.toLowerCase() !== q.toLowerCase())].slice(0, 8));
+    }
+    if (recentBox) {
+      recentBox.addEventListener('click', (e) => {
+        const chip = e.target.closest('.sr-list button');
+        if (chip) { input.value = chip.textContent; remember(); run(); input.focus(); }
+        else if (e.target.closest('.sr-clear')) {
+          const old = getRecent();
+          setRecent([]); paintRecent(); input.focus();
+          if (window.yqToast) window.yqToast('Recent searches cleared', { label: 'Undo', run: () => { setRecent(old); paintRecent(); } });
+        }
+      });
+      addEventListener('pageshow', (e) => { if (e.persisted) paintRecent(); });
+      addEventListener('storage', (e) => { if (e.key === RK) paintRecent(); });
+      if (input.value) remember();
+      paintRecent();
+    }
 
     let pf;
     try {
@@ -134,8 +172,30 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
           ? `<ul class="r-hits">${hits.map((s) =>
               `<li><a href="${esc(s.url)}"><span class="r-ts">▶ ${clock(tOf(s.url))}</span><span class="r-ex">${s.excerpt}</span></a></li>`).join('')}</ul>`
           : `<p class="r-ex">${bodyExcerpt(d, words)}</p>`) + '</div>';
+      const slug = isAnswer && (d.url.match(/\/q\/([^/?#]+)/) || [])[1];
+      if (slug) { li.dataset.rslug = decodeURIComponent(slug); markSeen(li, window.yqSeenQ ? window.yqSeenQ() : {}); }
       return li;
     }
+
+    // Answers already opened in this browser get the same "Opened" mark as in the question lists.
+    function markSeen(li, seen) {
+      const on = Object.prototype.hasOwnProperty.call(seen, li.dataset.rslug);
+      const meta = li.querySelector('.r-meta');
+      let tag = li.querySelector('.q-seen');
+      li.classList.toggle('is-seen', on);
+      if (on && !tag && meta) {
+        tag = document.createElement('span');
+        tag.className = 'q-seen';
+        tag.textContent = 'Opened';
+        meta.append(' · ', tag);
+      } else if (!on && tag) { tag.previousSibling && tag.previousSibling.nodeType === 3 && tag.previousSibling.remove(); tag.remove(); }
+    }
+    const repaintSeen = () => {
+      const seen = window.yqSeenQ ? window.yqSeenQ() : {};
+      for (const li of list.querySelectorAll('[data-rslug]')) markSeen(li, seen);
+    };
+    addEventListener('pageshow', (e) => { if (e.persisted) repaintSeen(); });
+    addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') repaintSeen(); });
 
     async function showMore(my) {
       const chunk = await Promise.all(results.slice(shown, shown + PAGE).map((r) => r.data()));
@@ -156,6 +216,7 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       history.replaceState(null, '', u);
       const my = ++seq;
       document.body.classList.toggle('is-searching', !!q);
+      paintRecent();
       if (!q) { list.replaceChildren(); status.textContent = ''; more.hidden = true; return; }
       const filters = {};
       if (selP.value) filters.playlist = selP.value;
@@ -172,7 +233,8 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
 
     input.addEventListener('input', run);
     selP.addEventListener('change', run);
-    form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    form.addEventListener('submit', (e) => { e.preventDefault(); remember(); run(); });
+    list.addEventListener('click', (e) => { if (e.target.closest('a')) remember(); });
     more.addEventListener('click', () => showMore(seq));
     if (input.value) run();
     if (root.dataset.autofocus) input.focus();

@@ -11,7 +11,7 @@ export function getStaticPaths() {
 const { p } = Astro.props as { p: Playlist };
 const answers = p.videos.reduce((n, v) => n + inVideo(v.id).length, 0);
 ---
-<Base title={p.title} section="playlists">
+<Base title={p.title} description={`${p.videos.length} ${p.videos.length === 1 ? 'video' : 'videos'}${answers ? ` · ${answers} answers` : ''} · with searchable transcripts linked to the exact moment in each video.`} image={thumb(p.videos[0].id, 'hq')} section="playlists">
   <div class="pl-layout">
     <aside class="pl-hero">
       <nav class="crumbs" aria-label="Breadcrumb">
@@ -24,10 +24,11 @@ const answers = p.videos.reduce((n, v) => n + inVideo(v.id).length, 0);
       <div class="facts">
         <span><b>{p.videos.length}</b> {p.videos.length === 1 ? 'video' : 'videos'} · <b>{Math.round(hours(p.videos) * 10) / 10}</b> hours{p.kind === 'extra' && <> · {p.channel}</>}</span>
         {answers > 0 && <span><b>{answers}</b> answers written up</span>}
+        <span id="pl-seen" hidden></span>
       </div>
       {p.kind === 'other' && <p class="facts">Uploads on his channel that aren't in any playlist, newest first.</p>}
       <div class="actions">
-        <a class="btn light" href={url(`/video/${p.videos[0].id}/`)}><Icon name="play" />Play first</a>
+        <a class="btn light" id="pl-go" href={url(`/video/${p.videos[0].id}/`)}><Icon name="play" /><span>Play first</span></a>
         {p.kind !== 'other' && (
           <a class="btn ghost" href={`https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
         )}
@@ -41,4 +42,36 @@ const answers = p.videos.reduce((n, v) => n + inVideo(v.id).length, 0);
       </ol>
     </section>
   </div>
+
+  <script is:inline>
+    // Working through a series: the main button continues where this browser left off
+    // (the video last watched here, or the one after it once that is finished).
+    (() => {
+      const rows = [...document.querySelectorAll('.vrows a[data-vid]')];
+      const go = document.getElementById('pl-go'), seen = document.getElementById('pl-seen');
+      const first = go.getAttribute('href');
+      const paint = () => {
+        const all = window.yqProgress ? window.yqProgress() : {};
+        let last = -1, done = 0;
+        rows.forEach((a, i) => {
+          const e = all[a.dataset.vid];
+          if (!e) return;
+          if (e[2]) done++;
+          if (last < 0 || e[1] > all[rows[last].dataset.vid][1]) last = i;
+        });
+        seen.hidden = !done;
+        seen.replaceChildren();
+        if (done) { const b = document.createElement('b'); b.textContent = done; seen.append(b, ` of ${rows.length} watched`); }
+        let i = last;
+        // Finished the last one watched: move on to the next video not yet finished.
+        if (i >= 0 && all[rows[i].dataset.vid][2]) {
+          i = rows.findIndex((a, j) => j > last && !(all[a.dataset.vid] || [])[2]);
+        }
+        go.href = i >= 0 ? rows[i].getAttribute('href') : first;
+        go.querySelector('span').textContent = i >= 0 ? `Continue · video ${i + 1}` : 'Play first';
+      };
+      paint();
+      addEventListener('pageshow', (e) => { if (e.persisted) paint(); });
+    })();
+  </script>
 </Base>

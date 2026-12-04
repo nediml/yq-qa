@@ -18,6 +18,9 @@ const home = pls[0];
 const pos = home ? home.videos.findIndex((x) => x.id === v.id) : -1;
 // Up next: the following videos in its playlist (wrapping round), up to six.
 const upNext = home ? [...home.videos.slice(pos + 1), ...home.videos.slice(0, Math.max(0, pos))].slice(0, 6) : [];
+// Neighbours in the playlist, for the Previous / Next links under the title (no wrapping).
+const prev = home && pos > 0 ? home.videos[pos - 1] : undefined;
+const next = home && pos >= 0 && pos < home.videos.length - 1 ? home.videos[pos + 1] : undefined;
 const ch = chaptersOf(v);
 const paras = transcript(v.id, ch?.marks);
 // Long chapter lists show the first few until "Show all" (see the script below).
@@ -30,23 +33,53 @@ const minutes = (a: number, b: number | undefined) => (b && b > a ? `${Math.max(
 const dup = duplicateOf(v.id);
 const extraTerms = glossaryTerms(v.title);
 // Tabs (phones/tablets): chapters first (the default when there are any), then questions, then the transcript.
+// Link preview text: where the video sits and what the page offers.
+const about = [
+  home?.title,
+  v.uploadDate ? formatDate(v.uploadDate) : '',
+  ch ? `${ch.marks.length} chapters` : '',
+  qs.length ? `${qs.length} ${qs.length === 1 ? 'question' : 'questions'} answered` : '',
+  paras ? 'full transcript linked to the moment in the video' : '',
+].filter(Boolean).join(' · ');
 const tabs = [
   ...(ch ? [{ id: 'chapters', label: 'Chapters', n: ch.marks.length }] : []),
   ...(qs.length ? [{ id: 'questions', label: 'Questions', n: qs.length }] : []),
   { id: 'transcript', label: 'Transcript', n: 0 },
 ];
 ---
-<Base title={v.title} section="playlists" compact>
+<Base title={v.title} description={about || undefined} image={thumb(v.id, 'hq')} section="playlists" compact>
   <article class="watch tabbed" data-pagefind-body>
     <div class="watch-main">
       <div class="v-player" data-pagefind-ignore>
         <div class="v-dock">
-          <YouTube id={v.id} start={0} title={v.title} caption={false} />
+          <YouTube id={v.id} start={0} title={v.title} />
           <div class="dock-bar">
             <span class="dock-now">{v.title}</span>
             <button class="dock-close" type="button" aria-label="Close the player" title="Close the player"><Icon name="close" size={18} /></button>
           </div>
         </div>
+        {home && (
+          <div class="v-end" role="group" aria-label="The video has ended" hidden>
+            <button class="v-end-x" type="button" aria-label="Dismiss" title="Dismiss"><Icon name="close" size={18} /></button>
+            {next ? (
+              <>
+                <small>Up next · video {pos + 2} of {home.videos.length}</small>
+                <b>{next.title}</b>
+              </>
+            ) : (
+              <>
+                <small>End of the playlist</small>
+                <b>{home.title}</b>
+              </>
+            )}
+            <div class="v-end-acts">
+              {next
+                ? <a class="btn primary" href={url(`/video/${next.id}/`)}>Next video<Icon name="chevronRight" size={18} /></a>
+                : <a class="btn primary" href={url(`/playlist/${home.id}/`)}>Back to the playlist</a>}
+              <button class="btn tonal v-end-replay" type="button">Replay</button>
+            </div>
+          </div>
+        )}
       </div>
 
       <h1 class="v-title" data-pagefind-meta="title">{v.title}</h1>
@@ -64,10 +97,21 @@ const tabs = [
           <div><b>{v.channel}</b><span>{[formatDate(v.uploadDate), v.duration ? mmss(v.duration) : ''].filter(Boolean).join(' · ')}</span></div>
         </div>
         <div class="v-actions">
-          <button class="btn tonal" type="button" id="share"><Icon name="share" />Share</button>
+          <button class="btn tonal" type="button" id="save" aria-pressed="false" hidden><Icon name="saved" /><span>Save</span></button>
+          <button class="btn tonal" type="button" id="watched" aria-pressed="false" hidden><Icon name="check" /><span>Mark watched</span></button>
+          <span class="share-wrap">
+            <button class="btn tonal" type="button" id="share"><Icon name="share" />Share</button>
+            <span class="share-menu" id="share-menu" role="menu" aria-label="Share this video" hidden>
+              <button type="button" role="menuitem" data-from="now">From <b></b>, where it is playing</button>
+              <button type="button" role="menuitem" data-from="start">From the start</button>
+            </span>
+          </span>
           <a class="btn tonal" href={ytUrl(v.id)} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
         </div>
       </div>
+      <p class="v-keys" data-pagefind-ignore hidden>
+        Keyboard: <kbd>K</kbd> play or pause · <kbd>J</kbd> back 10 s · <kbd>L</kbd> forward 10 s
+      </p>
 
       {(home || dup) && (
         <div class="v-info" data-pagefind-ignore>
@@ -78,6 +122,21 @@ const tabs = [
             ({mmss(dup.from)}–{mmss(dup.to)}), where the answers are written up.</span>
           )}
         </div>
+      )}
+
+      {(prev || next) && (
+        <nav class="v-seq" aria-label={`Videos in ${home!.title}`} data-pagefind-ignore>
+          {prev ? (
+            <a class="prev" href={url(`/video/${prev.id}/`)} rel="prev" title={prev.title}>
+              <Icon name="chevronRight" size={18} /><span><small>Previous · video {pos}</small><b>{prev.title}</b></span>
+            </a>
+          ) : <span></span>}
+          {next && (
+            <a class="next" href={url(`/video/${next.id}/`)} rel="next" title={next.title}>
+              <span><small>Next · video {pos + 2}</small><b>{next.title}</b></span><Icon name="chevronRight" size={18} />
+            </a>
+          )}
+        </nav>
       )}
 
       <div class="tabs" role="tablist" aria-label="Video sections" data-pagefind-ignore>
@@ -94,15 +153,24 @@ const tabs = [
           <>
             <p class="t-note" data-pagefind-ignore>
               Made automatically from the audio, unedited: names and Arabic terms are often misheard.
-              Tap a timestamp to play from there; the player stays with you as you read.
+              Tap a timestamp to play from there; the player stays with you, and the page follows along while you read the part being played.
             </p>
+            <div class="t-find" data-pagefind-ignore hidden>
+              <label class="t-find-box">
+                <Icon name="search" size={18} />
+                <input type="search" id="t-find" placeholder="Find in this transcript" aria-label="Find in this transcript" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+              </label>
+              <span class="t-count" role="status" aria-live="polite"></span>
+            </div>
+            <p class="t-none" data-pagefind-ignore hidden>Nothing in this transcript matches. It is unedited, so try another spelling or fewer words.</p>
+            <button class="t-now" type="button" data-pagefind-ignore hidden></button>
             <div class="transcript">
               {paras.map((p) => (
                 <>
                   <h3 class:list={['tstamp', { chap: p.chapter }]} id={`t-${Math.floor(p.start)}`}>
                     <a href={`#t-${Math.floor(p.start)}`}>{mmss(p.start)}</a>{p.chapter && <span>{p.chapter}</span>}
                   </h3>
-                  <p dir="auto">{p.text}</p>
+                  <p dir={p.dir}>{p.text}</p>
                 </>
               ))}
             </div>
@@ -156,7 +224,7 @@ const tabs = [
           <div class="panel-head" style="display:flex"><h2>Up next</h2><a class="small" href={url(`/playlist/${home!.id}/`)}>Playlist ›</a></div>
           <div class="upnext">
             {upNext.map((x) => (
-              <a href={url(`/video/${x.id}/`)}>
+              <a href={url(`/video/${x.id}/`)} data-vid={x.id} data-dur={x.duration || 0}>
                 <div class="thumb">
                   <img src={thumb(x.id)} alt="" loading="lazy" decoding="async" width="320" height="180" />
                   {x.duration > 0 && <span class="dur">{mmss(x.duration)}</span>}
@@ -170,6 +238,82 @@ const tabs = [
     </aside>
     {extraTerms.length > 0 && <span class="sr-only">{extraTerms.join(' ')}</span>}
   </article>
+
+  <script is:inline define:vars={{ item: { id: v.id, title: v.title, dur: v.duration || 0, playlist: home?.title || '' } }}>
+    // Save this video to the Saved page (kept in this browser only).
+    (() => {
+      const KEY = 'yqqa.savedVideos';
+      const read = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } };
+      const btn = document.getElementById('save'), label = btn.querySelector('span');
+      const sync = () => {
+        const on = read().some((x) => x.id === item.id);
+        btn.setAttribute('aria-pressed', String(on));
+        label.textContent = on ? 'Saved' : 'Save';
+      };
+      btn.addEventListener('click', () => {
+        const list = read(), i = list.findIndex((x) => x.id === item.id);
+        const was = i >= 0 ? list.splice(i, 1)[0] : null;
+        if (!was) list.unshift({ ...item, savedAt: Date.now() });
+        const put = (l) => { try { localStorage.setItem(KEY, JSON.stringify(l)); return true; } catch { window.yqToast && window.yqToast('Could not save in this browser'); return false; } };
+        if (!put(list)) return;
+        sync();
+        if (!window.yqToast) return;
+        if (was) {
+          // Undo puts it back where it was in the Saved list, with its original date.
+          window.yqToast('Removed from Saved', { label: 'Undo', run: () => {
+            const l = read();
+            if (!l.some((x) => x.id === item.id)) { l.splice(Math.min(i, l.length), 0, was); if (!put(l)) return; }
+            sync(); btn.focus(); window.yqToast('Put back in Saved');
+          } });
+        } else {
+          const link = document.querySelector('a[href$="/saved/"]');
+          window.yqToast('Saved in this browser', link ? { label: 'View', run: () => { location.href = link.href; } } : undefined);
+        }
+      });
+      // Saved or removed in another tab, or coming back to this page from Saved.
+      addEventListener('storage', (e) => { if (e.key === KEY) sync(); });
+      addEventListener('pageshow', sync);
+      sync();
+      btn.hidden = false;
+    })();
+  </script>
+
+  <script is:inline define:vars={{ vid: v.id, dur: v.duration || 0 }}>
+    // Mark this video watched or not watched by hand (for videos seen elsewhere, or to
+    // clear a "Watched" label). Same store the player writes: { id: [seconds, when, finished] }.
+    (() => {
+      const KEY = 'yqqa.progress';
+      const read = () => { try { const p = JSON.parse(localStorage.getItem(KEY) || '{}'); return p && typeof p === 'object' && !Array.isArray(p) ? p : {}; } catch { return {}; } };
+      const put = (all) => { try { localStorage.setItem(KEY, JSON.stringify(all)); return true; } catch { window.yqToast && window.yqToast('Could not save in this browser'); return false; } };
+      const btn = document.getElementById('watched'), label = btn.querySelector('span');
+      const sync = () => {
+        const e = read()[vid], on = !!(e && e[2]);
+        btn.setAttribute('aria-pressed', String(on));
+        label.textContent = on ? 'Watched' : 'Mark watched';
+      };
+      btn.addEventListener('click', () => {
+        const all = read(), was = all[vid], on = !!(was && was[2]);
+        let t = (was && Number(was[0])) || 0;
+        // Un-marking a video that was left at its end starts it over, so cards do not show a full bar.
+        if (on && dur > 0 && t >= Math.max(dur * 0.95, dur - 90)) t = 0;
+        all[vid] = [t, Date.now(), on ? 0 : 1];
+        if (!put(all)) return;
+        sync();
+        window.yqToast && window.yqToast(on ? 'Marked as not watched' : 'Marked as watched', { label: 'Undo', run: () => {
+          const now = read();
+          if (was) now[vid] = was; else delete now[vid];
+          if (!put(now)) return;
+          sync(); btn.focus();
+        } });
+      });
+      // Finished by playing it here, changed in another tab, or coming back to this page.
+      addEventListener('yq:progress', sync);
+      addEventListener('storage', (e) => { if (e.key === KEY) sync(); });
+      addEventListener('pageshow', sync);
+      sync();
+      btn.hidden = false;
+    })();
+  </script>
 
   <script is:inline define:vars={{ meta: { id: v.id, title: v.title, dur: v.duration || 0 } }}>
     // Timestamp links (#t-754) play the video from there without leaving the page.
@@ -198,7 +342,7 @@ const tabs = [
         }
       };
       tabs.forEach((b, i) => {
-        b.addEventListener('click', () => select(b.dataset.tab));
+        b.addEventListener('click', () => { select(b.dataset.tab); pillSoon(); });
         b.addEventListener('keydown', (e) => {
           const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
           if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); select(n.dataset.tab); }
@@ -212,14 +356,38 @@ const tabs = [
 
       // "Continue watching" on the home page: remember this video and how far it got.
       const RECENT = 'yqqa.recent';
-      const remember = (t) => {
+      const remember = (t, played) => {
         try {
           const list = JSON.parse(localStorage.getItem(RECENT) || '[]').filter((x) => x.id !== meta.id);
           const prev = JSON.parse(localStorage.getItem(RECENT) || '[]').find((x) => x.id === meta.id);
           list.unshift({ ...meta, t: t ?? (prev ? prev.t : 0), at: Date.now() });
           localStorage.setItem(RECENT, JSON.stringify(list.slice(0, 12)));
         } catch {}
+        if (t != null) progress(t, played);
       };
+      // How far every video got (not just the recent dozen): { id: [seconds, when, finished] }.
+      // Cards across the site show it as a bar or "Watched"; this page resumes from it.
+      const PROGRESS = 'yqqa.progress';
+      const ended = (t) => meta.dur > 0 && t >= Math.max(meta.dur * 0.95, meta.dur - 90);
+      const progress = (t, played) => {
+        try {
+          let all = JSON.parse(localStorage.getItem(PROGRESS) || '{}');
+          if (!all || typeof all !== 'object' || Array.isArray(all)) all = {};
+          const was = all[meta.id];
+          all[meta.id] = [Math.floor(t), Date.now(), (was && was[2]) || (played && ended(t)) ? 1 : 0];
+          const ids = Object.keys(all);
+          if (ids.length > 1500) for (const id of ids.sort((a, b) => all[a][1] - all[b][1]).slice(0, ids.length - 1500)) delete all[id];
+          localStorage.setItem(PROGRESS, JSON.stringify(all));
+          dispatchEvent(new Event('yq:progress'));
+        } catch {}
+      };
+      // Where this video was left, from before this page was opened.
+      let left = 0;
+      try {
+        const e = (JSON.parse(localStorage.getItem(PROGRESS) || '{}') || {})[meta.id]
+          || [(JSON.parse(localStorage.getItem(RECENT) || '[]').find((x) => x.id === meta.id) || {}).t || 0];
+        left = Number(e[0]) || 0;
+      } catch {}
       remember();
       let savedAt = 0;
 
@@ -229,9 +397,43 @@ const tabs = [
       const nowLabel = box.querySelector('.dock-now');
       const at = (list, t) => { let x = null; for (const [s, el] of list) { if (s <= t + 0.5) x = el; else break; } return x; };
       let nowHead = null, nowChap = null;
-      const mark = (t) => {
+      // Reading along: where the paragraph being played sits relative to the readable
+      // part of the window (below the pinned header or docked player, above the tab bar).
+      const pill = document.querySelector('.t-now'), tWrap = document.querySelector('.transcript');
+      const place = (h) => {
+        if (!h || h.hidden || !h.offsetParent) return null;
+        const top = h.getBoundingClientRect().top, bottom = h.nextElementSibling.getBoundingClientRect().bottom;
+        const lo = parseFloat(getComputedStyle(h).scrollMarginTop) || 0, hi = innerHeight - 72;
+        return { top, lo, where: bottom < lo + 24 ? -1 : top > hi - 24 ? 1 : 0 };
+      };
+      const smooth = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+      // A pill to get back to the paragraph being played once it is out of sight.
+      let pillDue = false;
+      const showPill = () => {
+        pillDue = false;
+        if (!pill) return;
+        const pos = frame && heard >= 0 ? place(nowHead) : null;
+        pill.hidden = !pos || pos.where === 0;
+        if (pill.hidden) return;
+        const r = tWrap.getBoundingClientRect();
+        pill.style.left = Math.round(r.left + r.width / 2) + 'px';
+        pill.textContent = `${pos.where < 0 ? '↑' : '↓'} Now playing · ${nowHead.firstElementChild.textContent}`;
+      };
+      const pillSoon = () => { if (!pillDue) { pillDue = true; requestAnimationFrame(showPill); } };
+      // Hands off while the reader is scrolling, typing or selecting text.
+      let touched = 0;
+      for (const ev of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(ev, () => { touched = performance.now(); }, { passive: true });
+      const busy = () => performance.now() - touched < 3000 || !getSelection().isCollapsed || /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+      const mark = (t, follow) => {
         const h = at(heads, t), c = at(chaps, t);
-        if (h !== nowHead) { nowHead && nowHead.classList.remove('now'); h && h.classList.add('now'); nowHead = h; }
+        if (h !== nowHead) {
+          // Follow playback only for a reader who had the last paragraph on screen.
+          const was = follow && h ? place(nowHead) : null;
+          nowHead && nowHead.classList.remove('now'); h && h.classList.add('now'); nowHead = h;
+          const now = was && was.where === 0 && !busy() ? place(h) : null;
+          if (now && (now.top < now.lo - 4 || now.top > innerHeight * 0.5)) h.scrollIntoView({ behavior: smooth(), block: 'start' });
+          pillSoon();
+        }
         if (c !== nowChap) {
           nowChap && nowChap.classList.remove('now');
           if (c) { c.classList.add('now'); nowLabel.textContent = c.querySelector('.t').textContent; }
@@ -263,19 +465,44 @@ const tabs = [
         let d;
         try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch { return; }
         api = true;
+        // 0 = ended, 1 = playing, 3 = buffering (state changes arrive as info.playerState
+        // or as an onStateChange event whose info is the state itself).
+        const st = d && (d.event === 'onStateChange' ? d.info : d.info && d.info.playerState);
+        if (st === 0) finish(); else if (st === 1 || st === 3) endCard && endCard.remove();
+        if (typeof st === 'number' && st >= 0) playing = st === 1 || st === 3;
         const t = d && d.info && d.info.currentTime;
         if (typeof t === 'number') {
-          heard = t; heardAt = performance.now(); mark(t);
-          if (heardAt - savedAt > 5000 && t > 0) { savedAt = heardAt; remember(Math.floor(t)); }
+          heard = t; heardAt = performance.now(); mark(t, true);
+          if (heardAt - savedAt > 5000 && t > 0) { savedAt = heardAt; remember(Math.floor(t), true); }
         }
       });
+      // When the video ends: mark it watched and offer the next one in the playlist
+      // over the player (instead of YouTube's own suggestions), with Replay.
+      const endCard = box.querySelector('.v-end');
+      const finish = () => {
+        if (meta.dur > 0) { savedAt = performance.now(); remember(meta.dur, true); }
+        if (!endCard || endCard.isConnected && endCard.parentNode === yt) return;
+        endCard.hidden = false;
+        yt.append(endCard);
+      };
+      if (endCard) {
+        endCard.remove();
+        endCard.querySelector('.v-end-x').addEventListener('click', () => endCard.remove());
+        endCard.querySelector('.v-end-replay').addEventListener('click', () => { endCard.remove(); seek(0); });
+      }
       new IntersectionObserver(([e]) => { visible = e.isIntersecting; update(); },
         { rootMargin: `-${pinned()}px 0px 0px 0px`, threshold: 0.35 }).observe(box);
       box.querySelector('.dock-close').addEventListener('click', () => {
         yt.replaceChildren(idle);
-        frame = null; api = false;
+        frame = null; api = false; heard = -1;
         update();
+        showPill();
       });
+      if (pill) {
+        addEventListener('scroll', pillSoon, { passive: true });
+        addEventListener('resize', pillSoon);
+        pill.addEventListener('click', () => { touched = 0; nowHead && nowHead.scrollIntoView({ behavior: smooth(), block: 'start' }); });
+      }
 
       // Seek over postMessage when the player talks back; if it hasn't reported
       // the new time within 1.5 s, reload it there instead.
@@ -291,6 +518,40 @@ const tabs = [
           if (n === seeks && frame === f && !(heardAt > sent && Math.abs(heard - t) < 5)) window.yqEmbed(yt, t);
         }, 1500);
       };
+      // Keyboard, as on YouTube, while focus is on the page rather than inside the player:
+      // K plays or pauses, J and L go back and forward 10 seconds. The hint under the
+      // player appears once the video has been started (and only where there is a keyboard).
+      let playing = false, nudged = -1, nudgedAt = -1e9;
+      const keys = document.querySelector('.v-keys');
+      yt.addEventListener('yq:play', () => { playing = true; if (keys) keys.hidden = false; });
+      addEventListener('keydown', (e) => {
+        const k = e.key.length === 1 ? e.key.toLowerCase() : '';
+        if (!'jkl'.includes(k) || !k || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
+        const el = e.target;
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable) return;
+        if (k === 'k') {
+          if (e.repeat) return;
+          e.preventDefault();
+          // Not started yet (or closed): start it, resuming where it was left.
+          if (!frame) return void (yt.querySelector('button') || idle).click();
+          if (!api) return;
+          playing = !playing;
+          send({ event: 'command', func: playing ? 'playVideo' : 'pauseVideo', args: [] });
+          if (playing) endCard && endCard.remove();
+          return;
+        }
+        if (!(frame && api) || heard < 0) return;
+        e.preventDefault();
+        // Several presses in a row add up, even before the player has reported the new time.
+        const now = performance.now();
+        const from = now - nudgedAt < 1200 ? nudged : heard;
+        let t = Math.max(0, from + (k === 'j' ? -10 : 10));
+        if (meta.dur > 0) t = Math.min(t, Math.max(0, meta.dur - 1));
+        nudged = t; nudgedAt = now;
+        send({ event: 'command', func: 'seekTo', args: [t, true] });
+        mark(Math.floor(t));
+        endCard && endCard.remove();
+      });
       document.addEventListener('click', (e) => {
         const a = e.target.closest('a[href^="#t-"]');
         if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -313,12 +574,99 @@ const tabs = [
         more.addEventListener('click', () => { list.classList.remove('clipped'); more.remove(); });
       }
 
-      // Share: the system sheet where there is one, else copy the link.
-      document.getElementById('share').addEventListener('click', async () => {
-        const data = { title: document.title, url: location.href };
-        if (navigator.share) { try { await navigator.share(data); } catch {} return; }
-        try { await navigator.clipboard.writeText(location.href); window.yqToast('Link copied'); } catch {}
+      // Find in this transcript: keep only the paragraphs containing every word typed
+      // (or the exact phrase, in quotes), with the words marked. Timestamps still play.
+      const find = document.getElementById('t-find');
+      if (find) {
+        const wrap = document.querySelector('.transcript'), count = document.querySelector('.t-count'), none = document.querySelector('.t-none');
+        const rows = heads.map(([, h]) => { const p = h.nextElementSibling; return { h, p, text: p.textContent, low: p.textContent.toLowerCase() }; });
+        const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
+        const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        let marked = [], timer;
+        const apply = () => {
+          const q = find.value.trim().toLowerCase();
+          const phrase = q.match(/^["“](.+?)["”]?$/);
+          const terms = q.length < 2 ? [] : phrase ? [phrase[1].trim()] : q.split(/\s+/);
+          for (const r of marked) r.p.textContent = r.text;
+          marked = [];
+          const on = terms.length > 0 && terms.every(Boolean);
+          // Words match from their start ("sin" finds "sins" and "sincere", not "business").
+          // Only when that finds nothing do matches inside longer words count.
+          const build = (pre) => ({
+            each: terms.map((t) => new RegExp(pre + reEsc(t), 'iu')),
+            all: new RegExp(pre + '(?:' + terms.map(reEsc).sort((a, b) => b.length - a.length).join('|') + ')', 'giu'),
+          });
+          let m = null, inside = false;
+          if (on) {
+            try { m = build('(?<![\\p{L}\\p{N}])'); } catch { m = null; }   // no lookbehind: plain matching
+            if (!m || !rows.some((r) => m.each.every((x) => x.test(r.text)))) { inside = !!m; m = build(''); }
+          }
+          let n = 0;
+          for (const r of rows) {
+            const hit = !on || m.each.every((x) => x.test(r.text));
+            r.h.hidden = r.p.hidden = !hit;
+            if (on && hit) {
+              n++;
+              let out = '', last = 0;
+              for (const k of r.text.matchAll(m.all)) { out += esc(r.text.slice(last, k.index)) + '<mark>' + esc(k[0]) + '</mark>'; last = k.index + k[0].length; }
+              r.p.innerHTML = out + esc(r.text.slice(last));
+              marked.push(r);
+            }
+          }
+          wrap.classList.toggle('finding', on);
+          none.hidden = !on || n > 0;
+          pillSoon();
+          count.textContent = !on ? '' : n ? `${n} ${n === 1 ? 'passage' : 'passages'}${inside ? ', inside longer words' : ''}` : 'No matches';
+        };
+        find.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 120); });
+        find.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') { e.preventDefault(); clearTimeout(timer); apply(); }
+          if (e.key === 'Escape' && find.value) { e.preventDefault(); find.value = ''; apply(); }
+        });
+        find.closest('.t-find').hidden = false;
+        if (find.value) apply();   // a value the browser restored on back/reload
+      }
+
+      // Share: the system sheet where there is one, else copy the link. While the video
+      // is playing, a small menu first asks whether the link should start at this moment.
+      const shareBtn = document.getElementById('share'), menu = document.getElementById('share-menu');
+      const share = async (t) => {
+        const link = t == null ? location.href : location.href.split('#')[0] + (t > 0 ? '#t-' + t : '');
+        if (navigator.share) { try { await navigator.share({ title: document.title, url: link }); } catch {} return; }
+        try {
+          await navigator.clipboard.writeText(link);
+          window.yqToast(t > 0 ? 'Link copied · starts at ' + clock(t) : 'Link copied');
+        } catch { window.yqToast('Could not copy the link'); }
+      };
+      const items = [...menu.querySelectorAll('button')];
+      let shareAt = 0;
+      const closeMenu = (refocus) => {
+        if (menu.hidden) return;
+        menu.hidden = true;
+        shareBtn.setAttribute('aria-expanded', 'false');
+        if (refocus) shareBtn.focus();
+      };
+      shareBtn.addEventListener('click', () => {
+        if (!menu.hidden) return closeMenu();
+        const t = frame && heard >= 10 && !ended(heard) ? Math.floor(heard) : 0;
+        if (!t) return share();
+        shareAt = t;
+        items[0].querySelector('b').textContent = clock(t);
+        menu.classList.remove('end');
+        menu.hidden = false;
+        shareBtn.setAttribute('aria-expanded', 'true');
+        // Keep the menu inside the window when the button sits near the right edge.
+        if (menu.getBoundingClientRect().right > root.clientWidth - 8) menu.classList.add('end');
+        items[0].focus();
       });
+      for (const b of items) b.addEventListener('click', () => { closeMenu(true); share(b.dataset.from === 'now' ? shareAt : 0); });
+      menu.addEventListener('keydown', (e) => {
+        const i = items.indexOf(document.activeElement);
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus(); }
+        else if (e.key === 'Escape') { e.preventDefault(); closeMenu(true); }
+        else if (e.key === 'Tab') closeMenu();
+      });
+      document.addEventListener('pointerdown', (e) => { if (!e.target.closest('.share-wrap')) closeMenu(); });
 
       // A shared #t-754 opens the player there. If no paragraph starts exactly at that
       // second (e.g. a link with a rounded time), jump to the one containing it.
@@ -332,6 +680,15 @@ const tabs = [
         mark(t);
         const h = document.getElementById('t-' + t) || at(heads, t);
         if (h) requestAnimationFrame(() => h.scrollIntoView());
+      } else if (left > 30 && !ended(left) && idle) {
+        // Opened without a time: pick up where this browser left the video.
+        yt.dataset.start = String(left);
+        const b = document.createElement('span');
+        b.className = 'badge';
+        b.textContent = 'Resumes at ' + clock(left);
+        idle.append(b);
+        idle.setAttribute('aria-label', idle.getAttribute('aria-label').replace(/ from [\d:]+$/, '') + ' from ' + clock(left));
+        mark(left);
       }
     })();
   </script>

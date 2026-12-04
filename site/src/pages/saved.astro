@@ -3,58 +3,123 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import { url } from '../lib/data';
 ---
-<Base title="Saved questions" section="saved">
+<Base title="Saved" section="saved">
   <header class="page-head">
     <span class="eyebrow">Your list</span>
-    <h1>Saved questions</h1>
-    <p class="lede">Kept in this browser only. Nothing leaves your device.</p>
+    <h1>Saved</h1>
+    <p class="lede">Videos and answers you saved. Kept in this browser only. Nothing leaves your device.</p>
   </header>
-  <ul class="qlist" id="saved-list" data-base={url('/')} hidden></ul>
+
+  <section class="saved-sec" id="saved-videos" hidden>
+    <div class="section-head"><h2>Videos <span class="n"></span></h2></div>
+    <ul class="vrows saved-vrows"></ul>
+  </section>
+  <section class="saved-sec" id="saved-questions" hidden>
+    <div class="section-head"><h2>Answers <span class="n"></span></h2></div>
+    <ul class="qlist" id="saved-list"></ul>
+  </section>
+
   <div class="empty" id="saved-empty" hidden>
     <div class="empty-icon"><Icon name="saved" /></div>
     <h2>Nothing saved yet</h2>
-    <p>Tap <b>Save</b> on any answer to keep it here for later.</p>
+    <p>Tap <b>Save</b> on any video or answer to keep it here for later.</p>
     <a class="btn primary" href={url('/category/')}>Browse Q&amp;A topics</a>
+    <a class="btn tonal" href={url('/playlists/')}>Browse playlists</a>
   </div>
+  <noscript><p class="lede">Saved items need JavaScript, because they are stored in this browser.</p></noscript>
 
-  <script is:inline>
+  <script is:inline define:vars={{ base: url('/') }}>
     (() => {
-      const KEY = 'yqqa.saved';
-      const list = document.getElementById('saved-list');
+      const QK = 'yqqa.saved', VK = 'yqqa.savedVideos', RK = 'yqqa.recent';
+      const read = (k) => { try { const v = JSON.parse(localStorage.getItem(k) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } };
+      const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+      const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+      const clock = (t) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = Math.floor(t % 60), p = (x) => String(x).padStart(2, '0'); return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`; };
+      const vSec = document.getElementById('saved-videos'), qSec = document.getElementById('saved-questions');
+      const vList = vSec.querySelector('ul'), qList = qSec.querySelector('ul');
       const empty = document.getElementById('saved-empty');
-      const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
-      const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} };
-      const render = () => {
-        const items = read();
-        empty.hidden = items.length > 0;
-        list.hidden = items.length === 0;
-        list.replaceChildren(...items.map((it) => {
-          const li = document.createElement('li');
-          li.className = 'qrow';
-          const h = document.createElement('h3');
-          const a = document.createElement('a');
-          a.href = `${list.dataset.base}q/${it.slug}/`;
-          a.textContent = it.question;
-          h.append(a);
-          const meta = document.createElement('div');
-          meta.className = 'meta';
-          const chip = document.createElement('span');
-          chip.className = 'chip primary';
-          chip.textContent = it.category;
-          const rm = document.createElement('button');
-          rm.className = 'chip';
-          rm.type = 'button';
-          rm.textContent = 'Remove';
-          rm.addEventListener('click', () => {
-            write(read().filter((x) => x.slug !== it.slug));
-            render();
-            window.yqToast && window.yqToast('Removed from Saved');
+      // Remove with a chance to change your mind: the toast offers Undo, which puts the
+      // item back where it was in the list (unless it was saved again in the meantime).
+      const remover = (k, same, name) => {
+        const rm = el('button', 'chip', 'Remove');
+        rm.type = 'button';
+        rm.setAttribute('aria-label', 'Remove from Saved: ' + name);
+        rm.addEventListener('click', () => {
+          const before = read(k), i = before.findIndex(same);
+          if (i < 0) { render(); return; }
+          const item = before[i];
+          write(k, before.filter((x) => !same(x)));
+          render();
+          window.yqToast && window.yqToast('Removed from Saved', {
+            label: 'Undo',
+            run: () => {
+              const now = read(k);
+              if (!now.some(same)) { now.splice(Math.min(i, now.length), 0, item); write(k, now); }
+              render();
+              window.yqToast('Put back in Saved');
+            },
           });
-          meta.append(chip, rm);
+        });
+        return rm;
+      };
+      const render = () => {
+        const vs = read(VK).filter((x) => x && x.id), qs = read(QK).filter((x) => x && x.slug);
+        const all = window.yqProgress ? window.yqProgress() : {};
+        const recent = new Map(read(RK).map((x) => [x.id, x]));
+        empty.hidden = vs.length + qs.length > 0;
+        vSec.hidden = !vs.length;
+        qSec.hidden = !qs.length;
+        vSec.querySelector('.n').textContent = vs.length || '';
+        qSec.querySelector('.n').textContent = qs.length || '';
+        vList.replaceChildren(...vs.map((it) => {
+          const li = el('li', 'saved-v');
+          const pr = all[it.id];
+          const t = Math.floor((pr ? pr[0] : (recent.get(it.id) || {}).t) || 0), resume = t > 5 && !(pr && pr[2]);
+          const a = el('a', 'vrow');
+          a.href = `${base}video/${encodeURIComponent(it.id)}/${resume ? '#t-' + t : ''}`;
+          const thumb = el('div', 'thumb');
+          const img = el('img');
+          img.src = `https://i.ytimg.com/vi/${encodeURIComponent(it.id)}/mqdefault.jpg`;
+          img.alt = ''; img.loading = 'lazy'; img.width = 320; img.height = 180;
+          thumb.append(img);
+          if (it.dur) thumb.append(el('span', 'dur', clock(it.dur)));
+          if (resume && it.dur) {
+            const bar = el('span', 'resume'), fill = el('span');
+            fill.style.width = Math.min(100, Math.round((100 * t) / it.dur)) + '%';
+            bar.append(fill); thumb.append(bar);
+          }
+          const body = el('div');
+          body.append(el('h3', 'clamp-2', it.title));
+          const meta = el('div', 'meta');
+          if (it.playlist) meta.append(el('span', '', it.playlist));
+          if (resume) meta.append(el('span', 'badge', 'Resume at ' + clock(t)));
+          body.append(meta);
+          a.append(thumb, body);
+          li.append(a, remover(VK, (x) => x.id === it.id, it.title));
+          return li;
+        }));
+        // Same "Opened" mark as every other question list, so the list reads as a to-do:
+        // what was saved and not opened yet stands out.
+        const seen = window.yqSeenQ ? window.yqSeenQ() : {};
+        qList.replaceChildren(...qs.map((it) => {
+          const li = el('li', 'qrow');
+          const opened = Object.prototype.hasOwnProperty.call(seen, it.slug);
+          li.dataset.qslug = it.slug;
+          li.classList.toggle('is-seen', opened);
+          const h = el('h3');
+          const a = el('a', '', it.question);
+          a.href = `${base}q/${it.slug}/`;
+          h.append(a);
+          const meta = el('div', 'meta');
+          meta.append(el('span', 'chip primary', it.category));
+          if (opened) meta.append(el('span', 'q-seen', 'Opened'));
+          meta.append(remover(QK, (x) => x.slug === it.slug, it.question));
           li.append(h, meta);
           return li;
         }));
       };
+      addEventListener('storage', (e) => { if (e.key === QK || e.key === VK || e.key === 'yqqa.seenq') render(); });
+      addEventListener('pageshow', (e) => { if (e.persisted) render(); });
       render();
     })();
   </script>

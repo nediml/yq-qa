@@ -8,7 +8,7 @@ const ready = hasTranscript(v.id);
 ---
 {row ? (
   <li>
-    <a class:list={['vrow', { wait: !ready }]} href={url(`/video/${v.id}/`)}>
+    <a class:list={['vrow', { wait: !ready }]} href={url(`/video/${v.id}/`)} data-vid={v.id} data-dur={v.duration || 0}>
       {n !== undefined && <span class="n">{n}</span>}
       <div class="thumb">
         <img src={thumb(v.id)} alt="" loading="lazy" decoding="async" width="320" height="180" />
@@ -25,7 +25,7 @@ const ready = hasTranscript(v.id);
     </a>
   </li>
 ) : (
-  <a class="vcard" href={url(`/video/${v.id}/`)}>
+  <a class="vcard" href={url(`/video/${v.id}/`)} data-vid={v.id} data-dur={v.duration || 0}>
     <div class="thumb">
       <img src={thumb(v.id)} alt="" loading="lazy" decoding="async" width="320" height="180" />
       {v.duration > 0 && <span class="dur">{mmss(v.duration)}</span>}

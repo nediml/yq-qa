@@ -5,14 +5,18 @@ import { url } from '../lib/data';
 
 interface Props {
   title?: string; description?: string;
+  image?: string;             // absolute URL of a 16:9 picture for link previews (a video thumbnail)
   section?: 'home' | 'playlists' | 'topics' | 'latest' | 'saved' | 'about' | 'search';
   compact?: boolean;          // the side navigation stays a rail (watch page)
   width?: 'wide' | 'narrow';
 }
-const { title, description, section, compact = false, width = 'wide' } = Astro.props;
+const { title, description, image, section, compact = false, width = 'wide' } = Astro.props;
 const siteName = 'Yasir Qadhi Index';
 const fullTitle = title ? `${title} · ${siteName}` : `${siteName} — Search every lecture, khutbah and Q&A by Shaykh Dr. Yasir Qadhi`;
 const desc = description ?? "An unofficial index of Shaykh Dr. Yasir Qadhi's YouTube channel: every playlist, with full searchable transcripts linked to the exact moment in the video.";
+// Link previews (chat apps, social): the page's own address and a picture, both absolute.
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const shareImage = image ?? new URL(url('/yq.jpg'), Astro.site).href;
 // Side navigation (sidebar / rail) and the phone tab bar.
 const nav = [
   { href: '/', label: 'Home', short: 'Home', key: 'home', icon: 'home' },
@@ -38,8 +42,16 @@ const here = (k: string) => (section === k ? 'page' : undefined);
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
     <meta property="og:title" content={title ?? siteName} />
     <meta property="og:description" content={desc} />
+    <meta property="og:image" content={shareImage} />
+    {image && <meta property="og:image:width" content="480" />}
+    {image && <meta property="og:image:height" content="360" />}
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
     <link rel="icon" type="image/svg+xml" href={url("/favicon.svg")} />
     <meta name="theme-color" content="#1e3a8a" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0a0e16" media="(prefers-color-scheme: dark)" />
@@ -49,6 +61,28 @@ const here = (k: string) => (section === k ? 'page' : undefined);
         try { t = localStorage.getItem('yqqa.theme'); } catch {}
         if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         document.documentElement.dataset.theme = t;
+        // How far each video got in this browser: { id: [seconds, when, finished] }.
+        // Defined here so page scripts that run before the end of the body can use it.
+        window.yqProgress = () => {
+          let all = {};
+          try {
+            const p = JSON.parse(localStorage.getItem('yqqa.progress') || '{}');
+            if (p && typeof p === 'object' && !Array.isArray(p)) all = p;
+            // Videos opened before progress was kept for all of them.
+            for (const x of JSON.parse(localStorage.getItem('yqqa.recent') || '[]')) {
+              if (x && x.id && !all[x.id] && x.t > 0) all[x.id] = [x.t, x.at || 0, 0];
+            }
+          } catch {}
+          return all;
+        };
+        // Answers opened in this browser: { slug: when }. The question page records them.
+        window.yqSeenQ = () => {
+          try {
+            const p = JSON.parse(localStorage.getItem('yqqa.seenq') || '{}');
+            if (p && typeof p === 'object' && !Array.isArray(p)) return p;
+          } catch {}
+          return {};
+        };
       })();
     </script>
     <slot name="head" />
@@ -143,15 +177,117 @@ const here = (k: string) => (section === k ? 'page' : undefined);
         if (shell && own && 'IntersectionObserver' in window) {
           new IntersectionObserver(([e]) => shell.classList.toggle('search-away', !e.isIntersecting), { rootMargin: '-60px 0px 0px 0px' }).observe(own);
         } else if (shell) shell.classList.add('search-away');
+        // Watch progress on video cards: a bar for a video partly watched in this browser,
+        // "Watched" for one that was finished (the video page records it; yqProgress is in the head).
+        const clock = (t) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = Math.floor(t % 60), p = (x) => String(x).padStart(2, '0'); return h ? `${h}:${p(m)}:${p(s)}` : `${m}:${p(s)}`; };
+        const paintProgress = () => {
+          const cards = document.querySelectorAll('a[data-vid]');
+          if (!cards.length) return;
+          const all = window.yqProgress();
+          for (const a of cards) {
+            const th = a.querySelector('.thumb');
+            if (!th) continue;
+            th.querySelectorAll('.resume, .seen').forEach((x) => x.remove());
+            const e = all[a.dataset.vid], dur = Number(a.dataset.dur) || 0;
+            if (!e) continue;
+            const t = Number(e[0]) || 0;
+            if (e[2]) {
+              const s = document.createElement('span');
+              s.className = 'seen';
+              s.textContent = 'Watched';
+              th.append(s);
+            } else if (t > 5 && dur) {
+              const bar = document.createElement('span'), fill = document.createElement('span');
+              bar.className = 'resume';
+              bar.setAttribute('role', 'img');
+              bar.setAttribute('aria-label', 'Watched to ' + clock(t));
+              fill.style.width = Math.max(3, Math.min(100, Math.round((100 * t) / dur))) + '%';
+              bar.append(fill);
+              th.append(bar);
+            }
+          }
+        };
+        paintProgress();
+        addEventListener('pageshow', (e) => { if (e.persisted) paintProgress(); });
+        addEventListener('storage', (e) => { if (e.key === 'yqqa.progress') paintProgress(); });
+        // Question rows and cards: an "Opened" label on answers already opened in this browser.
+        const paintSeenQ = () => {
+          const rows = document.querySelectorAll('[data-qslug]');
+          if (!rows.length) return;
+          const seen = window.yqSeenQ();
+          for (const r of rows) {
+            const on = Object.prototype.hasOwnProperty.call(seen, r.dataset.qslug);
+            const meta = r.querySelector('.meta');
+            let tag = r.querySelector('.q-seen');
+            r.classList.toggle('is-seen', on);
+            if (on && !tag && meta) {
+              tag = document.createElement('span');
+              tag.className = 'q-seen';
+              tag.textContent = 'Opened';
+              meta.append(tag);
+            } else if (!on && tag) tag.remove();
+          }
+          paintHideSeen();
+        };
+        // "Hide opened" above a question list: offered once an answer in that list has been
+        // opened, and remembered across pages. Works on the page at hand only (lists are paged).
+        const hideSeen = () => { try { return localStorage.getItem('yqqa.hideseen') === '1'; } catch { return false; } };
+        const paintHideSeen = () => {
+          const hide = hideSeen();
+          for (const tools of document.querySelectorAll('[data-qtools]')) {
+            const list = tools.parentElement.querySelector('.qlist');
+            if (!list) continue;
+            const none = tools.parentElement.querySelector('[data-qnone]');
+            const rows = [...list.children];
+            const seen = rows.filter((r) => r.classList.contains('is-seen')).length;
+            for (const r of rows) r.hidden = hide && r.classList.contains('is-seen');
+            tools.hidden = seen === 0;
+            tools.querySelector('.qtools-n').textContent = hide && seen
+              ? `${seen} opened ${seen === 1 ? 'answer' : 'answers'} hidden on this page`
+              : `${seen} of ${rows.length} on this page opened`;
+            const btn = tools.querySelector('button');
+            btn.setAttribute('aria-pressed', String(hide));
+            const all = hide && seen > 0 && seen === rows.length;
+            list.hidden = all;
+            if (none) none.hidden = !all;
+          }
+        };
+        document.addEventListener('click', (e) => {
+          const btn = e.target.closest && e.target.closest('[data-qtools] button, [data-qnone] button');
+          if (!btn) return;
+          const on = btn.closest('[data-qnone]') ? false : !hideSeen();
+          try { on ? localStorage.setItem('yqqa.hideseen', '1') : localStorage.removeItem('yqqa.hideseen'); }
+          catch { window.yqToast && window.yqToast('Could not save in this browser'); return; }
+          paintHideSeen();
+          if (btn.closest('[data-qnone]')) { const t = document.querySelector('[data-qtools] button'); t && t.focus(); }
+        });
+        paintSeenQ();
+        addEventListener('pageshow', (e) => { if (e.persisted) paintSeenQ(); });
+        addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq' || e.key === 'yqqa.hideseen') paintSeenQ(); });
         // A small snackbar for confirmations ("Link copied").
         const toast = document.querySelector('.toast');
         let timer;
-        window.yqToast = (msg) => {
-          toast.textContent = msg;
+        // Optional second argument { label, run } adds one action button ("Undo") and keeps
+        // the toast up longer, and for as long as the pointer or keyboard focus is on it.
+        const hide = () => toast.classList.remove('show', 'has-action');
+        const arm = (ms) => { clearTimeout(timer); timer = setTimeout(hide, ms); };
+        window.yqToast = (msg, action) => {
+          toast.replaceChildren(document.createTextNode(msg));
+          toast.classList.toggle('has-action', !!action);
+          if (action) {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = action.label;
+            b.addEventListener('click', () => { clearTimeout(timer); hide(); action.run(); });
+            toast.append(b);
+          }
           toast.classList.add('show');
-          clearTimeout(timer);
-          timer = setTimeout(() => toast.classList.remove('show'), 2200);
+          arm(action ? 7000 : 2200);
         };
+        toast.addEventListener('pointerenter', () => clearTimeout(timer));
+        toast.addEventListener('pointerleave', () => { if (toast.classList.contains('show')) arm(2500); });
+        toast.addEventListener('focusin', () => clearTimeout(timer));
+        toast.addEventListener('focusout', () => { if (toast.classList.contains('show')) arm(2500); });
       })();
     </script>
   </body>

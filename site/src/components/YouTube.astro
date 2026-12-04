@@ -1,8 +1,8 @@
 ---
-import { mmss, ytUrl } from '../lib/data';
+import { mmss } from '../lib/data';
 
-interface Props { id: string; start: number; title: string; caption?: boolean }
-const { id, start, title, caption = true } = Astro.props;
+interface Props { id: string; start: number; title: string }
+const { id, start, title } = Astro.props;
 const s = Math.floor(start);
 ---
 <div class="yt" data-yt={id} data-start={s}>
@@ -12,11 +12,6 @@ const s = Math.floor(start);
     {s > 0 && <span class="badge">Starts at {mmss(s)}</span>}
   </button>
 </div>
-{caption && (
-  <p class="yt-caption">
-    The video starts at <a href={ytUrl(id, s)} target="_blank" rel="noopener">{mmss(s)}</a>, where this question begins.
-  </p>
-)}
 
 <script is:inline>
   // Swap the thumbnail for the player. enablejsapi lets a page seek it and follow

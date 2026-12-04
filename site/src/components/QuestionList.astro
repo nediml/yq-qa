@@ -3,15 +3,24 @@
 import Icon from './Icon.astro';
 import { category, sub, mmss, readMinutes, type Question, url } from '../lib/data';
 
-interface Props { items: Question[]; showSub?: boolean; excerpt?: boolean }
-const { items, showSub = false, excerpt = true } = Astro.props;
+// `filter` adds a "Hide opened" toggle above the list; it shows only once an answer in the list
+// has been opened in this browser (Base.astro drives it).
+interface Props { items: Question[]; showSub?: boolean; excerpt?: boolean; filter?: boolean }
+const { items, showSub = false, excerpt = true, filter = false } = Astro.props;
 ---
 {items.length === 0 ? (
   <div class="empty"><div class="empty-icon"><Icon name="qa" /></div><h2>No questions here yet</h2><p>New answers are added as the Q&amp;A sessions are written up.</p></div>
 ) : (
+  <>
+  {filter && (
+    <div class="qtools" data-qtools hidden>
+      <span class="qtools-n" aria-live="polite"></span>
+      <button type="button" class="chip" aria-pressed="false">Hide opened</button>
+    </div>
+  )}
   <ul class="qlist">
     {items.map((q) => (
-      <li class="qrow">
+      <li class="qrow" data-qslug={q.slug}>
         <h3><a href={url(`/q/${q.slug}/`)}>{q.question}</a></h3>
         {excerpt && <p class="clamp-2">{q.excerpt}</p>}
         <div class="meta">
@@ -24,4 +33,11 @@ const { items, showSub = false, excerpt = true } = Astro.props;
       </li>
     ))}
   </ul>
+  {filter && (
+    <p class="qtools-none" data-qnone hidden>
+      <span>You have opened every answer on this page.</span>
+      <button type="button" class="chip">Show them</button>
+    </p>
+  )}
+  </>
 )}

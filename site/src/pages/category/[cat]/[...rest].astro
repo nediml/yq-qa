@@ -3,6 +3,7 @@
 // /category/<cat>/<sub>/ and /category/<cat>/<sub>/page/N/.
 import Base from '../../../layouts/Base.astro';
 import QuestionList from '../../../components/QuestionList.astro';
+import TopicSeenScript from '../../../components/TopicSeenScript.astro';
 import Pager from '../../../components/Pager.astro';
 import { categories, inCategory, pages, hueOf, type Category, type Sub, type Question, url } from '../../../lib/data';
 
@@ -37,9 +38,15 @@ const title = s ? `${s.name} — ${c.name}` : c.name;
   </nav>
   <header class="page-head with-mono">
     <span class="mono" style={`--h:${hueOf(c.slug)}`}>{c.name[0]}</span>
-    <div style="display:grid;gap:6px">
+    <div style="display:grid;gap:6px" data-topic={s ? undefined : c.slug}>
       <h1>{s ? s.name : c.name}</h1>
       <p class="lede">{count} {count === 1 ? 'question' : 'questions'}{!s && ` · ${c.description}`}{current > 1 && ` · page ${current} of ${total}`}</p>
+      {!s && (
+        <div class="topic-seen" hidden>
+          <span class="track"><span class="fill"></span></span>
+          <span class="label"></span>
+        </div>
+      )}
     </div>
   </header>
 
@@ -53,6 +60,7 @@ const title = s ? `${s.name} — ${c.name}` : c.name;
     })}
   </nav>
 
-  <QuestionList items={items} showSub={!s} />
+  <QuestionList items={items} showSub={!s} filter />
   <Pager base={base} current={current} total={total} />
+  {!s && <TopicSeenScript />}
 </Base>
