@@ -5,6 +5,10 @@
 // scope="Q&A" pins the search to it and drops the playlist picker; a playlist page
 // passes its own title the same way. The channel's own
 // Q&A playlists aren't offered: their videos end up in "Q&A" as they are edited.
+// Once there is a query: chips narrow to answers or lectures (with counts), results can
+// be sorted by date, a 2–5 word query ranks pages with the exact phrase higher, and a rare
+// spelling gets a "did you mean" from the vocabulary (/search-words.txt). All of it lives
+// in the URL (?q, playlist, type, sort), so a search can be shared.
 import { url, allPlaylists, aliases, qaPlaylistIds } from '../lib/data';
 // recent: list this browser's last few searches under the box while it is empty (search page only).
 interface Props { autofocus?: boolean; scope?: string; recent?: boolean }
@@ -27,12 +31,27 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
         </div>}
   </form>
   <p class="search-hint">{scope ? '' : 'Searches every word spoken. '}Put a phrase in quotes for an exact match, e.g. <code>"ibn taymiyyah"</code>.</p>
+  <div class="search-tools" hidden>
+    {scope !== QA && <div class="st-types" role="group" aria-label="Show">
+      <button class="chip" type="button" data-type="" aria-pressed="true">All <span class="n"></span></button>
+      <button class="chip" type="button" data-type="answers" aria-pressed="false">Q&amp;A answers <span class="n"></span></button>
+      <button class="chip" type="button" data-type="lectures" aria-pressed="false">Lectures <span class="n"></span></button>
+    </div>}
+    <label class="st-sort"><span class="sr-only">Sort results</span>
+      <select>
+        <option value="">Most relevant</option>
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+      </select>
+    </label>
+  </div>
   {recent && <div class="search-recent" hidden>
     <span class="sr-label" id="sr-label">Recent searches</span>
     <ul class="sr-list" aria-labelledby="sr-label"></ul>
     <button class="sr-clear" type="button">Clear</button>
   </div>}
   <p class="search-status" aria-live="polite"></p>
+  <p class="search-fix" hidden></p>
   <ol class="results"></ol>
   <button class="btn tonal more" type="button" hidden>Show more results</button>
   <noscript><p class="search-fallback">Search needs JavaScript. Browse the <a href={url('/#playlists')}>playlists</a> instead.</p></noscript>
@@ -51,6 +70,11 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
     const status = root.querySelector('.search-status');
     const list = root.querySelector('.results');
     const more = root.querySelector('.more');
+    const tools = root.querySelector('.search-tools'), fix = root.querySelector('.search-fix');
+    const typeBtns = [...root.querySelectorAll('.st-types button')], sortSel = root.querySelector('.st-sort select');
+    const TYPES = { answers: 'Q&A answer', lectures: 'Transcript' };
+    let type = '';
+    const setType = (t) => { type = TYPES[t] && typeBtns.length ? t : ''; for (const b of typeBtns) b.setAttribute('aria-pressed', String(b.dataset.type === type)); };
     const PAGE = 10;
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
     const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -62,6 +86,8 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
     const params = new URLSearchParams(location.search);
     input.value = params.get('q') ?? '';
     if (!scope) selP.value = params.get('playlist') ?? '';
+    setType(params.get('type') ?? '');
+    sortSel.value = ['new', 'old'].includes(params.get('sort')) ? params.get('sort') : '';
     showFilters();
 
     // Recent searches, kept in this browser only. A search counts once it is submitted, arrives
@@ -102,11 +128,86 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       await pf.options({ baseUrl: base, excerptLength: 28 });
       pf.init();
     } catch {
+      pf = null;
+    }
+    // Filter counts (the chips) come only from filter data already loaded: 3 small files.
+    const filtersReady = pf ? pf.filters().catch(() => null) : null;
+    if (!pf) {
       status.textContent = 'The search index is not built yet (npm run build).';
       return;
     }
 
-    let results = [], shown = 0, seq = 0;
+    let results = [], shown = 0, seq = 0, hlq = '', literal = '', timer;
+
+    // A video result opens with the searched words marked in its transcript (?hl=, read by
+    // the video page, which then drops it from the URL).
+    const withHl = (u) => {
+      if (!hlq || !/\/video\/[\w-]{11}\//.test(u)) return u;
+      const [p, h] = u.split('#');
+      return `${p}${p.includes('?') ? '&' : '?'}hl=${encodeURIComponent(hlq)}${h ? '#' + h : ''}`;
+    };
+
+    // ---- did you mean: a rare word that is a misspelling of a far more common one ----
+    // search-words.txt is "word pages" per line (words on 3+ pages). It is fetched once the
+    // first search has run; a search with almost no results waits for it.
+    const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[ʿʾ'’‘`]/g, '');
+    // Transliteration key: "taymiya", "taymiyyah" and "hadeeth"/"hadith" share one.
+    const key = (w) => w.replace(/ee/g, 'i').replace(/oo|ou/g, 'u').replace(/q/g, 'k').replace(/(.)\1+/g, '$1').replace(/h$/, '');
+    let vocab = null, vocabP = null;
+    const loadVocab = () => vocabP ??= fetch(base + 'search-words.txt').then((r) => (r.ok ? r.text() : Promise.reject()))
+      .then((t) => {
+        const words = [], df = new Map();
+        for (const line of t.split('\n')) { const [w, n] = line.split(' '); if (w) { words.push([w, +n, key(w)]); df.set(w, +n); } }
+        return (vocab = { words, df });
+      })
+      .catch(() => (vocab = { words: [], df: new Map() }));
+    // Optimal string alignment distance, giving up once it exceeds max.
+    function dist(a, b, max) {
+      if (Math.abs(a.length - b.length) > max) return max + 1;
+      let pp = null, p = Array.from({ length: b.length + 1 }, (_, j) => j);
+      for (let i = 1; i <= a.length; i++) {
+        const c = [i];
+        let low = i;
+        for (let j = 1; j <= b.length; j++) {
+          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + cost);
+          if (pp && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, pp[j - 2] + 1);
+          c.push(v);
+          low = Math.min(low, v);
+        }
+        if (low > max) return max + 1;
+        pp = p; p = c;
+      }
+      return p[b.length];
+    }
+    function better(w) {
+      const own = vocab.df.get(w) ?? 0;
+      if (w.length < 4 || own >= 100) return null;
+      // A same-key match only for a word on fewer than 3 pages: "pool" is a word, not "pull".
+      const k = own ? null : key(w), max = w.length >= 8 ? 2 : 1, floor = Math.max(10, own * 10);
+      let best = null;
+      for (const [c, n, ck] of vocab.words) {
+        if (n < floor) break;   // most common first
+        if (c === w) continue;
+        const rank = ck === k ? 0 : c[0] === w[0] ? dist(w, c, max) : max + 1;
+        if (rank <= max && (!best || rank < best.rank)) best = { c, rank };
+        if (best && best.rank === 0) break;
+      }
+      return best && best.c;
+    }
+    // The query with each correctable word replaced, or null.
+    function suggest(q) {
+      let changed = false;
+      const out = q.replace(/[\p{L}\p{M}'’ʿ]+/gu, (w) => {
+        const f = fold(w);
+        if (!/^\p{Script=Latin}+$/u.test(f)) return w;
+        const c = better(f);
+        if (!c) return w;
+        changed = true;
+        return c;
+      });
+      return changed ? out : null;
+    }
 
     const tOf = (u) => Number((u.match(/#t-(\d+)/) || [])[1] ?? -1);
     const clock = (t) => {
@@ -165,12 +266,12 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       const vid = d.meta.vid || (d.url.match(/\/video\/([\w-]{11})\//) || [])[1];
       if (!vid) li.style.gridTemplateColumns = '1fr';
       li.innerHTML =
-        (vid ? `<a class="thumb" href="${esc(d.url)}" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/${esc(vid)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"></a>` : '') +
-        `<div class="r-body"><a class="r-title" href="${esc(d.url)}">${markTitle(d, words)}</a>` +
+        (vid ? `<a class="thumb" href="${esc(withHl(d.url))}" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/${esc(vid)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"></a>` : '') +
+        `<div class="r-body"><a class="r-title" href="${esc(withHl(d.url))}">${markTitle(d, words)}</a>` +
         (meta ? `<div class="r-meta">${meta}</div>` : '') +
         (hits.length
           ? `<ul class="r-hits">${hits.map((s) =>
-              `<li><a href="${esc(s.url)}"><span class="r-ts">▶ ${clock(tOf(s.url))}</span><span class="r-ex">${s.excerpt}</span></a></li>`).join('')}</ul>`
+              `<li><a href="${esc(withHl(s.url))}"><span class="r-ts">▶ ${clock(tOf(s.url))}</span><span class="r-ex">${s.excerpt}</span></a></li>`).join('')}</ul>`
           : `<p class="r-ex">${bodyExcerpt(d, words)}</p>`) + '</div>';
       const slug = isAnswer && (d.url.match(/\/q\/([^/?#]+)/) || [])[1];
       if (slug) { li.dataset.rslug = decodeURIComponent(slug); markSeen(li, window.yqSeenQ ? window.yqSeenQ() : {}); }
@@ -197,45 +298,155 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
     addEventListener('pageshow', (e) => { if (e.persisted) repaintSeen(); });
     addEventListener('storage', (e) => { if (e.key === 'yqqa.seenq') repaintSeen(); });
 
+    // Each result appears as soon as its page data arrives, in place: a placeholder holds its
+    // slot, so a long lecture's large fragment no longer holds back the ones above it.
     async function showMore(my) {
-      const chunk = await Promise.all(results.slice(shown, shown + PAGE).map((r) => r.data()));
-      if (my !== seq) return;
-      shown += chunk.length;
-      list.append(...chunk.map(render));
-      more.hidden = shown >= results.length;
+      const slice = results.slice(shown, shown + PAGE);
+      shown += slice.length;
+      more.hidden = true;
+      await Promise.all(slice.map(async (r) => {
+        const slot = document.createElement('li');
+        slot.className = 'result card is-loading';
+        slot.setAttribute('aria-hidden', 'true');
+        list.append(slot);
+        try {
+          const d = await r.data();
+          if (my === seq) slot.replaceWith(render(d));
+        } catch { slot.remove(); }
+      }));
+      if (my === seq) more.hidden = shown >= results.length;
+    }
+
+    const filtersNow = () => (selP.value ? { playlist: selP.value } : {});
+    const sortNow = () => (sortSel.value === 'new' ? { date: 'desc' } : sortSel.value === 'old' ? { date: 'asc' } : null);
+
+    // Pagefind scores words wherever they are on the page, so "abu talib" ranks "Ali ibn
+    // Abi Talib" alongside Abu Talib himself. A 2–5 word query also runs as an exact phrase
+    // (same index chunks, so it costs no download) and pages containing it count double.
+    const BOOST = 2;
+    async function find(q, filters, sort) {
+      const opts = sort ? { filters, sort } : { filters };
+      const n = q.split(/\s+/).filter(Boolean).length;
+      const phrase = !sort && !/["“”]/.test(q) && n >= 2 && n <= 5;
+      const [s, p] = await Promise.all([pf.search(q, opts), phrase ? pf.search(`"${q}"`, { filters }) : null]);
+      if (!p || !p.results.length) return s;
+      const hit = new Set(p.results.map((r) => r.id));
+      const k = (r) => r.score * (hit.has(r.id) ? BOOST : 1);
+      return { ...s, results: s.results.map((r, i) => [r, i]).sort((a, b) => k(b[0]) - k(a[0]) || a[1] - b[1]).map(([r]) => r) };
+    }
+
+    function paintFix(corrected, offer, q) {
+      fix.hidden = !corrected && !offer;
+      if (corrected) fix.innerHTML = `Showing results for <b>${esc(corrected)}</b>. <button type="button" data-literal>Search for “${esc(q)}” instead</button>`;
+      else if (offer) fix.innerHTML = `Did you mean <button type="button" data-offer="${esc(offer)}">${esc(offer)}</button>?`;
+      else fix.replaceChildren();
     }
 
     async function run() {
+      clearTimeout(timer);
       const q = input.value.trim();
       showFilters();
       const u = new URL(location.href);
-      for (const [k, el] of scope ? [['q', input]] : [['q', input], ['playlist', selP]]) {
-        const v = el.value.trim();
-        v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
-      }
+      const state = [['q', q], ['type', type], ['sort', sortSel.value]];
+      if (!scope) state.push(['playlist', selP.value]);
+      for (const [k, v] of state) v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
       history.replaceState(null, '', u);
       const my = ++seq;
       document.body.classList.toggle('is-searching', !!q);
+      tools.hidden = !q;
       paintRecent();
-      if (!q) { list.replaceChildren(); status.textContent = ''; more.hidden = true; return; }
-      const filters = {};
-      if (selP.value) filters.playlist = selP.value;
+      if (!q) { list.replaceChildren(); status.textContent = ''; paintFix(); more.hidden = true; return; }
+      if (literal && literal !== q) literal = '';
       status.textContent = 'Searching…';
-      const s = await pf.debouncedSearch(normalise(q), { filters }, 250);
-      if (s === null || my !== seq) return;
-      results = s.results;
+      const filters = filtersNow(), sort = sortNow();
+      let nq = normalise(q);
+      await filtersReady;
+      let all = await find(nq, filters, sort);
+      if (my !== seq || !all) return;
+
+      // Spelling: with few results (under 50), wait for the vocabulary, and when the
+      // correction finds at least 10 times as many, show those instead ("taymiya": 12 vs 619).
+      // Otherwise the correction is only offered, once the vocabulary has loaded.
+      let corrected = null, offer = null;
+      const few = all.results.length < 50;
+      if (!literal && (vocab || few)) {
+        await loadVocab();
+        if (my !== seq) return;
+        const sug = suggest(nq);
+        if (sug && few) {
+          const alt = await find(sug, filters, sort);
+          if (my !== seq) return;
+          if (alt && alt.results.length >= Math.max(5, 10 * all.results.length)) { all = alt; corrected = sug; nq = sug; }
+          else offer = sug;
+        } else offer = sug;
+      }
+      let shownSet = all;
+      if (type) {
+        shownSet = await find(nq, { ...filters, type: TYPES[type] }, sort);
+        if (my !== seq || !shownSet) return;
+      }
+
+      const tc = all.filters?.type ?? {};
+      const counts = { '': all.results.length, answers: tc[TYPES.answers] ?? 0, lectures: tc[TYPES.lectures] ?? 0 };
+      for (const b of typeBtns) b.querySelector('.n').textContent = counts[b.dataset.type].toLocaleString();
+
+      hlq = nq;
+      results = shownSet.results;
       shown = 0;
       list.replaceChildren();
       const n = results.length;
       status.textContent = n ? `${n.toLocaleString()} ${n === 1 ? 'result' : 'results'}` : 'No matches. Try other words, or fewer of them.';
-      await showMore(my);
+      paintFix(corrected, offer, q);
+      const painting = showMore(my);
+      if (!vocab && !literal) loadVocab().then(() => {   // first search: offer a spelling once loaded
+        if (my !== seq) return;
+        const sug = suggest(nq);
+        if (sug) paintFix(null, sug, q);
+      });
+      await painting;
     }
 
-    input.addEventListener('input', run);
+    // Fetch the index chunks for each keystroke at once; search after a short pause.
+    input.addEventListener('input', () => {
+      const q = input.value.trim();
+      if (!q) return run();
+      if (q.length >= 2) pf.preload(normalise(q), { filters: filtersNow() }).catch(() => {});
+      clearTimeout(timer);
+      timer = setTimeout(run, 150);
+    });
     selP.addEventListener('change', run);
+    sortSel.addEventListener('change', run);
+    for (const b of typeBtns) b.addEventListener('click', () => { setType(b.dataset.type); run(); });
+    fix.addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      if (b.dataset.offer) { input.value = b.dataset.offer; literal = ''; }
+      else literal = input.value.trim();
+      run();
+      input.focus();
+    });
     form.addEventListener('submit', (e) => { e.preventDefault(); remember(); run(); });
     list.addEventListener('click', (e) => { if (e.target.closest('a')) remember(); });
     more.addEventListener('click', () => showMore(seq));
+
+    // Keyboard: ↓ from the box into the results, then ↓/↑ between their links (↑ from the
+    // first goes back to the box). Enter opens the link as usual.
+    const links = () => [...list.querySelectorAll('.r-title, .r-hits a')];
+    input.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowDown') return;
+      const a = links()[0];
+      if (a) { e.preventDefault(); a.focus(); }
+    });
+    list.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      const all = links(), i = all.indexOf(document.activeElement);
+      if (i < 0) return;
+      e.preventDefault();
+      const next = all[i + (e.key === 'ArrowDown' ? 1 : -1)];
+      if (next) next.focus();
+      else if (e.key === 'ArrowUp') input.focus();
+    });
+
     if (input.value) run();
     if (root.dataset.autofocus) input.focus();
   })();

@@ -88,6 +88,7 @@ const tabs = [
         <span data-pagefind-filter="type">Transcript</span>
         {home && <span data-pagefind-meta="playlist">{home.title}</span>}
         {v.uploadDate && <span data-pagefind-meta="date">{formatDate(v.uploadDate)}</span>}
+        {v.uploadDate && <span data-pagefind-sort="date">{v.uploadDate}</span>}
         <span data-pagefind-meta="vid">{v.id}</span>
       </span>
 
@@ -161,6 +162,7 @@ const tabs = [
                 <input type="search" id="t-find" placeholder="Find in this transcript" aria-label="Find in this transcript" autocomplete="off" spellcheck="false" enterkeyhint="search" />
               </label>
               <span class="t-count" role="status" aria-live="polite"></span>
+              <button class="t-hl-clear" type="button" hidden>Clear</button>
             </div>
             <p class="t-none" data-pagefind-ignore hidden>Nothing in this transcript matches. It is unedited, so try another spelling or fewer words.</p>
             <button class="t-now" type="button" data-pagefind-ignore hidden></button>
@@ -618,7 +620,41 @@ const tabs = [
           pillSoon();
           count.textContent = !on ? '' : n ? `${n} ${n === 1 ? 'passage' : 'passages'}${inside ? ', inside longer words' : ''}` : 'No matches';
         };
-        find.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 120); });
+        // Arriving from search (?hl=the query): mark its words in every paragraph, hiding
+        // none, until "Clear" or the find box takes over. The parameter leaves the URL so a
+        // shared link stays clean.
+        const hlClear = document.querySelector('.t-hl-clear');
+        const unmark = () => { for (const r of marked) r.p.textContent = r.text; marked = []; hlClear.hidden = true; count.textContent = ''; };
+        const sp = new URLSearchParams(location.search), hl = (sp.get('hl') || '').trim().toLowerCase();
+        if (sp.has('hl')) {
+          sp.delete('hl');
+          history.replaceState(history.state, '', location.pathname + (sp.size ? '?' + sp : '') + location.hash);
+        }
+        const STOP = new Set('a an and are as at be but by can do does for from has have how i if in is it its me my not of on or so that the their there this to was we what when where which who why will with you your'.split(' '));
+        const hlPhrase = hl.match(/^["“](.+?)["”]?$/);
+        const hlTerms = (hlPhrase ? [hlPhrase[1].trim()] : hl.split(/\s+/)).filter((t) => t.length >= 2 && !STOP.has(t));
+        if (hlTerms.length && !find.value) {
+          let re = null;
+          try { re = new RegExp('(?<![\\p{L}\\p{N}])(?:' + hlTerms.map(reEsc).sort((a, b) => b.length - a.length).join('|') + ')', 'giu'); }
+          catch { re = new RegExp('(?:' + hlTerms.map(reEsc).join('|') + ')', 'gi'); }
+          let n = 0;
+          for (const r of rows) {
+            re.lastIndex = 0;
+            if (!re.test(r.text)) continue;
+            re.lastIndex = 0;
+            let out = '', last = 0;
+            for (const k of r.text.matchAll(re)) { out += esc(r.text.slice(last, k.index)) + '<mark>' + esc(k[0]) + '</mark>'; last = k.index + k[0].length; }
+            r.p.innerHTML = out + esc(r.text.slice(last));
+            marked.push(r);
+            n++;
+          }
+          if (n) {
+            count.textContent = `“${hlPhrase ? hlTerms[0] : hlTerms.join(' ')}” marked in ${n} ${n === 1 ? 'passage' : 'passages'}`;
+            hlClear.hidden = false;
+          }
+        }
+        hlClear.addEventListener('click', () => { unmark(); find.focus(); });
+        find.addEventListener('input', () => { hlClear.hidden = true; clearTimeout(timer); timer = setTimeout(apply, 120); });
         find.addEventListener('keydown', (e) => {
           if (e.key === 'Enter') { e.preventDefault(); clearTimeout(timer); apply(); }
           if (e.key === 'Escape' && find.value) { e.preventDefault(); find.value = ''; apply(); }

@@ -171,6 +171,23 @@ const here = (k: string) => (section === k ? 'page' : undefined);
             if (f) { f.focus(); f.select(); } else location.href = document.querySelector('.brand').getAttribute('href') + 'search/';
           }
         });
+        // Warm start: once the top bar's box is used, load Pagefind and fetch the index chunks
+        // for what is being typed, so the search page finds them in the browser cache.
+        if (field) {
+          let pf = null, t;
+          const brand = document.querySelector('.brand').getAttribute('href');
+          const warm = () => pf ??= import(brand + 'pagefind/pagefind.js')
+            .then(async (m) => { await m.options({ baseUrl: brand }); m.init(); return m; })
+            .catch(() => null);
+          field.addEventListener('focus', warm, { once: true });
+          field.addEventListener('input', () => {
+            clearTimeout(t);
+            t = setTimeout(async () => {
+              const q = field.value.trim(), m = await warm();
+              if (m && q.length >= 2) m.preload(q).catch(() => {});
+            }, 120);
+          });
+        }
         // Home and search: show the top bar's search once the page's own box scrolls out of view.
         const shell = document.querySelector('.shell.own-search');
         const own = document.getElementById('search');
