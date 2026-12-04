@@ -296,6 +296,61 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
         ended.querySelector('.q-ended-x').addEventListener('click', () => { dismissed = true; notice(false); });
       }
 
+      // Arriving from search (?hl=the query): mark its words in the question and the answer,
+      // with a line to clear them. The parameter leaves the URL so a shared link stays clean.
+      {
+        const sp = new URLSearchParams(location.search), hl = (sp.get('hl') || '').trim().toLowerCase();
+        if (sp.has('hl')) {
+          sp.delete('hl');
+          history.replaceState(history.state, '', location.pathname + (sp.size ? '?' + sp : '') + location.hash);
+        }
+        const STOP = new Set('a an and are as at be but by can do does for from has have how i if in is it its me my not of on or so that the their there this to was we what when where which who why will with you your'.split(' '));
+        const ph = hl.match(/^["“](.+?)["”]?$/);
+        const terms = (ph ? [ph[1].trim()] : hl.split(/\s+/)).filter((t) => t.length >= 2 && !STOP.has(t));
+        const boxes = [...document.querySelectorAll('.q-title, .asked, .answer')];
+        const marks = [];
+        if (terms.length) {
+          const alt = terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a, b) => b.length - a.length).join('|');
+          let re;
+          try { re = new RegExp(`(?<![\\p{L}\\p{N}])(?:${alt})`, 'giu'); } catch { re = new RegExp(`(?:${alt})`, 'gi'); }
+          for (const box of boxes) {
+            const walk = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), nodes = [];
+            while (walk.nextNode()) nodes.push(walk.currentNode);
+            for (const t of nodes) {
+              if (t.parentElement.closest('[data-pagefind-ignore]')) continue;
+              const s = t.nodeValue;
+              re.lastIndex = 0;
+              if (!re.test(s)) continue;
+              re.lastIndex = 0;   // matchAll starts where test() stopped
+              const frag = document.createDocumentFragment();
+              let last = 0;
+              for (const m of s.matchAll(re)) {
+                frag.append(s.slice(last, m.index));
+                const mk = document.createElement('mark');
+                mk.textContent = m[0];
+                frag.append(mk);
+                marks.push(mk);
+                last = m.index + m[0].length;
+              }
+              frag.append(s.slice(last));
+              t.replaceWith(frag);
+            }
+          }
+        }
+        if (marks.length) {
+          const bar = document.createElement('p');
+          bar.className = 'hl-bar';
+          bar.innerHTML = '<span></span><button type="button">Clear</button>';
+          bar.querySelector('span').textContent = `“${ph ? terms[0] : terms.join(' ')}” marked ${marks.length} ${marks.length === 1 ? 'time' : 'times'}`;
+          document.querySelector('.answer-label').after(bar);
+          bar.querySelector('button').addEventListener('click', () => {
+            for (const m of marks) m.replaceWith(m.textContent);
+            for (const b of boxes) b.normalize();
+            bar.remove();
+          });
+        }
+      }
+
       const share = document.getElementById('share');
       share.addEventListener('click', async () => {
         const data = { title: document.title, url: location.href };

@@ -137,12 +137,12 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       return;
     }
 
-    let results = [], shown = 0, seq = 0, hlq = '', literal = '', timer;
+    let results = [], shown = 0, seq = 0, hlq = '', literal = '', timer, widen = null;
 
-    // A video result opens with the searched words marked in its transcript (?hl=, read by
-    // the video page, which then drops it from the URL).
+    // A result opens with the searched words marked in the transcript or the answer (?hl=,
+    // read by the video and answer pages, which then drop it from the URL).
     const withHl = (u) => {
-      if (!hlq || !/\/video\/[\w-]{11}\//.test(u)) return u;
+      if (!hlq || !/\/(video\/[\w-]{11}|q\/[^/?#]+)\//.test(u)) return u;
       const [p, h] = u.split('#');
       return `${p}${p.includes('?') ? '&' : '?'}hl=${encodeURIComponent(hlq)}${h ? '#' + h : ''}`;
     };
@@ -397,6 +397,20 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
       const n = results.length;
       status.textContent = n ? `${n.toLocaleString()} ${n === 1 ? 'result' : 'results'}` : 'No matches. Try other words, or fewer of them.';
       paintFix(corrected, offer, q);
+      // Nothing under a chosen filter: say what there is without it, one click away.
+      widen = null;
+      if (!n && type && counts['']) {
+        status.textContent = `No ${type === 'answers' ? 'Q&A answers' : 'lectures'} match.`;
+        widen = { label: `Show all ${counts[''].toLocaleString()} results`, run: () => setType('') };
+      } else if (!n && selP.value && !scope) {
+        const w = await pf.search(nq, {});
+        if (my !== seq) return;
+        if (w && w.results.length) {
+          status.textContent = 'No matches in this playlist.';
+          widen = { label: `Search all playlists (${w.results.length.toLocaleString()})`, run: () => { selP.value = ''; } };
+        }
+      }
+      if (widen && fix.hidden) { fix.innerHTML = `<button type="button" data-widen>${esc(widen.label)}</button>`; fix.hidden = false; }
       const painting = showMore(my);
       if (!vocab && !literal) loadVocab().then(() => {   // first search: offer a spelling once loaded
         if (my !== seq) return;
@@ -420,7 +434,8 @@ const playlistNames = [QA, ...[...new Set(allPlaylists.filter((p) => p.videos.le
     fix.addEventListener('click', (e) => {
       const b = e.target.closest('button');
       if (!b) return;
-      if (b.dataset.offer) { input.value = b.dataset.offer; literal = ''; }
+      if ('widen' in b.dataset) { if (widen) widen.run(); }
+      else if (b.dataset.offer) { input.value = b.dataset.offer; literal = ''; }
       else literal = input.value.trim();
       run();
       input.focus();
