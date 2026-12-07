@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1515.0,
-  "chapters": []
+  "uploadDate": "2023-07-12",
+  "duration": 1514,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Commemorating Srebrenica"
+    },
+    {
+      "start": 64,
+      "end": 166,
+      "title": "History of Muslims in Europe"
+    },
+    {
+      "start": 166,
+      "end": 293,
+      "title": "The Fall of Srebrenica"
+    },
+    {
+      "start": 293,
+      "end": 364,
+      "title": "The Massacre and Aftermath"
+    },
+    {
+      "start": 364,
+      "end": 568,
+      "title": "Theological Reflections"
+    },
+    {
+      "start": 568,
+      "end": 1514,
+      "title": "Wisdom of Tribulations"
+    }
+  ]
 }

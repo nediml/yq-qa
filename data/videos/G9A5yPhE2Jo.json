@@ -6,7 +6,163 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4294.0,
-  "chapters": []
+  "uploadDate": "2019-07-25",
+  "duration": 4293,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 52,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 52,
+      "end": 146,
+      "title": "The importance of the topic"
+    },
+    {
+      "start": 146,
+      "end": 235,
+      "title": "Signs as fundamental faith"
+    },
+    {
+      "start": 235,
+      "end": 371,
+      "title": "Prophetic teachings on Qiyamah"
+    },
+    {
+      "start": 371,
+      "end": 516,
+      "title": "Understanding prophetic language"
+    },
+    {
+      "start": 516,
+      "end": 581,
+      "title": "Series roadmap"
+    },
+    {
+      "start": 581,
+      "end": 721,
+      "title": "Proximity of Judgment Day"
+    },
+    {
+      "start": 721,
+      "end": 854,
+      "title": "Our time in history"
+    },
+    {
+      "start": 854,
+      "end": 934,
+      "title": "Signs mentioned in Quran"
+    },
+    {
+      "start": 934,
+      "end": 1052,
+      "title": "Benefits of studying signs"
+    },
+    {
+      "start": 1052,
+      "end": 1160,
+      "title": "Comfort in Prophetic warnings"
+    },
+    {
+      "start": 1160,
+      "end": 1247,
+      "title": "Categorizing the signs"
+    },
+    {
+      "start": 1247,
+      "end": 1335,
+      "title": "Incidents vs. trends"
+    },
+    {
+      "start": 1335,
+      "end": 1441,
+      "title": "Major signs of Qiyamah"
+    },
+    {
+      "start": 1441,
+      "end": 1593,
+      "title": "Listing the ten major signs"
+    },
+    {
+      "start": 1593,
+      "end": 1656,
+      "title": "Order of the major signs"
+    },
+    {
+      "start": 1656,
+      "end": 1704,
+      "title": "Connection between minor/major"
+    },
+    {
+      "start": 1704,
+      "end": 1849,
+      "title": "Minor signs overview"
+    },
+    {
+      "start": 1849,
+      "end": 1904,
+      "title": "The Prophet as the first sign"
+    },
+    {
+      "start": 1904,
+      "end": 2004,
+      "title": "Civil strife among Muslims"
+    },
+    {
+      "start": 2004,
+      "end": 2132,
+      "title": "Prophetic Duas for the Ummah"
+    },
+    {
+      "start": 2132,
+      "end": 2367,
+      "title": "Predictions of Sahaba deaths"
+    },
+    {
+      "start": 2367,
+      "end": 2442,
+      "title": "Consciousness of objects"
+    },
+    {
+      "start": 2442,
+      "end": 2570,
+      "title": "Prediction of Uthman's trial"
+    },
+    {
+      "start": 2570,
+      "end": 2795,
+      "title": "Battle of the Camel"
+    },
+    {
+      "start": 2795,
+      "end": 3020,
+      "title": "Battle of Siffin prediction"
+    },
+    {
+      "start": 3020,
+      "end": 3139,
+      "title": "Hassan as a peacemaker"
+    },
+    {
+      "start": 3139,
+      "end": 3367,
+      "title": "Interpreting Siffin Hadith"
+    },
+    {
+      "start": 3367,
+      "end": 3532,
+      "title": "Fighting the Khawarij"
+    },
+    {
+      "start": 3532,
+      "end": 3695,
+      "title": "Prediction of future security"
+    },
+    {
+      "start": 3695,
+      "end": 4293,
+      "title": "Q&A session"
+    }
+  ]
 }

@@ -6,7 +6,78 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1876.0,
-  "chapters": []
+  "uploadDate": "2025-05-18",
+  "duration": 1875,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 134,
+      "title": "Introduction to teaching"
+    },
+    {
+      "start": 134,
+      "end": 269,
+      "title": "The socratic method"
+    },
+    {
+      "start": 269,
+      "end": 382,
+      "title": "Analogies and metaphors"
+    },
+    {
+      "start": 382,
+      "end": 475,
+      "title": "Gradual learning"
+    },
+    {
+      "start": 475,
+      "end": 573,
+      "title": "Narrative storytelling"
+    },
+    {
+      "start": 573,
+      "end": 658,
+      "title": "Practical demonstration"
+    },
+    {
+      "start": 658,
+      "end": 767,
+      "title": "Visual aids and gestures"
+    },
+    {
+      "start": 767,
+      "end": 817,
+      "title": "Repetition for retention"
+    },
+    {
+      "start": 817,
+      "end": 994,
+      "title": "Emotional connection"
+    },
+    {
+      "start": 994,
+      "end": 1143,
+      "title": "Contextual learning"
+    },
+    {
+      "start": 1143,
+      "end": 1360,
+      "title": "Using humor"
+    },
+    {
+      "start": 1360,
+      "end": 1558,
+      "title": "Tailoring to the audience"
+    },
+    {
+      "start": 1558,
+      "end": 1777,
+      "title": "Delayed responses"
+    },
+    {
+      "start": 1777,
+      "end": 1875,
+      "title": "Teaching through action"
+    }
+  ]
 }

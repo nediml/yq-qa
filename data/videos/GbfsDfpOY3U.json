@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1940.0,
-  "chapters": []
+  "uploadDate": "2020-09-04",
+  "duration": 1940,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "Safety announcements"
+    },
+    {
+      "start": 35,
+      "end": 196,
+      "title": "Dua for the community"
+    },
+    {
+      "start": 196,
+      "end": 419,
+      "title": "Extended prayer and silence"
+    },
+    {
+      "start": 419,
+      "end": 538,
+      "title": "Introduction to Ihsan"
+    },
+    {
+      "start": 538,
+      "end": 748,
+      "title": "Virtues of Ihsan"
+    },
+    {
+      "start": 748,
+      "end": 1078,
+      "title": "Types of Ihsan"
+    },
+    {
+      "start": 1078,
+      "end": 1714,
+      "title": "Striving for Ihsan"
+    },
+    {
+      "start": 1714,
+      "end": 1940,
+      "title": "Closing and exit"
+    }
+  ]
 }

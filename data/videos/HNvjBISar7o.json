@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4269.0,
-  "chapters": []
+  "uploadDate": "2020-03-28",
+  "duration": 4269,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "Introduction and background"
+    },
+    {
+      "start": 178,
+      "end": 363,
+      "title": "Early life and family history"
+    },
+    {
+      "start": 363,
+      "end": 632,
+      "title": "Path to Islamic studies"
+    },
+    {
+      "start": 632,
+      "end": 1104,
+      "title": "The decision to leave engineering"
+    },
+    {
+      "start": 1104,
+      "end": 1505,
+      "title": "Experience in Medina"
+    },
+    {
+      "start": 1505,
+      "end": 1816,
+      "title": "Academic routine and masters"
+    },
+    {
+      "start": 1816,
+      "end": 2174,
+      "title": "Scholarly influences"
+    },
+    {
+      "start": 2174,
+      "end": 2938,
+      "title": "Understanding Islamic titles"
+    },
+    {
+      "start": 2938,
+      "end": 3396,
+      "title": "Return to the United States"
+    },
+    {
+      "start": 3396,
+      "end": 4269,
+      "title": "Joining the EPIC community"
+    }
+  ]
 }

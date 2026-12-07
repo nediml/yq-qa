@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2700.0,
-  "chapters": []
+  "uploadDate": "2026-04-03",
+  "duration": 2700,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 296,
+      "title": "Community updates"
+    },
+    {
+      "start": 296,
+      "end": 666,
+      "title": "Cultivating positive mindset"
+    },
+    {
+      "start": 666,
+      "end": 866,
+      "title": "Increasing spiritual devotion"
+    },
+    {
+      "start": 866,
+      "end": 1203,
+      "title": "Fostering community unity"
+    },
+    {
+      "start": 1203,
+      "end": 1394,
+      "title": "Engaging in strategic effort"
+    },
+    {
+      "start": 1394,
+      "end": 1763,
+      "title": "Investing financial resources"
+    },
+    {
+      "start": 1763,
+      "end": 2184,
+      "title": "Current challenges and hope"
+    },
+    {
+      "start": 2184,
+      "end": 2700,
+      "title": "Closing and funeral rites"
+    }
+  ]
 }

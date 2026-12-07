@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1843.0,
-  "chapters": []
+  "uploadDate": "2020-12-27",
+  "duration": 1842,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 141,
+      "title": "Introduction"
+    },
+    {
+      "start": 141,
+      "end": 315,
+      "title": "Memorizing the Quran"
+    },
+    {
+      "start": 315,
+      "end": 596,
+      "title": "Higher education goals"
+    },
+    {
+      "start": 596,
+      "end": 882,
+      "title": "Music and school dilemmas"
+    },
+    {
+      "start": 882,
+      "end": 1142,
+      "title": "Hobbies and interests"
+    },
+    {
+      "start": 1142,
+      "end": 1473,
+      "title": "Festivals and celebrations"
+    },
+    {
+      "start": 1473,
+      "end": 1622,
+      "title": "Ethics in exams"
+    },
+    {
+      "start": 1622,
+      "end": 1842,
+      "title": "Conclusion"
+    }
+  ]
 }

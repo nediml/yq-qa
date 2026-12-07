@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1610.0,
-  "chapters": []
+  "uploadDate": "2026-06-07",
+  "duration": 1609,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 268,
+      "title": "The first vision of conquest"
+    },
+    {
+      "start": 268,
+      "end": 488,
+      "title": "Logistics of the expedition"
+    },
+    {
+      "start": 488,
+      "end": 884,
+      "title": "Strategic coastal conquests"
+    },
+    {
+      "start": 884,
+      "end": 1139,
+      "title": "The siege and its challenges"
+    },
+    {
+      "start": 1139,
+      "end": 1404,
+      "title": "The impact of Greek fire"
+    },
+    {
+      "start": 1404,
+      "end": 1609,
+      "title": "Lessons from history"
+    }
+  ]
 }

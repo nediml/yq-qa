@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1151.0,
-  "chapters": []
+  "uploadDate": "2021-05-11",
+  "duration": 1150,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 85,
+      "title": "Responding to global crisis"
+    },
+    {
+      "start": 85,
+      "end": 275,
+      "title": "Theological perspective"
+    },
+    {
+      "start": 275,
+      "end": 453,
+      "title": "Divine wisdom in trials"
+    },
+    {
+      "start": 453,
+      "end": 669,
+      "title": "The process of leadership"
+    },
+    {
+      "start": 669,
+      "end": 762,
+      "title": "Action and accountability"
+    },
+    {
+      "start": 762,
+      "end": 952,
+      "title": "Identifying internal threats"
+    },
+    {
+      "start": 952,
+      "end": 1150,
+      "title": "Hope and final reflection"
+    }
+  ]
 }

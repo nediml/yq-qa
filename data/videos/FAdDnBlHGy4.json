@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2909.0,
-  "chapters": []
+  "uploadDate": "2021-09-01",
+  "duration": 2909,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 45,
+      "title": "Introduction"
+    },
+    {
+      "start": 45,
+      "end": 1036,
+      "title": "Is it permissible to conceive children via In vitro fertilization?"
+    },
+    {
+      "start": 1036,
+      "end": 1570,
+      "title": "Are alligators and frogs halal?"
+    },
+    {
+      "start": 1570,
+      "end": 2400,
+      "title": "Is the cooking technique of the lobster halal?"
+    },
+    {
+      "start": 2400,
+      "end": 2909,
+      "title": "What is Qaza and what does it apply to?"
+    }
+  ]
 }

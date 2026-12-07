@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3944.0,
-  "chapters": []
+  "uploadDate": "2020-04-01",
+  "duration": 3944,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 263,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 263,
+      "end": 660,
+      "title": "Nature of trials and punishment"
+    },
+    {
+      "start": 660,
+      "end": 1160,
+      "title": "Faith and self-reflection"
+    },
+    {
+      "start": 1160,
+      "end": 1565,
+      "title": "Addressing conspiracy theories"
+    },
+    {
+      "start": 1565,
+      "end": 2070,
+      "title": "Science and prophetic medicine"
+    },
+    {
+      "start": 2070,
+      "end": 2665,
+      "title": "Religious practice during crises"
+    },
+    {
+      "start": 2665,
+      "end": 3010,
+      "title": "Social responsibility and charity"
+    },
+    {
+      "start": 3010,
+      "end": 3640,
+      "title": "Spiritual consistency and unity"
+    },
+    {
+      "start": 3640,
+      "end": 3944,
+      "title": "Community services and conclusion"
+    }
+  ]
 }
