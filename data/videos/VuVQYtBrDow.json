@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 401.0,
-  "chapters": []
+  "uploadDate": "2026-05-06",
+  "duration": 400,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 68,
+      "title": "The significance of Ramadan"
+    },
+    {
+      "start": 68,
+      "end": 220,
+      "title": "Community and outreach"
+    },
+    {
+      "start": 220,
+      "end": 314,
+      "title": "Dua and spiritual resilience"
+    },
+    {
+      "start": 314,
+      "end": 400,
+      "title": "Appreciation and fundraising"
+    }
+  ]
 }

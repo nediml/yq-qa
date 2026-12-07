@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 571.0,
-  "chapters": []
+  "uploadDate": "2024-04-07",
+  "duration": 570,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 216,
+      "title": "The importance of persistence"
+    },
+    {
+      "start": 216,
+      "end": 365,
+      "title": "Applying faith post-Ramadan"
+    },
+    {
+      "start": 365,
+      "end": 570,
+      "title": "Rewards for steadfastness"
+    }
+  ]
 }

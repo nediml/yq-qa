@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3157.0,
-  "chapters": []
+  "uploadDate": "2021-03-10",
+  "duration": 3156,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 50,
+      "title": "Intro"
+    },
+    {
+      "start": 50,
+      "end": 155,
+      "title": "Is there going to be Hajj open to the public this year? Will there be a package?"
+    },
+    {
+      "start": 155,
+      "end": 264,
+      "title": "Is it allowed to get the vaccine shot during fasting?"
+    },
+    {
+      "start": 264,
+      "end": 384,
+      "title": "What is to be done for the missed Salahs when I was not praying daily?"
+    },
+    {
+      "start": 384,
+      "end": 484,
+      "title": "Does the Wudu break when I change my babies diaper?"
+    },
+    {
+      "start": 484,
+      "end": 800,
+      "title": "What is to be done with inheritance for someone who has a mental incapability?"
+    },
+    {
+      "start": 800,
+      "end": 1003,
+      "title": "Is returning a gift purposely for more than the amount received riba?"
+    },
+    {
+      "start": 1003,
+      "end": 1490,
+      "title": "To what extent do we make dua that is not being answered?"
+    },
+    {
+      "start": 1490,
+      "end": 2672,
+      "title": "Shall I take a anti terrorism security job that would involve me to spy on Muslims?"
+    },
+    {
+      "start": 2672,
+      "end": 2880,
+      "title": "Does one count safar from when leaving ones house or when entering a new city?"
+    },
+    {
+      "start": 2880,
+      "end": 3156,
+      "title": "Who was Azar in the Quran?"
+    }
+  ]
 }

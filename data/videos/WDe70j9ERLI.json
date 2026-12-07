@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1972.0,
-  "chapters": []
+  "uploadDate": "2024-09-01",
+  "duration": 1971,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 234,
+      "title": "Addressing complex issues"
+    },
+    {
+      "start": 234,
+      "end": 945,
+      "title": "Defensive perspective"
+    },
+    {
+      "start": 945,
+      "end": 1824,
+      "title": "Offensive perspective"
+    },
+    {
+      "start": 1824,
+      "end": 1971,
+      "title": "Concluding thoughts"
+    }
+  ]
 }

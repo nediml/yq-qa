@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2280.0,
-  "chapters": []
+  "uploadDate": "2020-10-30",
+  "duration": 2280,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 45,
+      "title": "Introductions"
+    },
+    {
+      "start": 45,
+      "end": 267,
+      "title": "Adhan - Sajjad Gul"
+    },
+    {
+      "start": 267,
+      "end": 1970,
+      "title": "Khutbah Starts"
+    },
+    {
+      "start": 1970,
+      "end": 2280,
+      "title": "Salah Starts"
+    }
+  ]
 }

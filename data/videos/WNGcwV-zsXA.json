@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2697.0,
-  "chapters": []
+  "uploadDate": "2026-08-22",
+  "duration": 2696,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 241,
+      "title": "Opening and introduction"
+    },
+    {
+      "start": 241,
+      "end": 458,
+      "title": "Understanding AI technology"
+    },
+    {
+      "start": 458,
+      "end": 790,
+      "title": "Islamic perspectives on AI"
+    },
+    {
+      "start": 790,
+      "end": 1016,
+      "title": "Risks of misinformation"
+    },
+    {
+      "start": 1016,
+      "end": 1173,
+      "title": "AI and religious guidance"
+    },
+    {
+      "start": 1173,
+      "end": 1360,
+      "title": "Intellectual laziness"
+    },
+    {
+      "start": 1360,
+      "end": 1556,
+      "title": "The illusion of knowledge"
+    },
+    {
+      "start": 1556,
+      "end": 1750,
+      "title": "Embracing AI with wisdom"
+    },
+    {
+      "start": 1750,
+      "end": 2289,
+      "title": "Standing against bigotry"
+    },
+    {
+      "start": 2289,
+      "end": 2696,
+      "title": "Closing and announcements"
+    }
+  ]
 }
