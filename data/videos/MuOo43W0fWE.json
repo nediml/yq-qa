@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1637.0,
-  "chapters": []
+  "uploadDate": "2024-03-24",
+  "duration": 1637,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 121,
+      "title": "Introduction to Surah Qaf"
+    },
+    {
+      "start": 121,
+      "end": 222,
+      "title": "Key themes of the Surah"
+    },
+    {
+      "start": 222,
+      "end": 377,
+      "title": "Quraysh rejection of B"
+    },
+    {
+      "start": 377,
+      "end": 513,
+      "title": "Nature of doubt and faith"
+    },
+    {
+      "start": 513,
+      "end": 679,
+      "title": "Signs of power in creation"
+    },
+    {
+      "start": 679,
+      "end": 839,
+      "title": "Lessons from past nations"
+    },
+    {
+      "start": 839,
+      "end": 993,
+      "title": "Recording of human deeds"
+    },
+    {
+      "start": 993,
+      "end": 1139,
+      "title": "The journey of death"
+    },
+    {
+      "start": 1139,
+      "end": 1308,
+      "title": "Judgment and punishment"
+    },
+    {
+      "start": 1308,
+      "end": 1637,
+      "title": "Final dialogue and lessons"
+    }
+  ]
 }

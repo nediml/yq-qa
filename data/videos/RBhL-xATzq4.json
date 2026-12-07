@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1187.0,
-  "chapters": []
+  "uploadDate": "2024-08-18",
+  "duration": 1186,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 181,
+      "title": "Introduction"
+    },
+    {
+      "start": 181,
+      "end": 529,
+      "title": "Overcoming Fear"
+    },
+    {
+      "start": 529,
+      "end": 553,
+      "title": "Allah Gives You Courage"
+    },
+    {
+      "start": 553,
+      "end": 625,
+      "title": "The Test"
+    },
+    {
+      "start": 625,
+      "end": 894,
+      "title": "How to Overcome it"
+    },
+    {
+      "start": 894,
+      "end": 1033,
+      "title": "Allah is with us"
+    },
+    {
+      "start": 1033,
+      "end": 1186,
+      "title": "Your biggest uncertainty"
+    }
+  ]
 }

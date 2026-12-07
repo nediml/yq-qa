@@ -6,7 +6,108 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3232.0,
-  "chapters": []
+  "uploadDate": "2021-12-16",
+  "duration": 3231,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 82,
+      "title": "Introduction to Adam's Story"
+    },
+    {
+      "start": 82,
+      "end": 196,
+      "title": "Quranic view on responsibility"
+    },
+    {
+      "start": 196,
+      "end": 321,
+      "title": "Scholarly views on disobedience"
+    },
+    {
+      "start": 321,
+      "end": 471,
+      "title": "Biblical perspective on Hawa"
+    },
+    {
+      "start": 471,
+      "end": 605,
+      "title": "Western tradition on women"
+    },
+    {
+      "start": 605,
+      "end": 787,
+      "title": "Jewish traditions and prayers"
+    },
+    {
+      "start": 787,
+      "end": 920,
+      "title": "Quranic equality vs biblicism"
+    },
+    {
+      "start": 920,
+      "end": 1167,
+      "title": "Church fathers on women"
+    },
+    {
+      "start": 1167,
+      "end": 1286,
+      "title": "Comparing narratives of downfall"
+    },
+    {
+      "start": 1286,
+      "end": 1392,
+      "title": "Israiliyat reports in tafsir"
+    },
+    {
+      "start": 1392,
+      "end": 1577,
+      "title": "Ibn Abbas on Hawa's punishment"
+    },
+    {
+      "start": 1577,
+      "end": 1709,
+      "title": "Rejecting inaccurate narrations"
+    },
+    {
+      "start": 1709,
+      "end": 1820,
+      "title": "Analyzing a specific hadith"
+    },
+    {
+      "start": 1820,
+      "end": 2055,
+      "title": "Meat spoiling in scripture"
+    },
+    {
+      "start": 2055,
+      "end": 2205,
+      "title": "Scholarly debate on authenticity"
+    },
+    {
+      "start": 2205,
+      "end": 2415,
+      "title": "Understanding matan criticism"
+    },
+    {
+      "start": 2415,
+      "end": 2682,
+      "title": "Sunni vs Mourtazila views"
+    },
+    {
+      "start": 2682,
+      "end": 2853,
+      "title": "Correcting historical mistakes"
+    },
+    {
+      "start": 2853,
+      "end": 3029,
+      "title": "Interpreting the betrayal hadith"
+    },
+    {
+      "start": 3029,
+      "end": 3231,
+      "title": "Conclusion and final thoughts"
+    }
+  ]
 }

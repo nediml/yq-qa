@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 583.0,
-  "chapters": []
+  "uploadDate": "2025-03-03",
+  "duration": 582,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 62,
+      "title": "The duality of iman and dua"
+    },
+    {
+      "start": 62,
+      "end": 134,
+      "title": "Defining worship and belief"
+    },
+    {
+      "start": 134,
+      "end": 255,
+      "title": "Dua as affirmation of iman"
+    },
+    {
+      "start": 255,
+      "end": 357,
+      "title": "The psychology of worship"
+    },
+    {
+      "start": 357,
+      "end": 480,
+      "title": "Dua as the essence of worship"
+    },
+    {
+      "start": 480,
+      "end": 582,
+      "title": "Strengthening faith through Dua"
+    }
+  ]
 }

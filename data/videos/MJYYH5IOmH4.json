@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 738.0,
-  "chapters": []
+  "uploadDate": "2022-01-23",
+  "duration": 738,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Intro"
+    },
+    {
+      "start": 30,
+      "end": 240,
+      "title": "Jahiliyyah"
+    },
+    {
+      "start": 240,
+      "end": 330,
+      "title": "Law Order"
+    },
+    {
+      "start": 330,
+      "end": 480,
+      "title": "Morality"
+    },
+    {
+      "start": 480,
+      "end": 600,
+      "title": "Tribalism"
+    },
+    {
+      "start": 600,
+      "end": 738,
+      "title": "Conclusion"
+    }
+  ]
 }

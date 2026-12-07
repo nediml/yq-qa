@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1847.0,
-  "chapters": []
+  "uploadDate": "2024-03-31",
+  "duration": 1847,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Blessings of Islam"
+    },
+    {
+      "start": 60,
+      "end": 185,
+      "title": "The privilege of guidance"
+    },
+    {
+      "start": 185,
+      "end": 315,
+      "title": "Purpose of humanity"
+    },
+    {
+      "start": 315,
+      "end": 521,
+      "title": "Wisdom of sins"
+    },
+    {
+      "start": 521,
+      "end": 689,
+      "title": "Manifesting forgiveness"
+    },
+    {
+      "start": 689,
+      "end": 838,
+      "title": "The path to piety"
+    },
+    {
+      "start": 838,
+      "end": 1169,
+      "title": "Infinite mercy"
+    },
+    {
+      "start": 1169,
+      "end": 1288,
+      "title": "Learning from Adam"
+    },
+    {
+      "start": 1288,
+      "end": 1558,
+      "title": "Making the commitment"
+    },
+    {
+      "start": 1558,
+      "end": 1847,
+      "title": "Striving for salvation"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2890.0,
-  "chapters": []
+  "uploadDate": "2022-02-25",
+  "duration": 2890,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 285,
+      "title": "Introduction"
+    },
+    {
+      "start": 285,
+      "end": 421,
+      "title": "Context of trial and faith"
+    },
+    {
+      "start": 421,
+      "end": 724,
+      "title": "Musa and Khidr's journey"
+    },
+    {
+      "start": 724,
+      "end": 1003,
+      "title": "The three incidents"
+    },
+    {
+      "start": 1003,
+      "end": 1330,
+      "title": "Wisdom behind the trials"
+    },
+    {
+      "start": 1330,
+      "end": 1615,
+      "title": "Lessons in trust and piety"
+    },
+    {
+      "start": 1615,
+      "end": 2496,
+      "title": "Civic duty and participation"
+    },
+    {
+      "start": 2496,
+      "end": 2890,
+      "title": "Concluding prayers and janazah"
+    }
+  ]
 }

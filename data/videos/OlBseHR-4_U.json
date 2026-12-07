@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 781.0,
-  "chapters": []
+  "uploadDate": "2025-12-10",
+  "duration": 781,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 33,
+      "title": "Guest introductions"
+    },
+    {
+      "start": 33,
+      "end": 150,
+      "title": "Anticipating the protest"
+    },
+    {
+      "start": 150,
+      "end": 311,
+      "title": "Call for peaceful response"
+    },
+    {
+      "start": 311,
+      "end": 434,
+      "title": "Business as usual strategy"
+    },
+    {
+      "start": 434,
+      "end": 551,
+      "title": "Plano police perspective"
+    },
+    {
+      "start": 551,
+      "end": 781,
+      "title": "Legal counsel advice"
+    }
+  ]
 }

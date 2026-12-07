@@ -6,7 +6,78 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2768.0,
-  "chapters": []
+  "uploadDate": "2024-06-30",
+  "duration": 2767,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "Positive masculinity"
+    },
+    {
+      "start": 96,
+      "end": 226,
+      "title": "Quranic definition"
+    },
+    {
+      "start": 226,
+      "end": 329,
+      "title": "Bravery and commitment"
+    },
+    {
+      "start": 329,
+      "end": 456,
+      "title": "True masculine spaces"
+    },
+    {
+      "start": 456,
+      "end": 575,
+      "title": "Piety over competition"
+    },
+    {
+      "start": 575,
+      "end": 827,
+      "title": "Prioritizing worship"
+    },
+    {
+      "start": 827,
+      "end": 1103,
+      "title": "Spiritual strength"
+    },
+    {
+      "start": 1103,
+      "end": 1251,
+      "title": "Defining toxic masculinity"
+    },
+    {
+      "start": 1251,
+      "end": 1432,
+      "title": "Dominance vs leadership"
+    },
+    {
+      "start": 1432,
+      "end": 1599,
+      "title": "Gender role flexibility"
+    },
+    {
+      "start": 1599,
+      "end": 1983,
+      "title": "Emotions and vulnerability"
+    },
+    {
+      "start": 1983,
+      "end": 2217,
+      "title": "Healthy conflict resolution"
+    },
+    {
+      "start": 2217,
+      "end": 2406,
+      "title": "Wisdom in relationships"
+    },
+    {
+      "start": 2406,
+      "end": 2767,
+      "title": "Synergy of genders"
+    }
+  ]
 }

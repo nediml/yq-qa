@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1363.0,
-  "chapters": []
+  "uploadDate": "2025-04-13",
+  "duration": 1362,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "The 1919 Paris Conference"
+    },
+    {
+      "start": 175,
+      "end": 352,
+      "title": "Western promises to Arabs"
+    },
+    {
+      "start": 352,
+      "end": 465,
+      "title": "The McMahon-Hussein pact"
+    },
+    {
+      "start": 465,
+      "end": 625,
+      "title": "Faisal's Zionist agreement"
+    },
+    {
+      "start": 625,
+      "end": 888,
+      "title": "Disrespect in Paris"
+    },
+    {
+      "start": 888,
+      "end": 1035,
+      "title": "Carving up the Middle East"
+    },
+    {
+      "start": 1035,
+      "end": 1267,
+      "title": "The legacy of humiliation"
+    },
+    {
+      "start": 1267,
+      "end": 1362,
+      "title": "Lessons for the future"
+    }
+  ]
 }
