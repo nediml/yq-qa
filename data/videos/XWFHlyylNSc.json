@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2170.0,
-  "chapters": []
+  "uploadDate": "2024-03-16",
+  "duration": 2170,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 165,
+      "title": "Brother's Shahada"
+    },
+    {
+      "start": 165,
+      "end": 349,
+      "title": "Athan"
+    },
+    {
+      "start": 349,
+      "end": 1888,
+      "title": "Khutbah"
+    },
+    {
+      "start": 1888,
+      "end": 1972,
+      "title": "Sister's Shahada"
+    },
+    {
+      "start": 1972,
+      "end": 2170,
+      "title": "Fundraiser"
+    }
+  ]
 }

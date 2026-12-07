@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3495.0,
-  "chapters": []
+  "uploadDate": "2021-03-03",
+  "duration": 3495,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 48,
+      "title": "Intro"
+    },
+    {
+      "start": 48,
+      "end": 1508,
+      "title": "What is the Islamic ruling on causing death by accident?"
+    },
+    {
+      "start": 1508,
+      "end": 2046,
+      "title": "What are the manners the shariah encourages us to do when we finish reading the Quran?"
+    },
+    {
+      "start": 2046,
+      "end": 3495,
+      "title": "To What Extent is it Obligatory to Obey One's Parents?"
+    }
+  ]
 }

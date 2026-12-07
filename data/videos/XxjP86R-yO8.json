@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 63.0,
-  "chapters": []
+  "uploadDate": "2026-03-08",
+  "duration": 62,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 5,
+      "title": "Introduction to Surah"
+    },
+    {
+      "start": 5,
+      "end": 21,
+      "title": "Constellations and Stars"
+    },
+    {
+      "start": 21,
+      "end": 62,
+      "title": "Praising the Creator"
+    }
+  ]
 }

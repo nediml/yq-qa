@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1146.0,
-  "chapters": []
+  "uploadDate": "2023-06-14",
+  "duration": 1146,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 113,
+      "title": "Prophetic vision of dominion"
+    },
+    {
+      "start": 113,
+      "end": 380,
+      "title": "Geopolitical expansion"
+    },
+    {
+      "start": 380,
+      "end": 547,
+      "title": "Treasures of Persia and Rome"
+    },
+    {
+      "start": 547,
+      "end": 856,
+      "title": "Three prayers for the Ummah"
+    },
+    {
+      "start": 856,
+      "end": 1146,
+      "title": "Decree of internal conflict"
+    }
+  ]
 }

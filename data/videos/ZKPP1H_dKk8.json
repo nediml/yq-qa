@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3471.0,
-  "chapters": []
+  "uploadDate": "2021-01-06",
+  "duration": 3471,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 135,
+      "title": "Introduction"
+    },
+    {
+      "start": 135,
+      "end": 330,
+      "title": "Can you pray salah in your language"
+    },
+    {
+      "start": 330,
+      "end": 525,
+      "title": "Will a convert get good deeds from before conversion"
+    },
+    {
+      "start": 525,
+      "end": 930,
+      "title": "Should Muslims use the phrase God Loves all of us"
+    },
+    {
+      "start": 930,
+      "end": 1070,
+      "title": "Should the home mortgage be deducted in calculating zakat"
+    },
+    {
+      "start": 1070,
+      "end": 1275,
+      "title": "Is it permissible to practice family planning?"
+    },
+    {
+      "start": 1275,
+      "end": 1502,
+      "title": "How can I go to Jannat ul Firdous?"
+    },
+    {
+      "start": 1502,
+      "end": 1874,
+      "title": "Why do we not take into account the ethical treatment of animals to define Halal or Haram meat?"
+    },
+    {
+      "start": 1874,
+      "end": 2260,
+      "title": "I have same sex attraction and I am not acting on my impulses, but my parents have pressured him into an arranged marriage, what should I do?"
+    },
+    {
+      "start": 2260,
+      "end": 2800,
+      "title": "is Homeopathy Halal?"
+    },
+    {
+      "start": 2800,
+      "end": 3079,
+      "title": "I made an oath in the name of Allah and unable to fulfil it."
+    },
+    {
+      "start": 3079,
+      "end": 3471,
+      "title": "Is sarcasm halal or not?"
+    }
+  ]
 }

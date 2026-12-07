@@ -6,7 +6,213 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 12148.0,
-  "chapters": []
+  "uploadDate": "2023-11-23",
+  "duration": 12148,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Intro"
+    },
+    {
+      "start": 120,
+      "end": 822,
+      "title": "Hatem Al Haj opening: Zakah and Financial Matters"
+    },
+    {
+      "start": 822,
+      "end": 1006,
+      "title": "Shaykh Ammar Shahin opening: Being tested by Allah"
+    },
+    {
+      "start": 1006,
+      "end": 2094,
+      "title": "Ruqya 101"
+    },
+    {
+      "start": 2094,
+      "end": 2700,
+      "title": "Muslim students taking student loans in the West?"
+    },
+    {
+      "start": 2700,
+      "end": 2909,
+      "title": "What are the signs someone did Sehr (black magic) on me?"
+    },
+    {
+      "start": 2909,
+      "end": 3024,
+      "title": "Raffle"
+    },
+    {
+      "start": 3024,
+      "end": 3786,
+      "title": "Shaykh Hatem Al -Haj talks about 401k and investment accounts"
+    },
+    {
+      "start": 3786,
+      "end": 4095,
+      "title": "Shaykh Ammar: Can I give evil eye to my children?"
+    },
+    {
+      "start": 4095,
+      "end": 4628,
+      "title": "Shaykh Ammar: What are the characteristics of a fake Raqi?"
+    },
+    {
+      "start": 4628,
+      "end": 5064,
+      "title": "Shaykh Hatem: Can I work in the IT sector of a financial institution?"
+    },
+    {
+      "start": 5064,
+      "end": 5305,
+      "title": "Shaykh Ammar: Can humans and Jinn communicate?"
+    },
+    {
+      "start": 5305,
+      "end": 5371,
+      "title": "Shaykh Ammar: Any Jinns convert to Islam in front of you?"
+    },
+    {
+      "start": 5371,
+      "end": 5469,
+      "title": "Ustadh Baajour funny story"
+    },
+    {
+      "start": 5469,
+      "end": 5526,
+      "title": "Shaykh Ammar funny story"
+    },
+    {
+      "start": 5526,
+      "end": 5901,
+      "title": "Shaykh Hatem: Do I owe zakah on a piece of land that I was holding for personal use & not investment?"
+    },
+    {
+      "start": 5901,
+      "end": 6884,
+      "title": "Shaykh Hatem talks about Islamic Financing for homes"
+    },
+    {
+      "start": 6884,
+      "end": 7378,
+      "title": "Shaykh Ammar: How can we protect ourselves from Jinn, hassad, envy, evil eye, etc"
+    },
+    {
+      "start": 7378,
+      "end": 7883,
+      "title": "Shaykh Hatem: Buying a car: adding the interest to the overall principal to make a halal contract?"
+    },
+    {
+      "start": 7883,
+      "end": 7947,
+      "title": "Intro Shaykh Salah as Sawy"
+    },
+    {
+      "start": 7947,
+      "end": 8314,
+      "title": "Shaykh Salah as Sawy opening about marriages and relationships and divorces."
+    },
+    {
+      "start": 8314,
+      "end": 8430,
+      "title": "English Translation"
+    },
+    {
+      "start": 8430,
+      "end": 8789,
+      "title": "Shaykh Yasir Qadhi opening"
+    },
+    {
+      "start": 8789,
+      "end": 8911,
+      "title": "Is it ok to go to legal court instead of seeking Islamic solutions?"
+    },
+    {
+      "start": 8911,
+      "end": 8953,
+      "title": "English Translation"
+    },
+    {
+      "start": 8953,
+      "end": 9101,
+      "title": "Is it ok for a woman to demand 50/50 in a divorce?"
+    },
+    {
+      "start": 9101,
+      "end": 9340,
+      "title": "English Translation"
+    },
+    {
+      "start": 9340,
+      "end": 9477,
+      "title": "How to calculate child support and is the man fully responsible for all of it?"
+    },
+    {
+      "start": 9477,
+      "end": 9716,
+      "title": "English Translation"
+    },
+    {
+      "start": 9716,
+      "end": 9986,
+      "title": "Shaykh Yasir Qadhi: Someone is claiming they are opposite gender and want to join MSA. What should MSA do?"
+    },
+    {
+      "start": 9986,
+      "end": 10137,
+      "title": "What is the right age to get married? And what does Islam say about intercultural marriages?"
+    },
+    {
+      "start": 10137,
+      "end": 10383,
+      "title": "English Translation"
+    },
+    {
+      "start": 10383,
+      "end": 10715,
+      "title": "Shaykh Yasir Qadhi: If someone identifies as the opposite gender, where should they pray in the masjid?"
+    },
+    {
+      "start": 10715,
+      "end": 10861,
+      "title": "Shaykh Salah’s take on previous question"
+    },
+    {
+      "start": 10861,
+      "end": 10934,
+      "title": "English Translation"
+    },
+    {
+      "start": 10934,
+      "end": 11040,
+      "title": "Conditions to marry from the people of the book?"
+    },
+    {
+      "start": 11040,
+      "end": 11474,
+      "title": "English Translation"
+    },
+    {
+      "start": 11474,
+      "end": 11640,
+      "title": "If a man marries a person of the book, can she practice her religion in his house?"
+    },
+    {
+      "start": 11640,
+      "end": 11959,
+      "title": "Shaykh Yasir: What is the permissibility of marrying without the parents knowledge?"
+    },
+    {
+      "start": 11959,
+      "end": 12049,
+      "title": "Shaykh Salah’s take"
+    },
+    {
+      "start": 12049,
+      "end": 12148,
+      "title": "English Translation"
+    }
+  ]
 }

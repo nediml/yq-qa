@@ -6,7 +6,73 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2422.0,
-  "chapters": []
+  "uploadDate": "2026-04-19",
+  "duration": 2421,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 25,
+      "title": "Introduction and Opening Remarks"
+    },
+    {
+      "start": 25,
+      "end": 285,
+      "title": "Sectarianism and the Geopolitical Situation in Iran"
+    },
+    {
+      "start": 285,
+      "end": 442,
+      "title": "Dealing with Differences: Sunni and Shia Relations"
+    },
+    {
+      "start": 442,
+      "end": 667,
+      "title": "Seeking Knowledge from Mainstream Scholars"
+    },
+    {
+      "start": 667,
+      "end": 952,
+      "title": "Understanding Free Will and Divine Decree (Qadar)"
+    },
+    {
+      "start": 952,
+      "end": 1031,
+      "title": "Islamic Rulings on Divorce Documents and Verbalization"
+    },
+    {
+      "start": 1031,
+      "end": 1448,
+      "title": "Advice on Marriage Reconciliation and Arbitration"
+    },
+    {
+      "start": 1448,
+      "end": 1734,
+      "title": "Giving Zakat for the Construction and Maintenance of Masjids"
+    },
+    {
+      "start": 1734,
+      "end": 1810,
+      "title": "Addressing Community Concerns and Masjid Policies"
+    },
+    {
+      "start": 1810,
+      "end": 2021,
+      "title": "Defining Backbiting (Gheebah) vs. Seeking Feedback"
+    },
+    {
+      "start": 2021,
+      "end": 2179,
+      "title": "The Ruling on Clapping in Islam: Culture vs. Ritual"
+    },
+    {
+      "start": 2179,
+      "end": 2312,
+      "title": "Prayer Times in Northern Latitudes and Extreme Conditions"
+    },
+    {
+      "start": 2312,
+      "end": 2421,
+      "title": "Overcoming Cultural Barriers to Marriage"
+    }
+  ]
 }

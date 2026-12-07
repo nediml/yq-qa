@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1710.0,
-  "chapters": []
+  "uploadDate": "2022-10-05",
+  "duration": 1709,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "The legacy of Salahuddin"
+    },
+    {
+      "start": 60,
+      "end": 172,
+      "title": "Understanding historical heroes"
+    },
+    {
+      "start": 172,
+      "end": 354,
+      "title": "The dangers of radicalism"
+    },
+    {
+      "start": 354,
+      "end": 554,
+      "title": "Early life and political rise"
+    },
+    {
+      "start": 554,
+      "end": 915,
+      "title": "Taking power in Egypt"
+    },
+    {
+      "start": 915,
+      "end": 1112,
+      "title": "Conflict with Nuruddin"
+    },
+    {
+      "start": 1112,
+      "end": 1357,
+      "title": "Consolidating the empire"
+    },
+    {
+      "start": 1357,
+      "end": 1709,
+      "title": "Lessons for the future"
+    }
+  ]
 }

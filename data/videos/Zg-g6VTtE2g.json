@@ -6,7 +6,93 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3086.0,
-  "chapters": []
+  "uploadDate": "2025-08-27",
+  "duration": 3085,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Introduction"
+    },
+    {
+      "start": 30,
+      "end": 145,
+      "title": "A person wasn't practicing Islam, started practicing Islam, and they have to make up salah for many, many years — what do they do?"
+    },
+    {
+      "start": 145,
+      "end": 551,
+      "title": "A sister says her husband gave her talaq, and she doesn’t feel abused or unsafe, but she doesn’t want to stay in the same house — can she go to her parents’ house after the talaq has been given?"
+    },
+    {
+      "start": 551,
+      "end": 836,
+      "title": "I’ve heard there’s a controversy over three talaqs — I’m very confused, can you clarify?"
+    },
+    {
+      "start": 836,
+      "end": 1130,
+      "title": "I have learned that my job (or company) profits from or has ties with Israel — should I stay in my job or should I quit?"
+    },
+    {
+      "start": 1130,
+      "end": 1320,
+      "title": "What do we do when renowned scholars seem to side with or are extremely pacifist about what is happening in Palestine?"
+    },
+    {
+      "start": 1320,
+      "end": 1417,
+      "title": "Why don’t you (the speaker) call out Muslim regimes that are supporting Israel?"
+    },
+    {
+      "start": 1417,
+      "end": 1850,
+      "title": "In the American court system, when the wife files for divorce and the husband doesn’t — is the divorce Islamically valid?"
+    },
+    {
+      "start": 1850,
+      "end": 1910,
+      "title": "I’m feeling very guilty that we’re not able to help (referring to Gaza/Palestine). All we can do is pray and make a donation. I’m scared of facing Allah and having to answer for the fact that we didn’t do anything — what should we do?"
+    },
+    {
+      "start": 1910,
+      "end": 1975,
+      "title": "Is taking masjid property unethical? Is it halal for me to charge my cellphone in the masjid?"
+    },
+    {
+      "start": 1975,
+      "end": 2095,
+      "title": "In every Q&A there are questions about second wife, Why do men find the topic of second marriages so amusing when their wives don’t?"
+    },
+    {
+      "start": 2095,
+      "end": 2210,
+      "title": "If someone faints during salah, but a physician is in another row, are we allowed to walk through and interrupt someone’s salah?"
+    },
+    {
+      "start": 2210,
+      "end": 2231,
+      "title": "Can an imam lead two Jumu’ah prayers in one masjid?"
+    },
+    {
+      "start": 2231,
+      "end": 2338,
+      "title": "Why don’t we have any knowledgeable sisters in our community? Don’t we have a sheikha in our community?"
+    },
+    {
+      "start": 2338,
+      "end": 2377,
+      "title": "Will EPIC (the masjid) ever go back to having three Jumu’ah prayers?"
+    },
+    {
+      "start": 2377,
+      "end": 2745,
+      "title": "With Muslims being encouraged to be politically active and more running for office (like the one in New York), how do we admire their political engagement without normalizing their un-Islamic views or behaviors?"
+    },
+    {
+      "start": 2745,
+      "end": 3085,
+      "title": "It's difficult enough being in a desi marriage. I don’t know how to please my mother and my wife — any tips on how to win an argument between them?"
+    }
+  ]
 }

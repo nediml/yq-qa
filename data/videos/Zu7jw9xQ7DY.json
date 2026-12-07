@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2590.0,
-  "chapters": []
+  "uploadDate": "2026-11-20",
+  "duration": 2590,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 277,
+      "title": "Opening and announcements"
+    },
+    {
+      "start": 277,
+      "end": 410,
+      "title": "Navigating modern distractions"
+    },
+    {
+      "start": 410,
+      "end": 727,
+      "title": "The role of salah in peace"
+    },
+    {
+      "start": 727,
+      "end": 1045,
+      "title": "The power of dhikr and Quran"
+    },
+    {
+      "start": 1045,
+      "end": 1644,
+      "title": "Cultivating a pure heart"
+    },
+    {
+      "start": 1644,
+      "end": 2018,
+      "title": "Justice and global empathy"
+    },
+    {
+      "start": 2018,
+      "end": 2507,
+      "title": "Closing prayer and rituals"
+    },
+    {
+      "start": 2507,
+      "end": 2590,
+      "title": "Final community requests"
+    }
+  ]
 }

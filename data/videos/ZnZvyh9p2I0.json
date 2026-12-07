@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 5824.0,
-  "chapters": []
+  "uploadDate": "2020-07-25",
+  "duration": 5823,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 428,
+      "title": "Introduction Abdul Rehman Bashir"
+    },
+    {
+      "start": 428,
+      "end": 1775,
+      "title": "Shaykh Dr. Yasir Qadhi"
+    },
+    {
+      "start": 1775,
+      "end": 3295,
+      "title": "Imam Azhar Subedar"
+    },
+    {
+      "start": 3295,
+      "end": 3790,
+      "title": "Sheikh Omar Suleiman"
+    },
+    {
+      "start": 3790,
+      "end": 5015,
+      "title": "imam Shpendim"
+    },
+    {
+      "start": 5015,
+      "end": 5823,
+      "title": "Imam Salah Mehmood"
+    }
+  ]
 }
