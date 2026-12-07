@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3239.0,
-  "chapters": []
+  "uploadDate": "2021-03-17",
+  "duration": 3239,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 45,
+      "title": "Intro"
+    },
+    {
+      "start": 45,
+      "end": 1675,
+      "title": "What are the etiquettes of the new born baby?"
+    },
+    {
+      "start": 1675,
+      "end": 2184,
+      "title": "How to calculate zakat for my business goods where inventory has not arrived?"
+    },
+    {
+      "start": 2184,
+      "end": 2620,
+      "title": "What is to be done when there is a mistake during the Quran recitation in Salah and was confirmed after the Salah was completed?"
+    },
+    {
+      "start": 2620,
+      "end": 3239,
+      "title": "Is it better to pray Taraweeh during the pandemic at the Masjid or to pray at home?"
+    }
+  ]
 }

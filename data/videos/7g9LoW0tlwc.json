@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4375.0,
-  "chapters": []
+  "uploadDate": "2022-10-04",
+  "duration": 4375,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 224,
+      "title": "Introduction and speakers"
+    },
+    {
+      "start": 224,
+      "end": 570,
+      "title": "Advice for married couples"
+    },
+    {
+      "start": 570,
+      "end": 1011,
+      "title": "Key strategies for success"
+    },
+    {
+      "start": 1011,
+      "end": 1373,
+      "title": "Empathy and communication"
+    },
+    {
+      "start": 1373,
+      "end": 1916,
+      "title": "Taking personal responsibility"
+    },
+    {
+      "start": 1916,
+      "end": 4375,
+      "title": "Question and answer session"
+    }
+  ]
 }

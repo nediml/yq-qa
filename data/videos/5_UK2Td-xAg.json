@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2891.0,
-  "chapters": []
+  "uploadDate": "2022-05-27",
+  "duration": 2890,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "Announcements"
+    },
+    {
+      "start": 128,
+      "end": 343,
+      "title": "Athan"
+    },
+    {
+      "start": 343,
+      "end": 2270,
+      "title": "Khutbah Begins"
+    },
+    {
+      "start": 2270,
+      "end": 2890,
+      "title": "Salat"
+    }
+  ]
 }

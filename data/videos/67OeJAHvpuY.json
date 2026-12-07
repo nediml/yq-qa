@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2683.0,
-  "chapters": []
+  "uploadDate": "2026-11-08",
+  "duration": 2683,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 233,
+      "title": "Masjid and community"
+    },
+    {
+      "start": 233,
+      "end": 818,
+      "title": "Reflections on elections"
+    },
+    {
+      "start": 818,
+      "end": 973,
+      "title": "Islamophobia and truth"
+    },
+    {
+      "start": 973,
+      "end": 1259,
+      "title": "Money and politics"
+    },
+    {
+      "start": 1259,
+      "end": 1384,
+      "title": "Integrity over money"
+    },
+    {
+      "start": 1384,
+      "end": 1629,
+      "title": "The Gaza influence"
+    },
+    {
+      "start": 1629,
+      "end": 1845,
+      "title": "Finding unexpected allies"
+    },
+    {
+      "start": 1845,
+      "end": 2347,
+      "title": "Political engagement"
+    },
+    {
+      "start": 2347,
+      "end": 2683,
+      "title": "Future outlook"
+    }
+  ]
 }

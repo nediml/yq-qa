@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 895.0,
-  "chapters": []
+  "uploadDate": "2023-08-27",
+  "duration": 894,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Five aspects of Dunya"
+    },
+    {
+      "start": 69,
+      "end": 255,
+      "title": "Defining the five categories"
+    },
+    {
+      "start": 255,
+      "end": 466,
+      "title": "Stages of life"
+    },
+    {
+      "start": 466,
+      "end": 720,
+      "title": "The metaphor of rain"
+    },
+    {
+      "start": 720,
+      "end": 894,
+      "title": "The true nature of Dunya"
+    }
+  ]
 }
