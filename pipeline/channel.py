@@ -6,7 +6,8 @@ The site shows the channel's playlists in the channel's own order. Playlists tha
 match `exclude_playlists` in sources.yaml (translations, recitations, #Shorts) and
 every Short are left out. Uploads in no playlist go under "other". Extra Q&A
 playlists from other channels (sources.yaml `playlists`, ingested by ingest.py)
-are listed under "extra".
+are listed under "extra", and so are the `feeds`: his talks on other channels
+(EPIC Masjid, Lighthouse DFW) uploaded since the feed's `since` date.
 
 A new video gets a stub with what the listing gives (title, duration, channel).
 run.py fills in the upload date and chapters when it downloads the audio.
@@ -17,7 +18,7 @@ import sys
 
 import yt_dlp
 
-from common import CHANNEL, VIDEOS, load_yaml, read_json, videos, write_json
+from common import CHANNEL, ROOT, VIDEOS, load_yaml, read_json, videos, write_json
 
 FLAT = {"quiet": True, "no_warnings": True, "skip_download": True,
         "extract_flat": "in_playlist", "ignoreerrors": True,
@@ -30,6 +31,54 @@ def flat(url: str) -> list[dict]:
         info = ydl.extract_info(url, download=False) or {}
     # Private and deleted entries come back without a duration.
     return [e for e in info.get("entries") or [] if e and e.get("id") and e.get("duration")]
+
+
+def feeds(src: dict, names: dict) -> int:
+    """Stub new uploads naming him on other channels (sources.yaml `feeds`).
+
+    A feed takes uploads from its channel's tabs dated on or after `since` (YouTube's
+    approximate "2 days ago" dates). `match: title` keeps titles matching `speaker_match`;
+    `match: description` also reads the description of the others (one request each;
+    rejected ids are cached in work/feed_rejected.json)."""
+    speaker = re.compile(src["speaker_match"])
+    cache = ROOT / "work" / "feed_rejected.json"
+    rejected = set(read_json(cache)) if cache.exists() else set()
+    added = 0
+    for f in src.get("feeds") or []:
+        since = datetime.date.fromisoformat(str(f["since"]))
+        es = []
+        for tab in f.get("tabs") or ["videos"]:
+            es += flat(f"https://www.youtube.com/@{f['channel']}/{tab}")
+        n = 0
+        for e in es:
+            vid = e["id"]
+            ts = e.get("timestamp")
+            if (VIDEOS / f"{vid}.json").exists() or vid in rejected:
+                continue
+            if ts and datetime.date.fromtimestamp(ts) < since - datetime.timedelta(days=1):
+                continue
+            title = (e.get("title") or "").strip()
+            ok = bool(speaker.search(title))
+            if not ok and f.get("match") == "description":
+                with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True}) as ydl:
+                    try:
+                        info = ydl.extract_info(f"https://www.youtube.com/watch?v={vid}", download=False) or {}
+                    except yt_dlp.utils.DownloadError:
+                        continue  # not out yet (premiere) or gone: try again tomorrow
+                ok = bool(speaker.search(info.get("description") or ""))
+            if not ok:
+                rejected.add(vid)
+                continue
+            write_json(VIDEOS / f"{vid}.json", {
+                "id": vid, "title": title, "channel": names.get(f["channel"], f["channel"]),
+                "channelHandle": f["channel"], "playlists": [f["id"]], "uploadDate": None,
+                "duration": e.get("duration"), "chapters": []})
+            n += 1
+        print(f"  feed {f['title']}: {len(es)} listed, {n} new", file=sys.stderr)
+        added += n
+    cache.parent.mkdir(exist_ok=True)
+    write_json(cache, sorted(rejected))
+    return added
 
 
 def main() -> int:
@@ -90,6 +139,8 @@ def main() -> int:
             added += 1
         write_json(path, v)
 
+    added += feeds(src, names)
+
     # Older files (EPIC Q&A Night etc.) move from `playlist` to `playlists` too.
     for v in videos():
         if "playlist" in v:
@@ -98,6 +149,12 @@ def main() -> int:
             write_json(VIDEOS / f"{v['id']}.json", v)
 
     extra = []
+    for f in src.get("feeds") or []:
+        vs = sorted((v for v in videos() if f["id"] in v.get("playlists", [])),
+                    key=lambda v: v.get("uploadDate") or "", reverse=True)
+        if vs:
+            extra.append({"id": f["id"], "title": f["title"], "channel": names.get(f["channel"], f["channel"]),
+                          "url": f"https://www.youtube.com/@{f['channel']}/videos", "videos": [v["id"] for v in vs]})
     for p in src.get("playlists") or []:
         if p["id"] in channel_ids:
             continue

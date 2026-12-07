@@ -30,7 +30,7 @@ const answers = p.videos.reduce((n, v) => n + inVideo(v.id).length, 0);
       <div class="actions">
         <a class="btn light" id="pl-go" href={url(`/video/${p.videos[0].id}/`)}><Icon name="play" /><span>Play first</span></a>
         {p.kind !== 'other' && (
-          <a class="btn ghost" href={`https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
+          <a class="btn ghost" href={p.href ?? `https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener"><Icon name="external" />YouTube</a>
         )}
       </div>
     </aside>

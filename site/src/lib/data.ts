@@ -17,7 +17,7 @@ export interface Video {
   playlists: string[]; uploadDate: string | null; duration: number; chapters: Chapter[];
 }
 export interface Playlist {
-  id: string; title: string; channel: string;
+  id: string; title: string; channel: string; href?: string;  // href: YouTube page when not a playlist
   kind: 'channel' | 'other' | 'extra';  // his channel's playlists, his uploads in none, other channels' Q&A
   videos: Video[];
 }
@@ -119,7 +119,7 @@ export const alsoOn = (questionId: string) =>
 const channelFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/channel.json'), 'utf8')) as {
   playlists: { id: string; title: string; videos: string[] }[];
   other: string[];
-  extra: { id: string; title: string; channel: string; videos: string[] }[];
+  extra: { id: string; title: string; channel: string; url?: string; videos: string[] }[];
   uploads?: [string, string | null][];  // newest first, approximate dates
   avatar?: string | null;
 };
@@ -132,7 +132,7 @@ export const otherUploads: Playlist = {
   id: 'other', title: 'Other uploads', channel: 'Yasir Qadhi', kind: 'other', videos: resolve(channelFile.other),
 };
 export const extraPlaylists: Playlist[] = channelFile.extra.map((p) => ({
-  id: p.id, title: p.title, channel: p.channel, kind: 'extra', videos: resolve(p.videos),
+  id: p.id, title: p.title, channel: p.channel, href: p.url, kind: 'extra', videos: resolve(p.videos),
 }));
 export const allPlaylists = [...channelPlaylists, otherUploads, ...extraPlaylists];
 // sources.yaml qa_playlists: their videos are edited into Q&A answers (dedupe.py, EDITING.md).

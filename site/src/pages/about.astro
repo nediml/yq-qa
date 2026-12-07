@@ -45,10 +45,11 @@ import { extraPlaylists, SCHOLAR, url } from '../lib/data';
     <h2>Sources</h2>
     <ul>
       {extraPlaylists.map((p) => (
-        <li><a href={`https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener">{p.title}</a> ({p.channel})</li>
+        <li><a href={p.href ?? `https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener">{p.title}</a> ({p.channel})</li>
       ))}
       <li><a href="https://www.youtube.com/@YasirQadhi" target="_blank" rel="noopener">Yasir Qadhi on YouTube</a></li>
       <li><a href="https://www.youtube.com/@EPICMasjid" target="_blank" rel="noopener">EPIC Masjid on YouTube</a></li>
+      <li><a href="https://www.youtube.com/@Lighthouse-dfw" target="_blank" rel="noopener">Lighthouse DFW on YouTube</a></li>
       <li><a href="https://www.youtube.com/@MemphisIslamicCenter" target="_blank" rel="noopener">Memphis Islamic Center on YouTube</a></li>
     </ul>
   </div>

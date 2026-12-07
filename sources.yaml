@@ -35,6 +35,25 @@ channels:
   YasirQadhi: Yasir Qadhi
   EPICMasjid: EPIC Masjid
   MemphisIslamicCenter: Memphis Islamic Center
+  Lighthouse-dfw: Lighthouse DFW
+
+# His talks on other channels, outside any playlist above. channel.py stubs uploads
+# dated on/after `since`; older ones were backfilled by hand on 2026-12-07 (title +
+# duration audit). `match: description` also checks the description, for channels
+# whose titles often leave out the speaker. Dedupe against his channel comes later.
+feeds:
+  - id: epic-masjid
+    title: EPIC Masjid
+    channel: EPICMasjid
+    tabs: [videos, streams]
+    match: title
+    since: 2026-12-07
+  - id: lighthouse-dfw
+    title: Lighthouse DFW
+    channel: Lighthouse-dfw
+    tabs: [videos]
+    match: description
+    since: 2026-12-07
 
 playlists:
   - id: PLYZxc42QNctU5eNYDR02fdqWl900PQCH3
