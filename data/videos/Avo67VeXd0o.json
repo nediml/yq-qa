@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1384.0,
-  "chapters": []
+  "uploadDate": "2023-10-01",
+  "duration": 1383,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 120,
+      "end": 473,
+      "title": "The psychology of differences"
+    },
+    {
+      "start": 473,
+      "end": 917,
+      "title": "Historical perspective"
+    },
+    {
+      "start": 917,
+      "end": 1118,
+      "title": "The importance of context"
+    },
+    {
+      "start": 1118,
+      "end": 1383,
+      "title": "Conclusion and call for unity"
+    }
+  ]
 }

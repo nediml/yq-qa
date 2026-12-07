@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3440.0,
-  "chapters": []
+  "uploadDate": "2023-10-13",
+  "duration": 3440,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 184,
+      "title": "Athan"
+    },
+    {
+      "start": 184,
+      "end": 2328,
+      "title": "Khutbah 1"
+    },
+    {
+      "start": 2328,
+      "end": 2858,
+      "title": "Khutbah 2"
+    },
+    {
+      "start": 2858,
+      "end": 3070,
+      "title": "Salah"
+    },
+    {
+      "start": 3070,
+      "end": 3440,
+      "title": "Duaa - e - Qunoot"
+    }
+  ]
 }

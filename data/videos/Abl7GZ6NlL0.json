@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3008.0,
-  "chapters": []
+  "uploadDate": "2019-05-25",
+  "duration": 3008,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 165,
+      "title": "Opening and announcements"
+    },
+    {
+      "start": 165,
+      "end": 523,
+      "title": "Zakat on land and property"
+    },
+    {
+      "start": 523,
+      "end": 971,
+      "title": "Introduction to Surah Al-Qadr"
+    },
+    {
+      "start": 971,
+      "end": 1205,
+      "title": "Meaning of Al-Qadr (grandeur)"
+    },
+    {
+      "start": 1205,
+      "end": 1456,
+      "title": "Meaning of Al-Qadr (destiny)"
+    },
+    {
+      "start": 1456,
+      "end": 1598,
+      "title": "The greatness of the night"
+    },
+    {
+      "start": 1598,
+      "end": 1794,
+      "title": "Reward and significance"
+    },
+    {
+      "start": 1794,
+      "end": 2109,
+      "title": "Determining the date"
+    },
+    {
+      "start": 2109,
+      "end": 2301,
+      "title": "Descent of the angels"
+    },
+    {
+      "start": 2301,
+      "end": 2529,
+      "title": "Peace and final summary"
+    },
+    {
+      "start": 2529,
+      "end": 3008,
+      "title": "Signs and actions"
+    }
+  ]
 }

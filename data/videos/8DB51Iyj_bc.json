@@ -6,7 +6,78 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4102.0,
-  "chapters": []
+  "uploadDate": "2019-09-06",
+  "duration": 4102,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 9,
+      "end": 300,
+      "title": "Overview of prophetic wars"
+    },
+    {
+      "start": 300,
+      "end": 535,
+      "title": "Continual battles and Mahdi"
+    },
+    {
+      "start": 535,
+      "end": 640,
+      "title": "Internal conflict and civil war"
+    },
+    {
+      "start": 640,
+      "end": 1265,
+      "title": "Major wars and precursors"
+    },
+    {
+      "start": 1265,
+      "end": 1636,
+      "title": "Battle of Dabiq and Dajjal"
+    },
+    {
+      "start": 1636,
+      "end": 1807,
+      "title": "Significance of Balad al-Sham"
+    },
+    {
+      "start": 1807,
+      "end": 2000,
+      "title": "Unity and alliance formation"
+    },
+    {
+      "start": 2000,
+      "end": 2153,
+      "title": "The Mahdi's leadership"
+    },
+    {
+      "start": 2153,
+      "end": 2551,
+      "title": "Conquest of Constantinople"
+    },
+    {
+      "start": 2551,
+      "end": 2984,
+      "title": "Miraculous conquest by believers"
+    },
+    {
+      "start": 2984,
+      "end": 3530,
+      "title": "Alliances and final battles"
+    },
+    {
+      "start": 3530,
+      "end": 3720,
+      "title": "Christian view of Armageddon"
+    },
+    {
+      "start": 3720,
+      "end": 4102,
+      "title": "Political impact of theology"
+    }
+  ]
 }

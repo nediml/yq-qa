@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2120.0,
-  "chapters": []
+  "uploadDate": "2024-12-24",
+  "duration": 2119,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 75,
+      "title": "Introduction to Isa in Quran"
+    },
+    {
+      "start": 75,
+      "end": 177,
+      "title": "Miracles and life of Jesus"
+    },
+    {
+      "start": 177,
+      "end": 372,
+      "title": "The ascension and crucifixion"
+    },
+    {
+      "start": 372,
+      "end": 575,
+      "title": "Substitution theory"
+    },
+    {
+      "start": 575,
+      "end": 791,
+      "title": "Unique Quranic stories"
+    },
+    {
+      "start": 791,
+      "end": 885,
+      "title": "Early mentions in the Quran"
+    },
+    {
+      "start": 885,
+      "end": 1054,
+      "title": "Compassionate followers"
+    },
+    {
+      "start": 1054,
+      "end": 1319,
+      "title": "Refutation of divinity"
+    },
+    {
+      "start": 1319,
+      "end": 1667,
+      "title": "Historical sects of Christianity"
+    },
+    {
+      "start": 1667,
+      "end": 1970,
+      "title": "Constantine and the Trinity"
+    },
+    {
+      "start": 1970,
+      "end": 2119,
+      "title": "Guidance on holiday celebrations"
+    }
+  ]
 }

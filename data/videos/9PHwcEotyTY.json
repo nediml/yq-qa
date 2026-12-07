@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2120.0,
-  "chapters": []
+  "uploadDate": "2024-05-10",
+  "duration": 2120,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 186,
+      "title": "Athan"
+    },
+    {
+      "start": 186,
+      "end": 1740,
+      "title": "Khutbah"
+    },
+    {
+      "start": 1740,
+      "end": 2120,
+      "title": "Salah"
+    }
+  ]
 }

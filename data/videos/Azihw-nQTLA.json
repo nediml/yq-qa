@@ -6,7 +6,18 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 530.0,
-  "chapters": []
+  "uploadDate": "2026-06-13",
+  "duration": 530,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 211,
+      "title": "Islamic guidance on sports"
+    },
+    {
+      "start": 211,
+      "end": 530,
+      "title": "Addressing media hypocrisy"
+    }
+  ]
 }

@@ -6,7 +6,83 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4130.0,
-  "chapters": []
+  "uploadDate": "2024-11-13",
+  "duration": 4130,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 211,
+      "title": "Introduction"
+    },
+    {
+      "start": 211,
+      "end": 498,
+      "title": "Aat"
+    },
+    {
+      "start": 498,
+      "end": 570,
+      "title": "Zena Davis"
+    },
+    {
+      "start": 570,
+      "end": 960,
+      "title": "Inshallah"
+    },
+    {
+      "start": 960,
+      "end": 1428,
+      "title": "The Challenge"
+    },
+    {
+      "start": 1428,
+      "end": 1905,
+      "title": "The Miracle of the Quran"
+    },
+    {
+      "start": 1905,
+      "end": 2027,
+      "title": "The Story of the Companion"
+    },
+    {
+      "start": 2027,
+      "end": 2253,
+      "title": "Miracles of the Quran"
+    },
+    {
+      "start": 2253,
+      "end": 2303,
+      "title": "Not everyone has memorized the Quran"
+    },
+    {
+      "start": 2303,
+      "end": 2572,
+      "title": "Its just the beginning"
+    },
+    {
+      "start": 2572,
+      "end": 2784,
+      "title": "My story"
+    },
+    {
+      "start": 2784,
+      "end": 2890,
+      "title": "University"
+    },
+    {
+      "start": 2890,
+      "end": 2975,
+      "title": "Food"
+    },
+    {
+      "start": 2975,
+      "end": 3232,
+      "title": "Biggest difficulty"
+    },
+    {
+      "start": 3232,
+      "end": 4130,
+      "title": "No beatings allowed"
+    }
+  ]
 }

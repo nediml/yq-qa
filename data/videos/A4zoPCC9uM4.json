@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1932.0,
-  "chapters": []
+  "uploadDate": "2025-09-05",
+  "duration": 1932,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 75,
+      "title": "Introduction to the prophet"
+    },
+    {
+      "start": 75,
+      "end": 375,
+      "title": "Honoring the messenger"
+    },
+    {
+      "start": 375,
+      "end": 525,
+      "title": "Obedience as allegiance"
+    },
+    {
+      "start": 525,
+      "end": 854,
+      "title": "Manifesting respect"
+    },
+    {
+      "start": 854,
+      "end": 1097,
+      "title": "Loving the prophet"
+    },
+    {
+      "start": 1097,
+      "end": 1500,
+      "title": "Salawat and poetry"
+    },
+    {
+      "start": 1500,
+      "end": 1932,
+      "title": "Unity in community"
+    }
+  ]
 }

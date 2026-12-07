@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3288.0,
-  "chapters": []
+  "uploadDate": "2021-03-24",
+  "duration": 3287,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 30,
+      "title": "Intro"
+    },
+    {
+      "start": 30,
+      "end": 1307,
+      "title": "How can we defend the Islamic zabihah halal slaughter when France is making a bill against it?"
+    },
+    {
+      "start": 1307,
+      "end": 1780,
+      "title": "Whos responsibility is it financially to take care of our elderly father?"
+    },
+    {
+      "start": 1780,
+      "end": 2000,
+      "title": "Can a medicine taken under the tongue be taken during fasting?"
+    },
+    {
+      "start": 2000,
+      "end": 2370,
+      "title": "Can zakat be given to organization doing cancer research?"
+    },
+    {
+      "start": 2370,
+      "end": 2943,
+      "title": "Can zakat be given to build a masjid in western lands?"
+    },
+    {
+      "start": 2943,
+      "end": 3287,
+      "title": "Should we give Zakat to local charities or over seas charities?"
+    }
+  ]
 }

@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1256.0,
-  "chapters": []
+  "uploadDate": "2023-08-20",
+  "duration": 1256,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 197,
+      "title": "Introduction"
+    },
+    {
+      "start": 197,
+      "end": 497,
+      "title": "Complaining to Allah"
+    },
+    {
+      "start": 497,
+      "end": 744,
+      "title": "The Perfection of Iman"
+    },
+    {
+      "start": 744,
+      "end": 1256,
+      "title": "Examples of Complaining"
+    }
+  ]
 }

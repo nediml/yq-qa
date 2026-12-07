@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1384.0,
-  "chapters": []
+  "uploadDate": "2024-05-19",
+  "duration": 1383,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Introduction to Surah Yusuf"
+    },
+    {
+      "start": 74,
+      "end": 153,
+      "title": "The foundation of love"
+    },
+    {
+      "start": 153,
+      "end": 306,
+      "title": "Building trust and openness"
+    },
+    {
+      "start": 306,
+      "end": 512,
+      "title": "The danger of favoritism"
+    },
+    {
+      "start": 512,
+      "end": 627,
+      "title": "Understanding youth maturity"
+    },
+    {
+      "start": 627,
+      "end": 695,
+      "title": "Parental intuition"
+    },
+    {
+      "start": 695,
+      "end": 867,
+      "title": "Maintaining family ties"
+    },
+    {
+      "start": 867,
+      "end": 996,
+      "title": "The trap of jealousy"
+    },
+    {
+      "start": 996,
+      "end": 1077,
+      "title": "The power of forgiveness"
+    },
+    {
+      "start": 1077,
+      "end": 1182,
+      "title": "Recognizing Shaytan's influence"
+    },
+    {
+      "start": 1182,
+      "end": 1383,
+      "title": "Leading by example"
+    }
+  ]
 }

@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1026.0,
-  "chapters": []
+  "uploadDate": "2021-08-22",
+  "duration": 1025,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 142,
+      "title": "The name of Allah"
+    },
+    {
+      "start": 142,
+      "end": 288,
+      "title": "Physical covering"
+    },
+    {
+      "start": 288,
+      "end": 448,
+      "title": "Concealing personal sins"
+    },
+    {
+      "start": 448,
+      "end": 793,
+      "title": "Covering others' faults"
+    },
+    {
+      "start": 793,
+      "end": 1025,
+      "title": "Prophetic dua and reward"
+    }
+  ]
 }

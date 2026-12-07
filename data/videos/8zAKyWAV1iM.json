@@ -6,7 +6,83 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 5301.0,
-  "chapters": []
+  "uploadDate": "2024-10-16",
+  "duration": 5301,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 145,
+      "title": "Intro"
+    },
+    {
+      "start": 145,
+      "end": 168,
+      "title": "Topics"
+    },
+    {
+      "start": 168,
+      "end": 2044,
+      "title": "Is participating in Democracy Shirk? Bid'ah? Kufr?"
+    },
+    {
+      "start": 2044,
+      "end": 2091,
+      "title": "Summary of answer"
+    },
+    {
+      "start": 2091,
+      "end": 2716,
+      "title": "What if both candidates are evil?"
+    },
+    {
+      "start": 2716,
+      "end": 2845,
+      "title": "Will you vote for Kamala or Trump?"
+    },
+    {
+      "start": 2845,
+      "end": 3070,
+      "title": "3rd party"
+    },
+    {
+      "start": 3070,
+      "end": 3333,
+      "title": "3rd party might help in the future, but what about the next 4 years?"
+    },
+    {
+      "start": 3333,
+      "end": 3963,
+      "title": "What kind of party do you prefer?"
+    },
+    {
+      "start": 3963,
+      "end": 4110,
+      "title": "Do you prefer to deal with nice hypocrites or honest bigots?"
+    },
+    {
+      "start": 4110,
+      "end": 4689,
+      "title": "How did Muslim leaders solve these issues in the past?"
+    },
+    {
+      "start": 4689,
+      "end": 4730,
+      "title": "Advice to youngsters"
+    },
+    {
+      "start": 4730,
+      "end": 4897,
+      "title": "Was all this effort in vain?"
+    },
+    {
+      "start": 4897,
+      "end": 5168,
+      "title": "What does the future for Muslims in America look like?"
+    },
+    {
+      "start": 5168,
+      "end": 5301,
+      "title": "Conclusion and Outro"
+    }
+  ]
 }

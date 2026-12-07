@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1817.0,
-  "chapters": []
+  "uploadDate": "2022-03-04",
+  "duration": 1816,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 44,
+      "title": "Introduction to the khutbah"
+    },
+    {
+      "start": 44,
+      "end": 162,
+      "title": "Analyzing events through faith"
+    },
+    {
+      "start": 162,
+      "end": 430,
+      "title": "The necessity of compassion"
+    },
+    {
+      "start": 430,
+      "end": 560,
+      "title": "The reality of human nature"
+    },
+    {
+      "start": 560,
+      "end": 803,
+      "title": "Ethics of war in Islam"
+    },
+    {
+      "start": 803,
+      "end": 1565,
+      "title": "Addressing double standards"
+    },
+    {
+      "start": 1565,
+      "end": 1816,
+      "title": "Spiritual preparation"
+    }
+  ]
 }

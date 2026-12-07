@@ -6,7 +6,93 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1863.0,
-  "chapters": []
+  "uploadDate": "2023-12-01",
+  "duration": 1863,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 420,
+      "title": "Introduction"
+    },
+    {
+      "start": 420,
+      "end": 647,
+      "title": "Pleasures of Jenna"
+    },
+    {
+      "start": 647,
+      "end": 782,
+      "title": "Benefits of Jenna"
+    },
+    {
+      "start": 782,
+      "end": 877,
+      "title": "Khadijah"
+    },
+    {
+      "start": 877,
+      "end": 1077,
+      "title": "Hadiths"
+    },
+    {
+      "start": 1077,
+      "end": 1152,
+      "title": "Blessings"
+    },
+    {
+      "start": 1152,
+      "end": 1535,
+      "title": "Where did Allah put us"
+    },
+    {
+      "start": 1535,
+      "end": 1545,
+      "title": "Praise is due to Allah"
+    },
+    {
+      "start": 1545,
+      "end": 1565,
+      "title": "Responsibilities of Muslims"
+    },
+    {
+      "start": 1565,
+      "end": 1585,
+      "title": "Importance of raising children in an Islamic environment"
+    },
+    {
+      "start": 1585,
+      "end": 1605,
+      "title": "Primary mechanisms of raising children"
+    },
+    {
+      "start": 1605,
+      "end": 1625,
+      "title": "School environment"
+    },
+    {
+      "start": 1625,
+      "end": 1645,
+      "title": "Importance of education"
+    },
+    {
+      "start": 1645,
+      "end": 1665,
+      "title": "Likeminded people"
+    },
+    {
+      "start": 1665,
+      "end": 1685,
+      "title": "Prioritize schools"
+    },
+    {
+      "start": 1685,
+      "end": 1765,
+      "title": "No Islamic schools"
+    },
+    {
+      "start": 1765,
+      "end": 1863,
+      "title": "Prioritize"
+    }
+  ]
 }
