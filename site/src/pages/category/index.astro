@@ -2,6 +2,7 @@
 import TopicSeenScript from '../../components/TopicSeenScript.astro';
 import Base from '../../layouts/Base.astro';
 import Search from '../../components/Search.astro';
+import LatestAnswers from '../../components/LatestAnswers.astro';
 import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
 ---
 <Base title="Q&A topics" section="topics">
@@ -11,6 +12,10 @@ import { categories, inCategory, questions, url, hueOf } from '../../lib/data';
     <p class="lede">{questions.length.toLocaleString('en-US')} questions from his Q&amp;A sessions, each written up as an edited answer and filed under one topic.</p>
   </header>
   <div style="margin-bottom:28px"><Search scope="Q&A" /></div>
+  <div class="hide-when-searching">
+    <LatestAnswers />
+    <div class="section-head"><h2>Topics</h2></div>
+  </div>
   <div class="topics hide-when-searching">
     {categories.map((c) => (
       <div class="card topic" data-topic={c.slug}>

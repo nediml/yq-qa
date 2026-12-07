@@ -13,7 +13,7 @@ export function getStaticPaths() {
 }
 const { items, current, total } = Astro.props;
 ---
-<Base title={current > 1 ? `Latest answers — page ${current}` : 'Latest answers'} section="latest">
+<Base title={current > 1 ? `Latest answers — page ${current}` : 'Latest answers'} section="topics">
   <header class="page-head">
     <span class="eyebrow">Q&amp;A</span>
     <h1>Latest answers</h1>

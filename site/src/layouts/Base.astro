@@ -6,7 +6,7 @@ import { url } from '../lib/data';
 interface Props {
   title?: string; description?: string;
   image?: string;             // absolute URL of a 16:9 picture for link previews (a video thumbnail)
-  section?: 'home' | 'playlists' | 'topics' | 'latest' | 'saved' | 'about' | 'search';
+  section?: 'home' | 'playlists' | 'topics' | 'saved' | 'about' | 'search';
   compact?: boolean;          // the side navigation stays a rail (watch page)
   width?: 'wide' | 'narrow';
 }
@@ -22,7 +22,6 @@ const nav = [
   { href: '/', label: 'Home', short: 'Home', key: 'home', icon: 'home' },
   { href: '/playlists/', label: 'Playlists', short: 'Playlists', key: 'playlists', icon: 'playlists' },
   { href: '/category/', label: 'Q&A topics', short: 'Q&A', key: 'topics', icon: 'qa' },
-  { href: '/latest/', label: 'Latest answers', short: 'Latest', key: 'latest', icon: 'latest' },
   { href: '/saved/', label: 'Saved', short: 'Saved', key: 'saved', icon: 'saved' },
   { href: '/about/', label: 'About', short: 'About', key: 'about', icon: 'about' },
 ];

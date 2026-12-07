@@ -3,9 +3,10 @@ import Base from '../layouts/Base.astro';
 import Search from '../components/Search.astro';
 import PlaylistCard from '../components/PlaylistCard.astro';
 import Icon from '../components/Icon.astro';
+import LatestAnswers from '../components/LatestAnswers.astro';
 import {
   url, channelPlaylists, otherUploads, extraPlaylists, hours, byLatest, questions, categories, inCategory,
-  category, mmss, hueOf, SCHOLAR,
+  hueOf, SCHOLAR,
 } from '../lib/data';
 
 // The Q&A playlist leads; the rest go by their newest video, newest first.
@@ -15,7 +16,6 @@ const ordered = [...shown.filter((p) => p.id === FIRST), ...shown.filter((p) => 
 
 const indexVideos = [...new Map([...channelPlaylists, otherUploads].flatMap((p) => p.videos).map((v) => [v.id, v])).values()];
 const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
-const newest = questions.slice(0, 12);
 const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCategory(a.slug).length).slice(0, 6);
 ---
 <Base section="home">
@@ -36,18 +36,7 @@ const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCate
       <div class="shelf videos" id="continue-shelf"></div>
     </section>
 
-    <section class="section">
-      <div class="section-head"><h2>Latest answers</h2><a href={url('/latest/')}>See all ›</a></div>
-      <div class="shelf">
-        {newest.map((q) => (
-          <a class="card qcard" href={url(`/q/${q.slug}/`)} data-qslug={q.slug}>
-            <div class="meta"><span class="chip primary">{category(q.category).name}</span><span class="chip">▶ {mmss(q.start)}</span></div>
-            <h3 class="clamp-3">{q.question}</h3>
-            <p class="clamp-3">{q.excerpt}</p>
-          </a>
-        ))}
-      </div>
-    </section>
+    <LatestAnswers />
 
     <section class="section">
       <div class="section-head"><h2>Playlists</h2><a href={url('/playlists/')}>All {ordered.length} ›</a></div>
