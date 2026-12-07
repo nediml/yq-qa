@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 615.0,
-  "chapters": []
+  "uploadDate": "2025-03-07",
+  "duration": 615,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Introduction to Dua series"
+    },
+    {
+      "start": 64,
+      "end": 223,
+      "title": "The certainty of Dua response"
+    },
+    {
+      "start": 223,
+      "end": 414,
+      "title": "Dua as a means of victory"
+    },
+    {
+      "start": 414,
+      "end": 615,
+      "title": "Dua unites the Muslim community"
+    }
+  ]
 }

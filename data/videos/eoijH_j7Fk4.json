@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1782.0,
-  "chapters": []
+  "uploadDate": "2024-03-10",
+  "duration": 1782,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 162,
+      "title": "The collapse of the caliphate"
+    },
+    {
+      "start": 162,
+      "end": 384,
+      "title": "Introduction to current views"
+    },
+    {
+      "start": 384,
+      "end": 501,
+      "title": "Priorities for the Muslim Ummah"
+    },
+    {
+      "start": 501,
+      "end": 541,
+      "title": "The caliphate as a tool"
+    },
+    {
+      "start": 541,
+      "end": 591,
+      "title": "Living outside the caliphate"
+    },
+    {
+      "start": 591,
+      "end": 642,
+      "title": "Role models for Muslims abroad"
+    },
+    {
+      "start": 642,
+      "end": 1043,
+      "title": "Deconstructing romantic myths"
+    },
+    {
+      "start": 1043,
+      "end": 1055,
+      "title": "Military and political reality"
+    },
+    {
+      "start": 1055,
+      "end": 1213,
+      "title": "Criticizing armchair activists"
+    },
+    {
+      "start": 1213,
+      "end": 1223,
+      "title": "Unity and constructive effort"
+    },
+    {
+      "start": 1223,
+      "end": 1751,
+      "title": "A modern vision for unity"
+    },
+    {
+      "start": 1751,
+      "end": 1782,
+      "title": "Conclusion"
+    }
+  ]
 }

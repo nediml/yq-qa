@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2665.0,
-  "chapters": []
+  "uploadDate": "2022-07-29",
+  "duration": 2665,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 267,
+      "title": "Opening and announcements"
+    },
+    {
+      "start": 267,
+      "end": 307,
+      "title": "Introduction to friendship"
+    },
+    {
+      "start": 307,
+      "end": 639,
+      "title": "The value of good friends"
+    },
+    {
+      "start": 639,
+      "end": 850,
+      "title": "Etiquettes of friendship"
+    },
+    {
+      "start": 850,
+      "end": 1039,
+      "title": "Rights of a muslim friend"
+    },
+    {
+      "start": 1039,
+      "end": 1306,
+      "title": "Supporting your friend"
+    },
+    {
+      "start": 1306,
+      "end": 1544,
+      "title": "Maintaining the relationship"
+    },
+    {
+      "start": 1544,
+      "end": 1604,
+      "title": "Rights after death"
+    },
+    {
+      "start": 1604,
+      "end": 1931,
+      "title": "Everlasting friendship"
+    },
+    {
+      "start": 1931,
+      "end": 2072,
+      "title": "Plight of the Uyghurs"
+    },
+    {
+      "start": 2072,
+      "end": 2665,
+      "title": "Conclusion and prayers"
+    }
+  ]
 }

@@ -6,7 +6,73 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1868.0,
-  "chapters": []
+  "uploadDate": "2021-03-20",
+  "duration": 1867,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "The nature of intoxicants"
+    },
+    {
+      "start": 60,
+      "end": 233,
+      "title": "Addiction as idol worship"
+    },
+    {
+      "start": 233,
+      "end": 403,
+      "title": "The Islamic view on khamr"
+    },
+    {
+      "start": 403,
+      "end": 506,
+      "title": "The five goals of Sharia"
+    },
+    {
+      "start": 506,
+      "end": 673,
+      "title": "Preserving the intellect"
+    },
+    {
+      "start": 673,
+      "end": 833,
+      "title": "Faith as a preventative"
+    },
+    {
+      "start": 833,
+      "end": 974,
+      "title": "The role of parents"
+    },
+    {
+      "start": 974,
+      "end": 1154,
+      "title": "Addressing modern drugs"
+    },
+    {
+      "start": 1154,
+      "end": 1323,
+      "title": "Medical exceptions"
+    },
+    {
+      "start": 1323,
+      "end": 1441,
+      "title": "The decline in values"
+    },
+    {
+      "start": 1441,
+      "end": 1605,
+      "title": "Cultivating faith effectively"
+    },
+    {
+      "start": 1605,
+      "end": 1738,
+      "title": "Lessons from failed bans"
+    },
+    {
+      "start": 1738,
+      "end": 1867,
+      "title": "The power of parental dua"
+    }
+  ]
 }

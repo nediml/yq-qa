@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1331.0,
-  "chapters": []
+  "uploadDate": "2025-12-21",
+  "duration": 1330,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 148,
+      "title": "Context and definitions"
+    },
+    {
+      "start": 148,
+      "end": 294,
+      "title": "Understanding false flags"
+    },
+    {
+      "start": 294,
+      "end": 427,
+      "title": "Geopolitical background"
+    },
+    {
+      "start": 427,
+      "end": 694,
+      "title": "The plot unfolds"
+    },
+    {
+      "start": 694,
+      "end": 787,
+      "title": "The operation fails"
+    },
+    {
+      "start": 787,
+      "end": 925,
+      "title": "Consequences and fallout"
+    },
+    {
+      "start": 925,
+      "end": 1044,
+      "title": "The Levon affair revealed"
+    },
+    {
+      "start": 1044,
+      "end": 1330,
+      "title": "Lessons and modern parallels"
+    }
+  ]
 }

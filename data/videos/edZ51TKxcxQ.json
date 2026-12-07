@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3089.0,
-  "chapters": []
+  "uploadDate": "2021-08-11",
+  "duration": 3088,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 51,
+      "title": "Introduction"
+    },
+    {
+      "start": 51,
+      "end": 203,
+      "title": "Is it permissible for a married muslim couple to decide not to have children?"
+    },
+    {
+      "start": 203,
+      "end": 535,
+      "title": "How can a divorce be finalized when one of the spouses is not present?"
+    },
+    {
+      "start": 535,
+      "end": 816,
+      "title": "How can we explain the Hadith about cursing Time?"
+    },
+    {
+      "start": 816,
+      "end": 987,
+      "title": "How can we perform wudu when in a cast?"
+    },
+    {
+      "start": 987,
+      "end": 1474,
+      "title": "Is it permissible to eat Mono and Diglycerides in food?"
+    },
+    {
+      "start": 1474,
+      "end": 1764,
+      "title": "Is it permissible to short sell stocks?"
+    },
+    {
+      "start": 1764,
+      "end": 2051,
+      "title": "Is it permissible to congratulate each other on the new Hijri Year or is it Bida?"
+    },
+    {
+      "start": 2051,
+      "end": 2517,
+      "title": "Does a triple Talaq end the marriage or count as 1 Talaq?"
+    },
+    {
+      "start": 2517,
+      "end": 2782,
+      "title": "What type of prizes are permissible in a competition?"
+    },
+    {
+      "start": 2782,
+      "end": 3050,
+      "title": "Is it permissible to purchase an extended warranty?"
+    },
+    {
+      "start": 3050,
+      "end": 3088,
+      "title": "Outro Shaykh Sajjad Gul"
+    }
+  ]
 }

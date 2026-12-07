@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2685.0,
-  "chapters": []
+  "uploadDate": "2022-04-15",
+  "duration": 2685,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 262,
+      "title": "Introduction and reminders"
+    },
+    {
+      "start": 262,
+      "end": 350,
+      "title": "The certainty of death"
+    },
+    {
+      "start": 350,
+      "end": 516,
+      "title": "Fasting and taqwa"
+    },
+    {
+      "start": 516,
+      "end": 640,
+      "title": "Perfecting manners"
+    },
+    {
+      "start": 640,
+      "end": 737,
+      "title": "Minimizing sins"
+    },
+    {
+      "start": 737,
+      "end": 820,
+      "title": "The Quran and the ummah"
+    },
+    {
+      "start": 820,
+      "end": 1021,
+      "title": "Charity and gratitude"
+    },
+    {
+      "start": 1021,
+      "end": 1242,
+      "title": "The sweetness of iman"
+    },
+    {
+      "start": 1242,
+      "end": 1434,
+      "title": "Stepping stone to taqwa"
+    },
+    {
+      "start": 1434,
+      "end": 1613,
+      "title": "Global crises and awareness"
+    },
+    {
+      "start": 1613,
+      "end": 1755,
+      "title": "The last ten nights"
+    },
+    {
+      "start": 1755,
+      "end": 2685,
+      "title": "Final announcement"
+    }
+  ]
 }

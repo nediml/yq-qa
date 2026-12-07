@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1212.0,
-  "chapters": []
+  "uploadDate": "2024-04-28",
+  "duration": 1212,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Introduction to the scholar"
+    },
+    {
+      "start": 91,
+      "end": 255,
+      "title": "Virtues of the Yemeni people"
+    },
+    {
+      "start": 255,
+      "end": 542,
+      "title": "Biography of Zandani"
+    },
+    {
+      "start": 542,
+      "end": 743,
+      "title": "Scientific miracles in Quran"
+    },
+    {
+      "start": 743,
+      "end": 1020,
+      "title": "Independent thought and legacy"
+    },
+    {
+      "start": 1020,
+      "end": 1212,
+      "title": "Call for scholarly unity"
+    }
+  ]
 }

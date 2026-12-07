@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2582.0,
-  "chapters": []
+  "uploadDate": "2022-10-22",
+  "duration": 2581,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 101,
+      "title": "Introductions and welcome"
+    },
+    {
+      "start": 101,
+      "end": 593,
+      "title": "Mayor's city updates"
+    },
+    {
+      "start": 593,
+      "end": 938,
+      "title": "Commissioner's county update"
+    },
+    {
+      "start": 938,
+      "end": 1085,
+      "title": "Addressing community safety"
+    },
+    {
+      "start": 1085,
+      "end": 1335,
+      "title": "Parkland and trail expansion"
+    },
+    {
+      "start": 1335,
+      "end": 1670,
+      "title": "School curriculum concerns"
+    },
+    {
+      "start": 1670,
+      "end": 1765,
+      "title": "Infrastructure improvements"
+    },
+    {
+      "start": 1765,
+      "end": 2026,
+      "title": "DMV appointment issues"
+    },
+    {
+      "start": 2026,
+      "end": 2180,
+      "title": "Small business incentives"
+    },
+    {
+      "start": 2180,
+      "end": 2581,
+      "title": "Future concerns and closing"
+    }
+  ]
 }

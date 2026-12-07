@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1630.0,
-  "chapters": []
+  "uploadDate": "2024-06-02",
+  "duration": 1630,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 96,
+      "title": "The rising dependence on tech"
+    },
+    {
+      "start": 96,
+      "end": 228,
+      "title": "Defining artificial intelligence"
+    },
+    {
+      "start": 228,
+      "end": 393,
+      "title": "Applications of niche AI"
+    },
+    {
+      "start": 393,
+      "end": 517,
+      "title": "The future of general AI"
+    },
+    {
+      "start": 517,
+      "end": 748,
+      "title": "Ethical challenges and war"
+    },
+    {
+      "start": 748,
+      "end": 1066,
+      "title": "Psychological manipulation"
+    },
+    {
+      "start": 1066,
+      "end": 1246,
+      "title": "AI in faith and tradition"
+    },
+    {
+      "start": 1246,
+      "end": 1630,
+      "title": "Future risks and conclusion"
+    }
+  ]
 }

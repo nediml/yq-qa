@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1716.0,
-  "chapters": []
+  "uploadDate": "2025-02-02",
+  "duration": 1716,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 125,
+      "title": "The debate on the date"
+    },
+    {
+      "start": 125,
+      "end": 333,
+      "title": "Analyzing earliest accounts"
+    },
+    {
+      "start": 333,
+      "end": 644,
+      "title": "Conflicting historical reports"
+    },
+    {
+      "start": 644,
+      "end": 1055,
+      "title": "Chronology through Surah An-Najm"
+    },
+    {
+      "start": 1055,
+      "end": 1318,
+      "title": "Evidence for an earlier date"
+    },
+    {
+      "start": 1318,
+      "end": 1716,
+      "title": "The significance of the event"
+    }
+  ]
 }

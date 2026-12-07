@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1576.0,
-  "chapters": []
+  "uploadDate": "2026-09-20",
+  "duration": 1575,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 237,
+      "title": "The conflict of reason"
+    },
+    {
+      "start": 237,
+      "end": 350,
+      "title": "Quranic framework of thought"
+    },
+    {
+      "start": 350,
+      "end": 566,
+      "title": "Observational reasoning"
+    },
+    {
+      "start": 566,
+      "end": 705,
+      "title": "Rational and deep inquiry"
+    },
+    {
+      "start": 705,
+      "end": 933,
+      "title": "Contemplative remembrance"
+    },
+    {
+      "start": 933,
+      "end": 1045,
+      "title": "Contemplative reasoning"
+    },
+    {
+      "start": 1045,
+      "end": 1201,
+      "title": "Deep reflection on the Quran"
+    },
+    {
+      "start": 1201,
+      "end": 1401,
+      "title": "Extracting lessons"
+    },
+    {
+      "start": 1401,
+      "end": 1575,
+      "title": "Reconciling reason and faith"
+    }
+  ]
 }
