@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1777.0,
-  "chapters": []
+  "uploadDate": "2025-07-02",
+  "duration": 1777,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 120,
+      "title": "Napoleon's Egypt invasion"
+    },
+    {
+      "start": 120,
+      "end": 270,
+      "title": "Technological disparity"
+    },
+    {
+      "start": 270,
+      "end": 480,
+      "title": "Propaganda and regime change"
+    },
+    {
+      "start": 480,
+      "end": 607,
+      "title": "Validating the new rule"
+    },
+    {
+      "start": 607,
+      "end": 781,
+      "title": "Resistance and manipulation"
+    },
+    {
+      "start": 781,
+      "end": 885,
+      "title": "Impact on local population"
+    },
+    {
+      "start": 885,
+      "end": 1025,
+      "title": "International response"
+    },
+    {
+      "start": 1025,
+      "end": 1152,
+      "title": "The Al-Azhar revolt"
+    },
+    {
+      "start": 1152,
+      "end": 1254,
+      "title": "Reasons for French success"
+    },
+    {
+      "start": 1254,
+      "end": 1337,
+      "title": "French departure"
+    },
+    {
+      "start": 1337,
+      "end": 1538,
+      "title": "Rise of Muhammad Ali"
+    },
+    {
+      "start": 1538,
+      "end": 1777,
+      "title": "Long-term historical impact"
+    }
+  ]
 }

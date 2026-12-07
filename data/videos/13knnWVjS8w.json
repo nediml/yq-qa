@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1131.0,
-  "chapters": []
+  "uploadDate": "2023-12-31",
+  "duration": 1130,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 172,
+      "title": "The Grand Name of Allah"
+    },
+    {
+      "start": 172,
+      "end": 339,
+      "title": "Understanding Allah's Names"
+    },
+    {
+      "start": 339,
+      "end": 557,
+      "title": "Theories on the Grand Name"
+    },
+    {
+      "start": 557,
+      "end": 747,
+      "title": "The Name Allah and Allah"
+    },
+    {
+      "start": 747,
+      "end": 857,
+      "title": "More Interpretations"
+    },
+    {
+      "start": 857,
+      "end": 1130,
+      "title": "True Essence of Dua"
+    }
+  ]
 }

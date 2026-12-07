@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2278.0,
-  "chapters": []
+  "uploadDate": "2022-09-10",
+  "duration": 2277,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "Introduction to topic"
+    },
+    {
+      "start": 83,
+      "end": 394,
+      "title": "Historical context"
+    },
+    {
+      "start": 394,
+      "end": 447,
+      "title": "The inevitability of death"
+    },
+    {
+      "start": 447,
+      "end": 794,
+      "title": "Islamic views on afterlife"
+    },
+    {
+      "start": 794,
+      "end": 977,
+      "title": "Rules on making dua"
+    },
+    {
+      "start": 977,
+      "end": 1214,
+      "title": "Technicalities of sympathy"
+    },
+    {
+      "start": 1214,
+      "end": 1646,
+      "title": "Human emotions and reactions"
+    },
+    {
+      "start": 1646,
+      "end": 1932,
+      "title": "Respect and compassion"
+    },
+    {
+      "start": 1932,
+      "end": 2277,
+      "title": "Wisdom and maturity"
+    }
+  ]
 }

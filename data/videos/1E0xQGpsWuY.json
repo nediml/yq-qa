@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 823.0,
-  "chapters": []
+  "uploadDate": "2023-09-03",
+  "duration": 822,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 71,
+      "title": "The definition of hamd"
+    },
+    {
+      "start": 71,
+      "end": 275,
+      "title": "The importance of praise"
+    },
+    {
+      "start": 275,
+      "end": 449,
+      "title": "Blessings of alhamdulillah"
+    },
+    {
+      "start": 449,
+      "end": 662,
+      "title": "Hamd and angels"
+    },
+    {
+      "start": 662,
+      "end": 822,
+      "title": "Final summary and dua"
+    }
+  ]
 }

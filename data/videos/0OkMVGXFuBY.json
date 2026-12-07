@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1526.0,
-  "chapters": []
+  "uploadDate": "2025-12-14",
+  "duration": 1526,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 69,
+      "title": "Islamic conduct in debate"
+    },
+    {
+      "start": 69,
+      "end": 202,
+      "title": "History of Al-Andalus"
+    },
+    {
+      "start": 202,
+      "end": 380,
+      "title": "The martyrs of Cordoba"
+    },
+    {
+      "start": 380,
+      "end": 551,
+      "title": "Provocation tactics used"
+    },
+    {
+      "start": 551,
+      "end": 853,
+      "title": "The martyrdom phenomenon"
+    },
+    {
+      "start": 853,
+      "end": 1047,
+      "title": "Historical analysis of events"
+    },
+    {
+      "start": 1047,
+      "end": 1386,
+      "title": "Modern parallels and context"
+    },
+    {
+      "start": 1386,
+      "end": 1526,
+      "title": "Community safety advice"
+    }
+  ]
 }

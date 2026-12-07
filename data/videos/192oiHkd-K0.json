@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 470.0,
-  "chapters": []
+  "uploadDate": "2026-06-06",
+  "duration": 470,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "The illusion of delay"
+    },
+    {
+      "start": 63,
+      "end": 143,
+      "title": "Understanding the struggle"
+    },
+    {
+      "start": 143,
+      "end": 266,
+      "title": "The promise of divine help"
+    },
+    {
+      "start": 266,
+      "end": 307,
+      "title": "Experiencing Allah's presence"
+    },
+    {
+      "start": 307,
+      "end": 470,
+      "title": "Overcoming life's tests"
+    }
+  ]
 }

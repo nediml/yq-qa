@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2323.0,
-  "chapters": []
+  "uploadDate": "2025-08-17",
+  "duration": 2322,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 178,
+      "title": "Introduction to Alija"
+    },
+    {
+      "start": 178,
+      "end": 344,
+      "title": "Bosnian history and context"
+    },
+    {
+      "start": 344,
+      "end": 552,
+      "title": "Early life and imprisonment"
+    },
+    {
+      "start": 552,
+      "end": 738,
+      "title": "Ideology and trial"
+    },
+    {
+      "start": 738,
+      "end": 887,
+      "title": "Writing from prison"
+    },
+    {
+      "start": 887,
+      "end": 1134,
+      "title": "Rise to presidency"
+    },
+    {
+      "start": 1134,
+      "end": 1346,
+      "title": "The Bosnian war"
+    },
+    {
+      "start": 1346,
+      "end": 1700,
+      "title": "Srebrenica and siege"
+    },
+    {
+      "start": 1700,
+      "end": 1855,
+      "title": "Dayton accord and legacy"
+    },
+    {
+      "start": 1855,
+      "end": 2024,
+      "title": "Alija's unique qualities"
+    },
+    {
+      "start": 2024,
+      "end": 2322,
+      "title": "Hope and resurgence"
+    }
+  ]
 }

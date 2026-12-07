@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1357.0,
-  "chapters": []
+  "uploadDate": "2024-07-07",
+  "duration": 1356,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 136,
+      "title": "Understanding 'Iddah"
+    },
+    {
+      "start": 136,
+      "end": 686,
+      "title": "Categories of 'Iddah"
+    },
+    {
+      "start": 686,
+      "end": 997,
+      "title": "Ambiguity in Islamic Law"
+    },
+    {
+      "start": 997,
+      "end": 1171,
+      "title": "Testimony and Misuse of Sharia"
+    },
+    {
+      "start": 1171,
+      "end": 1356,
+      "title": "The sanctity of Sharia"
+    }
+  ]
 }

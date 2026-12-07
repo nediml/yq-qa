@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 674.0,
-  "chapters": []
+  "uploadDate": "2026-06-14",
+  "duration": 673,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 140,
+      "title": "The essence of husn al-zann"
+    },
+    {
+      "start": 140,
+      "end": 319,
+      "title": "Defining positive thoughts"
+    },
+    {
+      "start": 319,
+      "end": 434,
+      "title": "Iman and divine expectation"
+    },
+    {
+      "start": 434,
+      "end": 555,
+      "title": "Optimism as a form of faith"
+    },
+    {
+      "start": 555,
+      "end": 673,
+      "title": "Trusting in Allah's mercy"
+    }
+  ]
 }

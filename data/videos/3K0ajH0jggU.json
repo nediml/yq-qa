@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2500.0,
-  "chapters": []
+  "uploadDate": "2021-12-03",
+  "duration": 2500,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 103,
+      "title": "Announcements"
+    },
+    {
+      "start": 103,
+      "end": 310,
+      "title": "Athan"
+    },
+    {
+      "start": 310,
+      "end": 2500,
+      "title": "Khutbah Starts"
+    }
+  ]
 }

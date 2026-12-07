@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1952.0,
-  "chapters": []
+  "uploadDate": "2022-08-27",
+  "duration": 1951,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 115,
+      "title": "Introduction to Al-Hajjaj"
+    },
+    {
+      "start": 115,
+      "end": 240,
+      "title": "Early life and background"
+    },
+    {
+      "start": 240,
+      "end": 420,
+      "title": "Rise in the Umayyad police"
+    },
+    {
+      "start": 420,
+      "end": 639,
+      "title": "Besieging Mecca"
+    },
+    {
+      "start": 639,
+      "end": 858,
+      "title": "Confrontation with Asma"
+    },
+    {
+      "start": 858,
+      "end": 970,
+      "title": "Governor of Medina"
+    },
+    {
+      "start": 970,
+      "end": 1122,
+      "title": "Governor of Iraq"
+    },
+    {
+      "start": 1122,
+      "end": 1303,
+      "title": "The revolt of Ibn al-Ashath"
+    },
+    {
+      "start": 1303,
+      "end": 1444,
+      "title": "Conflicts with Sahaba"
+    },
+    {
+      "start": 1444,
+      "end": 1580,
+      "title": "Legacies and achievements"
+    },
+    {
+      "start": 1580,
+      "end": 1740,
+      "title": "Death of Al-Hajjaj"
+    },
+    {
+      "start": 1740,
+      "end": 1951,
+      "title": "Final assessment"
+    }
+  ]
 }

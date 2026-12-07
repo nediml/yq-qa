@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 795.0,
-  "chapters": []
+  "uploadDate": "2025-03-26",
+  "duration": 795,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "Introduction to Dua Boost"
+    },
+    {
+      "start": 93,
+      "end": 175,
+      "title": "Describing Your Situation"
+    },
+    {
+      "start": 175,
+      "end": 269,
+      "title": "Reminding Allah of Favors"
+    },
+    {
+      "start": 269,
+      "end": 427,
+      "title": "Mentioning Future Impact"
+    },
+    {
+      "start": 427,
+      "end": 622,
+      "title": "Tawassul through Good Deeds"
+    },
+    {
+      "start": 622,
+      "end": 795,
+      "title": "Using Allah's Names"
+    }
+  ]
 }

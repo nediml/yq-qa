@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3595.0,
-  "chapters": []
+  "uploadDate": "2026-04-27",
+  "duration": 3595,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 249,
+      "title": "Introduction to the event"
+    },
+    {
+      "start": 249,
+      "end": 442,
+      "title": "Defining Quranic identity"
+    },
+    {
+      "start": 442,
+      "end": 708,
+      "title": "Rectification through Quran"
+    },
+    {
+      "start": 708,
+      "end": 1056,
+      "title": "Confidence and commitment"
+    },
+    {
+      "start": 1056,
+      "end": 1524,
+      "title": "Spaces and community"
+    },
+    {
+      "start": 1524,
+      "end": 2406,
+      "title": "Mercy and justice"
+    },
+    {
+      "start": 2406,
+      "end": 2815,
+      "title": "Reading and impact"
+    },
+    {
+      "start": 2815,
+      "end": 3595,
+      "title": "Quran as a spiritual cure"
+    }
+  ]
 }
