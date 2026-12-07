@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2430.0,
-  "chapters": []
+  "uploadDate": "2026-09-18",
+  "duration": 2430,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 238,
+      "title": "Opening and introduction"
+    },
+    {
+      "start": 238,
+      "end": 460,
+      "title": "The importance of gratitude"
+    },
+    {
+      "start": 460,
+      "end": 941,
+      "title": "Maintaining divine blessings"
+    },
+    {
+      "start": 941,
+      "end": 1314,
+      "title": "Causes of losing blessings"
+    },
+    {
+      "start": 1314,
+      "end": 1554,
+      "title": "Historical warnings"
+    },
+    {
+      "start": 1554,
+      "end": 1841,
+      "title": "Trials and tests"
+    },
+    {
+      "start": 1841,
+      "end": 2320,
+      "title": "Congregational prayers"
+    },
+    {
+      "start": 2320,
+      "end": 2430,
+      "title": "Dua and announcements"
+    }
+  ]
 }

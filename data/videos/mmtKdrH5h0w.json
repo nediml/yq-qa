@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1810.0,
-  "chapters": []
+  "uploadDate": "2026-05-17",
+  "duration": 1810,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 224,
+      "title": "The Hajj forgiveness myth"
+    },
+    {
+      "start": 224,
+      "end": 407,
+      "title": "Trials and human existence"
+    },
+    {
+      "start": 407,
+      "end": 663,
+      "title": "Islamic perspectives on harm"
+    },
+    {
+      "start": 663,
+      "end": 1169,
+      "title": "Three initial options"
+    },
+    {
+      "start": 1169,
+      "end": 1335,
+      "title": "The fourth level of justice"
+    },
+    {
+      "start": 1335,
+      "end": 1478,
+      "title": "Seeking divine reward"
+    },
+    {
+      "start": 1478,
+      "end": 1810,
+      "title": "The highest level of piety"
+    }
+  ]
 }

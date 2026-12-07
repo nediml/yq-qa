@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2528.0,
-  "chapters": []
+  "uploadDate": "2026-02-15",
+  "duration": 2528,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 224,
+      "title": "Welcome and introductions"
+    },
+    {
+      "start": 224,
+      "end": 548,
+      "title": "Ramadan operational rules"
+    },
+    {
+      "start": 548,
+      "end": 834,
+      "title": "Quranic recitation"
+    },
+    {
+      "start": 834,
+      "end": 1385,
+      "title": "Importance of the Quran"
+    },
+    {
+      "start": 1385,
+      "end": 1847,
+      "title": "Maximizing limited days"
+    },
+    {
+      "start": 1847,
+      "end": 2492,
+      "title": "The power of dua"
+    },
+    {
+      "start": 2492,
+      "end": 2514,
+      "title": "Final prayers and closing"
+    },
+    {
+      "start": 2514,
+      "end": 2528,
+      "title": "Outro"
+    }
+  ]
 }

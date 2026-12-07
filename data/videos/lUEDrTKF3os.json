@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2340.0,
-  "chapters": []
+  "uploadDate": "2026-08-09",
+  "duration": 2340,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "The changing tide"
+    },
+    {
+      "start": 88,
+      "end": 401,
+      "title": "Analyzing the election win"
+    },
+    {
+      "start": 401,
+      "end": 662,
+      "title": "Grassroots activism"
+    },
+    {
+      "start": 662,
+      "end": 944,
+      "title": "Unity and strategy"
+    },
+    {
+      "start": 944,
+      "end": 1218,
+      "title": "Addressing the cynics"
+    },
+    {
+      "start": 1218,
+      "end": 1500,
+      "title": "Overcoming apathy and division"
+    },
+    {
+      "start": 1500,
+      "end": 1861,
+      "title": "Fighting bigotry"
+    },
+    {
+      "start": 1861,
+      "end": 1944,
+      "title": "Prioritizing faith"
+    },
+    {
+      "start": 1944,
+      "end": 2340,
+      "title": "Gaza and the path forward"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 576.0,
-  "chapters": []
+  "uploadDate": "2024-03-14",
+  "duration": 576,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 127,
+      "title": "The path of forgiveness"
+    },
+    {
+      "start": 127,
+      "end": 254,
+      "title": "Levels of forgiveness"
+    },
+    {
+      "start": 254,
+      "end": 303,
+      "title": "Exceptions to forgiving"
+    },
+    {
+      "start": 303,
+      "end": 337,
+      "title": "Commanding good"
+    },
+    {
+      "start": 337,
+      "end": 449,
+      "title": "Avoiding ignorant people"
+    },
+    {
+      "start": 449,
+      "end": 576,
+      "title": "Summary of Islamic ethics"
+    }
+  ]
 }

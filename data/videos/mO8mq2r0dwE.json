@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1740.0,
-  "chapters": []
+  "uploadDate": "2025-10-26",
+  "duration": 1740,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 94,
+      "title": "Introduction to Istanbul"
+    },
+    {
+      "start": 94,
+      "end": 310,
+      "title": "The what-if moments"
+    },
+    {
+      "start": 310,
+      "end": 536,
+      "title": "The significance of Vienna"
+    },
+    {
+      "start": 536,
+      "end": 753,
+      "title": "The siege begins"
+    },
+    {
+      "start": 753,
+      "end": 1106,
+      "title": "Strategic blunders"
+    },
+    {
+      "start": 1106,
+      "end": 1458,
+      "title": "The battle of Vienna"
+    },
+    {
+      "start": 1458,
+      "end": 1740,
+      "title": "Lessons and legacy"
+    }
+  ]
 }

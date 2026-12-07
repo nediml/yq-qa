@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 936.0,
-  "chapters": []
+  "uploadDate": "2021-05-19",
+  "duration": 935,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 142,
+      "title": "The sanctity of life"
+    },
+    {
+      "start": 142,
+      "end": 228,
+      "title": "Severity of killing"
+    },
+    {
+      "start": 228,
+      "end": 390,
+      "title": "Repentance for murder"
+    },
+    {
+      "start": 390,
+      "end": 691,
+      "title": "Justice against oppression"
+    },
+    {
+      "start": 691,
+      "end": 935,
+      "title": "Dua for the oppressed"
+    }
+  ]
 }

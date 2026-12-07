@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1938.0,
-  "chapters": []
+  "uploadDate": "2025-01-12",
+  "duration": 1937,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 218,
+      "title": "Time's swift passage"
+    },
+    {
+      "start": 218,
+      "end": 515,
+      "title": "Routine and scheduling"
+    },
+    {
+      "start": 515,
+      "end": 620,
+      "title": "Importance of early morning"
+    },
+    {
+      "start": 620,
+      "end": 721,
+      "title": "Self-monitoring and focus"
+    },
+    {
+      "start": 721,
+      "end": 844,
+      "title": "Balancing life's demands"
+    },
+    {
+      "start": 844,
+      "end": 949,
+      "title": "Social and private time"
+    },
+    {
+      "start": 949,
+      "end": 1048,
+      "title": "Dangers of procrastination"
+    },
+    {
+      "start": 1048,
+      "end": 1144,
+      "title": "Positivity in adversity"
+    },
+    {
+      "start": 1144,
+      "end": 1327,
+      "title": "Eliminating distractions"
+    },
+    {
+      "start": 1327,
+      "end": 1517,
+      "title": "Dua for productivity"
+    },
+    {
+      "start": 1517,
+      "end": 1840,
+      "title": "Success measured by Allah"
+    },
+    {
+      "start": 1840,
+      "end": 1937,
+      "title": "Final announcements"
+    }
+  ]
 }

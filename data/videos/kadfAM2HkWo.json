@@ -6,7 +6,18 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 76.0,
-  "chapters": []
+  "uploadDate": "2026-03-02",
+  "duration": 76,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "Divine knowledge of unseen"
+    },
+    {
+      "start": 27,
+      "end": 76,
+      "title": "Predestination and contentment"
+    }
+  ]
 }

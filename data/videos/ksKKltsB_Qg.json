@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 846.0,
-  "chapters": []
+  "uploadDate": "2022-01-30",
+  "duration": 845,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 57,
+      "title": "Dealing with challenges"
+    },
+    {
+      "start": 57,
+      "end": 149,
+      "title": "Rewards of patience"
+    },
+    {
+      "start": 149,
+      "end": 321,
+      "title": "Prophetic examples of care"
+    },
+    {
+      "start": 321,
+      "end": 440,
+      "title": "Prophetic compassion"
+    },
+    {
+      "start": 440,
+      "end": 520,
+      "title": "Protecting dignity"
+    },
+    {
+      "start": 520,
+      "end": 609,
+      "title": "Islamic social integration"
+    },
+    {
+      "start": 609,
+      "end": 687,
+      "title": "Protecting the vulnerable"
+    },
+    {
+      "start": 687,
+      "end": 845,
+      "title": "Gratitude for blessings"
+    }
+  ]
 }
