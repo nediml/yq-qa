@@ -6,7 +6,83 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3748.0,
-  "chapters": []
+  "uploadDate": "2025-11-30",
+  "duration": 3748,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 38,
+      "title": "Introduction"
+    },
+    {
+      "start": 38,
+      "end": 688,
+      "title": "How do we respond to Islamophobic content online that claims Muslims do not belong in this country?"
+    },
+    {
+      "start": 688,
+      "end": 1132,
+      "title": "I have a parent on a ventilator and life support. What are the Islamic rulings and options for this situation?"
+    },
+    {
+      "start": 1132,
+      "end": 1240,
+      "title": "A woman became pregnant outside of marriage. Is abortion permissible in Islam?"
+    },
+    {
+      "start": 1240,
+      "end": 1473,
+      "title": "Many marital issues exist (chores, roles, intimacy, arrangements). What is the general Islamic guidance for resolving these disputes?"
+    },
+    {
+      "start": 1473,
+      "end": 1584,
+      "title": "You said we should not say “uff” to our parents. What is the English equivalent of “uff”? Is saying “Oh my God” the same?"
+    },
+    {
+      "start": 1584,
+      "end": 1685,
+      "title": "Can you give an in-depth explanation of what SubhanAllah means?"
+    },
+    {
+      "start": 1685,
+      "end": 1838,
+      "title": "A couple separated for several years without a formal divorce. Does the separation itself count as a divorce, or can they reconcile without a new nikah?"
+    },
+    {
+      "start": 1838,
+      "end": 2006,
+      "title": "What is the role of a married daughter in balancing her husband, children, and her parents?"
+    },
+    {
+      "start": 2006,
+      "end": 2038,
+      "title": "Can salah be shortened when traveling for vacation or pleasure, not just business?"
+    },
+    {
+      "start": 2038,
+      "end": 2118,
+      "title": "My parent has dementia. Am I obliged to remind them to pray, and what if they refuse?"
+    },
+    {
+      "start": 2118,
+      "end": 3005,
+      "title": "What is the ruling on mortgages and interest (riba) in modern times?"
+    },
+    {
+      "start": 3005,
+      "end": 3365,
+      "title": "I am divorced with no family support. How can I look for a husband, and to what extent can I advertise myself for marriage?"
+    },
+    {
+      "start": 3365,
+      "end": 3653,
+      "title": "Why do Muslim women lack leadership roles in the masjid despite being visibly Muslim in public? Why can men ask questions publicly but women cannot?"
+    },
+    {
+      "start": 3653,
+      "end": 3748,
+      "title": "If I leave a negative review for a Muslim-owned restaurant, is that considered backbiting?"
+    }
+  ]
 }

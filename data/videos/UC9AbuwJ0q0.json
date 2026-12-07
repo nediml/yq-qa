@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2555.0,
-  "chapters": []
+  "uploadDate": "2025-09-21",
+  "duration": 2555,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 34,
+      "title": "Series conclusion"
+    },
+    {
+      "start": 34,
+      "end": 377,
+      "title": "Defining symptoms"
+    },
+    {
+      "start": 377,
+      "end": 628,
+      "title": "Identifying supernatural"
+    },
+    {
+      "start": 628,
+      "end": 777,
+      "title": "Quranic verses for diagnosis"
+    },
+    {
+      "start": 777,
+      "end": 1484,
+      "title": "Impact of recitation"
+    },
+    {
+      "start": 1484,
+      "end": 1906,
+      "title": "Protection and prevention"
+    },
+    {
+      "start": 1906,
+      "end": 2165,
+      "title": "Sunnah treatment methods"
+    },
+    {
+      "start": 2165,
+      "end": 2347,
+      "title": "Misconceptions and amulets"
+    },
+    {
+      "start": 2347,
+      "end": 2555,
+      "title": "Final summary and advice"
+    }
+  ]
 }

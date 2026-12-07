@@ -6,7 +6,83 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 6623.0,
-  "chapters": []
+  "uploadDate": "2020-11-28",
+  "duration": 6623,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 153,
+      "title": "Introduction"
+    },
+    {
+      "start": 153,
+      "end": 358,
+      "title": "Opening Remarks"
+    },
+    {
+      "start": 358,
+      "end": 546,
+      "title": "Introductions"
+    },
+    {
+      "start": 546,
+      "end": 740,
+      "title": "How can young Muslims get involved in politics"
+    },
+    {
+      "start": 740,
+      "end": 930,
+      "title": "Is it permissible to vote"
+    },
+    {
+      "start": 930,
+      "end": 1184,
+      "title": "Are we allowed to live in a non Muslim country"
+    },
+    {
+      "start": 1184,
+      "end": 1473,
+      "title": "How should we deal with homosexual feelings"
+    },
+    {
+      "start": 1473,
+      "end": 1729,
+      "title": "How do you navigate the waters"
+    },
+    {
+      "start": 1729,
+      "end": 1989,
+      "title": "What practice should Muslims observe"
+    },
+    {
+      "start": 1989,
+      "end": 2414,
+      "title": "How is the Muslim body on college campuses"
+    },
+    {
+      "start": 2414,
+      "end": 2769,
+      "title": "Gender relationships"
+    },
+    {
+      "start": 2769,
+      "end": 2861,
+      "title": "Will I go to hell for not getting married"
+    },
+    {
+      "start": 2861,
+      "end": 3315,
+      "title": "Is halal dating possible"
+    },
+    {
+      "start": 3315,
+      "end": 3475,
+      "title": "Can Muslims invest in SP 500 stocks"
+    },
+    {
+      "start": 3475,
+      "end": 6623,
+      "title": "How to deal with nonmuslim family members"
+    }
+  ]
 }

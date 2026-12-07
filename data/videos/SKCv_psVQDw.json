@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2013.0,
-  "chapters": []
+  "uploadDate": "2022-06-17",
+  "duration": 2012,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 204,
+      "title": "Athan"
+    },
+    {
+      "start": 204,
+      "end": 1697,
+      "title": "Khutbah - 7 Ways to Increase Barakah During the Recession"
+    },
+    {
+      "start": 1697,
+      "end": 2012,
+      "title": "Second Khutbah - Precursor to Genocide in India by the BJP"
+    }
+  ]
 }

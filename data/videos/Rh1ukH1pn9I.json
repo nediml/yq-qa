@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 753.0,
-  "chapters": []
+  "uploadDate": "2024-03-27",
+  "duration": 752,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 65,
+      "title": "The nature of piety"
+    },
+    {
+      "start": 65,
+      "end": 136,
+      "title": "Dangers of excessive praise"
+    },
+    {
+      "start": 136,
+      "end": 330,
+      "title": "Linking faith to others"
+    },
+    {
+      "start": 330,
+      "end": 386,
+      "title": "Self-praise in history"
+    },
+    {
+      "start": 386,
+      "end": 508,
+      "title": "Care in funeral prayers"
+    },
+    {
+      "start": 508,
+      "end": 597,
+      "title": "Avoiding spiritual arrogance"
+    },
+    {
+      "start": 597,
+      "end": 752,
+      "title": "Optimism and forgiveness"
+    }
+  ]
 }

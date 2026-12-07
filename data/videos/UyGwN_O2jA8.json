@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2139.0,
-  "chapters": []
+  "uploadDate": "2026-10-04",
+  "duration": 2138,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 72,
+      "title": "Introduction to methodology"
+    },
+    {
+      "start": 72,
+      "end": 397,
+      "title": "Rejecting blind following"
+    },
+    {
+      "start": 397,
+      "end": 753,
+      "title": "Demanding evidence"
+    },
+    {
+      "start": 753,
+      "end": 1371,
+      "title": "Submission to divine wisdom"
+    },
+    {
+      "start": 1371,
+      "end": 1840,
+      "title": "Purpose of reflection"
+    },
+    {
+      "start": 1840,
+      "end": 2138,
+      "title": "Deriving wisdom from data"
+    }
+  ]
 }

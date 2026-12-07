@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2802.0,
-  "chapters": []
+  "uploadDate": "2026-09-06",
+  "duration": 2801,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 564,
+      "title": "The collapse of the caliphate"
+    },
+    {
+      "start": 564,
+      "end": 736,
+      "title": "Early revival movements"
+    },
+    {
+      "start": 736,
+      "end": 986,
+      "title": "The Cairo Caliphate Congress"
+    },
+    {
+      "start": 986,
+      "end": 1440,
+      "title": "The Mecca conference"
+    },
+    {
+      "start": 1440,
+      "end": 1740,
+      "title": "Jerusalem and global efforts"
+    },
+    {
+      "start": 1740,
+      "end": 2136,
+      "title": "Geneva Muslim Congress"
+    },
+    {
+      "start": 2136,
+      "end": 2497,
+      "title": "The Tokyo conference"
+    },
+    {
+      "start": 2497,
+      "end": 2801,
+      "title": "Lessons and reflections"
+    }
+  ]
 }

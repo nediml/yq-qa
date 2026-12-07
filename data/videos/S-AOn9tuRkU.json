@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2047.0,
-  "chapters": []
+  "uploadDate": "2025-10-05",
+  "duration": 2047,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 91,
+      "title": "Honoring a Quran teacher"
+    },
+    {
+      "start": 91,
+      "end": 224,
+      "title": "Early life and studies"
+    },
+    {
+      "start": 224,
+      "end": 359,
+      "title": "Mastery of Quranic sciences"
+    },
+    {
+      "start": 359,
+      "end": 557,
+      "title": "Teaching in the Haram"
+    },
+    {
+      "start": 557,
+      "end": 829,
+      "title": "Memorable stories and anecdotes"
+    },
+    {
+      "start": 829,
+      "end": 1032,
+      "title": "Financial struggle and sacrifice"
+    },
+    {
+      "start": 1032,
+      "end": 1330,
+      "title": "Studying under Shaykh Bashir"
+    },
+    {
+      "start": 1330,
+      "end": 1645,
+      "title": "Receiving the ijazah"
+    },
+    {
+      "start": 1645,
+      "end": 1836,
+      "title": "Final days and legacy"
+    },
+    {
+      "start": 1836,
+      "end": 2047,
+      "title": "Conclusion and dua"
+    }
+  ]
 }

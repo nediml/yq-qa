@@ -6,7 +6,13 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1157.0,
-  "chapters": []
+  "uploadDate": "2020-05-27",
+  "duration": 1157,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 1157,
+      "title": "The importance of good manners"
+    }
+  ]
 }

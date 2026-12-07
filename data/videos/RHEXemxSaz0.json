@@ -6,7 +6,73 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1441.0,
-  "chapters": []
+  "uploadDate": "2022-10-16",
+  "duration": 1441,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 35,
+      "end": 139,
+      "title": "The story of Hatib"
+    },
+    {
+      "start": 139,
+      "end": 182,
+      "title": "The intercepted letter"
+    },
+    {
+      "start": 182,
+      "end": 326,
+      "title": "The recovery of the message"
+    },
+    {
+      "start": 326,
+      "end": 367,
+      "title": "Confronting Hatib"
+    },
+    {
+      "start": 367,
+      "end": 591,
+      "title": "The Prophet's mercy"
+    },
+    {
+      "start": 591,
+      "end": 672,
+      "title": "Legal interpretations"
+    },
+    {
+      "start": 672,
+      "end": 697,
+      "title": "Badr as an exemption"
+    },
+    {
+      "start": 697,
+      "end": 944,
+      "title": "Theological implications"
+    },
+    {
+      "start": 944,
+      "end": 990,
+      "title": "Hardline views"
+    },
+    {
+      "start": 990,
+      "end": 1143,
+      "title": "Refuting radical narratives"
+    },
+    {
+      "start": 1143,
+      "end": 1159,
+      "title": "Distinguishing sin from kufr"
+    },
+    {
+      "start": 1159,
+      "end": 1441,
+      "title": "Lessons on mercy and nuance"
+    }
+  ]
 }

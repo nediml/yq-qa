@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2108.0,
-  "chapters": []
+  "uploadDate": "2022-03-02",
+  "duration": 2107,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 130,
+      "title": "Introduction"
+    },
+    {
+      "start": 130,
+      "end": 420,
+      "title": "What is an evangelical"
+    },
+    {
+      "start": 420,
+      "end": 750,
+      "title": "Evangelicals vs Muslims"
+    },
+    {
+      "start": 750,
+      "end": 1020,
+      "title": "Building bridges"
+    },
+    {
+      "start": 1020,
+      "end": 1180,
+      "title": "Special surprise"
+    },
+    {
+      "start": 1180,
+      "end": 1245,
+      "title": "The problem"
+    },
+    {
+      "start": 1245,
+      "end": 1335,
+      "title": "The criticism"
+    },
+    {
+      "start": 1335,
+      "end": 1470,
+      "title": "Are you building this because youre a Christian"
+    },
+    {
+      "start": 1470,
+      "end": 1570,
+      "title": "Conclusion"
+    },
+    {
+      "start": 1570,
+      "end": 2107,
+      "title": "Practical Advice"
+    }
+  ]
 }

@@ -6,7 +6,83 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2272.0,
-  "chapters": []
+  "uploadDate": "2026-03-18",
+  "duration": 2271,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 17,
+      "title": "Day of judgment description"
+    },
+    {
+      "start": 17,
+      "end": 220,
+      "title": "Allah's rhetorical question"
+    },
+    {
+      "start": 220,
+      "end": 298,
+      "title": "The importance of Laylat al-Qadr"
+    },
+    {
+      "start": 298,
+      "end": 428,
+      "title": "The impact of forgetting Allah"
+    },
+    {
+      "start": 428,
+      "end": 556,
+      "title": "The recording of deeds"
+    },
+    {
+      "start": 556,
+      "end": 717,
+      "title": "Accountability on judgment day"
+    },
+    {
+      "start": 717,
+      "end": 861,
+      "title": "The consequences of neglect"
+    },
+    {
+      "start": 861,
+      "end": 965,
+      "title": "Amending the autobiography"
+    },
+    {
+      "start": 965,
+      "end": 1116,
+      "title": "Allah's mercy and patience"
+    },
+    {
+      "start": 1116,
+      "end": 1339,
+      "title": "Multiplication of good deeds"
+    },
+    {
+      "start": 1339,
+      "end": 1546,
+      "title": "Methods to eliminate sins"
+    },
+    {
+      "start": 1546,
+      "end": 1727,
+      "title": "The power of sincere repentance"
+    },
+    {
+      "start": 1727,
+      "end": 1858,
+      "title": "Ramadan's unique opportunities"
+    },
+    {
+      "start": 1858,
+      "end": 1969,
+      "title": "Final success in the hereafter"
+    },
+    {
+      "start": 1969,
+      "end": 2271,
+      "title": "Hope in Allah's mercy"
+    }
+  ]
 }

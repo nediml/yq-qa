@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1622.0,
-  "chapters": []
+  "uploadDate": "2022-08-03",
+  "duration": 1622,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "The love for Medina"
+    },
+    {
+      "start": 63,
+      "end": 193,
+      "title": "History of Yathrib"
+    },
+    {
+      "start": 193,
+      "end": 397,
+      "title": "Unique geography"
+    },
+    {
+      "start": 397,
+      "end": 480,
+      "title": "Agriculture and society"
+    },
+    {
+      "start": 480,
+      "end": 557,
+      "title": "Cultural diversity"
+    },
+    {
+      "start": 557,
+      "end": 638,
+      "title": "Jewish settlement"
+    },
+    {
+      "start": 638,
+      "end": 837,
+      "title": "Yemeni Arab settlers"
+    },
+    {
+      "start": 837,
+      "end": 989,
+      "title": "Conflict and decline"
+    },
+    {
+      "start": 989,
+      "end": 1622,
+      "title": "Divine wisdom of the plan"
+    }
+  ]
 }
