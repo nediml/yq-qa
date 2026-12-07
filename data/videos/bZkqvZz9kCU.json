@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2526.0,
-  "chapters": []
+  "uploadDate": "2022-01-28",
+  "duration": 2525,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Announcements"
+    },
+    {
+      "start": 90,
+      "end": 290,
+      "title": "Athan"
+    },
+    {
+      "start": 290,
+      "end": 1605,
+      "title": "Khutbah Begins"
+    },
+    {
+      "start": 1605,
+      "end": 1982,
+      "title": "Second Khutbah"
+    },
+    {
+      "start": 1982,
+      "end": 2525,
+      "title": "Salat"
+    }
+  ]
 }

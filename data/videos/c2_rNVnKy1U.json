@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1874.0,
-  "chapters": []
+  "uploadDate": "2023-08-30",
+  "duration": 1873,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 55,
+      "title": "Introduction"
+    },
+    {
+      "start": 55,
+      "end": 261,
+      "title": "Faith and Justice"
+    },
+    {
+      "start": 261,
+      "end": 431,
+      "title": "Response to Gujarat Violence"
+    },
+    {
+      "start": 431,
+      "end": 644,
+      "title": "Hinduism vs. Hindutva"
+    },
+    {
+      "start": 644,
+      "end": 736,
+      "title": "Rise of Fascism"
+    },
+    {
+      "start": 736,
+      "end": 921,
+      "title": "Impact on Minorities"
+    },
+    {
+      "start": 921,
+      "end": 1050,
+      "title": "Call to Action"
+    },
+    {
+      "start": 1050,
+      "end": 1285,
+      "title": "Role of Advocacy Groups"
+    },
+    {
+      "start": 1285,
+      "end": 1448,
+      "title": "Global Influence"
+    },
+    {
+      "start": 1448,
+      "end": 1658,
+      "title": "Community Responsibilities"
+    },
+    {
+      "start": 1658,
+      "end": 1873,
+      "title": "Conclusion"
+    }
+  ]
 }

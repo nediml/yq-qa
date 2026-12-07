@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 773.0,
-  "chapters": []
+  "uploadDate": "2021-03-27",
+  "duration": 772,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 54,
+      "title": "Introduction to the dialogue"
+    },
+    {
+      "start": 54,
+      "end": 257,
+      "title": "Context of the Quraish"
+    },
+    {
+      "start": 257,
+      "end": 386,
+      "title": "The negotiations and bribes"
+    },
+    {
+      "start": 386,
+      "end": 485,
+      "title": "Prophet's response and Quran"
+    },
+    {
+      "start": 485,
+      "end": 772,
+      "title": "Lessons in wisdom and dignity"
+    }
+  ]
 }

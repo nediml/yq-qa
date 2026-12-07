@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1544.0,
-  "chapters": []
+  "uploadDate": "2025-06-12",
+  "duration": 1544,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 112,
+      "title": "Reflecting on current times"
+    },
+    {
+      "start": 112,
+      "end": 232,
+      "title": "Humanity beyond faith"
+    },
+    {
+      "start": 232,
+      "end": 537,
+      "title": "Principles of the red camel"
+    },
+    {
+      "start": 537,
+      "end": 961,
+      "title": "Appreciating noble acts"
+    },
+    {
+      "start": 961,
+      "end": 1080,
+      "title": "Avoiding common extremes"
+    },
+    {
+      "start": 1080,
+      "end": 1443,
+      "title": "Leveraging global privilege"
+    },
+    {
+      "start": 1443,
+      "end": 1544,
+      "title": "A shifting global tide"
+    }
+  ]
 }

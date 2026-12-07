@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1759.0,
-  "chapters": []
+  "uploadDate": "2026-08-07",
+  "duration": 1758,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Opening praises"
+    },
+    {
+      "start": 63,
+      "end": 174,
+      "title": "The nature of human desire"
+    },
+    {
+      "start": 174,
+      "end": 324,
+      "title": "Prioritizing love for Allah"
+    },
+    {
+      "start": 324,
+      "end": 434,
+      "title": "Love through sacrifice"
+    },
+    {
+      "start": 434,
+      "end": 563,
+      "title": "Sanctifying natural loves"
+    },
+    {
+      "start": 563,
+      "end": 640,
+      "title": "Cultivating divine love"
+    },
+    {
+      "start": 640,
+      "end": 773,
+      "title": "Love, willpower, and action"
+    },
+    {
+      "start": 773,
+      "end": 905,
+      "title": "The role of holy hatred"
+    },
+    {
+      "start": 905,
+      "end": 1083,
+      "title": "Avoiding common extremes"
+    },
+    {
+      "start": 1083,
+      "end": 1206,
+      "title": "The purity of divine love"
+    },
+    {
+      "start": 1206,
+      "end": 1358,
+      "title": "Liberation through devotion"
+    },
+    {
+      "start": 1358,
+      "end": 1758,
+      "title": "Community and social action"
+    }
+  ]
 }

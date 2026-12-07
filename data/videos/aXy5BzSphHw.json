@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 736.0,
-  "chapters": []
+  "uploadDate": "2025-03-24",
+  "duration": 736,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Introduction to Dua"
+    },
+    {
+      "start": 74,
+      "end": 276,
+      "title": "Prayer of the oppressed"
+    },
+    {
+      "start": 276,
+      "end": 412,
+      "title": "Prayer of the desperate"
+    },
+    {
+      "start": 412,
+      "end": 587,
+      "title": "Prayer after calamity"
+    },
+    {
+      "start": 587,
+      "end": 736,
+      "title": "Other accepted situations"
+    }
+  ]
 }

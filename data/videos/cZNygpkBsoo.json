@@ -6,7 +6,103 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2495.0,
-  "chapters": []
+  "uploadDate": "2020-12-03",
+  "duration": 2495,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 67,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 67,
+      "end": 212,
+      "title": "Personal experience"
+    },
+    {
+      "start": 212,
+      "end": 328,
+      "title": "Purpose of sharing stories"
+    },
+    {
+      "start": 328,
+      "end": 496,
+      "title": "The first encounter"
+    },
+    {
+      "start": 496,
+      "end": 664,
+      "title": "Observing jin behavior"
+    },
+    {
+      "start": 664,
+      "end": 782,
+      "title": "Communication with a jin"
+    },
+    {
+      "start": 782,
+      "end": 922,
+      "title": "Protection through prayer"
+    },
+    {
+      "start": 922,
+      "end": 1034,
+      "title": "Nature of the jin"
+    },
+    {
+      "start": 1034,
+      "end": 1206,
+      "title": "Jin capabilities and speed"
+    },
+    {
+      "start": 1206,
+      "end": 1324,
+      "title": "Power comparison"
+    },
+    {
+      "start": 1324,
+      "end": 1478,
+      "title": "Human superiority"
+    },
+    {
+      "start": 1478,
+      "end": 1616,
+      "title": "History of magic"
+    },
+    {
+      "start": 1616,
+      "end": 1727,
+      "title": "The reality of magic"
+    },
+    {
+      "start": 1727,
+      "end": 1855,
+      "title": "Debunking control myths"
+    },
+    {
+      "start": 1855,
+      "end": 1931,
+      "title": "Types of possessions"
+    },
+    {
+      "start": 1931,
+      "end": 2038,
+      "title": "Mafia structure of jin"
+    },
+    {
+      "start": 2038,
+      "end": 2207,
+      "title": "Overcoming fear"
+    },
+    {
+      "start": 2207,
+      "end": 2337,
+      "title": "Symptoms and remedies"
+    },
+    {
+      "start": 2337,
+      "end": 2495,
+      "title": "Conclusion"
+    }
+  ]
 }

@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2715.0,
-  "chapters": []
+  "uploadDate": "2022-08-26",
+  "duration": 2715,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 245,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 245,
+      "end": 404,
+      "title": "The capitalist paradigm of greed"
+    },
+    {
+      "start": 404,
+      "end": 556,
+      "title": "Defining the islamic paradigm"
+    },
+    {
+      "start": 556,
+      "end": 724,
+      "title": "The foundation of divine decree"
+    },
+    {
+      "start": 724,
+      "end": 892,
+      "title": "Wisdom in divine withholding"
+    },
+    {
+      "start": 892,
+      "end": 1004,
+      "title": "Contentment as true wealth"
+    },
+    {
+      "start": 1004,
+      "end": 1264,
+      "title": "Checks and balances in islam"
+    },
+    {
+      "start": 1264,
+      "end": 1438,
+      "title": "Balancing effort and acceptance"
+    },
+    {
+      "start": 1438,
+      "end": 1658,
+      "title": "Blessings of spiritual contentment"
+    },
+    {
+      "start": 1658,
+      "end": 1854,
+      "title": "The spectrum of desire"
+    },
+    {
+      "start": 1854,
+      "end": 2085,
+      "title": "Responsibility of wealth"
+    },
+    {
+      "start": 2085,
+      "end": 2715,
+      "title": "Conclusion"
+    }
+  ]
 }

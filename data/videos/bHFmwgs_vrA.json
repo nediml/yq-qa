@@ -6,7 +6,108 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4655.0,
-  "chapters": []
+  "uploadDate": "2019-09-27",
+  "duration": 4655,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 60,
+      "title": "Introduction to Surah Ezra"
+    },
+    {
+      "start": 60,
+      "end": 158,
+      "title": "Prophecies of destruction"
+    },
+    {
+      "start": 158,
+      "end": 250,
+      "title": "The first period of tyranny"
+    },
+    {
+      "start": 250,
+      "end": 350,
+      "title": "The second chance and warning"
+    },
+    {
+      "start": 350,
+      "end": 543,
+      "title": "The final destruction prophecy"
+    },
+    {
+      "start": 543,
+      "end": 758,
+      "title": "Historical vs future views"
+    },
+    {
+      "start": 758,
+      "end": 947,
+      "title": "Classical commentary on events"
+    },
+    {
+      "start": 947,
+      "end": 1136,
+      "title": "Modern interpretation of events"
+    },
+    {
+      "start": 1136,
+      "end": 1224,
+      "title": "Reconquest of Masjid al-Aqsa"
+    },
+    {
+      "start": 1224,
+      "end": 1511,
+      "title": "Alternative reversal theory"
+    },
+    {
+      "start": 1511,
+      "end": 1649,
+      "title": "The three earthquakes"
+    },
+    {
+      "start": 1649,
+      "end": 1943,
+      "title": "The smoke catastrophe"
+    },
+    {
+      "start": 1943,
+      "end": 2382,
+      "title": "Sun rising from the west"
+    },
+    {
+      "start": 2382,
+      "end": 2964,
+      "title": "The beast of the earth"
+    },
+    {
+      "start": 2964,
+      "end": 3323,
+      "title": "The great fire of Yemen"
+    },
+    {
+      "start": 3323,
+      "end": 3511,
+      "title": "Regional focus of the end"
+    },
+    {
+      "start": 3511,
+      "end": 3876,
+      "title": "The blowing of the trumpet"
+    },
+    {
+      "start": 3876,
+      "end": 4055,
+      "title": "The exception to the blow"
+    },
+    {
+      "start": 4055,
+      "end": 4225,
+      "title": "Series conclusion and Q&A"
+    },
+    {
+      "start": 4225,
+      "end": 4655,
+      "title": "Interpreting prophecy differences"
+    }
+  ]
 }

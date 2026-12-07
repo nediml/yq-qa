@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1944.0,
-  "chapters": []
+  "uploadDate": "2024-10-30",
+  "duration": 1944,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 132,
+      "title": "Political climate and faith"
+    },
+    {
+      "start": 132,
+      "end": 351,
+      "title": "Lessons from the seerah"
+    },
+    {
+      "start": 351,
+      "end": 566,
+      "title": "Voting and religious duty"
+    },
+    {
+      "start": 566,
+      "end": 689,
+      "title": "Navigating current elections"
+    },
+    {
+      "start": 689,
+      "end": 844,
+      "title": "Unity within the community"
+    },
+    {
+      "start": 844,
+      "end": 974,
+      "title": "The third party debate"
+    },
+    {
+      "start": 974,
+      "end": 1516,
+      "title": "Historical examples of division"
+    },
+    {
+      "start": 1516,
+      "end": 1781,
+      "title": "Principled political engagement"
+    },
+    {
+      "start": 1781,
+      "end": 1886,
+      "title": "Conclusion and call to action"
+    },
+    {
+      "start": 1886,
+      "end": 1944,
+      "title": "Outro"
+    }
+  ]
 }

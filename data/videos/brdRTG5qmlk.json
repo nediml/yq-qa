@@ -6,7 +6,18 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1473.0,
-  "chapters": []
+  "uploadDate": "2019-05-26",
+  "duration": 1473,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 29,
+      "title": "The goal of Ramadan"
+    },
+    {
+      "start": 29,
+      "end": 1473,
+      "title": "Blessings of Fajr in Jama'a"
+    }
+  ]
 }

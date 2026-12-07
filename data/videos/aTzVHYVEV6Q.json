@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1362.0,
-  "chapters": []
+  "uploadDate": "2022-10-09",
+  "duration": 1361,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 86,
+      "title": "Three generations"
+    },
+    {
+      "start": 86,
+      "end": 305,
+      "title": "Abu Amir the monk"
+    },
+    {
+      "start": 305,
+      "end": 517,
+      "title": "Handhala the martyr"
+    },
+    {
+      "start": 517,
+      "end": 1272,
+      "title": "Abdullah's revolt"
+    },
+    {
+      "start": 1272,
+      "end": 1361,
+      "title": "Lessons from history"
+    }
+  ]
 }

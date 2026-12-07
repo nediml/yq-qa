@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3091.0,
-  "chapters": []
+  "uploadDate": "2026-11-13",
+  "duration": 3090,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 153,
+      "title": "Community announcements"
+    },
+    {
+      "start": 153,
+      "end": 363,
+      "title": "Opening prayers and setup"
+    },
+    {
+      "start": 363,
+      "end": 587,
+      "title": "Introduction to Surah An-Nasr"
+    },
+    {
+      "start": 587,
+      "end": 816,
+      "title": "Understanding divine help"
+    },
+    {
+      "start": 816,
+      "end": 1164,
+      "title": "Political and spiritual shifts"
+    },
+    {
+      "start": 1164,
+      "end": 1398,
+      "title": "Spiritual growth and conversion"
+    },
+    {
+      "start": 1398,
+      "end": 1676,
+      "title": "Engaging with the wider world"
+    },
+    {
+      "start": 1676,
+      "end": 1953,
+      "title": "Reflecting on prophetic conduct"
+    },
+    {
+      "start": 1953,
+      "end": 2372,
+      "title": "Pragmatism in modern politics"
+    },
+    {
+      "start": 2372,
+      "end": 2890,
+      "title": "Congregational prayer"
+    },
+    {
+      "start": 2890,
+      "end": 3090,
+      "title": "Concluding announcements"
+    }
+  ]
 }

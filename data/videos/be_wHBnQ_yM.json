@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3081.0,
-  "chapters": []
+  "uploadDate": "2022-04-29",
+  "duration": 3080,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 295,
+      "title": "Announcements"
+    },
+    {
+      "start": 295,
+      "end": 524,
+      "title": "Athan"
+    },
+    {
+      "start": 524,
+      "end": 2442,
+      "title": "Khutbah"
+    },
+    {
+      "start": 2442,
+      "end": 2889,
+      "title": "Salat"
+    },
+    {
+      "start": 2889,
+      "end": 3080,
+      "title": "Janazah of Sister Faiza Fahad"
+    }
+  ]
 }
