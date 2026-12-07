@@ -6,7 +6,168 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2348.0,
-  "chapters": []
+  "uploadDate": "2024-11-06",
+  "duration": 2348,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 180,
+      "title": "Intro"
+    },
+    {
+      "start": 180,
+      "end": 240,
+      "title": "No human being is infallible"
+    },
+    {
+      "start": 240,
+      "end": 300,
+      "title": "Those who tread the prophetic path"
+    },
+    {
+      "start": 300,
+      "end": 360,
+      "title": "The first three people to be thrown into Janam"
+    },
+    {
+      "start": 360,
+      "end": 420,
+      "title": "I fought for your sake"
+    },
+    {
+      "start": 420,
+      "end": 480,
+      "title": "Theres no punishment"
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "title": "Spiritual abuse"
+    },
+    {
+      "start": 540,
+      "end": 600,
+      "title": "Spiritual manipulation"
+    },
+    {
+      "start": 600,
+      "end": 660,
+      "title": "Scandals"
+    },
+    {
+      "start": 660,
+      "end": 720,
+      "title": "What should we do"
+    },
+    {
+      "start": 720,
+      "end": 780,
+      "title": "All men are like this"
+    },
+    {
+      "start": 780,
+      "end": 900,
+      "title": "Stop pointing fingers"
+    },
+    {
+      "start": 900,
+      "end": 1020,
+      "title": "Massive Hall"
+    },
+    {
+      "start": 1020,
+      "end": 1080,
+      "title": "The Solution"
+    },
+    {
+      "start": 1080,
+      "end": 1200,
+      "title": "What if that guy is corrupt"
+    },
+    {
+      "start": 1200,
+      "end": 1260,
+      "title": "Level of maturity"
+    },
+    {
+      "start": 1260,
+      "end": 1320,
+      "title": "Guidelines"
+    },
+    {
+      "start": 1320,
+      "end": 1440,
+      "title": "Proper decorum"
+    },
+    {
+      "start": 1440,
+      "end": 1500,
+      "title": "No preacher is infallible"
+    },
+    {
+      "start": 1500,
+      "end": 1620,
+      "title": "Personal private sins"
+    },
+    {
+      "start": 1620,
+      "end": 1680,
+      "title": "Secret marriage"
+    },
+    {
+      "start": 1680,
+      "end": 1740,
+      "title": "Multiple wives"
+    },
+    {
+      "start": 1740,
+      "end": 1800,
+      "title": "My goal"
+    },
+    {
+      "start": 1800,
+      "end": 1860,
+      "title": "If you dont like me"
+    },
+    {
+      "start": 1860,
+      "end": 1920,
+      "title": "Im being blunt"
+    },
+    {
+      "start": 1920,
+      "end": 1980,
+      "title": "The same philosophy"
+    },
+    {
+      "start": 1980,
+      "end": 2040,
+      "title": "Our policies"
+    },
+    {
+      "start": 2040,
+      "end": 2100,
+      "title": "Counseling"
+    },
+    {
+      "start": 2100,
+      "end": 2160,
+      "title": "Police"
+    },
+    {
+      "start": 2160,
+      "end": 2220,
+      "title": "Crime Free Society"
+    },
+    {
+      "start": 2220,
+      "end": 2280,
+      "title": "Protection of Religion"
+    },
+    {
+      "start": 2280,
+      "end": 2348,
+      "title": "Compassion"
+    }
+  ]
 }

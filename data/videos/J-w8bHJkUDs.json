@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1731.0,
-  "chapters": []
+  "uploadDate": "2026-04-05",
+  "duration": 1730,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 32,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 32,
+      "end": 266,
+      "title": "Islamic teachings on mercy"
+    },
+    {
+      "start": 266,
+      "end": 657,
+      "title": "Historical treatment examples"
+    },
+    {
+      "start": 657,
+      "end": 1088,
+      "title": "Execution and war crimes"
+    },
+    {
+      "start": 1088,
+      "end": 1543,
+      "title": "Modern injustice in Gaza"
+    },
+    {
+      "start": 1543,
+      "end": 1730,
+      "title": "Perseverance and concluding dua"
+    }
+  ]
 }

@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1570.0,
-  "chapters": []
+  "uploadDate": "2022-04-30",
+  "duration": 1569,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 108,
+      "title": "The post Ramadan blues"
+    },
+    {
+      "start": 108,
+      "end": 252,
+      "title": "Maintaining higher iman"
+    },
+    {
+      "start": 252,
+      "end": 709,
+      "title": "Masjid attendance"
+    },
+    {
+      "start": 709,
+      "end": 1087,
+      "title": "Good companionship"
+    },
+    {
+      "start": 1087,
+      "end": 1420,
+      "title": "Daily Quran and zikr"
+    },
+    {
+      "start": 1420,
+      "end": 1569,
+      "title": "Appreciating the night of power"
+    }
+  ]
 }

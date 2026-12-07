@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3710.0,
-  "chapters": []
+  "uploadDate": "2025-05-22",
+  "duration": 3709,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 770,
+      "title": "Introduction to Hajj"
+    },
+    {
+      "start": 770,
+      "end": 1110,
+      "title": "Blessings of Hajj"
+    },
+    {
+      "start": 1110,
+      "end": 2779,
+      "title": "Legal rulings of Hajj"
+    },
+    {
+      "start": 2779,
+      "end": 3210,
+      "title": "Spirituality of Hajj"
+    },
+    {
+      "start": 3210,
+      "end": 3709,
+      "title": "Logistical advice"
+    }
+  ]
 }

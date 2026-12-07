@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 734.0,
-  "chapters": []
+  "uploadDate": "2026-03-02",
+  "duration": 734,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 128,
+      "title": "The sad reality of war"
+    },
+    {
+      "start": 128,
+      "end": 298,
+      "title": "Defining true victory"
+    },
+    {
+      "start": 298,
+      "end": 505,
+      "title": "Strength of the community"
+    },
+    {
+      "start": 505,
+      "end": 734,
+      "title": "Call to action and hope"
+    }
+  ]
 }

@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2450.0,
-  "chapters": []
+  "uploadDate": "2025-12-13",
+  "duration": 2450,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 201,
+      "title": "Introduction and opening"
+    },
+    {
+      "start": 201,
+      "end": 367,
+      "title": "Addressing the upcoming march"
+    },
+    {
+      "start": 367,
+      "end": 448,
+      "title": "Christian values vs protesters"
+    },
+    {
+      "start": 448,
+      "end": 809,
+      "title": "American values and history"
+    },
+    {
+      "start": 809,
+      "end": 973,
+      "title": "Response to provocation"
+    },
+    {
+      "start": 973,
+      "end": 1154,
+      "title": "The real threat to America"
+    },
+    {
+      "start": 1154,
+      "end": 1403,
+      "title": "Understanding Sharia"
+    },
+    {
+      "start": 1403,
+      "end": 1670,
+      "title": "Origins of the animosity"
+    },
+    {
+      "start": 1670,
+      "end": 1822,
+      "title": "Call to action and faith"
+    },
+    {
+      "start": 1822,
+      "end": 2056,
+      "title": "Legal updates and advice"
+    },
+    {
+      "start": 2056,
+      "end": 2450,
+      "title": "Final prayers and conclusion"
+    }
+  ]
 }

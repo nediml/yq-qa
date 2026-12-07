@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2307.0,
-  "chapters": []
+  "uploadDate": "2026-09-12",
+  "duration": 2306,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 221,
+      "title": "Welcome and acknowledgments"
+    },
+    {
+      "start": 221,
+      "end": 273,
+      "title": "Civic engagement reminders"
+    },
+    {
+      "start": 273,
+      "end": 572,
+      "title": "Reflections on 9/11"
+    },
+    {
+      "start": 572,
+      "end": 1033,
+      "title": "Confronting hate and bigotry"
+    },
+    {
+      "start": 1033,
+      "end": 1257,
+      "title": "Identity and peaceful response"
+    },
+    {
+      "start": 1257,
+      "end": 1428,
+      "title": "Strength of the community"
+    },
+    {
+      "start": 1428,
+      "end": 1615,
+      "title": "Commitment to future growth"
+    },
+    {
+      "start": 1615,
+      "end": 2306,
+      "title": "Prophetic example and conclusion"
+    }
+  ]
 }

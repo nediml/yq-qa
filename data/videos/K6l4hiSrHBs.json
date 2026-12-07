@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2051.0,
-  "chapters": []
+  "uploadDate": "2020-03-20",
+  "duration": 2051,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 129,
+      "title": "Introduction to the tragedy"
+    },
+    {
+      "start": 129,
+      "end": 322,
+      "title": "Divine wisdom in calamities"
+    },
+    {
+      "start": 322,
+      "end": 514,
+      "title": "Prophetic warnings and sins"
+    },
+    {
+      "start": 514,
+      "end": 809,
+      "title": "The impact of collective sins"
+    },
+    {
+      "start": 809,
+      "end": 1069,
+      "title": "Collective vs individual trial"
+    },
+    {
+      "start": 1069,
+      "end": 1308,
+      "title": "Seeking repentance and return"
+    },
+    {
+      "start": 1308,
+      "end": 1561,
+      "title": "The supplication of the Prophet"
+    },
+    {
+      "start": 1561,
+      "end": 1834,
+      "title": "Practical steps and prayers"
+    },
+    {
+      "start": 1834,
+      "end": 2051,
+      "title": "Concluding remarks and appeals"
+    }
+  ]
 }

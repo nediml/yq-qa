@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2011.0,
-  "chapters": []
+  "uploadDate": "2020-09-25",
+  "duration": 2010,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 66,
+      "title": "Community announcements"
+    },
+    {
+      "start": 66,
+      "end": 315,
+      "title": "Opening and introduction"
+    },
+    {
+      "start": 315,
+      "end": 655,
+      "title": "Lessons from prophetic history"
+    },
+    {
+      "start": 655,
+      "end": 1045,
+      "title": "Coping with emotional struggle"
+    },
+    {
+      "start": 1045,
+      "end": 1165,
+      "title": "Summary of spiritual wisdom"
+    },
+    {
+      "start": 1165,
+      "end": 1500,
+      "title": "The importance of voting"
+    },
+    {
+      "start": 1500,
+      "end": 2010,
+      "title": "Closing and concluding rites"
+    }
+  ]
 }
