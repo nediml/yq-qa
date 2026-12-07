@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 5325.0,
-  "chapters": []
+  "uploadDate": "2021-08-08",
+  "duration": 5325,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 83,
+      "title": "Dr. Yasir Qadhi Introduction"
+    },
+    {
+      "start": 83,
+      "end": 950,
+      "title": "Isha Prayer"
+    },
+    {
+      "start": 950,
+      "end": 1940,
+      "title": "Qari Abdul Basit Recitation"
+    },
+    {
+      "start": 1940,
+      "end": 3180,
+      "title": "Sheikh Hasan Fundraiser for Darul Aloom"
+    },
+    {
+      "start": 3180,
+      "end": 3366,
+      "title": "Sheikh Hasan Recitation"
+    },
+    {
+      "start": 3366,
+      "end": 5325,
+      "title": "Qari Abdul Basit Recitation"
+    }
+  ]
 }

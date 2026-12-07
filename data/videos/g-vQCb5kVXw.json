@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4716.0,
-  "chapters": []
+  "uploadDate": "2019-08-25",
+  "duration": 4716,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 182,
+      "title": "Introduction to the series"
+    },
+    {
+      "start": 182,
+      "end": 514,
+      "title": "Who is the Dajjal?"
+    },
+    {
+      "start": 514,
+      "end": 684,
+      "title": "Types of Dajjals"
+    },
+    {
+      "start": 684,
+      "end": 1278,
+      "title": "Ibn Sayyad controversy"
+    },
+    {
+      "start": 1278,
+      "end": 1541,
+      "title": "Sahaba views on Ibn Sayyad"
+    },
+    {
+      "start": 1541,
+      "end": 2106,
+      "title": "Later life of Ibn Sayyad"
+    },
+    {
+      "start": 2106,
+      "end": 3306,
+      "title": "The story of Tamim ad-Dari"
+    },
+    {
+      "start": 3306,
+      "end": 3502,
+      "title": "Scholarly reconciliation"
+    },
+    {
+      "start": 3502,
+      "end": 4716,
+      "title": "Physical attributes of Dajjal"
+    }
+  ]
 }

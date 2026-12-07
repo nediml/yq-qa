@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4155.0,
-  "chapters": []
+  "uploadDate": "2020-04-02",
+  "duration": 4154,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 277,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 277,
+      "end": 812,
+      "title": "The concept of Al-Ard"
+    },
+    {
+      "start": 812,
+      "end": 1164,
+      "title": "The concept of Baraza"
+    },
+    {
+      "start": 1164,
+      "end": 1305,
+      "title": "The vision of Allah"
+    },
+    {
+      "start": 1305,
+      "end": 2084,
+      "title": "Analyzing the three displays"
+    },
+    {
+      "start": 2084,
+      "end": 2623,
+      "title": "The concept of Liqa"
+    },
+    {
+      "start": 2623,
+      "end": 3472,
+      "title": "Debates on seeing Allah"
+    },
+    {
+      "start": 3472,
+      "end": 4154,
+      "title": "Q&A and concluding remarks"
+    }
+  ]
 }

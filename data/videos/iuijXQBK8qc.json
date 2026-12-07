@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2716.0,
-  "chapters": []
+  "uploadDate": "2022-10-07",
+  "duration": 2715,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 194,
+      "title": "Athan"
+    },
+    {
+      "start": 194,
+      "end": 1417,
+      "title": "1st Khutbah"
+    },
+    {
+      "start": 1417,
+      "end": 2141,
+      "title": "2nd Khutbah"
+    },
+    {
+      "start": 2141,
+      "end": 2715,
+      "title": "Salah"
+    }
+  ]
 }

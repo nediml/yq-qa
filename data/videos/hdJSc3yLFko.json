@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 624.0,
-  "chapters": []
+  "uploadDate": "2025-03-10",
+  "duration": 624,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 90,
+      "title": "Importance of Dua etiquette"
+    },
+    {
+      "start": 90,
+      "end": 209,
+      "title": "Certainty and response"
+    },
+    {
+      "start": 209,
+      "end": 444,
+      "title": "Dua in times of distress"
+    },
+    {
+      "start": 444,
+      "end": 624,
+      "title": "Hope and divine response"
+    }
+  ]
 }

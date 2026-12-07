@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2976.0,
-  "chapters": []
+  "uploadDate": "2026-01-30",
+  "duration": 2975,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 143,
+      "title": "Conversion ceremony"
+    },
+    {
+      "start": 143,
+      "end": 476,
+      "title": "Community announcements"
+    },
+    {
+      "start": 476,
+      "end": 1940,
+      "title": "Sermon on justice"
+    },
+    {
+      "start": 1940,
+      "end": 2671,
+      "title": "Sermon on repentance"
+    },
+    {
+      "start": 2671,
+      "end": 2975,
+      "title": "Funeral services"
+    }
+  ]
 }

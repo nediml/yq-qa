@@ -6,7 +6,78 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1943.0,
-  "chapters": []
+  "uploadDate": "2020-07-24",
+  "duration": 1942,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 63,
+      "title": "Introduction to Surah Al-Kahf"
+    },
+    {
+      "start": 63,
+      "end": 168,
+      "title": "The Four Themes of Protection"
+    },
+    {
+      "start": 168,
+      "end": 206,
+      "title": "Memorizing for Protection"
+    },
+    {
+      "start": 206,
+      "end": 425,
+      "title": "Story of the Seven Sleepers"
+    },
+    {
+      "start": 425,
+      "end": 626,
+      "title": "Etiquette of Speech and Belief"
+    },
+    {
+      "start": 626,
+      "end": 669,
+      "title": "The Clarity of Truth"
+    },
+    {
+      "start": 669,
+      "end": 919,
+      "title": "Story of the Two Gardens"
+    },
+    {
+      "start": 919,
+      "end": 1021,
+      "title": "Accountability and Wealth"
+    },
+    {
+      "start": 1021,
+      "end": 1148,
+      "title": "The Nature of Worldly Life"
+    },
+    {
+      "start": 1148,
+      "end": 1378,
+      "title": "Story of Musa and Khidr"
+    },
+    {
+      "start": 1378,
+      "end": 1453,
+      "title": "Divine Wisdom and Timing"
+    },
+    {
+      "start": 1453,
+      "end": 1591,
+      "title": "Story of Dhul-Qarnayn"
+    },
+    {
+      "start": 1591,
+      "end": 1720,
+      "title": "Summary of Life's Tests"
+    },
+    {
+      "start": 1720,
+      "end": 1942,
+      "title": "Conclusion and Final Lessons"
+    }
+  ]
 }

@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2936.0,
-  "chapters": []
+  "uploadDate": "2025-08-15",
+  "duration": 2935,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 339,
+      "title": "Introduction to piety"
+    },
+    {
+      "start": 339,
+      "end": 743,
+      "title": "The first characteristic"
+    },
+    {
+      "start": 743,
+      "end": 1079,
+      "title": "Managing anger"
+    },
+    {
+      "start": 1079,
+      "end": 1281,
+      "title": "Forgiveness and empathy"
+    },
+    {
+      "start": 1281,
+      "end": 1435,
+      "title": "Excellence in conduct"
+    },
+    {
+      "start": 1435,
+      "end": 1933,
+      "title": "Repentance from sin"
+    },
+    {
+      "start": 1933,
+      "end": 2935,
+      "title": "The importance of nightly prayer"
+    }
+  ]
 }

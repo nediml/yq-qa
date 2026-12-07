@@ -6,7 +6,73 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1938.0,
-  "chapters": []
+  "uploadDate": "2025-01-13",
+  "duration": 1937,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 40,
+      "title": "Intro"
+    },
+    {
+      "start": 40,
+      "end": 184,
+      "title": "How quickly time flies"
+    },
+    {
+      "start": 184,
+      "end": 250,
+      "title": "Allah will respond back"
+    },
+    {
+      "start": 250,
+      "end": 402,
+      "title": "Time will become shorter"
+    },
+    {
+      "start": 402,
+      "end": 624,
+      "title": "Regular routine"
+    },
+    {
+      "start": 624,
+      "end": 722,
+      "title": "How is done"
+    },
+    {
+      "start": 722,
+      "end": 838,
+      "title": "A healthy balance"
+    },
+    {
+      "start": 838,
+      "end": 897,
+      "title": "Alone time"
+    },
+    {
+      "start": 897,
+      "end": 1048,
+      "title": "Surround yourself with winners"
+    },
+    {
+      "start": 1048,
+      "end": 1201,
+      "title": "Be positive even in the face of failure"
+    },
+    {
+      "start": 1201,
+      "end": 1327,
+      "title": "Distractions"
+    },
+    {
+      "start": 1327,
+      "end": 1439,
+      "title": "Dua to Allah"
+    },
+    {
+      "start": 1439,
+      "end": 1937,
+      "title": "Think of Death"
+    }
+  ]
 }

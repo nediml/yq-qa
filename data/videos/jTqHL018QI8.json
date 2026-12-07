@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2069.0,
-  "chapters": []
+  "uploadDate": "2026-03-12",
+  "duration": 2069,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "Appreciation of blessings"
+    },
+    {
+      "start": 93,
+      "end": 268,
+      "title": "Creation and humanity"
+    },
+    {
+      "start": 268,
+      "end": 664,
+      "title": "Purpose of fallible creation"
+    },
+    {
+      "start": 664,
+      "end": 979,
+      "title": "Wisdom of repentance"
+    },
+    {
+      "start": 979,
+      "end": 1339,
+      "title": "Allah's boundless mercy"
+    },
+    {
+      "start": 1339,
+      "end": 1563,
+      "title": "The example of Adam"
+    },
+    {
+      "start": 1563,
+      "end": 2069,
+      "title": "Striving for a better life"
+    }
+  ]
 }

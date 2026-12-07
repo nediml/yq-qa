@@ -6,7 +6,83 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2130.0,
-  "chapters": []
+  "uploadDate": "2025-06-21",
+  "duration": 2129,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 34,
+      "title": "Introduction"
+    },
+    {
+      "start": 34,
+      "end": 158,
+      "title": "Speaking within expertise"
+    },
+    {
+      "start": 158,
+      "end": 226,
+      "title": "Geopolitical context"
+    },
+    {
+      "start": 226,
+      "end": 360,
+      "title": "Islamic stance on conflict"
+    },
+    {
+      "start": 360,
+      "end": 478,
+      "title": "Theological consensus"
+    },
+    {
+      "start": 478,
+      "end": 605,
+      "title": "Political criticism"
+    },
+    {
+      "start": 605,
+      "end": 706,
+      "title": "Justice in enmity"
+    },
+    {
+      "start": 706,
+      "end": 881,
+      "title": "Comparing the two sides"
+    },
+    {
+      "start": 881,
+      "end": 981,
+      "title": "Aggressor identification"
+    },
+    {
+      "start": 981,
+      "end": 1167,
+      "title": "Western double standards"
+    },
+    {
+      "start": 1167,
+      "end": 1381,
+      "title": "Heart attachment to land"
+    },
+    {
+      "start": 1381,
+      "end": 1520,
+      "title": "Hypocrisy in US politics"
+    },
+    {
+      "start": 1520,
+      "end": 1642,
+      "title": "Lobbying influence"
+    },
+    {
+      "start": 1642,
+      "end": 1812,
+      "title": "Role of the faithful"
+    },
+    {
+      "start": 1812,
+      "end": 2129,
+      "title": "Local action and hope"
+    }
+  ]
 }
