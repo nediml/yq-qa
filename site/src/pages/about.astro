@@ -1,11 +1,93 @@
 ---
 import Base from '../layouts/Base.astro';
 import { extraPlaylists, SCHOLAR, url } from '../lib/data';
+
+// Newest first. Publisher and year as listed on Wikipedia; every title is also on his own book list
+// except Like a Garment and Understanding Salafism.
+const books = [
+  ['Understanding Salafism: Seeking the Path of the Pious Predecessors', 'Oneworld', 2025],
+  ['The Sīrah of the Prophet: A Contemporary and Original Analysis', 'Kube Publishing', 2023],
+  ["The Parables of the Qur'an", 'Kube Publishing', 2022],
+  ["The Miracle of the Qur'an", 'Tertib Publishing', 2021],
+  ['The Power of Repentance', 'Tertib Publishing', 2021],
+  ['Reflections: Personal Insights from Shaykh Dr. Yasir Qadhi', 'Al-Buruj Press', 2021],
+  ['Lessons from Surah Yusuf', 'Kube Publishing', 2020],
+  ['Lessons from Surah al-Kahf', 'Kube Publishing', 2020],
+  ['Like a Garment: Intimacy in Islam', 'independently published', 2019],
+  ["15 Ways to Increase Your Earnings from the Qur'an and Sunnah", 'Al-Hidaayah', 2002],
+  ["Du'a: The Weapon of the Believer", 'Al-Hidaayah', 2001],
+  ["An Introduction to the Sciences of the Qur'aan", 'Al-Hidaayah', 1999],
+  ['Riyaa: Hidden Shirk', 'Dar al-Fatah', 1996],
+] as const;
+const commentaries = [
+  ["An Explanation of Muhammad ibn 'Abd al-Wahhab's Kashf al-Shubuhat: A Critical Analysis of Shirk", 'Al-Hidaayah', 2003],
+  ['An Explanation of the Four Principles of Shirk', 'Al-Hidaayah', 2000],
+] as const;
+const articles = [
+  ["Salafi-Ash'ari Polemics of the 3rd & 4th Islamic Centuries", 'The Muslim World', 2016],
+  ['A Christian Islamist?', 'Political Theology', 2013],
+  ["‘The Unleashed Thunderbolts’ of Ibn Qayyim al-Jawziyyah: An Introductory Essay", 'Oriente Moderno', 2010],
+] as const;
 ---
 <Base title="About" section="about">
   <div class="prose">
     <span class="eyebrow">About</span>
-    <h1>About this index</h1>
+    <h1>About</h1>
+    <nav class="toc" aria-label="On this page">
+      <a href="#scholar">{SCHOLAR}</a>
+      <a href="#index">This index</a>
+    </nav>
+
+    <h2 id="scholar">{SCHOLAR}</h2>
+    <p>
+      Yasir Qadhi was born in Houston, Texas, in 1975 to parents from Karachi, Pakistan, and grew up
+      in Jeddah, Saudi Arabia. He memorized the Qur'an by the age of 15. He studied chemical
+      engineering, then spent a decade studying Islam at the Islamic University of Madinah before
+      completing a doctorate at Yale. He now teaches in the Dallas area, where he is Dean of The
+      Islamic Seminary of America and resident scholar at the East Plano Islamic Center (EPIC Masjid).
+      His name appears regularly in The Muslim 500, the yearly list of the world's most influential Muslims.
+    </p>
+
+    <h3>Education</h3>
+    <ul>
+      <li><b>University of Houston:</b> B.Sc. in Chemical Engineering. He then worked briefly as an engineer at Dow Chemical.</li>
+      <li>
+        <b>Islamic University of Madinah</b> (from 1995): a diploma in Arabic, a B.A. in Hadith Studies
+        from the College of Hadith and Islamic Sciences, and an M.A. in Islamic Theology from the College of Da'wah.
+      </li>
+      <li>
+        <b>Yale University:</b> Ph.D. in Religious Studies (2013). His dissertation studied Ibn Taymiyyah's
+        work on reason and revelation: <i>Reconciling Reason and Revelation in the Writings of Ibn Taymiyyah
+        (d. 728/1328): An Analytical Study of Ibn Taymiyyah's Dar' al-Ta'arud</i>.
+      </li>
+    </ul>
+
+    <h3>Roles</h3>
+    <ul>
+      <li>Dean, The Islamic Seminary of America, Dallas</li>
+      <li>Resident scholar, East Plano Islamic Center (EPIC Masjid), Plano, Texas, since 2019</li>
+      <li>Chairman, Fiqh Council of North America</li>
+      <li>Formerly Dean of Academic Affairs and instructor at AlMaghrib Institute</li>
+      <li>Formerly taught in the Religious Studies department of Rhodes College, Memphis, Tennessee</li>
+    </ul>
+
+    <h3>Books</h3>
+    <ul class="biblio">
+      {books.map(([title, pub, year]) => <li><i>{title}</i> <span>({pub}, {year})</span></li>)}
+    </ul>
+    <p class="small">Commentaries on works by Muhammad ibn 'Abd al-Wahhab:</p>
+    <ul class="biblio">
+      {commentaries.map(([title, pub, year]) => <li><i>{title}</i> <span>({pub}, {year})</span></li>)}
+    </ul>
+
+    <h3>Academic articles</h3>
+    <ul class="biblio">
+      {articles.map(([title, venue, year]) => <li>“{title}”, <i>{venue}</i> ({year})</li>)}
+    </ul>
+
+    <p class="small">Sources: <a href="https://yasirqadhi.com/about-me" target="_blank" rel="noopener">his own biography</a> and <a href="https://yasirqadhi.com/books" target="_blank" rel="noopener">book list</a>, <a href="https://islamicseminary.us/about-us/" target="_blank" rel="noopener">The Islamic Seminary of America</a>, <a href="https://www.themuslim500.com/profiles/yasir-qadhi/" target="_blank" rel="noopener">The Muslim 500</a> and <a href="https://en.wikipedia.org/wiki/Yasir_Qadhi" target="_blank" rel="noopener">Wikipedia</a>.</p>
+
+    <h2 id="index">About this index</h2>
     <p>
       {SCHOLAR} has taught for decades: lecture series, khutbahs, Ramadan talks and thousands of
       answered questions, mostly on YouTube. They add up to well over a thousand hours of video, so a
@@ -18,14 +100,14 @@ import { extraPlaylists, SCHOLAR, url } from '../lib/data';
       topic: see <a href={url('/category/')}>Q&amp;A topics</a>.
     </p>
 
-    <h2>This is an unofficial index</h2>
+    <h3>This is an unofficial index</h3>
     <p>
       It is a fan project. It is not affiliated with or endorsed by {SCHOLAR}, EPIC Masjid or
       Memphis Islamic Center. It is not a fatwa service. For a ruling on your own situation, ask a
       qualified scholar directly.
     </p>
 
-    <h2>How the pages are made</h2>
+    <h3>How the pages are made</h3>
     <ul>
       <li>
         The audio of each video is transcribed automatically (Whisper). Transcripts are not edited:
@@ -42,7 +124,7 @@ import { extraPlaylists, SCHOLAR, url } from '../lib/data';
       Mistakes slip in. The video is always the source: if the text and the video differ, trust the video.
     </p>
 
-    <h2>Sources</h2>
+    <h3>Sources</h3>
     <ul>
       {extraPlaylists.map((p) => (
         <li><a href={p.href ?? `https://www.youtube.com/playlist?list=${p.id}`} target="_blank" rel="noopener">{p.title}</a> ({p.channel})</li>
