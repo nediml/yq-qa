@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3086.0,
-  "chapters": []
+  "uploadDate": "2025-02-28",
+  "duration": 3085,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 668,
+      "title": "Logistics and preparations"
+    },
+    {
+      "start": 668,
+      "end": 1808,
+      "title": "Spiritual preparation talk"
+    },
+    {
+      "start": 1808,
+      "end": 2159,
+      "title": "Hadith and community wisdom"
+    },
+    {
+      "start": 2159,
+      "end": 2728,
+      "title": "Final advice for Ramadan"
+    },
+    {
+      "start": 2728,
+      "end": 3085,
+      "title": "Closing reflection"
+    }
+  ]
 }

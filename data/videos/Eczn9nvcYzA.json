@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 569.0,
-  "chapters": []
+  "uploadDate": "2024-05-20",
+  "duration": 569,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 8,
+      "title": "Leadership and authority"
+    },
+    {
+      "start": 8,
+      "end": 199,
+      "title": "Interpreting hadith"
+    },
+    {
+      "start": 199,
+      "end": 202,
+      "title": "Reflecting on past views"
+    },
+    {
+      "start": 202,
+      "end": 379,
+      "title": "Scripturalism and faith"
+    },
+    {
+      "start": 379,
+      "end": 384,
+      "title": "Certainty and Sunnah"
+    },
+    {
+      "start": 384,
+      "end": 484,
+      "title": "Critiquing the text"
+    },
+    {
+      "start": 484,
+      "end": 569,
+      "title": "Reality versus tradition"
+    }
+  ]
 }

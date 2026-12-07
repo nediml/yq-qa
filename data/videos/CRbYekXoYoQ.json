@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 579.0,
-  "chapters": []
+  "uploadDate": "2025-03-13",
+  "duration": 579,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 95,
+      "title": "Community service and impact"
+    },
+    {
+      "start": 95,
+      "end": 233,
+      "title": "Faith and social engagement"
+    },
+    {
+      "start": 233,
+      "end": 334,
+      "title": "Civic duty and activism"
+    },
+    {
+      "start": 334,
+      "end": 420,
+      "title": "The threat to legal rights"
+    },
+    {
+      "start": 420,
+      "end": 579,
+      "title": "Call to action and solidarity"
+    }
+  ]
 }

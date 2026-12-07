@@ -6,7 +6,113 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4918.0,
-  "chapters": []
+  "uploadDate": "2019-08-02",
+  "duration": 4918,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 75,
+      "title": "Introduction to signs"
+    },
+    {
+      "start": 75,
+      "end": 267,
+      "title": "Rise of the Turkic races"
+    },
+    {
+      "start": 267,
+      "end": 370,
+      "title": "Seljuk and Ottoman empires"
+    },
+    {
+      "start": 370,
+      "end": 435,
+      "title": "Ottoman Caliphate"
+    },
+    {
+      "start": 435,
+      "end": 765,
+      "title": "Conquest of Constantinople"
+    },
+    {
+      "start": 765,
+      "end": 1034,
+      "title": "Future conquest of the city"
+    },
+    {
+      "start": 1034,
+      "end": 1272,
+      "title": "Arabia's skyscrapers"
+    },
+    {
+      "start": 1272,
+      "end": 1451,
+      "title": "Increase in wealth"
+    },
+    {
+      "start": 1451,
+      "end": 1611,
+      "title": "Corruption and bloodshed"
+    },
+    {
+      "start": 1611,
+      "end": 2296,
+      "title": "Spread of immorality"
+    },
+    {
+      "start": 2296,
+      "end": 2396,
+      "title": "Loss of modesty"
+    },
+    {
+      "start": 2396,
+      "end": 2604,
+      "title": "Empty mosques"
+    },
+    {
+      "start": 2604,
+      "end": 2742,
+      "title": "Disrespectful children"
+    },
+    {
+      "start": 2742,
+      "end": 2861,
+      "title": "Proliferation of markets"
+    },
+    {
+      "start": 2861,
+      "end": 3171,
+      "title": "Rise of obesity"
+    },
+    {
+      "start": 3171,
+      "end": 3319,
+      "title": "Natural disasters"
+    },
+    {
+      "start": 3319,
+      "end": 3531,
+      "title": "Dominance of the West"
+    },
+    {
+      "start": 3531,
+      "end": 3749,
+      "title": "Prevalence of writing"
+    },
+    {
+      "start": 3749,
+      "end": 4036,
+      "title": "The Mahdi and major signs"
+    },
+    {
+      "start": 4036,
+      "end": 4424,
+      "title": "Question and answer session"
+    },
+    {
+      "start": 4424,
+      "end": 4918,
+      "title": "Christian beliefs on Jesus"
+    }
+  ]
 }

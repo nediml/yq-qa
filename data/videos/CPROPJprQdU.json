@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 605.0,
-  "chapters": []
+  "uploadDate": "2021-05-24",
+  "duration": 605,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 77,
+      "title": "The story of wealth"
+    },
+    {
+      "start": 77,
+      "end": 148,
+      "title": "Allah as the provider"
+    },
+    {
+      "start": 148,
+      "end": 224,
+      "title": "Divine wisdom in hierarchy"
+    },
+    {
+      "start": 224,
+      "end": 293,
+      "title": "Avoiding earthly evil"
+    },
+    {
+      "start": 293,
+      "end": 388,
+      "title": "Balancing effort and trust"
+    },
+    {
+      "start": 388,
+      "end": 515,
+      "title": "Accepting divine decree"
+    },
+    {
+      "start": 515,
+      "end": 605,
+      "title": "Wealth preservation"
+    }
+  ]
 }

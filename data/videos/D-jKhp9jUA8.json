@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 858.0,
-  "chapters": []
+  "uploadDate": "2020-10-18",
+  "duration": 858,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "Intro"
+    },
+    {
+      "start": 26,
+      "end": 405,
+      "title": "Shaykh Dr. Yasir Qadhi"
+    },
+    {
+      "start": 405,
+      "end": 858,
+      "title": "Q&A"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2414.0,
-  "chapters": []
+  "uploadDate": "2025-01-01",
+  "duration": 2414,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Divine justice and creation"
+    },
+    {
+      "start": 64,
+      "end": 353,
+      "title": "Understanding Allah's will"
+    },
+    {
+      "start": 353,
+      "end": 776,
+      "title": "The necessity of faith"
+    },
+    {
+      "start": 776,
+      "end": 1003,
+      "title": "Purpose of creation and deeds"
+    },
+    {
+      "start": 1003,
+      "end": 1308,
+      "title": "Methodology in Islamic law"
+    },
+    {
+      "start": 1308,
+      "end": 1772,
+      "title": "Rules on interfaith marriage"
+    },
+    {
+      "start": 1772,
+      "end": 1918,
+      "title": "Handling mental health"
+    },
+    {
+      "start": 1918,
+      "end": 2414,
+      "title": "Respecting parents"
+    }
+  ]
 }

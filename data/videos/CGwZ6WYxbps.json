@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 654.0,
-  "chapters": []
+  "uploadDate": "2026-09-08",
+  "duration": 654,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 114,
+      "title": "Texas curriculum changes"
+    },
+    {
+      "start": 114,
+      "end": 211,
+      "title": "Impact on children"
+    },
+    {
+      "start": 211,
+      "end": 357,
+      "title": "Lack of civic engagement"
+    },
+    {
+      "start": 357,
+      "end": 446,
+      "title": "Responsibility of the community"
+    },
+    {
+      "start": 446,
+      "end": 654,
+      "title": "Call to action"
+    }
+  ]
 }

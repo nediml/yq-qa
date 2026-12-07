@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1103.0,
-  "chapters": []
+  "uploadDate": "2024-11-27",
+  "duration": 1102,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 26,
+      "title": "The Portuguese empire"
+    },
+    {
+      "start": 26,
+      "end": 188,
+      "title": "Colonial expansion and evils"
+    },
+    {
+      "start": 188,
+      "end": 323,
+      "title": "Portugal's Islamic legacy"
+    },
+    {
+      "start": 323,
+      "end": 456,
+      "title": "The massacre of the ship"
+    },
+    {
+      "start": 456,
+      "end": 548,
+      "title": "Global rampage and cruelty"
+    },
+    {
+      "start": 548,
+      "end": 846,
+      "title": "The 1755 Lisbon earthquake"
+    },
+    {
+      "start": 846,
+      "end": 1102,
+      "title": "Divine justice in history"
+    }
+  ]
 }

@@ -6,7 +6,83 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4002.0,
-  "chapters": []
+  "uploadDate": "2019-09-19",
+  "duration": 4002,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 105,
+      "title": "Introduction"
+    },
+    {
+      "start": 105,
+      "end": 378,
+      "title": "Literal Interpretation"
+    },
+    {
+      "start": 378,
+      "end": 532,
+      "title": "Symbolism Danger"
+    },
+    {
+      "start": 532,
+      "end": 740,
+      "title": "Eloquence and Metaphor"
+    },
+    {
+      "start": 740,
+      "end": 1023,
+      "title": "Core Faith Matters"
+    },
+    {
+      "start": 1023,
+      "end": 1226,
+      "title": "Miracles and Iman"
+    },
+    {
+      "start": 1226,
+      "end": 1561,
+      "title": "Narrative Recap"
+    },
+    {
+      "start": 1561,
+      "end": 1996,
+      "title": "Detailed Prophecy Timeline"
+    },
+    {
+      "start": 1996,
+      "end": 2238,
+      "title": "Era of Peace"
+    },
+    {
+      "start": 2238,
+      "end": 2518,
+      "title": "Isa's Return"
+    },
+    {
+      "start": 2518,
+      "end": 2736,
+      "title": "End of Faith"
+    },
+    {
+      "start": 2736,
+      "end": 2984,
+      "title": "Quran Lifting"
+    },
+    {
+      "start": 2984,
+      "end": 3379,
+      "title": "Muslim Identity"
+    },
+    {
+      "start": 3379,
+      "end": 3709,
+      "title": "Historical Context"
+    },
+    {
+      "start": 3709,
+      "end": 4002,
+      "title": "Final Q&A"
+    }
+  ]
 }

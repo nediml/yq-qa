@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2905.0,
-  "chapters": []
+  "uploadDate": "2026-03-27",
+  "duration": 2905,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 206,
+      "title": "Opening and conversion"
+    },
+    {
+      "start": 206,
+      "end": 271,
+      "title": "Mosque announcements"
+    },
+    {
+      "start": 271,
+      "end": 1664,
+      "title": "Thematic sermon on tawa"
+    },
+    {
+      "start": 1664,
+      "end": 2334,
+      "title": "Addressing political claims"
+    },
+    {
+      "start": 2334,
+      "end": 2774,
+      "title": "Prayer and concluding remarks"
+    },
+    {
+      "start": 2774,
+      "end": 2905,
+      "title": "Community action call"
+    }
+  ]
 }

@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2125.0,
-  "chapters": []
+  "uploadDate": "2023-06-10",
+  "duration": 2125,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 137,
+      "title": "The dangers of anger"
+    },
+    {
+      "start": 137,
+      "end": 231,
+      "title": "Controlling one's temper"
+    },
+    {
+      "start": 231,
+      "end": 348,
+      "title": "Effective conflict resolution"
+    },
+    {
+      "start": 348,
+      "end": 456,
+      "title": "Protecting family relationships"
+    },
+    {
+      "start": 456,
+      "end": 626,
+      "title": "Crisis in our community"
+    },
+    {
+      "start": 626,
+      "end": 776,
+      "title": "The necessity of foster care"
+    },
+    {
+      "start": 776,
+      "end": 1155,
+      "title": "Understanding the CPS system"
+    },
+    {
+      "start": 1155,
+      "end": 1361,
+      "title": "Preventing family removal"
+    },
+    {
+      "start": 1361,
+      "end": 1751,
+      "title": "Steps to become a foster parent"
+    },
+    {
+      "start": 1751,
+      "end": 2125,
+      "title": "Estate planning and conclusions"
+    }
+  ]
 }
