@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1969.0,
-  "chapters": []
+  "uploadDate": "2026-09-27",
+  "duration": 1969,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 82,
+      "title": "Introduction to series"
+    },
+    {
+      "start": 82,
+      "end": 293,
+      "title": "Intellect in Islamic tradition"
+    },
+    {
+      "start": 293,
+      "end": 809,
+      "title": "Defining the intellect"
+    },
+    {
+      "start": 809,
+      "end": 1027,
+      "title": "Faith and submission"
+    },
+    {
+      "start": 1027,
+      "end": 1702,
+      "title": "Categories of Quranic thinking"
+    },
+    {
+      "start": 1702,
+      "end": 1969,
+      "title": "The highest level of intellect"
+    }
+  ]
 }

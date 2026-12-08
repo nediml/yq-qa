@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4772.0,
-  "chapters": []
+  "uploadDate": "2020-02-29",
+  "duration": 4772,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 115,
+      "title": "Introduction - Musab Abdali"
+    },
+    {
+      "start": 115,
+      "end": 1056,
+      "title": "Imam Shariff Isom"
+    },
+    {
+      "start": 1056,
+      "end": 1915,
+      "title": "Br. Jamil Tyler"
+    },
+    {
+      "start": 1915,
+      "end": 4772,
+      "title": "Dr. Yasir Qadhi"
+    }
+  ]
 }

@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2401.0,
-  "chapters": []
+  "uploadDate": "2025-11-07",
+  "duration": 2400,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 202,
+      "title": "Introduction"
+    },
+    {
+      "start": 202,
+      "end": 451,
+      "title": "Defining Jahiliyyah"
+    },
+    {
+      "start": 451,
+      "end": 708,
+      "title": "Theological Ignorance"
+    },
+    {
+      "start": 708,
+      "end": 910,
+      "title": "Injustice and Law"
+    },
+    {
+      "start": 910,
+      "end": 1074,
+      "title": "Immorality and Indecency"
+    },
+    {
+      "start": 1074,
+      "end": 1351,
+      "title": "Tribalism and Racism"
+    },
+    {
+      "start": 1351,
+      "end": 1476,
+      "title": "Summary of Core Concepts"
+    },
+    {
+      "start": 1476,
+      "end": 1942,
+      "title": "Modern Political Context"
+    },
+    {
+      "start": 1942,
+      "end": 2400,
+      "title": "Concluding Prayers"
+    }
+  ]
 }

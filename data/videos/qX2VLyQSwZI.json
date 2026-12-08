@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2057.0,
-  "chapters": []
+  "uploadDate": "2021-03-12",
+  "duration": 2056,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 234,
+      "title": "Community announcements"
+    },
+    {
+      "start": 234,
+      "end": 302,
+      "title": "Introduction to the topic"
+    },
+    {
+      "start": 302,
+      "end": 457,
+      "title": "Historical context of 1924"
+    },
+    {
+      "start": 457,
+      "end": 642,
+      "title": "Causes of the collapse"
+    },
+    {
+      "start": 642,
+      "end": 731,
+      "title": "Role of World War I"
+    },
+    {
+      "start": 731,
+      "end": 887,
+      "title": "Consequences of abolition"
+    },
+    {
+      "start": 887,
+      "end": 1011,
+      "title": "Creation of nation states"
+    },
+    {
+      "start": 1011,
+      "end": 1086,
+      "title": "Occupation of Palestine"
+    },
+    {
+      "start": 1086,
+      "end": 1165,
+      "title": "Revivalist movements"
+    },
+    {
+      "start": 1165,
+      "end": 1288,
+      "title": "Intellectual crisis"
+    },
+    {
+      "start": 1288,
+      "end": 1562,
+      "title": "Current resurgence"
+    },
+    {
+      "start": 1562,
+      "end": 2056,
+      "title": "Closing and prayers"
+    }
+  ]
 }

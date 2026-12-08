@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1633.0,
-  "chapters": []
+  "uploadDate": "2023-11-19",
+  "duration": 1632,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "Introduction to Abdul Kader"
+    },
+    {
+      "start": 175,
+      "end": 387,
+      "title": "French invasion of Algeria"
+    },
+    {
+      "start": 387,
+      "end": 637,
+      "title": "Jihad and chivalrous conduct"
+    },
+    {
+      "start": 637,
+      "end": 792,
+      "title": "Treaty and renewed conflict"
+    },
+    {
+      "start": 792,
+      "end": 967,
+      "title": "Surrender and imprisonment"
+    },
+    {
+      "start": 967,
+      "end": 1073,
+      "title": "Release and life in Damascus"
+    },
+    {
+      "start": 1073,
+      "end": 1357,
+      "title": "Saving Christians in 1860"
+    },
+    {
+      "start": 1357,
+      "end": 1632,
+      "title": "Legacy of a noble leader"
+    }
+  ]
 }

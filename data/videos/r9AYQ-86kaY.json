@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2591.0,
-  "chapters": []
+  "uploadDate": "2023-06-30",
+  "duration": 2590,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 193,
+      "title": "Athan"
+    },
+    {
+      "start": 193,
+      "end": 2076,
+      "title": "Khutbah"
+    },
+    {
+      "start": 2076,
+      "end": 2590,
+      "title": "Salah"
+    }
+  ]
 }

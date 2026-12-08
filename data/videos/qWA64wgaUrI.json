@@ -6,7 +6,23 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 481.0,
-  "chapters": []
+  "uploadDate": "2025-03-15",
+  "duration": 481,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 202,
+      "title": "Focus on spiritual dua"
+    },
+    {
+      "start": 202,
+      "end": 333,
+      "title": "Positive intention in dua"
+    },
+    {
+      "start": 333,
+      "end": 481,
+      "title": "Prioritizing obligations"
+    }
+  ]
 }

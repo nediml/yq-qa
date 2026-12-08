@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1252.0,
-  "chapters": []
+  "uploadDate": "2020-03-12",
+  "duration": 1252,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Introduction to Surah Al-Kafirun"
+    },
+    {
+      "start": 74,
+      "end": 207,
+      "title": "Context of Revelation"
+    },
+    {
+      "start": 207,
+      "end": 359,
+      "title": "Defining Kufr and Iman"
+    },
+    {
+      "start": 359,
+      "end": 529,
+      "title": "The Theology of Kufr"
+    },
+    {
+      "start": 529,
+      "end": 630,
+      "title": "Categories of Disbelief"
+    },
+    {
+      "start": 630,
+      "end": 850,
+      "title": "Tawheed vs Shirk"
+    },
+    {
+      "start": 850,
+      "end": 1042,
+      "title": "Repetition in the Surah"
+    },
+    {
+      "start": 1042,
+      "end": 1252,
+      "title": "Demarcation of Faith"
+    }
+  ]
 }

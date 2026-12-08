@@ -6,7 +6,108 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3410.0,
-  "chapters": []
+  "uploadDate": "2025-07-30",
+  "duration": 3410,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 35,
+      "title": "Introduction"
+    },
+    {
+      "start": 35,
+      "end": 244,
+      "title": "Can you give a talk explaining how to respond to claims that Palestine belongs to the Jewish people based on history or religion?"
+    },
+    {
+      "start": 244,
+      "end": 661,
+      "title": "Should American Muslims protest at Arab embassies in the U.S. and should we boycott Umrah or Hajj as a protest?"
+    },
+    {
+      "start": 661,
+      "end": 915,
+      "title": "How should we react to Muslims in Gaza making dua against the ummah, and how do we make sure we are not among those against whom such dua is being made?"
+    },
+    {
+      "start": 915,
+      "end": 1375,
+      "title": "Could the recent social media attacks on EPIC and their serious impact have been prevented if our Muslim community had a stronger, more strategic presence online, including active influencers and digital advocates?"
+    },
+    {
+      "start": 1375,
+      "end": 1500,
+      "title": "What is the proper religious approach to dealing with OCD-related thoughts, especially when they involve blasphemous ideas or repeated doubts about faith?"
+    },
+    {
+      "start": 1500,
+      "end": 1705,
+      "title": "Some of my family members say Madad ya Rasool Allah or Abdul Qadir Jilani, is that shirk?"
+    },
+    {
+      "start": 1705,
+      "end": 1768,
+      "title": "A woman cheated on her husband with somebody, and they ended up getting a divorce. Is she then allowed to marry the person she cheated with?"
+    },
+    {
+      "start": 1768,
+      "end": 1990,
+      "title": "Secret marriages are getting common. Can we keep marriages secret?"
+    },
+    {
+      "start": 1990,
+      "end": 2145,
+      "title": "Civil divorce in an American court is Sharia divorce?"
+    },
+    {
+      "start": 2145,
+      "end": 2186,
+      "title": "You gave a Fatwa about Bitcoin, what about Ethereum?"
+    },
+    {
+      "start": 2186,
+      "end": 2205,
+      "title": "I'm in debt. Can I go for Umrah?"
+    },
+    {
+      "start": 2205,
+      "end": 2280,
+      "title": "What are your thoughts on Islamic mortgage in the USA?"
+    },
+    {
+      "start": 2280,
+      "end": 2320,
+      "title": "Can we consider Ai powerd female robot \"Milk al-yamin\"?"
+    },
+    {
+      "start": 2320,
+      "end": 2375,
+      "title": "Is it sinful in Islam for a couple to use protection to avoid having more children after already having several?"
+    },
+    {
+      "start": 2375,
+      "end": 2454,
+      "title": "Is it permissible in Islam for mothers in an extended family to intentionally nurse each other’s children to establish mahram relationships between them and their aunts or cousins?"
+    },
+    {
+      "start": 2454,
+      "end": 2795,
+      "title": "If a hadith cannot be verified using Western academic methods, should that cast doubt on its authenticity for us as Muslims?"
+    },
+    {
+      "start": 2795,
+      "end": 2994,
+      "title": "Is there any way to make logical sense of the concept of Milk al-yamin, especially since many of our sisters are struggling with it?"
+    },
+    {
+      "start": 2994,
+      "end": 3209,
+      "title": "Can you give some guidelines for Muslim professionals working in corporate America, where it is almost impossible to live a purely ethical life and there will be some conflict with Islamic values?"
+    },
+    {
+      "start": 3209,
+      "end": 3410,
+      "title": "Somebody has done great harm to me, and I’m in pain because of this. Is it allowed to give dua (prayers for harm) upon that person?"
+    }
+  ]
 }

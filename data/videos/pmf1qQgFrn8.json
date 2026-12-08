@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1881.0,
-  "chapters": []
+  "uploadDate": "2025-03-08",
+  "duration": 1880,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 152,
+      "title": "Introduction"
+    },
+    {
+      "start": 152,
+      "end": 350,
+      "title": "Importance of aiming high"
+    },
+    {
+      "start": 350,
+      "end": 511,
+      "title": "Lessons from the Sahabah"
+    },
+    {
+      "start": 511,
+      "end": 700,
+      "title": "Seeking the highest paradise"
+    },
+    {
+      "start": 700,
+      "end": 997,
+      "title": "Strengthening resolve"
+    },
+    {
+      "start": 997,
+      "end": 1166,
+      "title": "Minimizing distractions"
+    },
+    {
+      "start": 1166,
+      "end": 1594,
+      "title": "Community prayer and ritual"
+    },
+    {
+      "start": 1594,
+      "end": 1880,
+      "title": "Announcements and dua"
+    }
+  ]
 }
