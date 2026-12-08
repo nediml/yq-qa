@@ -6,7 +6,68 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 5541.0,
-  "chapters": []
+  "uploadDate": "2025-03-25",
+  "duration": 5541,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 76,
+      "title": "How do you know if you've picked the right spouse?"
+    },
+    {
+      "start": 76,
+      "end": 340,
+      "title": "What is Istikarah?"
+    },
+    {
+      "start": 340,
+      "end": 506,
+      "title": "What is Istishara?"
+    },
+    {
+      "start": 506,
+      "end": 925,
+      "title": "Gender Roles"
+    },
+    {
+      "start": 925,
+      "end": 1280,
+      "title": "Conflict Resolution"
+    },
+    {
+      "start": 1280,
+      "end": 1945,
+      "title": "The Difference Between Men and Women"
+    },
+    {
+      "start": 1945,
+      "end": 2362,
+      "title": "Intimacy and Sexuality"
+    },
+    {
+      "start": 2362,
+      "end": 2698,
+      "title": "The Most Optimistic Verse About Marriage in the Quran"
+    },
+    {
+      "start": 2698,
+      "end": 3762,
+      "title": "What is Qiwamah?"
+    },
+    {
+      "start": 3762,
+      "end": 4200,
+      "title": "Addictions"
+    },
+    {
+      "start": 4200,
+      "end": 4825,
+      "title": "How do to find a spouse?"
+    },
+    {
+      "start": 4825,
+      "end": 5541,
+      "title": "What if the relationship starts in Haram?"
+    }
+  ]
 }

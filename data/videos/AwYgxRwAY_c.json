@@ -6,7 +6,293 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 4138.0,
-  "chapters": []
+  "uploadDate": "2026-02-23",
+  "duration": 4137,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 27,
+      "title": "Introduction"
+    },
+    {
+      "start": 27,
+      "end": 165,
+      "title": "Every Trend has been Impacted in Colonial History"
+    },
+    {
+      "start": 165,
+      "end": 210,
+      "title": "The Impacts of Colonization on the Muslim Psyche can be Categorized into 3 broad Paradigms"
+    },
+    {
+      "start": 210,
+      "end": 259,
+      "title": "The Elites who didn't care about Islam"
+    },
+    {
+      "start": 259,
+      "end": 327,
+      "title": "Everyone comes with their own biases"
+    },
+    {
+      "start": 327,
+      "end": 437,
+      "title": "Paradigm 1: The Call for a Radical Revision of Islam in line with Western Enlightenment Ideals"
+    },
+    {
+      "start": 437,
+      "end": 467,
+      "title": "Figure 1.1: Rifa'a At-Tahtawi"
+    },
+    {
+      "start": 467,
+      "end": 524,
+      "title": "Muhammad Ali Pasha sends students to study in France"
+    },
+    {
+      "start": 524,
+      "end": 569,
+      "title": "Tahtawi was assigned to preserve the Iman of the students"
+    },
+    {
+      "start": 569,
+      "end": 591,
+      "title": "Tahtawi's Transformation in Paris"
+    },
+    {
+      "start": 591,
+      "end": 632,
+      "title": "Islamic \"Enlightenment\""
+    },
+    {
+      "start": 632,
+      "end": 670,
+      "title": "The idea of a Nation-State is Imaginary and Recent"
+    },
+    {
+      "start": 670,
+      "end": 704,
+      "title": "Tahtawi Brought the Nation-State concept to the Muslim World"
+    },
+    {
+      "start": 704,
+      "end": 740,
+      "title": "Tahtawi wasn't as engaged in Classical Islamic Studies"
+    },
+    {
+      "start": 740,
+      "end": 816,
+      "title": "Figure 1.2: Muhammad Abduh"
+    },
+    {
+      "start": 816,
+      "end": 861,
+      "title": "Abduh's call for rethinking through the tradition"
+    },
+    {
+      "start": 861,
+      "end": 905,
+      "title": "Abduh on Miracles and Jinns"
+    },
+    {
+      "start": 905,
+      "end": 989,
+      "title": "Abduh's famous quote"
+    },
+    {
+      "start": 989,
+      "end": 1053,
+      "title": "Figure 1.3: Ali Abdel Raziq"
+    },
+    {
+      "start": 1053,
+      "end": 1100,
+      "title": "His book: Islam and the Basis of Leadership"
+    },
+    {
+      "start": 1100,
+      "end": 1207,
+      "title": "He imported the Religious-Secular Binary into Islam"
+    },
+    {
+      "start": 1207,
+      "end": 1275,
+      "title": "Common Characteristics of this category"
+    },
+    {
+      "start": 1275,
+      "end": 1425,
+      "title": "The Progressive Muslim Camp of today"
+    },
+    {
+      "start": 1425,
+      "end": 1482,
+      "title": "Summing up the First Paradigm"
+    },
+    {
+      "start": 1482,
+      "end": 1528,
+      "title": "Paradigm 2: The Retreat to a Traditionalist Fortification of Islam"
+    },
+    {
+      "start": 1528,
+      "end": 1602,
+      "title": "The Second Paradigm are people of Iman and Taqwa"
+    },
+    {
+      "start": 1602,
+      "end": 1611,
+      "title": "Figure 2.1: The Deobandi Movement"
+    },
+    {
+      "start": 1611,
+      "end": 1647,
+      "title": "The Glory of the Mughals and the 1857 Rebellion"
+    },
+    {
+      "start": 1647,
+      "end": 1735,
+      "title": "The British Destruction of the Mughals"
+    },
+    {
+      "start": 1735,
+      "end": 1812,
+      "title": "The British Troops Massacred many Indian Muslims"
+    },
+    {
+      "start": 1812,
+      "end": 1856,
+      "title": "Hindu-Muslim Hatred was planted by the British"
+    },
+    {
+      "start": 1856,
+      "end": 1950,
+      "title": "The British Destruction of Indo-Islamic Civilization"
+    },
+    {
+      "start": 1950,
+      "end": 2152,
+      "title": "The Ulama of Deoband preserved the Islamic Traditions of Mughal India"
+    },
+    {
+      "start": 2152,
+      "end": 2195,
+      "title": "Figure 2.2: Muhammad Zahid Al-Kawthari"
+    },
+    {
+      "start": 2195,
+      "end": 2305,
+      "title": "Ataturk's Oppression of Islamic Practices and Institutions"
+    },
+    {
+      "start": 2305,
+      "end": 2373,
+      "title": "Al-Kawthari's Trials and Tribulations caused him to hate change"
+    },
+    {
+      "start": 2373,
+      "end": 2410,
+      "title": "Al-Kawthari preserved the Islamic Traditions of the Ottoman Empire"
+    },
+    {
+      "start": 2410,
+      "end": 2462,
+      "title": "Many Muslims constructed imagined ideal Islamic Past that must be strictly adhered to"
+    },
+    {
+      "start": 2462,
+      "end": 2498,
+      "title": "The Foundational Premise that the Tradition was under attack by modernity"
+    },
+    {
+      "start": 2498,
+      "end": 2576,
+      "title": "The Notion that past Scholars reached a level we'll never reach"
+    },
+    {
+      "start": 2576,
+      "end": 2725,
+      "title": "The Belief that the Perfect and Universal Form of Islam is a specific set of Theological and Legal Rulings"
+    },
+    {
+      "start": 2725,
+      "end": 2765,
+      "title": "Paradigm 3: The Middle Strand Represented by Rashid Rida"
+    },
+    {
+      "start": 2765,
+      "end": 2859,
+      "title": "The Truth is Divine but the Tradition is Human"
+    },
+    {
+      "start": 2859,
+      "end": 2920,
+      "title": "Modern Enlightenment Thought might have some good but also some evil"
+    },
+    {
+      "start": 2920,
+      "end": 2980,
+      "title": "Even those resisting change had to make changes"
+    },
+    {
+      "start": 2980,
+      "end": 3193,
+      "title": "The Rise of the West caused a spectrum of reactions amongst Muslim Intellectuals"
+    },
+    {
+      "start": 3193,
+      "end": 3229,
+      "title": "This whole Series is an example of the 3rd Paradigm, rethinking Aqeedah"
+    },
+    {
+      "start": 3229,
+      "end": 3342,
+      "title": "The Same applies to Rethinking Fiqh"
+    },
+    {
+      "start": 3342,
+      "end": 3394,
+      "title": "The 3rd Paradigm is the way forward"
+    },
+    {
+      "start": 3394,
+      "end": 3425,
+      "title": "Preview for next class"
+    },
+    {
+      "start": 3425,
+      "end": 3526,
+      "title": "You must think for yourself and not blindly follow"
+    },
+    {
+      "start": 3526,
+      "end": 3588,
+      "title": "The Issues with the first 2 Paradigms"
+    },
+    {
+      "start": 3588,
+      "end": 3621,
+      "title": "Q1: How did Muhammad Abduh become the Grand Mufti of Egypt if he didn't believe in Jinns or Miracles?"
+    },
+    {
+      "start": 3621,
+      "end": 3769,
+      "title": "Q2: Did the Fundamentalist Strands actually succeed in preserving their version of Islam with no strand?"
+    },
+    {
+      "start": 3769,
+      "end": 3953,
+      "title": "Q3: Can you provide an exhaustive reading list to understand these strands better?"
+    },
+    {
+      "start": 3953,
+      "end": 4124,
+      "title": "Q4: Thoughts on Sherman Jackson's The Islamic Secular?"
+    },
+    {
+      "start": 4124,
+      "end": 4137,
+      "title": "Outro"
+    }
+  ]
 }

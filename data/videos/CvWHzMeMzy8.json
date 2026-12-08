@@ -6,7 +6,28 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 1297.0,
-  "chapters": []
+  "uploadDate": "2025-04-16",
+  "duration": 1296,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 269,
+      "title": "How are Women practicing Tabarruj in modern times?"
+    },
+    {
+      "start": 269,
+      "end": 754,
+      "title": "Is Make Up Haram?"
+    },
+    {
+      "start": 754,
+      "end": 1129,
+      "title": "Is Threading Eyebrows Allowed?"
+    },
+    {
+      "start": 1129,
+      "end": 1296,
+      "title": "Advice To Sisters"
+    }
+  ]
 }

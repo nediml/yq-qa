@@ -6,7 +6,33 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 524.0,
-  "chapters": []
+  "uploadDate": "2025-10-08",
+  "duration": 523,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 125,
+      "title": "Q1: What about people whose hardships push them over the edge?"
+    },
+    {
+      "start": 125,
+      "end": 187,
+      "title": "Q2: Qadr is willed, what about the evil eye?"
+    },
+    {
+      "start": 187,
+      "end": 360,
+      "title": "Q3: Does Sabr mean you neither weep nor cry?"
+    },
+    {
+      "start": 360,
+      "end": 508,
+      "title": "Q4: How do we know of Allah is testing us or something is not meant for us?"
+    },
+    {
+      "start": 508,
+      "end": 523,
+      "title": "Outro"
+    }
+  ]
 }

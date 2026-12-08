@@ -6,7 +6,43 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 619.0,
-  "chapters": []
+  "uploadDate": "2025-12-30",
+  "duration": 619,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 86,
+      "title": "Q1: Can you talk about the suffering of animals?"
+    },
+    {
+      "start": 86,
+      "end": 201,
+      "title": "Q2: To What Extent do we try to make sense of our trials?"
+    },
+    {
+      "start": 201,
+      "end": 242,
+      "title": "Q3: Western Philosophers frequently discussed theodicy because they borrowed from the Greeks. Muslims also inherited from the Greeks, so why wasn't it as frequently discussed?"
+    },
+    {
+      "start": 242,
+      "end": 305,
+      "title": "Q4: What should we do in societies where it is polite to bow to other people?"
+    },
+    {
+      "start": 305,
+      "end": 455,
+      "title": "Q5: Is it permissible to kill animals for research purposes?"
+    },
+    {
+      "start": 455,
+      "end": 509,
+      "title": "Q6: Birthday Parties?"
+    },
+    {
+      "start": 509,
+      "end": 619,
+      "title": "Q7: Should the US be our home?"
+    }
+  ]
 }

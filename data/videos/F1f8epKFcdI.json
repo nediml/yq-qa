@@ -6,7 +6,38 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 5665.0,
-  "chapters": []
+  "uploadDate": "2026-04-19",
+  "duration": 5665,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 34,
+      "title": "Introduction"
+    },
+    {
+      "start": 34,
+      "end": 327,
+      "title": "Beauty of Worship"
+    },
+    {
+      "start": 327,
+      "end": 654,
+      "title": "Worship & Inner Life"
+    },
+    {
+      "start": 654,
+      "end": 1396,
+      "title": "Sweetness of Iman"
+    },
+    {
+      "start": 1396,
+      "end": 1958,
+      "title": "Post-Ramadan Plan"
+    },
+    {
+      "start": 1958,
+      "end": 5665,
+      "title": "Q&A"
+    }
+  ]
 }

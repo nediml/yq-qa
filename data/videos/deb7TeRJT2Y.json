@@ -6,7 +6,33 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 593.0,
-  "chapters": []
+  "uploadDate": "2025-04-29",
+  "duration": 592,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 50,
+      "title": "What is the fate of Pope Francis?"
+    },
+    {
+      "start": 50,
+      "end": 153,
+      "title": "Islam is the religion Allah accepts"
+    },
+    {
+      "start": 153,
+      "end": 238,
+      "title": "Are there exceptions?"
+    },
+    {
+      "start": 238,
+      "end": 446,
+      "title": "What is the fate of any particular person?"
+    },
+    {
+      "start": 446,
+      "end": 592,
+      "title": "Can you praise Non-Muslims?"
+    }
+  ]
 }

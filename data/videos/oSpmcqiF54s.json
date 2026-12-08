@@ -6,7 +6,38 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 2266.0,
-  "chapters": []
+  "uploadDate": "2025-03-13",
+  "duration": 2264,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 162,
+      "title": "Introduction"
+    },
+    {
+      "start": 162,
+      "end": 771,
+      "title": "The Truth is not Black and White"
+    },
+    {
+      "start": 771,
+      "end": 976,
+      "title": "Life Teaches You More Than Books Ever Will"
+    },
+    {
+      "start": 976,
+      "end": 1174,
+      "title": "Humble Yourself To The Wisdom of Elders"
+    },
+    {
+      "start": 1174,
+      "end": 1755,
+      "title": "Your Biggest Life Regrets Will Be..."
+    },
+    {
+      "start": 1755,
+      "end": 2264,
+      "title": "Marriage Advice"
+    }
+  ]
 }

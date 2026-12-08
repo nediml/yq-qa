@@ -6,7 +6,23 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 817.0,
-  "chapters": []
+  "uploadDate": "2025-06-04",
+  "duration": 817,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 345,
+      "title": "Overcoming lust and desire"
+    },
+    {
+      "start": 345,
+      "end": 539,
+      "title": "Same-sex attraction"
+    },
+    {
+      "start": 539,
+      "end": 817,
+      "title": "Engagement with government"
+    }
+  ]
 }

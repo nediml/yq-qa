@@ -6,7 +6,58 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 1820.0,
-  "chapters": []
+  "uploadDate": "2025-04-10",
+  "duration": 1820,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 202,
+      "title": "The Truth behind Istakhara"
+    },
+    {
+      "start": 202,
+      "end": 330,
+      "title": "Can you make for dua for a Wife on Layla’s-ul-Qadr"
+    },
+    {
+      "start": 330,
+      "end": 580,
+      "title": "Second Wife?"
+    },
+    {
+      "start": 580,
+      "end": 765,
+      "title": "Won’t you be my mentor?"
+    },
+    {
+      "start": 765,
+      "end": 1020,
+      "title": "Is using AI to cheat in School Haram?"
+    },
+    {
+      "start": 1020,
+      "end": 1070,
+      "title": "How do I approach a girl?"
+    },
+    {
+      "start": 1070,
+      "end": 1245,
+      "title": "How to get a CS internship?"
+    },
+    {
+      "start": 1245,
+      "end": 1330,
+      "title": "Is going to Suhoorfest Haram?"
+    },
+    {
+      "start": 1330,
+      "end": 1475,
+      "title": "On getting married while young?"
+    },
+    {
+      "start": 1475,
+      "end": 1820,
+      "title": "Advice for the last 10 nights?"
+    }
+  ]
 }

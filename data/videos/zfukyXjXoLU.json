@@ -6,7 +6,58 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 396.0,
-  "chapters": []
+  "uploadDate": "2025-11-04",
+  "duration": 396,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 45,
+      "title": "Question: I have a crush, how do I propose if I don't know if they like me back?"
+    },
+    {
+      "start": 45,
+      "end": 74,
+      "title": "Having crushes is halal"
+    },
+    {
+      "start": 74,
+      "end": 115,
+      "title": "Never act on a crush without contemplation or planning"
+    },
+    {
+      "start": 115,
+      "end": 142,
+      "title": "Crushes may not harm you but developing it may"
+    },
+    {
+      "start": 142,
+      "end": 182,
+      "title": "Asking parents about their crushes"
+    },
+    {
+      "start": 182,
+      "end": 224,
+      "title": "a crush is like a small fire, pouring gasoline on it may burn you"
+    },
+    {
+      "start": 224,
+      "end": 276,
+      "title": "How to know if they like you back"
+    },
+    {
+      "start": 276,
+      "end": 355,
+      "title": "Khadija RA's proposal to the Prophet"
+    },
+    {
+      "start": 355,
+      "end": 383,
+      "title": "speaking directly is problematic"
+    },
+    {
+      "start": 383,
+      "end": 396,
+      "title": "outro"
+    }
+  ]
 }

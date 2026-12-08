@@ -6,7 +6,18 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 783.0,
-  "chapters": []
+  "uploadDate": "2025-07-21",
+  "duration": 783,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 375,
+      "title": "Wife vs Mom - Who Comes First?"
+    },
+    {
+      "start": 375,
+      "end": 783,
+      "title": "Dealing with Toxic Parents"
+    }
+  ]
 }

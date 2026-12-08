@@ -6,7 +6,23 @@
   "playlists": [
     "lighthouse-dfw"
   ],
-  "uploadDate": null,
-  "duration": 553.0,
-  "chapters": []
+  "uploadDate": "2025-05-22",
+  "duration": 553,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 74,
+      "title": "Opening and Q&A introduction"
+    },
+    {
+      "start": 74,
+      "end": 450,
+      "title": "Islamic ruling on greetings"
+    },
+    {
+      "start": 450,
+      "end": 553,
+      "title": "Prophets in other traditions"
+    }
+  ]
 }
