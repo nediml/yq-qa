@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 736.0,
-  "chapters": []
+  "uploadDate": "2022-07-27",
+  "duration": 736,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 89,
+      "title": "Introduction to Malik ibn Dinar"
+    },
+    {
+      "start": 89,
+      "end": 133,
+      "title": "Anecdotes of a pious life"
+    },
+    {
+      "start": 133,
+      "end": 334,
+      "title": "Livelihood and moral teaching"
+    },
+    {
+      "start": 334,
+      "end": 559,
+      "title": "The transformation of Malik"
+    },
+    {
+      "start": 559,
+      "end": 736,
+      "title": "Legacy and lessons"
+    }
+  ]
 }

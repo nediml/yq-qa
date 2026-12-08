@@ -6,7 +6,93 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1490.0,
-  "chapters": []
+  "uploadDate": "2022-12-18",
+  "duration": 1490,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 88,
+      "title": "The story of Prophet Musa"
+    },
+    {
+      "start": 88,
+      "end": 173,
+      "title": "Initial encounter in Midian"
+    },
+    {
+      "start": 173,
+      "end": 212,
+      "title": "Protecting the ladies"
+    },
+    {
+      "start": 212,
+      "end": 389,
+      "title": "Understanding the situation"
+    },
+    {
+      "start": 389,
+      "end": 429,
+      "title": "Lessons from his upbringing"
+    },
+    {
+      "start": 429,
+      "end": 659,
+      "title": "Feeding the flock"
+    },
+    {
+      "start": 659,
+      "end": 681,
+      "title": "Turning away for Allah"
+    },
+    {
+      "start": 681,
+      "end": 720,
+      "title": "Musa's prayer for aid"
+    },
+    {
+      "start": 720,
+      "end": 777,
+      "title": "Helping others solves issues"
+    },
+    {
+      "start": 777,
+      "end": 820,
+      "title": "Maintaining boundaries"
+    },
+    {
+      "start": 820,
+      "end": 889,
+      "title": "The lady's return"
+    },
+    {
+      "start": 889,
+      "end": 934,
+      "title": "The importance of modesty"
+    },
+    {
+      "start": 934,
+      "end": 976,
+      "title": "Involving the father"
+    },
+    {
+      "start": 976,
+      "end": 1177,
+      "title": "Walking with decorum"
+    },
+    {
+      "start": 1177,
+      "end": 1202,
+      "title": "Sharing the story"
+    },
+    {
+      "start": 1202,
+      "end": 1235,
+      "title": "A marriage and employment"
+    },
+    {
+      "start": 1235,
+      "end": 1490,
+      "title": "Conclusion and final prayer"
+    }
+  ]
 }

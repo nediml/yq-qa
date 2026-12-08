@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 825.0,
-  "chapters": []
+  "uploadDate": "2022-02-06",
+  "duration": 824,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 157,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 157,
+      "end": 478,
+      "title": "Why Why Is Tawakkul So Important that It Is Directly Linked to Iman in Allah"
+    },
+    {
+      "start": 478,
+      "end": 680,
+      "title": "Methodology of Tawakkul"
+    },
+    {
+      "start": 680,
+      "end": 824,
+      "title": "Tawakkul Is Linked to Iman"
+    }
+  ]
 }

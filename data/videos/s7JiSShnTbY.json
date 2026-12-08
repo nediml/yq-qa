@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2015.0,
-  "chapters": []
+  "uploadDate": "2026-10-15",
+  "duration": 2015,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 136,
+      "title": "Introduction and context"
+    },
+    {
+      "start": 136,
+      "end": 273,
+      "title": "The Texas Monthly report"
+    },
+    {
+      "start": 273,
+      "end": 505,
+      "title": "The origins of the hostility"
+    },
+    {
+      "start": 505,
+      "end": 688,
+      "title": "The secret memorandum"
+    },
+    {
+      "start": 688,
+      "end": 1014,
+      "title": "Regulatory retaliation"
+    },
+    {
+      "start": 1014,
+      "end": 1366,
+      "title": "The commissioner's resistance"
+    },
+    {
+      "start": 1366,
+      "end": 1569,
+      "title": "Legal vindication and checks"
+    },
+    {
+      "start": 1569,
+      "end": 1852,
+      "title": "Defending against bigotry"
+    },
+    {
+      "start": 1852,
+      "end": 2015,
+      "title": "Call to civic action"
+    }
+  ]
 }

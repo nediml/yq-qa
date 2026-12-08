@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 4467.0,
-  "chapters": []
+  "uploadDate": "2019-11-11",
+  "duration": 4467,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 943,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 943,
+      "end": 1051,
+      "title": "attach yourself to the janazah"
+    },
+    {
+      "start": 1051,
+      "end": 2372,
+      "title": "pray in the famous masjid of kaaba"
+    },
+    {
+      "start": 2372,
+      "end": 2456,
+      "title": "finish at marwa"
+    },
+    {
+      "start": 2456,
+      "end": 3157,
+      "title": "make dua at your pace"
+    },
+    {
+      "start": 3157,
+      "end": 3527,
+      "title": "enter the state of ihram"
+    },
+    {
+      "start": 3527,
+      "end": 4260,
+      "title": "speak during the tawaf"
+    },
+    {
+      "start": 4260,
+      "end": 4467,
+      "title": "attach it in the back of your passport"
+    }
+  ]
 }

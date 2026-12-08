@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1597.0,
-  "chapters": []
+  "uploadDate": "2020-10-02",
+  "duration": 1596,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 187,
+      "title": "Introduction and praise"
+    },
+    {
+      "start": 187,
+      "end": 359,
+      "title": "Call to cooperate"
+    },
+    {
+      "start": 359,
+      "end": 519,
+      "title": "Importance of teamwork"
+    },
+    {
+      "start": 519,
+      "end": 741,
+      "title": "Strengthening one another"
+    },
+    {
+      "start": 741,
+      "end": 844,
+      "title": "Lessons from history"
+    },
+    {
+      "start": 844,
+      "end": 1003,
+      "title": "Believers as bricks"
+    },
+    {
+      "start": 1003,
+      "end": 1596,
+      "title": "Patience in community"
+    }
+  ]
 }

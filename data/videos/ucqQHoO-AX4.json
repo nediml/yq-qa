@@ -6,7 +6,68 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3580.0,
-  "chapters": []
+  "uploadDate": "2022-03-26",
+  "duration": 3580,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 131,
+      "title": "Program introduction"
+    },
+    {
+      "start": 131,
+      "end": 322,
+      "title": "Ramadan planning overview"
+    },
+    {
+      "start": 322,
+      "end": 521,
+      "title": "Ramadan activities"
+    },
+    {
+      "start": 521,
+      "end": 590,
+      "title": "Social services and outreach"
+    },
+    {
+      "start": 590,
+      "end": 732,
+      "title": "Logistics and parking"
+    },
+    {
+      "start": 732,
+      "end": 920,
+      "title": "Youth and family programs"
+    },
+    {
+      "start": 920,
+      "end": 1049,
+      "title": "Fundraising and announcements"
+    },
+    {
+      "start": 1049,
+      "end": 1182,
+      "title": "Closing management remarks"
+    },
+    {
+      "start": 1182,
+      "end": 1715,
+      "title": "Connecting with the Quran"
+    },
+    {
+      "start": 1715,
+      "end": 2091,
+      "title": "Avoiding sins during fasting"
+    },
+    {
+      "start": 2091,
+      "end": 2325,
+      "title": "Common Ramadan questions"
+    },
+    {
+      "start": 2325,
+      "end": 3580,
+      "title": "Panel discussion and closing"
+    }
+  ]
 }

@@ -6,7 +6,33 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2700.0,
-  "chapters": []
+  "uploadDate": "2022-01-14",
+  "duration": 2700,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 320,
+      "title": "Announcements"
+    },
+    {
+      "start": 320,
+      "end": 480,
+      "title": "Athan"
+    },
+    {
+      "start": 480,
+      "end": 1791,
+      "title": "Khutbah"
+    },
+    {
+      "start": 1791,
+      "end": 2185,
+      "title": "Dua for Stress Relief"
+    },
+    {
+      "start": 2185,
+      "end": 2700,
+      "title": "Salat"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1105.0,
-  "chapters": []
+  "uploadDate": "2026-08-23",
+  "duration": 1105,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 99,
+      "title": "Reflections on Andalus"
+    },
+    {
+      "start": 99,
+      "end": 151,
+      "title": "The rising tide of hatred"
+    },
+    {
+      "start": 151,
+      "end": 306,
+      "title": "Lessons from the fall"
+    },
+    {
+      "start": 306,
+      "end": 414,
+      "title": "The consequences of division"
+    },
+    {
+      "start": 414,
+      "end": 602,
+      "title": "The story of El Cid"
+    },
+    {
+      "start": 602,
+      "end": 698,
+      "title": "Ibn Khaldun's analysis"
+    },
+    {
+      "start": 698,
+      "end": 852,
+      "title": "Addressing current threats"
+    },
+    {
+      "start": 852,
+      "end": 1105,
+      "title": "A call for unity and strategy"
+    }
+  ]
 }
