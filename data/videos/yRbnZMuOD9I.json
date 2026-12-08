@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1983.0,
-  "chapters": []
+  "uploadDate": "2024-01-10",
+  "duration": 1983,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "Call for DC protest"
+    },
+    {
+      "start": 93,
+      "end": 181,
+      "title": "Addressing community concerns"
+    },
+    {
+      "start": 181,
+      "end": 335,
+      "title": "Protest and Islamic tradition"
+    },
+    {
+      "start": 335,
+      "end": 662,
+      "title": "Effective methods of activism"
+    },
+    {
+      "start": 662,
+      "end": 884,
+      "title": "Guilt by association debate"
+    },
+    {
+      "start": 884,
+      "end": 1047,
+      "title": "Protest as strategic action"
+    },
+    {
+      "start": 1047,
+      "end": 1216,
+      "title": "Handling evil at gatherings"
+    },
+    {
+      "start": 1216,
+      "end": 1465,
+      "title": "Methods for supporting Gaza"
+    },
+    {
+      "start": 1465,
+      "end": 1983,
+      "title": "Historical impact and final plea"
+    }
+  ]
 }

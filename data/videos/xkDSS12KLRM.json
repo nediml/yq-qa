@@ -6,7 +6,28 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 519.0,
-  "chapters": []
+  "uploadDate": "2022-09-08",
+  "duration": 519,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 136,
+      "title": "Marriage conference details"
+    },
+    {
+      "start": 136,
+      "end": 268,
+      "title": "Couples workshop overview"
+    },
+    {
+      "start": 268,
+      "end": 321,
+      "title": "Public seminar on family"
+    },
+    {
+      "start": 321,
+      "end": 519,
+      "title": "Matrimonial meet and greet"
+    }
+  ]
 }

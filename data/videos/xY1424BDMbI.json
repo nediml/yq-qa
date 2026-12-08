@@ -6,7 +6,43 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 909.0,
-  "chapters": []
+  "uploadDate": "2021-09-05",
+  "duration": 909,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 64,
+      "title": "Humanity of the Sahaba"
+    },
+    {
+      "start": 64,
+      "end": 183,
+      "title": "A Conflict Over Stipends"
+    },
+    {
+      "start": 183,
+      "end": 320,
+      "title": "Aisha's Vow of Silence"
+    },
+    {
+      "start": 320,
+      "end": 423,
+      "title": "A Long-Term estrangement"
+    },
+    {
+      "start": 423,
+      "end": 574,
+      "title": "Planning Reconciliation"
+    },
+    {
+      "start": 574,
+      "end": 772,
+      "title": "Apology and Reconciliation"
+    },
+    {
+      "start": 772,
+      "end": 909,
+      "title": "Lessons from the Story"
+    }
+  ]
 }

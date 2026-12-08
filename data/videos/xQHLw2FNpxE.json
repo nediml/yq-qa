@@ -6,7 +6,58 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 3161.0,
-  "chapters": []
+  "uploadDate": "2018-10-16",
+  "duration": 3161,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 150,
+      "title": "Opening and introductions"
+    },
+    {
+      "start": 150,
+      "end": 356,
+      "title": "Board member introductions"
+    },
+    {
+      "start": 356,
+      "end": 540,
+      "title": "Acknowledgments and community growth"
+    },
+    {
+      "start": 540,
+      "end": 709,
+      "title": "Introducing Dr. Yasir Qadhi"
+    },
+    {
+      "start": 709,
+      "end": 1046,
+      "title": "Scholar's roles and future vision"
+    },
+    {
+      "start": 1046,
+      "end": 1269,
+      "title": "Address by the community leader"
+    },
+    {
+      "start": 1269,
+      "end": 1787,
+      "title": "Dr. Yasir Qadhi's initial remarks"
+    },
+    {
+      "start": 1787,
+      "end": 1947,
+      "title": "Honoring project catalysts"
+    },
+    {
+      "start": 1947,
+      "end": 2217,
+      "title": "Community perspective on the future"
+    },
+    {
+      "start": 2217,
+      "end": 3161,
+      "title": "Keynote address and conclusion"
+    }
+  ]
 }

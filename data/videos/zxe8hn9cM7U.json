@@ -6,7 +6,38 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 953.0,
-  "chapters": []
+  "uploadDate": "2021-09-14",
+  "duration": 952,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 93,
+      "title": "The return from Abyssinia"
+    },
+    {
+      "start": 93,
+      "end": 284,
+      "title": "Dispute over hijrah rights"
+    },
+    {
+      "start": 284,
+      "end": 438,
+      "title": "Seeking the Prophet's ruling"
+    },
+    {
+      "start": 438,
+      "end": 573,
+      "title": "The virtue of two migrations"
+    },
+    {
+      "start": 573,
+      "end": 644,
+      "title": "Sharing the prophetic wisdom"
+    },
+    {
+      "start": 644,
+      "end": 952,
+      "title": "The life and legacy of Asma"
+    }
+  ]
 }

@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1929.0,
-  "chapters": []
+  "uploadDate": "2025-07-25",
+  "duration": 1929,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 235,
+      "title": "The unfolding crisis in Gaza"
+    },
+    {
+      "start": 235,
+      "end": 412,
+      "title": "Global response and hypocrisy"
+    },
+    {
+      "start": 412,
+      "end": 618,
+      "title": "The role of the Muslim Ummah"
+    },
+    {
+      "start": 618,
+      "end": 774,
+      "title": "Actions for individuals"
+    },
+    {
+      "start": 774,
+      "end": 1050,
+      "title": "Pressure on Muslim leaders"
+    },
+    {
+      "start": 1050,
+      "end": 1264,
+      "title": "Maintaining faith and hope"
+    },
+    {
+      "start": 1264,
+      "end": 1458,
+      "title": "The power of prayer"
+    },
+    {
+      "start": 1458,
+      "end": 1929,
+      "title": "Moving forward with resilience"
+    }
+  ]
 }

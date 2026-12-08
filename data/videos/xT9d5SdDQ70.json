@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2371.0,
-  "chapters": []
+  "uploadDate": "2025-04-11",
+  "duration": 2371,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 175,
+      "title": "Context of revelation"
+    },
+    {
+      "start": 175,
+      "end": 350,
+      "title": "Introduction to optimism"
+    },
+    {
+      "start": 350,
+      "end": 581,
+      "title": "Comfort and spiritual truth"
+    },
+    {
+      "start": 581,
+      "end": 784,
+      "title": "Lifting the burden of doubt"
+    },
+    {
+      "start": 784,
+      "end": 1022,
+      "title": "Raising status and legacy"
+    },
+    {
+      "start": 1022,
+      "end": 1265,
+      "title": "Ease follows difficulty"
+    },
+    {
+      "start": 1265,
+      "end": 1482,
+      "title": "Persistence and prayer"
+    },
+    {
+      "start": 1482,
+      "end": 1650,
+      "title": "Focusing on the afterlife"
+    },
+    {
+      "start": 1650,
+      "end": 2371,
+      "title": "Modern day application"
+    }
+  ]
 }

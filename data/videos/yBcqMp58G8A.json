@@ -6,7 +6,18 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1801.0,
-  "chapters": []
+  "uploadDate": "2021-01-22",
+  "duration": 1800,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 1073,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start": 1073,
+      "end": 1800,
+      "title": "Surah Al-Isra"
+    }
+  ]
 }

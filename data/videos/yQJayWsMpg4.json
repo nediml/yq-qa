@@ -6,7 +6,63 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2217.0,
-  "chapters": []
+  "uploadDate": "2026-04-12",
+  "duration": 2217,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 122,
+      "title": "Modern space exploration"
+    },
+    {
+      "start": 122,
+      "end": 271,
+      "title": "Quran and scientific study"
+    },
+    {
+      "start": 271,
+      "end": 525,
+      "title": "Geocentrism and early models"
+    },
+    {
+      "start": 525,
+      "end": 718,
+      "title": "Al-Khwarizmi's contributions"
+    },
+    {
+      "start": 718,
+      "end": 884,
+      "title": "Tensions in religious scholarship"
+    },
+    {
+      "start": 884,
+      "end": 1048,
+      "title": "Al-Biruni's geometric feats"
+    },
+    {
+      "start": 1048,
+      "end": 1312,
+      "title": "Challenging the Ptolemaic model"
+    },
+    {
+      "start": 1312,
+      "end": 1553,
+      "title": "Nasir al-Din al-Tusi"
+    },
+    {
+      "start": 1553,
+      "end": 1692,
+      "title": "Copernicus and transition"
+    },
+    {
+      "start": 1692,
+      "end": 2011,
+      "title": "Religious interpretation of science"
+    },
+    {
+      "start": 2011,
+      "end": 2217,
+      "title": "Conclusion on faith and science"
+    }
+  ]
 }

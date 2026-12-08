@@ -6,7 +6,53 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 2620.0,
-  "chapters": []
+  "uploadDate": "2024-11-08",
+  "duration": 2620,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 240,
+      "title": "Opening and context"
+    },
+    {
+      "start": 240,
+      "end": 443,
+      "title": "Prophetic warnings of trials"
+    },
+    {
+      "start": 443,
+      "end": 657,
+      "title": "Understanding divine wisdom"
+    },
+    {
+      "start": 657,
+      "end": 868,
+      "title": "Effort over outcomes"
+    },
+    {
+      "start": 868,
+      "end": 1087,
+      "title": "Seeking ultimate justice"
+    },
+    {
+      "start": 1087,
+      "end": 1324,
+      "title": "Focusing on personal growth"
+    },
+    {
+      "start": 1324,
+      "end": 1540,
+      "title": "Stability through worship"
+    },
+    {
+      "start": 1540,
+      "end": 2036,
+      "title": "Addressing community scandals"
+    },
+    {
+      "start": 2036,
+      "end": 2620,
+      "title": "Upcoming community events"
+    }
+  ]
 }

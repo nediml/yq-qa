@@ -6,7 +6,48 @@
   "playlists": [
     "epic-masjid"
   ],
-  "uploadDate": null,
-  "duration": 1687.0,
-  "chapters": []
+  "uploadDate": "2024-09-22",
+  "duration": 1686,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 181,
+      "title": "The Colonization of Libya"
+    },
+    {
+      "start": 181,
+      "end": 339,
+      "title": "Italian Invasion and Control"
+    },
+    {
+      "start": 339,
+      "end": 608,
+      "title": "Rise of Omar Al-Mukhtar"
+    },
+    {
+      "start": 608,
+      "end": 821,
+      "title": "Scorched Earth Policy"
+    },
+    {
+      "start": 821,
+      "end": 971,
+      "title": "Capture and Execution"
+    },
+    {
+      "start": 971,
+      "end": 1136,
+      "title": "Mussolini and the Resistance"
+    },
+    {
+      "start": 1136,
+      "end": 1463,
+      "title": "Legacy of the Lion"
+    },
+    {
+      "start": 1463,
+      "end": 1686,
+      "title": "True Victory Defined"
+    }
+  ]
 }
