@@ -164,6 +164,9 @@ export const byLatest = (a: Playlist, b: Playlist) => {
 
 // Every video gets a page, transcribed or not.
 export const allVideos = [...videos.values()];
+// Newest upload first (same dating as playlists); ties go by the channel's upload order.
+const rankOf = (v: Video) => uploadOrder.get(v.id)?.i ?? Infinity;
+export const newestVideos = [...allVideos].sort((a, b) => dated(b).localeCompare(dated(a)) || rankOf(a) - rankOf(b));
 
 // ---------- transcripts (data/transcripts, written by pipeline/export.py) ----------
 const TDIR = path.join(ROOT, 'data/transcripts');

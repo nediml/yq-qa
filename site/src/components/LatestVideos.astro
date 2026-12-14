@@ -1,0 +1,11 @@
+---
+// The newest uploads as a sideways shelf, with a link to the full list (home page).
+import VideoCard from './VideoCard.astro';
+import { url, newestVideos } from '../lib/data';
+---
+<section class="section">
+  <div class="section-head"><h2>Latest videos</h2><a href={url('/videos/')}>See all ›</a></div>
+  <div class="shelf videos">
+    {newestVideos.slice(0, 12).map((v) => <VideoCard v={v} />)}
+  </div>
+</section>

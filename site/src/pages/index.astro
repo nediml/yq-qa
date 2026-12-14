@@ -4,6 +4,7 @@ import Search from '../components/Search.astro';
 import PlaylistCard from '../components/PlaylistCard.astro';
 import Icon from '../components/Icon.astro';
 import LatestAnswers from '../components/LatestAnswers.astro';
+import LatestVideos from '../components/LatestVideos.astro';
 import {
   url, channelPlaylists, otherUploads, extraPlaylists, hours, byLatest, questions, categories, inCategory,
   hueOf, SCHOLAR,
@@ -35,6 +36,8 @@ const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCate
       <div class="section-head"><h2>Continue watching</h2></div>
       <div class="shelf videos" id="continue-shelf"></div>
     </section>
+
+    <LatestVideos />
 
     <LatestAnswers />
 

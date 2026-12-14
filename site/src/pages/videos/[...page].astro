@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import VideoCard from '../../components/VideoCard.astro';
+import Pager from '../../components/Pager.astro';
+import { newestVideos, pages } from '../../lib/data';
+
+export function getStaticPaths() {
+  const all = pages(newestVideos);
+  return all.map((items, i) => ({
+    params: { page: i === 0 ? undefined : `page/${i + 1}` },
+    props: { items, current: i + 1, total: all.length, offset: i * all[0].length },
+  }));
+}
+const { items, current, total, offset } = Astro.props;
+---
+<Base title={current > 1 ? `Latest videos — page ${current}` : 'Latest videos'} section="playlists">
+  <header class="page-head">
+    <span class="eyebrow">Videos</span>
+    <h1>Latest videos</h1>
+    <p class="lede">Every video in the index, newest uploads first{current > 1 && ` · page ${current} of ${total}`}.</p>
+  </header>
+  <ol class="vrows">
+    {items.map((v, i) => <VideoCard v={v} n={offset + i + 1} row />)}
+  </ol>
+  <Pager base="/videos/" current={current} total={total} />
+</Base>
