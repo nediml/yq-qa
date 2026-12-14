@@ -10,11 +10,14 @@ are listed under "extra", and so are the `feeds`: his talks on other channels
 (EPIC Masjid, Lighthouse DFW) uploaded since the feed's `since` date.
 
 A new video gets a stub with what the listing gives (title, duration, channel).
-run.py fills in the upload date and chapters when it downloads the audio.
+run.py fills in the upload date and chapters when it downloads the audio. Until then,
+and for videos it can't download (age-restricted), the date comes from the public
+watch page (fill_dates).
 """
 import datetime
 import re
 import sys
+import urllib.request
 
 import yt_dlp
 
@@ -81,6 +84,25 @@ def feeds(src: dict, names: dict) -> int:
     return added
 
 
+def fill_dates(limit: int = 100) -> int:
+    """Give undated videos the publish date from their public watch page (no sign-in).
+    A page without one (bot check, removed video) is skipped until the next run."""
+    n = 0
+    for v in [v for v in videos() if not v.get("uploadDate")][:limit]:
+        req = urllib.request.Request(f"https://www.youtube.com/watch?v={v['id']}",
+                                     headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en"})
+        try:
+            html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace")
+        except OSError:
+            continue
+        m = re.search(r'"publishDate":"(\d{4}-\d{2}-\d{2})', html)
+        if m:
+            v["uploadDate"] = m.group(1)
+            write_json(VIDEOS / f"{v['id']}.json", v)
+            n += 1
+    return n
+
+
 def main() -> int:
     src = load_yaml("sources.yaml")
     handle = src["channel"]
@@ -140,6 +162,7 @@ def main() -> int:
         write_json(path, v)
 
     added += feeds(src, names)
+    print(f"  dated {fill_dates()} undated videos from their watch pages", file=sys.stderr)
 
     # Older files (EPIC Q&A Night etc.) move from `playlist` to `playlists` too.
     for v in videos():

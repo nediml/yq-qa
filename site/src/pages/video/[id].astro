@@ -31,6 +31,9 @@ const clip = !!ch && ch.marks.length > CLIP + 4;
 const anchor = (start: number) => Math.floor(paras?.find((p) => p.start >= start - 0.001)?.start ?? start);
 const minutes = (a: number, b: number | undefined) => (b && b > a ? `${Math.max(1, Math.round((b - a) / 60))} min` : '');
 const dup = duplicateOf(v.id);
+// Without a transcript: a new upload gets one with the next daily run; an older video
+// was skipped because YouTube wants a sign-in (age-restricted) to fetch its audio.
+const fresh = !v.uploadDate || Date.now() - Date.parse(v.uploadDate) < 7 * 864e5;
 const extraTerms = glossaryTerms(v.title);
 // Tabs (phones/tablets): chapters first (the default when there are any), then questions, then the transcript.
 // Link preview text: where the video sits and what the page offers.
@@ -180,8 +183,17 @@ const tabs = [
         ) : (
           <div class="empty" data-pagefind-ignore>
             <div class="empty-icon"><Icon name="latest" /></div>
-            <h2>Transcript on its way</h2>
-            <p>Every video on the channel is being transcribed, playlist by playlist.</p>
+            {fresh ? (
+              <>
+                <h2>Transcript on its way</h2>
+                <p>New uploads are transcribed automatically, usually within a day.</p>
+              </>
+            ) : (
+              <>
+                <h2>No transcript for this video</h2>
+                <p>YouTube asks viewers to sign in to watch it (an age restriction), so its audio can't be fetched for transcription. You can still watch it on YouTube.</p>
+              </>
+            )}
           </div>
         )}
       </section>
