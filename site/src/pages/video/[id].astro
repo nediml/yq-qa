@@ -207,7 +207,10 @@ const tabs = [
             {qs.map((q) => (
               <li>
                 <a class="ts" href={`#t-${Math.floor(q.start)}`} title="Play from here">▶ {mmss(q.start)}</a>
-                <div><a class="q" href={url(`/q/${q.slug}/`)}>{q.question}</a><span class="sub">{sub(q.category, q.subcategory).name}</span></div>
+                <div>
+                  <a class="q" href={`#t-${Math.floor(q.start)}`} title="Play from here">{q.question}</a>
+                  <span class="sub">{sub(q.category, q.subcategory).name} · <a class="read" href={url(`/q/${q.slug}/`)}>Read the answer ›</a></span>
+                </div>
               </li>
             ))}
           </ol>
