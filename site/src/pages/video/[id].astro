@@ -574,10 +574,31 @@ const tabs = [
         if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
         e.preventDefault();
         history.replaceState(null, '', a.hash);
-        seek(Number(a.hash.slice(3)));
-        // From the chapter or question list, bring the big player into view;
-        // in the transcript, stay where you are reading (the player docks).
+        const t = Number(a.hash.slice(3));
+        seek(t);
+        // In the transcript, stay where you are reading (the player docks).
         if (a.closest('.transcript')) return;
+        // From the chapter or question list: the transcript at that moment (its tab on
+        // phones and tablets), while the player docks. Without a transcript, or with that
+        // paragraph hidden by Find, bring the big player into view instead.
+        const h = at(heads, t);
+        if (h && !h.hidden) {
+          if (tabs.length) select('transcript');
+          mark(t);
+          requestAnimationFrame(() => h.scrollIntoView({ behavior: smooth(), block: 'start' }));
+          // The player docks on the way, which moves where a paragraph should stop
+          // (below the docked player on phones): settle there unless the reader scrolled.
+          // The header also hides on the way down. Check a few times; each check moves
+          // the page only if the paragraph is off its mark.
+          const from = touched;
+          const settle = () => {
+            const pos = touched === from ? place(h) : null;
+            if (pos && Math.abs(pos.top - pos.lo) > 8) h.scrollIntoView({ block: 'start' });
+          };
+          addEventListener('scrollend', () => setTimeout(settle, 60), { once: true });
+          for (const ms of [800, 1600]) setTimeout(settle, ms);
+          return;
+        }
         const r = box.getBoundingClientRect();
         if (r.top < pinned() - 1 || r.bottom > innerHeight) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
