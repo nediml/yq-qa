@@ -82,6 +82,17 @@ At most 30 words a sentence; 15 to 25 is best. Never join two sentences with a s
 - **Taraweeh and recitation nights:** say which short talks are given and their point. Ignore the recitation.
 - **Not understandable** (looping noise, untranslated speech, nothing said): write `""` for that section and report it. Never guess from the title.
 
+## Before you save
+
+Reviewers compared over 1,600 sentences of the first run with their transcripts. Almost every mistake was one of these, so read each sentence again for them:
+
+- A ruling without the condition he put on it ("if a Muslim doctor confirms the need", "if he lets her practise").
+- A reason or link he did not say: "since", "because", "so", "even though".
+- The wrong person doing or saying it: who brought, asked, covered, claimed. In panels, name the speaker or write "a speaker".
+- His own view mixed up with a view he reports: "most scholars say X" is not "he says X".
+- A point that belongs to the section before or after.
+- "Never", "all", "most", "only", where he did not say it that strongly.
+
 ## Check
 
 Run `pipeline/summaries.py check <your file>`. It names every video with an error: fix those in your file
