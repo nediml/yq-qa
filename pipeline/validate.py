@@ -6,6 +6,7 @@ import re
 import sys
 from collections import Counter
 
+import themes
 from common import (CHANNEL, QUESTIONS, ROOT, SITE_TRANSCRIPTS, duplicates, has_questions, load_yaml,
                     qa_ids, qa_section, read_json, stage, videos)
 
@@ -110,6 +111,33 @@ def main() -> int:
         h = lambda ids: sum(vids[i]["duration"] or 0 for i in ids if i in vids) / 3600  # noqa: E731
         print(f"index: {len(listed & have)}/{len(listed)} videos transcribed "
               f"({h(listed & have):.0f} of {h(listed):.0f} h), {len(ch['playlists'])} playlists")
+
+    # themes.yaml, data/themes.json (themes.py), data/same_talk.json (same_talk.py).
+    conf, sorted_, copies = load_yaml("themes.yaml"), themes.load(), themes.copies()
+    known_themes = themes.slugs(conf)
+    if len(set(known_themes)) != len(known_themes):
+        errors.append("themes.yaml: a theme slug is used twice")
+    for t in {t for ts in conf["series"].values() for t in ts} | set(conf["topics"].values()):
+        if t not in known_themes:
+            errors.append(f"themes.yaml: unknown theme {t}")
+    for key in conf["topics"]:
+        cat, _, s = key.partition("/")
+        if cat not in tax or s and s not in tax[cat]:
+            errors.append(f"themes.yaml: unknown topic {key}")
+    for i, ts in sorted_.items():
+        if i not in vids:
+            errors.append(f"themes.json: unknown video {i}")
+        if set(ts) - set(known_themes) or not len(set(ts)) == len(ts) <= themes.MAX:
+            errors.append(f"themes.json {i}: bad themes {ts}")
+    for c, m in copies.items():
+        if c not in vids or m not in vids or m in copies:
+            errors.append(f"same_talk.json: bad pair {c} -> {m}")
+        elif sorted_.get(c) != sorted_.get(m):
+            errors.append(f"themes.json {c}: differs from {m}, the same talk (themes.py rules)")
+    if left := [i for i in vids if i not in sorted_]:
+        warns.append(f"{len(left)} videos not sorted into themes yet (themes.py todo): {' '.join(left[:10])}")
+    print(f"themes: {len(known_themes)}, {sum(bool(t) for t in sorted_.values())}/{len(vids)} videos in one, "
+          f"{len(copies)} second uploads")
 
     qa = qa_ids(list(vids.values()))
     st = Counter(stage(v, dups) for v in vids if v in qa or has_questions(v))
