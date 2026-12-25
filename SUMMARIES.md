@@ -53,6 +53,8 @@ At most 30 words a sentence; 15 to 25 is best. Never join two sentences with a s
 - **Rulings:** give his answer together with the condition or exception that changes it. If he only
   reports what others hold, say whose view it is. If he leaves it open or says scholars differ, say that.
   Never make him sound stricter, easier or more certain than he is.
+  Check the small words: a condition that holds in every case ("repent either way") must not read as part of only one,
+  and "not for oaths" must not read as forbidden when he means it doesn't count.
 - **Citations and numbers** (surah, hadith collection, dates, names) as he gives them. Leave one out
   rather than guess what was misheard.
 - **Views he describes in order to reject** must be clearly marked as not his.
@@ -62,8 +64,9 @@ At most 30 words a sentence; 15 to 25 is best. Never join two sentences with a s
 ## Style
 
 - Plain English a newcomer can follow. Present tense for his advice and arguments, past tense for history.
-- Start with the point, not with him. Use "he" for him only where it must be clear that it is his view, story or experience.
-  In a story where "he" could be someone else, use "Shaykh Yasir" for him.
+- Start with the point, not with him. "He" always means Yasir Qadhi, and only where it must be clear that it is his view, story or experience.
+  Name anyone else again in every sentence ("Al-Biruni criticised…", not "He criticised…"): each one is read on its own.
+- One line of thought per sentence. Don't join two unrelated points with "yet" or "though": leave the smaller one out.
 - Spellings: Qur'an, hadith, Sunnah, seerah, tafsir, madhhab, fiqh, salah, wudu, du'a, tawhid, Shaytan, the Prophet ﷺ. Explain a rare Arabic term in two or three words.
 - Don't start with "In this section", "This part", "He talks about", "He discusses".
 - No headings, no markdown, no quotation marks around the whole sentence.

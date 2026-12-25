@@ -30,6 +30,7 @@ const clip = !!ch && ch.marks.length > CLIP + 4;
 // it takes the place of the Chapters tab, as it lists the same titles and times.
 const sum = summaryOf(v);
 const SUM_CLIP = 6;
+const MAX_TITLE = 180; // some YouTube chapters have a paragraph of auto-captions as the title
 const sumClip = !!sum && sum.sections.length > SUM_CLIP + 2;
 // A chapter link lands on the transcript paragraph the chapter starts (YouTube
 // chapter times fall between transcript lines), else on the chapter's own second.
@@ -166,7 +167,7 @@ const tabs = [
               {sum.sections.map((c, i) => (
                 <li data-t={anchor(c.start)} class:list={{ more: sumClip && i >= SUM_CLIP }}>
                   <a href={`#t-${anchor(c.start)}`} title="Play from here">
-                    <span class="ts">{mmss(c.start)}</span><span><b>{c.title}</b>{c.text && <span class="say">{c.text}</span>}</span>
+                    <span class="ts">{mmss(c.start)}</span><span>{(c.title.length <= MAX_TITLE || !c.text) && <b>{c.title}</b>}{c.text && <span class="say">{c.text}</span>}</span>
                   </a>
                 </li>
               ))}
