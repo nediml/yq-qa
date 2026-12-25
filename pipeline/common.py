@@ -39,6 +39,14 @@ def has_questions(video_id: str) -> bool:
     return any(QUESTIONS.glob(f"{video_id}-*.json"))
 
 
+def questions_by_video() -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {}
+    for p in sorted(QUESTIONS.glob("*.json")):
+        q = read_json(p)
+        out.setdefault(q["videoId"], []).append(q)
+    return out
+
+
 @functools.cache
 def qa_sections() -> dict[str, float | None]:
     """qa_sections.yaml: lecture id -> second its closing Q&A starts, or None (screened, no Q&A)."""

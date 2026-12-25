@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
 import Icon from '../../components/Icon.astro';
 import {
-  allVideos, inVideo, sub, mmss, chaptersOf, summaryOf, formatDate, ytUrl, url, thumb, playlistsOf, transcript, duplicateOf, glossaryTerms, type Video,
+  allVideos, inVideo, sub, mmss, chaptersOf, summaryOf, formatDate, ytUrl, url, thumb, playlistsOf, transcript, duplicateOf, glossaryTerms, themesOf, isCopy, type Video,
 } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -37,6 +37,7 @@ const sumClip = !!sum && sum.sections.length > SUM_CLIP + 2;
 const anchor = (start: number) => Math.floor(paras?.find((p) => p.start >= start - 0.001)?.start ?? start);
 const minutes = (a: number, b: number | undefined) => (b && b > a ? `${Math.max(1, Math.round((b - a) / 60))} min` : '');
 const dup = duplicateOf(v.id);
+const inThemes = themesOf(v);
 // Without a transcript: a new upload gets one with the next daily run; an older video
 // was skipped because YouTube wants a sign-in (age-restricted) to fetch its audio.
 const fresh = !v.uploadDate || Date.now() - Date.parse(v.uploadDate) < 7 * 864e5;
@@ -95,6 +96,7 @@ const tabs = [
       <h1 class="v-title" data-pagefind-meta="title">{v.title}</h1>
       <span hidden data-pagefind-ignore>
         {pls.map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}
+        {!isCopy(v.id) && inThemes.map((t) => <span data-pagefind-filter="theme">{t.name}</span>)}
         <span data-pagefind-filter="type">Transcript</span>
         {home && <span data-pagefind-meta="playlist">{home.title}</span>}
         {v.uploadDate && <span data-pagefind-meta="date">{formatDate(v.uploadDate)}</span>}
@@ -124,10 +126,11 @@ const tabs = [
         Keyboard: <kbd>K</kbd> play or pause · <kbd>J</kbd> back 10 s · <kbd>L</kbd> forward 10 s
       </p>
 
-      {(home || dup) && (
+      {(home || dup || inThemes.length > 0) && (
         <div class="v-info" data-pagefind-ignore>
           {home && <span>In <a href={url(`/playlist/${home.id}/`)}>{home.title}</a>{pos >= 0 && ` · video ${pos + 1} of ${home.videos.length}`}</span>}
           {pls.length > 1 && <span>Also in {pls.slice(1).map((p, i) => <>{i > 0 && ', '}<a href={url(`/playlist/${p.id}/`)}>{p.title}</a></>)}</span>}
+          {inThemes.length > 0 && <span>{inThemes.length > 1 ? 'Themes: ' : 'Theme: '}{inThemes.map((t, i) => <>{i > 0 && ', '}<a href={url(`/theme/${t.slug}/`)}>{t.name}</a></>)}</span>}
           {dup && (
             <span>This video repeats part of <a href={url(`/video/${dup.session.id}/`)}>{dup.session.title}</a>{' '}
             ({mmss(dup.from)}–{mmss(dup.to)}), where the answers are written up.</span>

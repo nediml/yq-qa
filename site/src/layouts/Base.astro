@@ -6,7 +6,7 @@ import { url } from '../lib/data';
 interface Props {
   title?: string; description?: string;
   image?: string;             // absolute URL of a 16:9 picture for link previews (a video thumbnail)
-  section?: 'home' | 'playlists' | 'topics' | 'saved' | 'about' | 'search';
+  section?: 'home' | 'playlists' | 'themes' | 'topics' | 'saved' | 'about' | 'search';
   compact?: boolean;          // the side navigation stays a rail (watch page)
   width?: 'wide' | 'narrow';
 }
@@ -21,6 +21,7 @@ const shareImage = image ?? new URL(url('/yq.jpg'), Astro.site).href;
 const nav = [
   { href: '/', label: 'Home', short: 'Home', key: 'home', icon: 'home' },
   { href: '/playlists/', label: 'Playlists', short: 'Playlists', key: 'playlists', icon: 'playlists' },
+  { href: '/themes/', label: 'Themes', short: 'Themes', key: 'themes', icon: 'themes' },
   { href: '/category/', label: 'Q&A topics', short: 'Q&A', key: 'topics', icon: 'qa' },
   { href: '/saved/', label: 'Saved', short: 'Saved', key: 'saved', icon: 'saved' },
   { href: '/about/', label: 'About', short: 'About', key: 'about', icon: 'about' },
@@ -108,18 +109,18 @@ const here = (k: string) => (section === k ? 'page' : undefined);
       </header>
 
       <nav class="sidenav" aria-label="Main">
-        {nav.slice(0, 4).map((n) => (
+        {nav.slice(0, 5).map((n) => (
           <a class="nav-item" href={url(n.href)} aria-current={here(n.key)} title={n.label}>
             <Icon name={n.icon} /><span class="full-label">{n.label}</span><span class="short-label">{n.short}</span>
           </a>
         ))}
         <div class="nav-sep"></div>
-        {nav.slice(4).map((n) => (
+        {nav.slice(5).map((n) => (
           <a class="nav-item" href={url(n.href)} aria-current={here(n.key)} title={n.label}>
             <Icon name={n.icon} /><span class="full-label">{n.label}</span><span class="short-label">{n.short}</span>
           </a>
         ))}
-        <p class="nav-foot">Unofficial fan index. Not affiliated with Shaykh Dr. Yasir Qadhi, EPIC Masjid or Memphis Islamic Center.</p>
+        <p class="nav-foot">Unofficial index. Not affiliated with Shaykh Dr. Yasir Qadhi, EPIC Masjid or Memphis Islamic Center.</p>
       </nav>
 
       <main class="main" id="main">
@@ -130,13 +131,14 @@ const here = (k: string) => (section === k ? 'page' : undefined);
           <nav aria-label="Footer">
             <a href={url('/')}>Home</a>
             <a href={url('/playlists/')}>Playlists</a>
+            <a href={url('/themes/')}>Themes</a>
             <a href={url('/category/')}>Q&amp;A topics</a>
             <a href={url('/latest/')}>Latest answers</a>
             <a href={url('/saved/')}>Saved</a>
             <a href={url('/about/')}>About</a>
           </nav>
           <p>
-            Unofficial fan index. Not affiliated with Shaykh Dr. Yasir Qadhi, EPIC Masjid or Memphis Islamic Center.
+            Unofficial index. Not affiliated with Shaykh Dr. Yasir Qadhi, EPIC Masjid or Memphis Islamic Center.
             Transcripts are made automatically and contain errors; Q&amp;A answers are edited transcripts.
             The linked video is always the source.
           </p>

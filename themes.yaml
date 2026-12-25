@@ -1,0 +1,252 @@
+# Themes: videos on the same subject, whichever playlist they are in (/themes/ on the site).
+# data/themes.json says which video is in which theme (pipeline/themes.py, themes: 1 or 2 each).
+
+# about: shown on the site. sort: extra guidance for whoever sorts videos into themes.
+headings:
+  - name: Faith
+    themes:
+      - slug: allah-and-faith
+        name: Allah, His Names & Faith
+        about: Who Allah is, His beautiful names, tawheed, trusting Him, and what faith consists of.
+        sort: Also divine decree (qadr), loving Allah, thinking well of Him, the tree and branches of iman.
+      - slug: proofs-and-doubts
+        name: Why Islam? Proofs & Doubts
+        about: The existence of God, the fitrah, reason and revelation, science, and answers to common doubts.
+        sort: Atheism, evolution, purpose of life, why religion is needed, morality without God, people leaving Islam. "Why is there suffering" goes to trials-and-hope.
+      - slug: theology-and-sects
+        name: Theology, Sects & Unity
+        about: The schools of theology, Sunni and Shia, Salafism, Ibn Taymiyya, bid'ah, and how Muslims should disagree.
+        sort: Also the mawlid debate, the hadith of the 73 sects, sectarianism, unity between Muslims.
+      - slug: jinn-and-evil-eye
+        name: Jinn, Magic & the Evil Eye
+        about: The unseen world of jinn, Shaytan and angels, black magic, the evil eye, and ruqya.
+        sort: Shaytan's plots and tactics belong here, as do talks about angels.
+      - slug: end-times
+        name: Signs of the End Times
+        about: The Mahdi, Dajjal, the return of Jesus, Ya'juj and Ma'juj, and the signs of the Hour.
+        sort: Only the signs before the Day of Judgement; the Day itself is judgement-and-paradise.
+      - slug: death-and-grave
+        name: Death & the Grave
+        about: Preparing for death, the last moments, funerals, life in the barzakh, and wills.
+        sort: Tributes to a particular scholar who died go to scholars.
+      - slug: judgement-and-paradise
+        name: Judgement Day, Paradise & Hell
+        about: Resurrection, the scales, intercession, and the descriptions of Jannah and Jahannam.
+        sort: Also deeds that lead to Jannah, dunya versus akhirah, salvation of non-Muslims.
+  - name: Qur'an & Prophets
+    themes:
+      - slug: quran
+        name: The Qur'an & Its Miracle
+        about: What the Qur'an is, its message and eloquence, its preservation, and living with it.
+        sort: Talks about the Qur'an as a whole, memorising it, its language. Explaining a given surah or verse is tafsir.
+      - slug: tafsir
+        name: Tafsir of Surahs & Verses
+        about: Surahs and verses explained, from al-Fatihah to the short surahs.
+        sort: Only when the talk is mainly an explanation of a named surah or verse, not when it just quotes one.
+      - slug: seerah
+        name: Life of the Prophet ﷺ
+        about: The seerah from Makkah to Madinah, the hijrah, his character, and lessons from his life.
+        sort: Also Arabia before Islam, isra and mi'raj, salawat, loving him, and insults against him.
+      - slug: prophets
+        name: Stories of the Prophets
+        about: Adam, Ibrahim, Musa, Yusuf, Sulayman and the other prophets, and what their stories teach.
+        sort: Jesus as a figure in Islam can be here; Christianity is other-faiths-and-dawah.
+      - slug: companions
+        name: Companions & Caliphs
+        about: The four caliphs, the Mothers of the Believers, and the men and women around the Prophet ﷺ.
+        sort: Stories about one named companion, and the generation right after them.
+  - name: Worship
+    themes:
+      - slug: prayer
+        name: Prayer, Wudu & the Mosque
+        about: The fiqh and spirit of salah, purification, Jumu'ah, voluntary prayers, and the mosque.
+      - slug: ramadan
+        name: Ramadan, Fasting & Eid
+        about: Preparing for Ramadan, fasting and taqwa, the last ten nights, i'tikaf, Shawwal, and Eid.
+        sort: Only talks about Ramadan, fasting or Eid themselves. A daily Ramadan reminder on another subject goes to that subject. Also moon sighting.
+      - slug: taraweeh
+        name: Taraweeh Nights & Recitation
+        about: Recordings of taraweeh and qiyam nights with their short reminders, and the Qur'an in maqamat.
+        sort: Recordings of the prayers and of recitation only.
+      - slug: hajj-and-umrah
+        name: Hajj & Umrah
+        about: Guides to the rites, their meaning, the Day of Arafah, and the first ten days of Dhul Hijjah.
+        sort: Also live talks from Makkah, Arafah and Madinah during hajj or umrah, and the sacrifice.
+      - slug: dua
+        name: Du'a & Dhikr
+        about: How to ask, when du'a is answered, the du'as of the Qur'an and Sunnah, and remembering Allah.
+  - name: Heart & Character
+    themes:
+      - slug: heart
+        name: Purifying the Heart
+        about: Sincerity, gratitude, contentment, envy, arrogance, and the cleansing of the soul.
+        sort: The inner states and spiritual growth. How one treats others is character.
+      - slug: repentance
+        name: Sins, Repentance & Forgiveness
+        about: Why we sin, how sins are forgiven, coming back to Allah, and never despairing of His mercy.
+      - slug: trials-and-hope
+        name: Trials, Patience & Hope
+        about: Why we are tested, and how to live with loss, illness, anxiety and hard times.
+        sort: Also suffering and evil in the world, natural disasters, COVID, mental health, addiction, optimism.
+      - slug: character
+        name: Manners & Character
+        about: Speech, anger, honesty, justice, friendship, and how a believer treats other people.
+        sort: Also backbiting, humility toward others, trust (amanah), forgiving people, oppression and justice in general.
+      - slug: youth-and-purpose
+        name: Youth, Time & Purpose
+        about: Advice for young Muslims, using time well, setting goals, and leaving a legacy.
+  - name: Family & Daily Life
+    themes:
+      - slug: marriage
+        name: Marriage & Divorce
+        about: Choosing a spouse, living together, resolving conflict, divorce, and domestic abuse.
+      - slug: parents-and-children
+        name: Parents & Children
+        about: Raising children and teenagers, honouring parents, and the ties of family.
+        sort: Also schooling and education of children, foster care.
+      - slug: gender
+        name: Men, Women & Gender
+        about: Masculinity and femininity, women in Islam, hijab and modesty, gender roles, and sexuality.
+        sort: Also LGBTQ questions, sexual harassment, women's education and scholarship.
+      - slug: halal-and-haram
+        name: Halal & Haram in Daily Life
+        about: Food, music, dress, animals, celebrations, and other everyday rulings.
+        sort: Christmas, birthdays, Thanksgiving and other celebrations; drugs and alcohol as a ruling.
+      - slug: money-and-charity
+        name: Money, Work & Charity
+        about: Zakat and sadaqah, riba, investing, work, greed, generosity, and barakah in what we own.
+      - slug: modern-questions
+        name: Modern Questions
+        about: Artificial intelligence, medicine, social media, and other questions of our time.
+        sort: Technology, medical ethics, cancel culture, modern ideologies when no other theme fits better.
+  - name: Knowledge & Other Faiths
+    themes:
+      - slug: hadith-and-fiqh
+        name: Hadith, Fiqh & Islamic Sciences
+        about: How hadith were preserved, the madhhabs, the Shariah and its wisdom, and how fatwas change.
+        sort: Also explaining one particular hadith when its subject has no better theme.
+      - slug: scholars
+        name: Scholars & Seeking Knowledge
+        about: Lives of scholars, the value of knowledge, madrasah and university, and how to follow a scholar.
+        sort: Also tributes to scholars who died, refutation culture, spiritual abuse by teachers.
+      - slug: other-faiths-and-dawah
+        name: Other Faiths, Da'wah & New Muslims
+        about: Jesus, Christians, Jews and others, dialogue between faiths, da'wah, and people accepting Islam.
+      - slug: interviews
+        name: Interviews & His Own Story
+        about: Podcasts, conversations, and Shaykh Yasir on his own studies, teachers, and work.
+        sort: Main theme only when the talk has no single subject or is about him. An interview on one subject goes to that subject first and here second.
+  - name: History & the Ummah
+    themes:
+      - slug: islamic-history
+        name: Islamic History
+        about: Dynasties, battles and people from the Umayyads to the Ottomans, Andalus, the Mongols, and the golden age.
+        sort: From after the first caliphs up to about 1750.
+      - slug: khilafah-and-colonialism
+        name: Khilafah, Colonialism & the Modern Era
+        about: How the Muslim world was reshaped from Napoleon to today, the end of the caliphate, and its leaders.
+        sort: From about 1750 on, and all debates about re-establishing a khilafah.
+      - slug: muslim-world
+        name: Muslims Around the World
+        about: Muslim communities and their histories, from China and India to Cuba and Iceland, and crises they face.
+        sort: Travel videos, Islam in a given country, and current events in Muslim countries (Syria, Sudan, Iran, India, the Uyghurs). Palestine has its own theme; the USA goes to muslims-in-the-west.
+      - slug: palestine
+        name: Palestine & al-Aqsa
+        about: Gaza, Jerusalem and al-Aqsa, the history of the land, and how Muslims can stand with Palestine.
+      - slug: muslims-in-the-west
+        name: Muslims in the West
+        about: Living as a minority, politics and voting, race, and the story of Islam in America.
+        sort: Also the state and duties of the ummah today, activism, protest, American politics and society.
+      - slug: islamophobia-and-extremism
+        name: Islamophobia, 9/11 & Extremism
+        about: Facing hate and attacks on Muslims, 9/11 and its aftermath, jihad, ISIS, and terrorism.
+        sort: Also the campaign against EPIC and its project.
+
+# Playlists that are one subject from start to finish: every video takes these themes,
+# and the theme page shows the playlist as one series.
+series:
+  PLAEA99D24CA2F9A8F: [seerah]                               # Seerah of Prophet Muhammed (104)
+  PLYZxc42QNctWaIADnVffXRg3YbYowtlyf: [seerah]               # Stories from the Seerah
+  PLYZxc42QNctXL1IAj-BPlGRb3tMLQJuBM: [seerah]               # Lessons From The Seerah (animated)
+  PLYZxc42QNctU9U9HX9ZGYJfisHy0E9pI8: [companions]           # Lives of the Khulafaa
+  PLYZxc42QNctUITKI6GwP70OsirXlsBHOs: [companions]           # Mothers of The Believers
+  PLYZxc42QNctVBDkZjLO2gSH93kKKWcFMf: [companions]           # Lives of the Sahaba
+  PLYZxc42QNctXcCQZyZs48hAN90YJgnOnJ: [prophets]             # The Stories of The Prophets
+  PLYZxc42QNctVEy6RzAa0fDt3Qve_MZnT1: [tafsir, prophets]     # Towards Understanding Surah Yusuf
+  PLYZxc42QNctXlLy7ahBIdnB6xRoyNrCiF: [tafsir, prophets]     # Pearls From Surah Yusuf
+  PLYZxc42QNctUjlpxyXdb4Ylusj2rAjtkM: [tafsir]               # Ramadan 2013 - Surah Al-Kahf
+  PLYZxc42QNctVGlCOkwu7QRajWXNRfQsAg: [tafsir]               # Ramadan 2014 - Surah al-Fatihah
+  PLYZxc42QNctWJ7ItVjaDb0yI_ZJyHd3Xd: [tafsir]               # Ramadan 2015 - Qur'anic Gems
+  PLYZxc42QNctWnTXBuIZsfxRkmuD-_SM6d: [tafsir]               # Pearls from the Quran (2017)
+  PLYZxc42QNctV2v3RRYwTHdgDHp_h80mJT: [tafsir]               # Wisdoms of The Quran (2024)
+  PL6FB4FF5E6FDD28C7: [tafsir]                               # Ramadan Reminders Series 2012
+  PLYZxc42QNctUR-T51Mp9w5ZiByiCPLvjY: [tafsir]               # Ramadan Khatirahs (2011)
+  PLYZxc42QNctUnn09Of4rBuakQhu-Q2qpc: [quran]                # The Message of The Quran in 30 Lessons
+  PLYZxc42QNctUIsBRE5XCY6eICwl_W8jnj: [quran, tafsir]        # The Parables of The Quran
+  PLYZxc42QNctUHt1EfY1kiKeLJehUDc0iL: [dua]                  # Quranic Du'as (2019)
+  PLYZxc42QNctX70CsS11vfQTmT7iuDTtW0: [dua]                  # Whispers of The Divine (2025)
+  PLYZxc42QNctURgkeFzyGxuomB3k2zdCL0: [allah-and-faith]      # Beautiful Names of Allah (2016)
+  PLYZxc42QNctVcI9uVCcxiniU2J0MhumDA: [allah-and-faith]      # The Branches of Faith (2018)
+  PLYZxc42QNctXqgEpxF8L-ZItU3uBAjtOR: [judgement-and-paradise]  # The Day of Judgement
+  PLYZxc42QNctUyhcUiZ7r4UWOFUj2DQN_x: [judgement-and-paradise]  # The Descriptions of Jannah
+  PLYZxc42QNctXnIhmGxXE5HOhENBE-6Axp: [judgement-and-paradise]  # The Description of Jannah (animated)
+  PLYZxc42QNctWH0rBUezV3IEU84jUOqSC4: [judgement-and-paradise]  # The Descriptions of Jahannam
+  PLYZxc42QNctWLce56Y-GMiHrRImIWXcAY: [judgement-and-paradise]  # 10 Deeds To Jannah
+  PLYZxc42QNctVw0HhfP7N02hNlScC-3UhN: [death-and-grave]      # The Life in The Barzakh
+  PLYZxc42QNctVjKA2ulHYeZsnuI_tieZoc: [end-times]            # The Signs of Judgement Day
+  PLYZxc42QNctWpaUoIWezGeaw6VN-5db1M: [prayer]               # The Fiqh of Salah
+  PLYZxc42QNctUZWaUUrPVz3Z9XG5JZhVOY: [hajj-and-umrah]       # Hajj
+  PLYZxc42QNctW-4polIQzkq7eDBbzifHvQ: [hajj-and-umrah]       # Hajj 2018
+  PLYZxc42QNctWxkUZ7WSsUYC7yo8D85igl: [character]            # The Manners of The Believers
+  PLYZxc42QNctWeXvciIWtItbjhod9PjcCN: [heart]                # Heart Matters
+  PLYZxc42QNctUJzxSoPCP-fpIdH6nHJInG: [islamic-history]      # Wisdoms from the Past (2026)
+  PLYZxc42QNctXRZ_-Fstu4z7fH_kYGUxcb: [muslim-world]         # Uzbekistan Tour
+  PLYZxc42QNctWSoaTwzgBfvIXva0DC4faD: [muslim-world]         # China Tour
+
+# Titles sorted without reading.
+titles:
+  taraweeh: '(?i)taraweeh night|qiyam night|ramadan night #|\bmaqam|maqamat'
+
+# A Q&A clip takes its theme from the topic of its question (taxonomy.yaml): category/subcategory,
+# or the whole category. A topic left out here covers several themes, so its clips are read.
+topics:
+  creed/allah: allah-and-faith
+  creed/divine-decree: allah-and-faith
+  creed/sects-and-groups: theology-and-sects
+  creed/doubts-and-faith: proofs-and-doubts
+  prayer: prayer
+  fasting: ramadan
+  zakat-and-charity: money-and-charity
+  hajj-and-umrah: hajj-and-umrah
+  quran-and-dua/quran: quran
+  quran-and-dua/dua-and-dhikr: dua
+  islamic-sciences/hadith: hadith-and-fiqh
+  islamic-sciences/madhhabs: hadith-and-fiqh
+  islamic-sciences/seeking-knowledge: scholars
+  marriage-and-family/parents-and-relatives: parents-and-children
+  marriage-and-family: marriage
+  women/menstruation: prayer
+  women: gender
+  parenting: parents-and-children
+  halal-and-haram/gender-interaction: gender
+  halal-and-haram: halal-and-haram
+  finance: money-and-charity
+  health/medical-ethics: modern-questions
+  health/mental-health: trials-and-hope
+  death: death-and-grave
+  character/manners: character
+  character/sins-and-repentance: repentance
+  character/spirituality: heart
+  society/unity: theology-and-sects
+  society/interfaith: other-faiths-and-dawah
+  society/converts: other-faiths-and-dawah
+  society/living-in-the-west: muslims-in-the-west
+  society/gender-and-sexuality: gender
+
+# same_talk.py: pairs checked by hand. same: one talk uploaded twice; different: only a shared passage.
+same: []
+different:
+  - [QcFID6Csrmc, vPC8jutYUZ4]  # two short cuts from one lecture
+  - [EGqZTJxWNM4, erqr60nzBqk]  # animated excerpt / full lecture on the Prophet's birth date
+  - [JezhlPQHm6w, RDoqrs1m2rY]  # reminder cut from Seerah part 4
+  - [0HGRWDGOTXI, u-5xlzqFMP8]  # two parts of one Lighthouse evening

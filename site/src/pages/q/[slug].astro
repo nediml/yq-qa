@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
 import QuestionList from '../../components/QuestionList.astro';
 import Icon from '../../components/Icon.astro';
-import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, readMinutes, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms, thumb } from '../../lib/data';
+import { questions, category, sub, inVideo, related, slugify, mmss, formatDate, readMinutes, SCHOLAR, type Question, url, alsoOn, ytUrl, playlistsOf, glossaryTerms, thumb, themesOfQuestion } from '../../lib/data';
 
 export function getStaticPaths() {
   return questions.map((q) => ({ params: { slug: q.slug }, props: { q } }));
@@ -36,7 +36,7 @@ const savePayload = JSON.stringify({ slug: q.slug, question: q.question, categor
     </div>
 
     <h1 class="q-title" data-pagefind-meta="title">{q.question}</h1>
-    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span><span data-pagefind-filter="type">Q&amp;A answer</span><span data-pagefind-filter="playlist">Q&amp;A</span>{playlistsOf(q.video).map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}{q.video.uploadDate && <span data-pagefind-meta="date">{formatDate(q.video.uploadDate)}</span>}{q.video.uploadDate && <span data-pagefind-sort="date">{q.video.uploadDate}</span>}<span data-pagefind-meta="vid">{q.videoId}</span></span>
+    <span hidden data-pagefind-ignore><span data-pagefind-filter="topic">{c.name}</span><span data-pagefind-filter="type">Q&amp;A answer</span>{themesOfQuestion(q).map((t) => <span data-pagefind-filter="theme">{t.name}</span>)}<span data-pagefind-filter="playlist">Q&amp;A</span>{playlistsOf(q.video).map((p) => <span data-pagefind-filter="playlist">{p.title}</span>)}{q.video.uploadDate && <span data-pagefind-meta="date">{formatDate(q.video.uploadDate)}</span>}{q.video.uploadDate && <span data-pagefind-sort="date">{q.video.uploadDate}</span>}<span data-pagefind-meta="vid">{q.videoId}</span></span>
 
     <div class="byline" data-pagefind-ignore>
       <div class="who">

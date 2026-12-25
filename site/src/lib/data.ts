@@ -18,7 +18,7 @@ export interface Video {
 }
 export interface Playlist {
   id: string; title: string; channel: string; href?: string;  // href: YouTube page when not a playlist
-  kind: 'channel' | 'other' | 'extra';  // his channel's playlists, his uploads in none, other channels' Q&A
+  kind: 'channel' | 'other' | 'extra' | 'theme';  // his channel's playlists, his uploads in none, other channels' Q&A, a theme
   videos: Video[];
 }
 export interface Question {
@@ -167,6 +167,60 @@ export const allVideos = [...videos.values()];
 // Newest upload first (same dating as playlists); ties go by the channel's upload order.
 const rankOf = (v: Video) => uploadOrder.get(v.id)?.i ?? Infinity;
 export const newestVideos = [...allVideos].sort((a, b) => dated(b).localeCompare(dated(a)) || rankOf(a) - rankOf(b));
+
+// ---------- themes (themes.yaml; data/themes.json, written by pipeline/themes.py) ----------
+export interface Theme extends Playlist {
+  slug: string; about: string; heading: string;
+  series: Playlist[];  // whole playlists on this subject
+  talks: Video[];      // single talks, newest first
+  clips: Video[];      // short Q&A videos, newest first
+  topics: { name: string; href: string; n: number }[];  // the Q&A topics on the same subject
+}
+const themeConf = YAML.parse(fs.readFileSync(path.join(ROOT, 'themes.yaml'), 'utf8')) as {
+  headings: { name: string; themes: { slug: string; name: string; about: string }[] }[];
+  series: Record<string, string[]>;
+  topics: Record<string, string>;
+};
+const readMap = <T>(file: string): Record<string, T> => {
+  const f = path.join(ROOT, 'data', file);
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
+};
+const videoThemes = readMap<string[]>('themes.json');
+// Second uploads of a talk (pipeline/same_talk.py): a theme lists the talk once.
+const sameTalk = readMap<string>('same_talk.json');
+export const isCopy = (id: string) => id in sameTalk && videos.has(sameTalk[id]);
+
+export const themes: Theme[] = themeConf.headings.flatMap((h) => h.themes.map((t) => {
+  const mine = newestVideos.filter((v) => !isCopy(v.id) && videoThemes[v.id]?.includes(t.slug));
+  const series = allPlaylists.filter((p) => p.videos.length && themeConf.series[p.id]?.includes(t.slug))
+    .sort((a, b) => b.videos.length - a.videos.length);
+  const inSeries = new Set(series.flatMap((p) => p.videos.map((v) => v.id)));
+  const isClip = (v: Video) => playlistsOf(v).some((p) => qaPlaylistIds.has(p.id));
+  const single = mine.filter((v) => !inSeries.has(v.id));
+  const topics = Object.entries(themeConf.topics).filter(([, slug]) => slug === t.slug).map(([key]) => {
+    const [cat, subSlug] = key.split('/');
+    const c = categories.find((x) => x.slug === cat)!;
+    const n = questions.filter((q) => q.category === cat && (subSlug ? q.subcategory === subSlug : themeOfTopic(q) === t.slug)).length;
+    return { name: subSlug ? c.subs.find((s) => s.slug === subSlug)!.name : c.name, href: `/category/${key}/`, n };
+  }).filter((x) => x.n);
+  // The picture: the newest talk that is mainly about this, so neighbouring themes differ.
+  const lead = mine.find((v) => videoThemes[v.id][0] === t.slug && !isClip(v)) ?? mine[0];
+  return {
+    ...t, id: t.slug, title: t.name, channel: '', kind: 'theme' as const, heading: h.name,
+    videos: lead ? [lead, ...mine.filter((v) => v !== lead)] : [],
+    series, topics, talks: single.filter((v) => !isClip(v)), clips: single.filter(isClip),
+  };
+}));
+function themeOfTopic(q: Question): string | undefined {
+  return themeConf.topics[`${q.category}/${q.subcategory}`] ?? themeConf.topics[q.category];
+}
+export const themeHeadings = themeConf.headings.map((h) => ({ name: h.name, themes: themes.filter((t) => t.heading === h.name && t.videos.length) }));
+export const themesOf = (v: Video) => (videoThemes[v.id] ?? []).flatMap((s) => themes.filter((t) => t.slug === s));
+// Themes an edited answer is found under: its topic's, else its video's.
+export const themesOfQuestion = (q: Question) => {
+  const t = themeOfTopic(q);
+  return t ? themes.filter((x) => x.slug === t) : themesOf(q.video);
+};
 
 // ---------- transcripts (data/transcripts, written by pipeline/export.py) ----------
 const TDIR = path.join(ROOT, 'data/transcripts');

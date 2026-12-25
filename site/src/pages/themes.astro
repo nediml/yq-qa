@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import PlaylistCard from '../components/PlaylistCard.astro';
+import Icon from '../components/Icon.astro';
+import { themeHeadings, slugify } from '../lib/data';
+
+const total = themeHeadings.reduce((n, h) => n + h.themes.length, 0);
+---
+<Base title="Themes" description={`His talks grouped by subject: ${total} themes, from the life of the Prophet to marriage, the Qur'an, history and the hereafter.`} section="themes">
+  <header class="page-head">
+    <span class="eyebrow">Library</span>
+    <h1>Themes</h1>
+    <p class="lede">Talks on the same subject together, whichever playlist they are in. A talk can be in two themes.</p>
+  </header>
+
+  <div class="toolbar">
+    <label class="filter-field"><Icon name="filter" /><input id="th-filter" type="search" placeholder="Filter themes" aria-label="Filter themes" autocomplete="off" /></label>
+    <nav class="chipbar" id="th-jump" aria-label="Jump to a group">
+      {themeHeadings.map((h) => <a class="chip" href={`#${slugify(h.name)}`}>{h.name}</a>)}
+    </nav>
+  </div>
+  <p class="muted small" id="th-count" aria-live="polite" style="margin:-8px 0 16px">{total} themes</p>
+
+  {themeHeadings.map((h) => (
+    <section class="section theme-group" id={slugify(h.name)}>
+      <div class="section-head"><h2>{h.name}</h2></div>
+      <div class="grid-cards">
+        {h.themes.map((t) => <PlaylistCard p={t} find={`${t.about} ${t.series.map((s) => s.title).join(' ')}`} />)}
+      </div>
+    </section>
+  ))}
+  <div class="empty" id="th-none" hidden><div class="empty-icon"><Icon name="search" /></div><h2>No theme matches</h2><p>Try fewer letters, or search inside the transcripts instead.</p></div>
+
+  <script is:inline>
+    // Filter-as-you-type over names, descriptions and the series inside; empty groups disappear.
+    (() => {
+      const input = document.getElementById('th-filter'), count = document.getElementById('th-count');
+      const none = document.getElementById('th-none'), jump = document.getElementById('th-jump');
+      const groups = [...document.querySelectorAll('.theme-group')].map((el) => ({ el, cards: [...el.querySelectorAll('.pl-card')] }));
+      const plain = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '');
+      const text = new Map(groups.flatMap((g) => g.cards).map((c) => [c, plain(c.dataset.title + ' ' + (c.dataset.find || ''))]));
+      input.addEventListener('input', () => {
+        const q = plain(input.value.trim());
+        let n = 0;
+        for (const g of groups) {
+          let k = 0;
+          for (const c of g.cards) { const on = !q || text.get(c).includes(q); c.hidden = !on; k += on; }
+          g.el.hidden = !k;
+          n += k;
+        }
+        count.textContent = `${n} ${n === 1 ? 'theme' : 'themes'}`;
+        none.hidden = n > 0;
+        jump.hidden = !!q;
+      });
+    })();
+  </script>
+</Base>
