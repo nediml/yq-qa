@@ -6,6 +6,7 @@ import re
 import sys
 from collections import Counter
 
+import summaries
 from common import (CHANNEL, QUESTIONS, ROOT, SITE_TRANSCRIPTS, duplicates, has_questions, load_yaml,
                     qa_ids, qa_section, read_json, stage, videos)
 
@@ -91,6 +92,16 @@ def main() -> int:
                 err(f"question {q['id']} missing or not in {d['of']}")
             if clip in vids and not 0 <= q["clipStart"] <= (vids[clip]["duration"] or 0):
                 err(f"clipStart {q['clipStart']} outside the clip")
+
+    # data/summaries (summaries.py): one per transcribed video, written for its current sections.
+    have = {p.stem for p in summaries.SUMMARIES.glob("*.json")}
+    for i in sorted(have - set(vids)):
+        errors.append(f"data/summaries/{i}.json: unknown video")
+    if left := [i for i, _ in summaries.todo()]:
+        old = [i for i in left if i in have]
+        warns.append(f"{len(left)} videos need a summary (summaries.py todo), {len(old)} of them because "
+                     f"their sections changed: {' '.join(old[:10])}")
+    print(f"summaries: {len(have)} of {len(list(SITE_TRANSCRIPTS.glob('*.json')))} transcribed videos")
 
     # data/channel.json (channel.py): every listed video has a file, every file's
     # playlists are known.

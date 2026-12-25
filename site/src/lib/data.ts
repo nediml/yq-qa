@@ -234,6 +234,22 @@ export function chaptersOf(v: Video): { source: 'transcript' | 'youtube'; marks:
   return yt.length > 1 ? { source: 'youtube', marks: yt } : null;
 }
 
+// A video's short summary (pipeline/summaries.py, data/summaries/<id>.json): one line for the
+// whole video, then a sentence per chapter. Sentences are matched to the chapters by start time,
+// so one written for chapters that have since changed is left out.
+export interface Summary { text: string; sections: (Mark & { text: string })[] }
+const summaries = new Map(
+  readJsonDir<{ id: string; summary: string; sections: { start: number; text: string }[] }>(path.join(ROOT, 'data/summaries')).map((s) => [s.id, s]),
+);
+export function summaryOf(v: Video): Summary | null {
+  const s = summaries.get(v.id);
+  if (!s) return null;
+  const said = new Map(s.sections.map((x) => [x.start, x.text]));
+  const marks = chaptersOf(v)?.marks ?? [];
+  const sections = marks.some((m) => said.get(m.start)) ? marks.map((m) => ({ ...m, text: said.get(m.start) ?? '' })) : [];
+  return s.summary || sections.length ? { text: s.summary, sections } : null;
+}
+
 // The clip a video repeats, if pipeline/dedupe.py found one.
 export const duplicateOf = (id: string) => {
   const d = duplicates[id];

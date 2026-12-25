@@ -27,7 +27,9 @@ caffeinate -is .venv/bin/python -u pipeline/run.py      # transcribe everything,
 | `data/transcripts/` | Compact transcripts the site renders (`export.py`) |
 | `taxonomy.yaml` | Fixed topic → sub-topic tree |
 | `EDITING.md` | Rules for splitting and editing answers |
+| `SUMMARIES.md` | Rules for the short summaries |
 | `data/videos/` | One JSON file per video (metadata, chapters) |
+| `data/summaries/` | One JSON file per video: a line for the whole video and a sentence per chapter (`summaries.py`) |
 | `data/questions/` | One JSON file per question: the site's content |
 | `data/duplicates.json` | Clips and re-uploads that repeat a done session, mapped to its questions |
 | `work/` | Audio, transcripts, jobs (gitignored, rebuildable) |
