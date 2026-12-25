@@ -55,6 +55,8 @@ At most 30 words a sentence; 15 to 25 is best. Never join two sentences with a s
   Never make him sound stricter, easier or more certain than he is.
   Check the small words: a condition that holds in every case ("repent either way") must not read as part of only one,
   and "not for oaths" must not read as forbidden when he means it doesn't count.
+- **No invented links.** Join two things with "so", "because" or "after" only if he does. Keep his timing too:
+  "he once left social media for a year" is not "he has left social media".
 - **Citations and numbers** (surah, hadith collection, dates, names) as he gives them. Leave one out
   rather than guess what was misheard.
 - **Views he describes in order to reject** must be clearly marked as not his.
