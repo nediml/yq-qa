@@ -58,6 +58,8 @@ At most 30 words a sentence; 15 to 25 is best. Never join two sentences with a s
 - **Citations and numbers** (surah, hadith collection, dates, names) as he gives them. Leave one out
   rather than guess what was misheard.
 - **Views he describes in order to reject** must be clearly marked as not his.
+- **Accusations against a living person, group or company** always say whose claim it is, in that same sentence:
+  "He accuses the governor of…", "A Texas Monthly article reports that…", never as plain fact.
 - When someone else is speaking (a host, a guest, another imam), don't credit it to him: name them, or say "a guest", "the host".
 - Two sections must not say the same thing. If a section repeats an earlier point, say what it adds.
 
