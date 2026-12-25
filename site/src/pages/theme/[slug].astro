@@ -1,0 +1,68 @@
+---
+// One theme: whole series first, then single talks, then short Q&A clips.
+import Base from '../../layouts/Base.astro';
+import Search from '../../components/Search.astro';
+import VideoCard from '../../components/VideoCard.astro';
+import PlaylistCard from '../../components/PlaylistCard.astro';
+import { themes, hours, url, thumb, type Theme } from '../../lib/data';
+
+export function getStaticPaths() {
+  return themes.filter((t) => t.videos.length).map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+const { t } = Astro.props as { t: Theme };
+const count = (n: number, one: string, many: string) => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`;
+const parts = [
+  { id: 'series', title: 'Series', n: t.series.length },
+  { id: 'talks', title: 'Talks', n: t.talks.length },
+  { id: 'clips', title: 'Short answers', n: t.clips.length },
+].filter((p) => p.n || (p.id === 'clips' && t.topics.length));
+---
+<Base title={t.name} description={`${t.about} ${count(t.videos.length, 'video', 'videos')} with searchable transcripts.`} image={thumb(t.videos[0].id, 'hq')} section="themes">
+  <div class="pl-layout">
+    <aside class="pl-hero">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href={url('/')}>Home</a><span aria-hidden="true">›</span><a href={url('/themes/')}>Themes</a>
+      </nav>
+      <div class="thumb"><img src={thumb(t.videos[0].id)} alt="" width="320" height="180" /></div>
+      <h1>{t.name}</h1>
+      <div class="facts">
+        <span>{t.about}</span>
+        <span><b>{t.videos.length.toLocaleString('en-US')}</b> {t.videos.length === 1 ? 'video' : 'videos'} · <b>{Math.round(hours(t.videos)).toLocaleString('en-US')}</b> hours</span>
+      </div>
+      {parts.length > 1 && (
+        <nav class="actions" aria-label="On this page">
+          {parts.map((p) => <a class="btn ghost" href={`#${p.id}`}>{p.title}{p.n > 0 && ` · ${p.n}`}</a>)}
+        </nav>
+      )}
+    </aside>
+
+    <div>
+      <Search scope={t.name} by="theme" />
+      <div class="hide-when-searching">
+        {t.series.length > 0 && (
+          <section class="section theme-part" id="series">
+            <div class="section-head"><h2>Series</h2></div>
+            <div class="grid-cards">{t.series.map((p) => <PlaylistCard p={p} />)}</div>
+          </section>
+        )}
+        {t.talks.length > 0 && (
+          <section class="section theme-part" id="talks">
+            <div class="section-head"><h2>Talks</h2><span class="muted small">Newest first</span></div>
+            <ol class="vrows">{t.talks.map((v) => <VideoCard v={v} row />)}</ol>
+          </section>
+        )}
+        {(t.clips.length > 0 || t.topics.length > 0) && (
+          <section class="section theme-part" id="clips">
+            <div class="section-head"><h2>Short answers</h2></div>
+            {t.topics.length > 0 && (
+              <p class="theme-topics"><span class="muted small">Written up under Q&amp;A topics:</span>{' '}
+                {t.topics.map((x) => <a class="chip" href={url(x.href)}>{x.name} <span class="n">{x.n}</span></a>)}
+              </p>
+            )}
+            {t.clips.length > 0 && <ol class="vrows">{t.clips.map((v) => <VideoCard v={v} row />)}</ol>}
+          </section>
+        )}
+      </div>
+    </div>
+  </div>
+</Base>

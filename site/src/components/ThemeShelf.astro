@@ -1,0 +1,16 @@
+---
+// Every theme under its heading, as a sideways shelf (home page; on phones the way to Themes).
+import { url, themeHeadings } from '../lib/data';
+const total = themeHeadings.reduce((n, h) => n + h.themes.length, 0);
+---
+<section class="section">
+  <div class="section-head"><h2>Themes</h2><a href={url('/themes/')}>All {total} ›</a></div>
+  <div class="shelf themes">
+    {themeHeadings.map((h) => (
+      <div class="card theme-card">
+        <h3>{h.name}</h3>
+        <ul>{h.themes.map((t) => <li><a href={url(`/theme/${t.slug}/`)}>{t.name}<span class="n">{t.videos.length}</span></a></li>)}</ul>
+      </div>
+    ))}
+  </div>
+</section>

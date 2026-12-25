@@ -5,6 +5,7 @@ import PlaylistCard from '../components/PlaylistCard.astro';
 import Icon from '../components/Icon.astro';
 import LatestAnswers from '../components/LatestAnswers.astro';
 import LatestVideos from '../components/LatestVideos.astro';
+import ThemeShelf from '../components/ThemeShelf.astro';
 import {
   url, channelPlaylists, otherUploads, extraPlaylists, hours, byLatest, questions, categories, inCategory,
   hueOf, SCHOLAR,
@@ -40,6 +41,8 @@ const topics = [...categories].sort((a, b) => inCategory(b.slug).length - inCate
     <LatestVideos />
 
     <LatestAnswers />
+
+    <ThemeShelf />
 
     <section class="section">
       <div class="section-head"><h2>Playlists</h2><a href={url('/playlists/')}>All {ordered.length} ›</a></div>
