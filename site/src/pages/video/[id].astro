@@ -1,6 +1,6 @@
 ---
-// The watch page: player and transcript on the left; chapters, questions and
-// "up next" in a sticky side column on wide screens, as tabs on phones and tablets.
+// The watch page: player and transcript on the left; chapters with their summary, questions
+// and "up next" in a sticky side column on wide screens, as tabs on phones and tablets.
 import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
 import Icon from '../../components/Icon.astro';
@@ -23,15 +23,14 @@ const prev = home && pos > 0 ? home.videos[pos - 1] : undefined;
 const next = home && pos >= 0 && pos < home.videos.length - 1 ? home.videos[pos + 1] : undefined;
 const ch = chaptersOf(v);
 const paras = transcript(v.id, ch?.marks);
-// Long chapter lists show the first few until "Show all" (see the script below).
-const CLIP = 10;
-const clip = !!ch && ch.marks.length > CLIP + 4;
-// The short summary: a line for the video and a sentence per chapter. On phones and tablets
-// it takes the place of the Chapters tab, as it lists the same titles and times.
+// The "Chapters and summary" box: a line for the video, then each chapter with its sentence.
+// Long lists show the first few until "Show all" (see the script below).
 const sum = summaryOf(v);
-const SUM_CLIP = 6;
+const parts = sum?.sections.length ? sum.sections : (ch?.marks ?? []).map((m) => ({ ...m, text: '' }));
+const boxTitle = [parts.length ? 'Chapters' : '', sum ? 'summary' : ''].filter(Boolean).join(' and ').replace(/^s/, 'S');
+const CLIP = 6;
+const clip = parts.length > CLIP + 2;
 const MAX_TITLE = 180; // some YouTube chapters have a paragraph of auto-captions as the title
-const sumClip = !!sum && sum.sections.length > SUM_CLIP + 2;
 // A chapter link lands on the transcript paragraph the chapter starts (YouTube
 // chapter times fall between transcript lines), else on the chapter's own second.
 const anchor = (start: number) => Math.floor(paras?.find((p) => p.start >= start - 0.001)?.start ?? start);
@@ -42,7 +41,6 @@ const inThemes = themesOf(v);
 // was skipped because YouTube wants a sign-in (age-restricted) to fetch its audio.
 const fresh = !v.uploadDate || Date.now() - Date.parse(v.uploadDate) < 7 * 864e5;
 const extraTerms = glossaryTerms(v.title);
-// Tabs (phones/tablets): the summary first (else the chapters), then questions, then the transcript.
 // Link preview text: where the video sits and what the page offers.
 const about = [
   home?.title,
@@ -51,9 +49,9 @@ const about = [
   qs.length ? `${qs.length} ${qs.length === 1 ? 'question' : 'questions'} answered` : '',
   paras ? 'full transcript linked to the moment in the video' : '',
 ].filter(Boolean).join(' · ');
+// Tabs (phones and tablets), in reading order.
 const tabs = [
-  ...(sum ? [{ id: 'summary', label: 'Summary', n: sum.sections.length }] : []),
-  ...(ch && !sum?.sections.length ? [{ id: 'chapters', label: 'Chapters', n: ch.marks.length }] : []),
+  ...(boxTitle ? [{ id: 'chapters', label: boxTitle, n: parts.length }] : []),
   ...(qs.length ? [{ id: 'questions', label: 'Questions', n: qs.length }] : []),
   { id: 'transcript', label: 'Transcript', n: 0 },
 ];
@@ -161,26 +159,6 @@ const tabs = [
         ))}
       </div>
 
-      {sum && (
-        <section class="panel card side-card summary" id="panel-summary" role="tabpanel" aria-labelledby="tab-summary" data-pagefind-ignore>
-          <div class="panel-head"><h2>Summary</h2></div>
-          {sum.text && <p class="sum-all">{sum.text}</p>}
-          {sum.sections.length > 0 && (
-            <ol>
-              {sum.sections.map((c, i) => (
-                <li data-t={anchor(c.start)} class:list={{ more: sumClip && i >= SUM_CLIP }}>
-                  <a href={`#t-${anchor(c.start)}`} title="Play from here">
-                    <span class="ts">{mmss(c.start)}</span><span>{(c.title.length <= MAX_TITLE || !c.text) && <b>{c.title}</b>}{c.text && <span class="say">{c.text}</span>}</span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-          )}
-          {sumClip && <button class="btn tonal show-all" type="button" hidden>Show all {sum.sections.length} sections</button>}
-          <p class="src muted">Written by AI from the transcript, not his own words.</p>
-        </section>
-      )}
-
       <section class="panel transcript-panel" id="panel-transcript" role="tabpanel" aria-labelledby="tab-transcript">
         <div class="panel-head" data-pagefind-ignore><h2>Transcript</h2></div>
         {paras ? (
@@ -230,6 +208,32 @@ const tabs = [
     </div>
 
     <aside class="watch-side" data-pagefind-ignore>
+      {boxTitle && (
+        <section class="panel card side-card chapters" id="panel-chapters" role="tabpanel" aria-labelledby="tab-chapters">
+          <div class="panel-head"><h2>{boxTitle}{parts.length > 0 && <span class="n">{parts.length}</span>}</h2></div>
+          {sum?.text && <p class="sum-all">{sum.text}</p>}
+          {parts.length > 0 && (
+            <ol>
+              {parts.map((c, i) => (
+                <li data-t={anchor(c.start)} class:list={{ more: clip && i >= CLIP, said: c.text }}>
+                  <a href={`#t-${anchor(c.start)}`} title="Play from here">
+                    <span class="ts">{mmss(c.start)}</span>
+                    {(c.title.length <= MAX_TITLE || !c.text) && <span class="t">{c.title}</span>}
+                    <span class="len">{minutes(c.start, parts[i + 1]?.start ?? v.duration)}</span>
+                    {c.text && <span class="say">{c.text}</span>}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          )}
+          {clip && <button class="btn tonal show-all" type="button" hidden>Show all {parts.length} chapters</button>}
+          <p class="src muted">
+            {parts.length > 0 && ch?.source === 'youtube' && 'Chapters from YouTube. '}
+            {sum ? 'Summary written by AI from the transcript, not his own words.' : ch?.source === 'transcript' && 'Made from the transcript. Each starts where the topic begins.'}
+          </p>
+        </section>
+      )}
+
       {qs.length > 0 && (
         <section class="panel card side-card" id="panel-questions" role="tabpanel" aria-labelledby="tab-questions">
           <div class="panel-head"><h2>Questions answered <span class="n">{qs.length}</span></h2></div>
@@ -244,25 +248,6 @@ const tabs = [
               </li>
             ))}
           </ol>
-        </section>
-      )}
-
-      {ch && (
-        <section class="panel card side-card chapters" id="panel-chapters" role="tabpanel" aria-labelledby="tab-chapters">
-          <div class="panel-head"><h2>Chapters <span class="n">{ch.marks.length}</span></h2></div>
-          <ol>
-            {ch.marks.map((c, i) => (
-              <li data-t={anchor(c.start)} class:list={{ more: clip && i >= CLIP }}>
-                <a href={`#t-${anchor(c.start)}`} title="Play from here">
-                  <span class="ts">{mmss(c.start)}</span><span class="t">{c.title}</span><span class="len">{minutes(c.start, ch.marks[i + 1]?.start ?? v.duration)}</span>
-                </a>
-              </li>
-            ))}
-          </ol>
-          {clip && <button class="btn tonal show-all" type="button" hidden>Show all {ch.marks.length} chapters</button>}
-          <p class="src muted">
-            {ch.source === 'youtube' ? 'From the video’s YouTube chapters.' : 'Made from the transcript. Each starts where the topic begins.'}
-          </p>
         </section>
       )}
 
@@ -395,10 +380,10 @@ const tabs = [
           if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); select(n.dataset.tab); }
         });
       });
-      // Opening tab: a #t- link opens the transcript, #summary/#chapters/#questions/#transcript that
-      // tab (the summary stands in for the chapters), otherwise the first tab.
+      // Opening tab: a #t- link opens the transcript, #chapters/#questions/#transcript that
+      // tab (#summary is the chapters' older name), otherwise the first tab.
       const hash = location.hash.slice(1), has = (t) => tabs.some((b) => b.dataset.tab === t);
-      const want = hash === 'chapters' && !has(hash) ? 'summary' : hash;
+      const want = hash === 'summary' ? 'chapters' : hash;
       select(/^t-\d+$/.test(want) ? 'transcript' : has(want) ? want : tabs.length ? tabs[0].dataset.tab : 'transcript');
       document.querySelector('.watch').classList.add('ready');
 
@@ -442,10 +427,9 @@ const tabs = [
       // "Now playing": the last chapter and transcript paragraph starting at or before t.
       const heads = [...document.querySelectorAll('.transcript .tstamp[id^="t-"]')].map((h) => [Number(h.id.slice(2)), h]);
       const chaps = [...document.querySelectorAll('.chapters li[data-t]')].map((li) => [Number(li.dataset.t), li]);
-      const sums = [...document.querySelectorAll('.summary li[data-t]')].map((li) => [Number(li.dataset.t), li]);
       const nowLabel = box.querySelector('.dock-now');
       const at = (list, t) => { let x = null; for (const [s, el] of list) { if (s <= t + 0.5) x = el; else break; } return x; };
-      let nowHead = null, nowChap = null, nowSum = null;
+      let nowHead = null, nowChap = null;
       // Reading along: where the paragraph being played sits relative to the readable
       // part of the window (below the pinned header or docked player, above the tab bar).
       const pill = document.querySelector('.t-now'), tWrap = document.querySelector('.transcript');
@@ -485,11 +469,9 @@ const tabs = [
         }
         if (c !== nowChap) {
           nowChap && nowChap.classList.remove('now');
-          if (c) { c.classList.add('now'); nowLabel.textContent = c.querySelector('.t').textContent; }
+          if (c) { c.classList.add('now'); nowLabel.textContent = c.querySelector('.t, .say').textContent; }
           nowChap = c;
         }
-        const s = at(sums, t);
-        if (s !== nowSum) { nowSum && nowSum.classList.remove('now'); s && s.classList.add('now'); nowSum = s; }
       };
 
       // The player: docked while playing and scrolled out of view.
@@ -612,7 +594,7 @@ const tabs = [
         seek(t);
         // In the transcript, stay where you are reading (the player docks).
         if (a.closest('.transcript')) return;
-        // From the summary, chapter or question list: the transcript at that moment (its tab on
+        // From the chapter or question list: the transcript at that moment (its tab on
         // phones and tablets), while the player docks. Without a transcript, or with that
         // paragraph hidden by Find, bring the big player into view instead.
         const h = at(heads, t);
@@ -637,7 +619,7 @@ const tabs = [
         if (r.top < pinned() - 1 || r.bottom > innerHeight) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
 
-      // Long summaries and chapter lists: the first few, then "Show all".
+      // Long chapter lists: the first few, then "Show all".
       for (const more of document.querySelectorAll('.show-all')) {
         const list = more.previousElementSibling;
         list.classList.add('clipped');
