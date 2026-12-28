@@ -84,7 +84,7 @@ At most 30 words a sentence; 15 to 25 is best. Never join two sentences with a s
 
 ## Before you save
 
-Reviewers compared over 1,600 sentences of the first run with their transcripts. Almost every mistake was one of these, so read each sentence again for them:
+Reviewers compared about 3,400 sentences of the first run with their transcripts. Almost every mistake was one of these, so read each sentence again for them:
 
 - A ruling without the condition he put on it ("if a Muslim doctor confirms the need", "if he lets her practise").
 - A reason or link he did not say: "since", "because", "so", "even though".
