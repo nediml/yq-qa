@@ -23,11 +23,12 @@ const prev = home && pos > 0 ? home.videos[pos - 1] : undefined;
 const next = home && pos >= 0 && pos < home.videos.length - 1 ? home.videos[pos + 1] : undefined;
 const ch = chaptersOf(v);
 const paras = transcript(v.id, ch?.marks);
-// The "Chapters and summary" box: a line for the video, then each chapter with its sentence.
+// The Chapters box: a line for the video, then each chapter with its sentence. A chapter plays
+// in place; its own link leads to the transcript.
 // Long lists show the first few until "Show all" (see the script below).
 const sum = summaryOf(v);
 const parts = sum?.sections.length ? sum.sections : (ch?.marks ?? []).map((m) => ({ ...m, text: '' }));
-const boxTitle = [parts.length ? 'Chapters' : '', sum ? 'summary' : ''].filter(Boolean).join(' and ').replace(/^s/, 'S');
+const boxTitle = parts.length ? 'Chapters' : sum ? 'Summary' : '';
 const CLIP = 6;
 const clip = parts.length > CLIP + 2;
 const MAX_TITLE = 180; // some YouTube chapters have a paragraph of auto-captions as the title
@@ -222,6 +223,7 @@ const tabs = [
                     <span class="len">{minutes(c.start, parts[i + 1]?.start ?? v.duration)}</span>
                     {c.text && <span class="say">{c.text}</span>}
                   </a>
+                  {paras && <a class="to-text" href={`#t-${anchor(c.start)}`} aria-label={`Read in transcript: ${c.title.slice(0, 100)}`}>Read in transcript ›</a>}
                 </li>
               ))}
             </ol>
@@ -440,15 +442,16 @@ const tabs = [
         return { top, lo, where: bottom < lo + 24 ? -1 : top > hi - 24 ? 1 : 0 };
       };
       const smooth = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
-      // A pill to get back to the paragraph being played once it is out of sight.
+      // A pill to get back to the paragraph being played once it is out of sight. Only while
+      // the transcript is on screen: at the top of the page it would cover the video.
       let pillDue = false;
       const showPill = () => {
         pillDue = false;
         if (!pill) return;
         const pos = frame && heard >= 0 ? place(nowHead) : null;
-        pill.hidden = !pos || pos.where === 0;
-        if (pill.hidden) return;
         const r = tWrap.getBoundingClientRect();
+        pill.hidden = !pos || pos.where === 0 || r.top > innerHeight - 160 || r.bottom < pos.lo;
+        if (pill.hidden) return;
         pill.style.left = Math.round(r.left + r.width / 2) + 'px';
         pill.textContent = `${pos.where < 0 ? '↑' : '↓'} Now playing · ${nowHead.firstElementChild.textContent}`;
       };
@@ -589,18 +592,24 @@ const tabs = [
         const a = e.target.closest('a[href^="#t-"]');
         if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
         e.preventDefault();
+        const t = Number(a.hash.slice(3)), read = a.matches('.to-text');
+        // A chapter plays in place: the list stays put and the player docks if out of view.
+        // The address stays as it is too, since a #t- address opens the transcript.
+        if (!read && a.closest('.chapters')) return void seek(t);
         history.replaceState(null, '', a.hash);
-        const t = Number(a.hash.slice(3));
-        seek(t);
+        // A chapter's "Read in transcript" only goes there: whatever is playing plays on.
+        if (!read) seek(t);
         // In the transcript, stay where you are reading (the player docks).
         if (a.closest('.transcript')) return;
-        // From the chapter or question list: the transcript at that moment (its tab on
-        // phones and tablets), while the player docks. Without a transcript, or with that
-        // paragraph hidden by Find, bring the big player into view instead.
+        // From the question list or "Read in transcript": the transcript at that moment (its
+        // tab on phones and tablets), while the player docks. Without a transcript, or with
+        // that paragraph hidden by Find, bring the big player into view instead.
         const h = at(heads, t);
+        const finder = document.getElementById('t-find');
+        if (read && h && h.hidden && finder) { finder.value = ''; finder.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' })); }
         if (h && !h.hidden) {
           if (tabs.length) select('transcript');
-          mark(t);
+          if (!read) mark(t);
           requestAnimationFrame(() => h.scrollIntoView({ behavior: smooth(), block: 'start' }));
           // The player docks on the way, which moves where a paragraph should stop
           // (below the docked player on phones): settle there unless the reader scrolled.
