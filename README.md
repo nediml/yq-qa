@@ -29,7 +29,8 @@ caffeinate -is .venv/bin/python -u pipeline/run.py      # transcribe everything,
 | `sources.yaml` | The channel, excluded playlists, Q&A playlists, extra sources |
 | `glossary.yaml` | Spelling variants rewritten to one form in transcripts and search queries |
 | `data/channel.json` | The channel's playlists in its order, "other" uploads, extra playlists |
-| `data/transcripts/` | Compact transcripts the site renders (`export.py`) |
+| `data/transcripts/` | Compact transcripts the site renders (`export.py`), without the words Whisper repeats over recitation and silence (`loops.py`) |
+| `data/unreadable.json` | Videos whose transcript was nonsense throughout (four are in Urdu): the site shows none |
 | `taxonomy.yaml` | Fixed topic → sub-topic tree |
 | `themes.yaml` | The 38 themes, and the rules that put series, titles and Q&A topics into them |
 | `EDITING.md` | Rules for splitting and editing answers |

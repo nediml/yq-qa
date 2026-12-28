@@ -1,6 +1,6 @@
 ---
 // A video as a thumbnail card (shelves, grids) or a row (playlist pages).
-import { url, thumb, mmss, formatDate, hasTranscript, inVideo, type Video } from '../lib/data';
+import { url, thumb, mmss, formatDate, hasTranscript, inVideo, unreadableOf, type Video } from '../lib/data';
 interface Props { v: Video; n?: number; row?: boolean; note?: string }
 const { v, n, row = false, note } = Astro.props;
 const nq = inVideo(v.id).length;
@@ -18,7 +18,7 @@ const ready = hasTranscript(v.id);
         <h3 class="clamp-2">{v.title}</h3>
         <div class="meta">
           {v.uploadDate && <span>{formatDate(v.uploadDate)}</span>}
-          {ready ? <span class="badge ok">Transcript</span> : <span class="badge">Transcript coming</span>}
+          {ready ? <span class="badge ok">Transcript</span> : <span class="badge">{unreadableOf(v.id) ? 'No transcript' : 'Transcript coming'}</span>}
           {nq > 0 && <span class="badge q">{nq} {nq === 1 ? 'answer' : 'answers'}</span>}
         </div>
       </div>

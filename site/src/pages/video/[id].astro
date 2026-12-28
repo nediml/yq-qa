@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import YouTube from '../../components/YouTube.astro';
 import Icon from '../../components/Icon.astro';
 import {
-  allVideos, inVideo, sub, mmss, chaptersOf, summaryOf, formatDate, ytUrl, url, thumb, playlistsOf, transcript, duplicateOf, glossaryTerms, themesOf, isCopy, type Video,
+  allVideos, inVideo, sub, mmss, chaptersOf, summaryOf, formatDate, ytUrl, url, thumb, playlistsOf, transcript, duplicateOf, glossaryTerms, themesOf, isCopy, unreadableOf, type Video,
 } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -32,14 +32,14 @@ const boxTitle = parts.length ? 'Chapters' : sum ? 'Summary' : '';
 const CLIP = 6;
 const clip = parts.length > CLIP + 2;
 const MAX_TITLE = 180; // some YouTube chapters have a paragraph of auto-captions as the title
-// A chapter link lands on the transcript paragraph the chapter starts (YouTube
-// chapter times fall between transcript lines), else on the chapter's own second.
-const anchor = (start: number) => Math.floor(paras?.find((p) => p.start >= start - 0.001)?.start ?? start);
+// A chapter link lands on the transcript paragraph with its title, which has the chapter's own time.
+const anchor = Math.floor;
 const minutes = (a: number, b: number | undefined) => (b && b > a ? `${Math.max(1, Math.round((b - a) / 60))} min` : '');
 const dup = duplicateOf(v.id);
 const inThemes = themesOf(v);
-// Without a transcript: a new upload gets one with the next daily run; an older video
-// was skipped because YouTube wants a sign-in (age-restricted) to fetch its audio.
+// Without a transcript: a new upload gets one with the next daily run; an older video was
+// unreadable, or skipped because YouTube wants a sign-in (age-restricted) to fetch its audio.
+const unreadable = unreadableOf(v.id);
 const fresh = !v.uploadDate || Date.now() - Date.parse(v.uploadDate) < 7 * 864e5;
 const extraTerms = glossaryTerms(v.title);
 // Link preview text: where the video sits and what the page offers.
@@ -192,7 +192,12 @@ const tabs = [
         ) : (
           <div class="empty" data-pagefind-ignore>
             <div class="empty-icon"><Icon name="latest" /></div>
-            {fresh ? (
+            {unreadable ? (
+              <>
+                <h2>No transcript for this video</h2>
+                <p>{unreadable === 'urdu' ? 'It is in Urdu, which the automatic transcription turns into nonsense.' : 'The automatic transcription came out unreadable.'} You can still watch it here.</p>
+              </>
+            ) : fresh ? (
               <>
                 <h2>Transcript on its way</h2>
                 <p>New uploads are transcribed automatically, usually within a day.</p>

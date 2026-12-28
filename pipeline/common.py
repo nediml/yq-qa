@@ -11,6 +11,7 @@ VIDEOS = DATA / "videos"
 QUESTIONS = DATA / "questions"
 DUPLICATES = DATA / "duplicates.json"  # clip id -> the session it repeats (see dedupe.py)
 CHANNEL = DATA / "channel.json"        # the channel's playlists in its order (see channel.py)
+UNREADABLE = DATA / "unreadable.json"  # video id -> why its transcript is not shown (see export.py)
 SITE_TRANSCRIPTS = DATA / "transcripts"  # compact transcripts the site renders (see export.py)
 WORK = ROOT / "work"
 AUDIO = WORK / "audio"

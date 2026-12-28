@@ -228,6 +228,9 @@ const transcribed = new Set(
   fs.existsSync(TDIR) ? fs.readdirSync(TDIR).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : [],
 );
 export const hasTranscript = (id: string) => transcribed.has(id);
+// Videos whose automatic transcript was nonsense throughout, so none is shown.
+const unreadable: Record<string, 'urdu' | 'garbled'> = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/unreadable.json'), 'utf8'));
+export const unreadableOf = (id: string) => unreadable[id];
 export const hours = (vs: Video[]) => vs.reduce((s, v) => s + (v.duration || 0), 0) / 3600;
 
 export interface Para { start: number; text: string; chapter?: string; dir: 'ltr' | 'rtl' }
@@ -256,23 +259,29 @@ function clean(text: string): { text: string; noise: boolean } {
 
 // Whisper segments are a few seconds each; join them into ~30–60 s paragraphs,
 // breaking at a sentence end or a pause. Each paragraph gets a timestamp anchor.
-// A chapter (see chaptersOf) always starts a new paragraph, which carries its title.
+// A chapter (see chaptersOf) always starts a new paragraph, which carries its title and the
+// chapter's own time: the words may come later, after a recitation that has no text (loops.py).
 export function transcript(id: string, marks: Mark[] = []): Para[] | null {
   if (!transcribed.has(id)) return null;
   const segs = JSON.parse(fs.readFileSync(path.join(TDIR, id + '.json'), 'utf8')).segments as [number, number, string][];
-  const out: (Para & { end: number })[] = [];
+  const out: (Omit<Para, 'dir'> & { said: number; end: number })[] = [];
+  const untold = (m: Mark) => ({ start: m.start, said: m.start, end: m.start, text: '', chapter: m.title }); // a chapter without words
   let mi = 0;
   for (const [start, end, raw] of segs) {
-    let chapter: string | undefined;
-    while (mi < marks.length && start >= marks[mi].start - 0.001) chapter = marks[mi++].title;
+    let mark: Mark | undefined;
+    while (mi < marks.length && start >= marks[mi].start - 0.001) {
+      if (mark && mark.start < marks[mi].start) out.push(untold(mark));
+      mark = marks[mi++];
+    }
     const { text, noise } = clean(raw);
-    if (noise && !chapter) continue;
+    if (noise && !mark) continue;
     const cur = out[out.length - 1];
-    const len = cur ? start - cur.start : 0;
-    if (!cur || chapter || len >= 60 || (len >= 30 && /[.?!]["”’']?$/.test(cur.text)) || (len >= 15 && start - cur.end >= 2.5))
-      out.push({ start, end, text, chapter });
+    const len = cur ? start - cur.said : 0;
+    if (!cur || mark || len >= 60 || (len >= 30 && /[.?!]["”’']?$/.test(cur.text)) || (len >= 15 && start - cur.end >= 2.5))
+      out.push({ start: mark?.start ?? start, said: start, end, text, chapter: mark?.title });
     else { cur.text += ' ' + text; cur.end = end; }
   }
+  if (out.length) out.push(...marks.slice(mi).map(untold));
   return out.map(({ start, text, chapter }) => ({ start, text, chapter, dir: textDir(text) }));
 }
 

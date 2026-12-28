@@ -8,7 +8,7 @@ from collections import Counter
 
 import summaries
 import themes
-from common import (CHANNEL, QUESTIONS, ROOT, SITE_TRANSCRIPTS, duplicates, has_questions, load_yaml,
+from common import (CHANNEL, QUESTIONS, ROOT, SITE_TRANSCRIPTS, UNREADABLE, duplicates, has_questions, load_yaml,
                     qa_ids, qa_section, read_json, stage, videos)
 
 REQUIRED = {"id", "videoId", "index", "slug", "question", "answer", "start", "end",
@@ -102,7 +102,10 @@ def main() -> int:
         old = [i for i in left if i in have]
         warns.append(f"{len(left)} videos need a summary (summaries.py todo), {len(old)} of them because "
                      f"their sections changed: {' '.join(old[:10])}")
-    print(f"summaries: {len(have)} of {len(list(SITE_TRANSCRIPTS.glob('*.json')))} transcribed videos")
+    transcribed = {p.stem for p in SITE_TRANSCRIPTS.glob("*.json")}
+    print(f"summaries: {len(have & transcribed)} of {len(transcribed)} transcribed videos")
+    for i in sorted(set(read_json(UNREADABLE)) & transcribed | set(read_json(UNREADABLE)) - set(vids)):
+        errors.append(f"data/unreadable.json: {i} has a transcript or is not a video")
 
     # data/channel.json (channel.py): every listed video has a file, every file's
     # playlists are known.
