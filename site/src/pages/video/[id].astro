@@ -24,7 +24,7 @@ const next = home && pos >= 0 && pos < home.videos.length - 1 ? home.videos[pos 
 const ch = chaptersOf(v);
 const paras = transcript(v.id, ch?.marks);
 // The Chapters box: a line for the video, then each chapter with its sentence. A chapter plays
-// in place; its own link leads to the transcript.
+// in place; its minutes are the link to the transcript.
 // Long lists show the first few until "Show all" (see the script below).
 const sum = summaryOf(v);
 const parts = sum?.sections.length ? sum.sections : (ch?.marks ?? []).map((m) => ({ ...m, text: '' }));
@@ -220,10 +220,11 @@ const tabs = [
                   <a href={`#t-${anchor(c.start)}`} title="Play from here">
                     <span class="ts">{mmss(c.start)}</span>
                     {(c.title.length <= MAX_TITLE || !c.text) && <span class="t">{c.title}</span>}
-                    <span class="len">{minutes(c.start, parts[i + 1]?.start ?? v.duration)}</span>
                     {c.text && <span class="say">{c.text}</span>}
                   </a>
-                  {paras && <a class="to-text" href={`#t-${anchor(c.start)}`} aria-label={`Read in transcript: ${c.title.slice(0, 100)}`}>Read in transcript ›</a>}
+                  {paras
+                    ? <a class="len to-text" href={`#t-${anchor(c.start)}`} title="Read in transcript" aria-label={[minutes(c.start, parts[i + 1]?.start ?? v.duration), `Read in transcript: ${c.title.slice(0, 100)}`].filter(Boolean).join('. ')}><Icon name="text" size={13} />{minutes(c.start, parts[i + 1]?.start ?? v.duration)}</a>
+                    : <span class="len">{minutes(c.start, parts[i + 1]?.start ?? v.duration)}</span>}
                 </li>
               ))}
             </ol>
@@ -597,11 +598,11 @@ const tabs = [
         // The address stays as it is too, since a #t- address opens the transcript.
         if (!read && a.closest('.chapters')) return void seek(t);
         history.replaceState(null, '', a.hash);
-        // A chapter's "Read in transcript" only goes there: whatever is playing plays on.
+        // A chapter's minutes ("Read in transcript") only go there: whatever is playing plays on.
         if (!read) seek(t);
         // In the transcript, stay where you are reading (the player docks).
         if (a.closest('.transcript')) return;
-        // From the question list or "Read in transcript": the transcript at that moment (its
+        // From the question list or a chapter's minutes: the transcript at that moment (its
         // tab on phones and tablets), while the player docks. Without a transcript, or with
         // that paragraph hidden by Find, bring the big player into view instead.
         const h = at(heads, t);
