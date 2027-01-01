@@ -751,6 +751,34 @@
       }
     ]
   },
+  "FXpMOcszNHo": {
+    "of": "GCnOU2XuXD4",
+    "from": 3271,
+    "to": 4267,
+    "score": 0.93,
+    "questions": [
+      {
+        "id": "GCnOU2XuXD4-01",
+        "clipStart": 3237
+      },
+      {
+        "id": "GCnOU2XuXD4-02",
+        "clipStart": 3698
+      },
+      {
+        "id": "GCnOU2XuXD4-03",
+        "clipStart": 3931
+      },
+      {
+        "id": "GCnOU2XuXD4-04",
+        "clipStart": 4007
+      },
+      {
+        "id": "GCnOU2XuXD4-05",
+        "clipStart": 4148
+      }
+    ]
+  },
   "GBcdKwin0qE": {
     "of": "IZyrmE5lQK8",
     "from": 119,
